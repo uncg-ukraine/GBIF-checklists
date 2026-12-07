@@ -1,4 +1,4 @@
-🌍 [English](README.md) | **Русский** | [Українська](README.uk.md)
+🌍 [English](README.md) | [Українська](README.uk.md) | **Русский**
 
 # Сценарии OpenRefine
 
