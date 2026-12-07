@@ -1,4 +1,4 @@
-🌍 [English](data-model.md) | [Русский](data-model.ru.md) | **Українська**
+🌍 [English](data-model.md) | **Українська** | [Русский](data-model.ru.md)
 
 # Модель даних
 
