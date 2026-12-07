@@ -1,0 +1,148 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank	taxonRemarks
+HABITATDIRECT-UA-ANNEX.II:001	HABITATDIRECT-UA-ANNEX.II:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species	
+HABITATDIRECT-UA-ANNEX.II:002	HABITATDIRECT-UA-ANNEX.II:002	Elaphe sauromates (Pallas, 1811)	Animalia	Chordata	Squamata		Colubridae	species	
+HABITATDIRECT-UA-ANNEX.II:003	HABITATDIRECT-UA-ANNEX.II:003	Zamenis situla (Linnaeus, 1758)	Animalia	Chordata	Squamata		Colubridae	species	
+HABITATDIRECT-UA-ANNEX.II:004	HABITATDIRECT-UA-ANNEX.II:004	Vipera renardi (Christoph, 1861)	Animalia	Chordata	Squamata		Viperidae	species	
+HABITATDIRECT-UA-ANNEX.II:005	HABITATDIRECT-UA-ANNEX.II:005	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species	
+HABITATDIRECT-UA-ANNEX.II:006	HABITATDIRECT-UA-ANNEX.II:006	Bombina variegata (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species	
+HABITATDIRECT-UA-ANNEX.II:007	HABITATDIRECT-UA-ANNEX.II:007	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+HABITATDIRECT-UA-ANNEX.II:008	HABITATDIRECT-UA-ANNEX.II:008	Triturus dobrogicus (Kiritzescu, 1903)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+HABITATDIRECT-UA-ANNEX.II:009	HABITATDIRECT-UA-ANNEX.II:009	Triturus karelinii (Strauch, 1870)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+HABITATDIRECT-UA-ANNEX.II:010	HABITATDIRECT-UA-ANNEX.II:010	Lissotriton montandoni (Boulenger, 1880)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+HABITATDIRECT-UA-ANNEX.II:011	HABITATDIRECT-UA-ANNEX.II:011	Vertigo moulinsiana (Dupuy, 1849)	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+HABITATDIRECT-UA-ANNEX.II:012	HABITATDIRECT-UA-ANNEX.II:012	Vertigo geyeri Lindholm, 1925	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+HABITATDIRECT-UA-ANNEX.II:013	HABITATDIRECT-UA-ANNEX.II:013	Vertigo angustior Jeffreys, 1830	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+HABITATDIRECT-UA-ANNEX.II:014	HABITATDIRECT-UA-ANNEX.II:014	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species	
+HABITATDIRECT-UA-ANNEX.II:015	HABITATDIRECT-UA-ANNEX.II:015	Coenagrion ornatum Selys, 1850	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species	
+HABITATDIRECT-UA-ANNEX.II:016	HABITATDIRECT-UA-ANNEX.II:016	Isophya stysi Cejchan, 1957	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species	
+HABITATDIRECT-UA-ANNEX.II:017	HABITATDIRECT-UA-ANNEX.II:017	Odontopodisma rubripes (Ramme, 1931)	Animalia	Arthropoda	Insecta	Orthoptera	Acrididae	species	
+HABITATDIRECT-UA-ANNEX.II:018	HABITATDIRECT-UA-ANNEX.II:018	Pholidoptera transsylvanica (Fischer, 1853)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species	
+HABITATDIRECT-UA-ANNEX.II:019	HABITATDIRECT-UA-ANNEX.II:019	Stenobothrus eurasius Zubovski, 1898	Animalia	Arthropoda	Insecta	Orthoptera	Acrididae	species	
+HABITATDIRECT-UA-ANNEX.II:020	HABITATDIRECT-UA-ANNEX.II:020	Ophiogomphus cecilia (Fourcroy, 1785)	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species	
+HABITATDIRECT-UA-ANNEX.II:021	HABITATDIRECT-UA-ANNEX.II:021	Leucorrhinia pectoralis Charpentier, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species	
+HABITATDIRECT-UA-ANNEX.II:022	HABITATDIRECT-UA-ANNEX.II:022	Phryganophilus ruficollis (Fabricius, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Melandryidae	species	
+HABITATDIRECT-UA-ANNEX.II:023	HABITATDIRECT-UA-ANNEX.II:023	Probaticus subrugosus (Duftschmidt, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Tenebrionidae	species	
+HABITATDIRECT-UA-ANNEX.II:024	HABITATDIRECT-UA-ANNEX.II:024	Rhysodes sulcatus (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+HABITATDIRECT-UA-ANNEX.II:025	HABITATDIRECT-UA-ANNEX.II:025	Carabus hungaricus (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+HABITATDIRECT-UA-ANNEX.II:026	HABITATDIRECT-UA-ANNEX.II:026	Carabus hampei (Kuster, 1846)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+HABITATDIRECT-UA-ANNEX.II:027	HABITATDIRECT-UA-ANNEX.II:027	Carabus variolosus Fabricius, 1787	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+HABITATDIRECT-UA-ANNEX.II:028	HABITATDIRECT-UA-ANNEX.II:028	Carabus zawadzkii Kraatz, 1854	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+HABITATDIRECT-UA-ANNEX.II:029	HABITATDIRECT-UA-ANNEX.II:029	Dytiscus latissimus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species	
+HABITATDIRECT-UA-ANNEX.II:030	HABITATDIRECT-UA-ANNEX.II:030	Graphoderus bilineatus (De Geer, 1774)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species	
+HABITATDIRECT-UA-ANNEX.II:031	HABITATDIRECT-UA-ANNEX.II:031	Bolbelasmus unicornis (Schrank, 1789)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species	
+HABITATDIRECT-UA-ANNEX.II:032	HABITATDIRECT-UA-ANNEX.II:032	Lucanus cervus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species	
+HABITATDIRECT-UA-ANNEX.II:033	HABITATDIRECT-UA-ANNEX.II:033	Cerambyx cerdo (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+HABITATDIRECT-UA-ANNEX.II:034	HABITATDIRECT-UA-ANNEX.II:034	Rosalia alpina (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+HABITATDIRECT-UA-ANNEX.II:035	HABITATDIRECT-UA-ANNEX.II:035	Morimus funereus (Mulsant, 1863)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+HABITATDIRECT-UA-ANNEX.II:036	HABITATDIRECT-UA-ANNEX.II:036	Pseudogaurotina excellens (Brancsik, 1874)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+HABITATDIRECT-UA-ANNEX.II:037	HABITATDIRECT-UA-ANNEX.II:037	Buprestis splendens (Fabricius, 1774)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species	
+HABITATDIRECT-UA-ANNEX.II:038	HABITATDIRECT-UA-ANNEX.II:038	Cucujus cinnaberinus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Cucujidae	species	
+HABITATDIRECT-UA-ANNEX.II:039	HABITATDIRECT-UA-ANNEX.II:039	Mesosa myops (Dalman, 1817)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+HABITATDIRECT-UA-ANNEX.II:040	HABITATDIRECT-UA-ANNEX.II:040	Nymphalis vaualbum (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+HABITATDIRECT-UA-ANNEX.II:041	HABITATDIRECT-UA-ANNEX.II:041	Polyommatus eroides (Frivaldszky, 1835)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:042	HABITATDIRECT-UA-ANNEX.II:042	Boros schneideri (Panzer, 1795)	Animalia	Arthropoda	Insecta	Coleoptera	Boridae	species	
+HABITATDIRECT-UA-ANNEX.II:043	HABITATDIRECT-UA-ANNEX.II:043	Leptidea morsei Fenton, 1881	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species	
+HABITATDIRECT-UA-ANNEX.II:044	HABITATDIRECT-UA-ANNEX.II:044	Xylomoia strix Mikkola, 1980	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species	
+HABITATDIRECT-UA-ANNEX.II:045	HABITATDIRECT-UA-ANNEX.II:045	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species	
+HABITATDIRECT-UA-ANNEX.II:046	HABITATDIRECT-UA-ANNEX.II:046	Lycaena helle (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:047	HABITATDIRECT-UA-ANNEX.II:047	Pseudophilotes bavius (Eversmann, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:048	HABITATDIRECT-UA-ANNEX.II:048	Coenonympha oedippus Fabricius, 1787	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+HABITATDIRECT-UA-ANNEX.II:049	HABITATDIRECT-UA-ANNEX.II:049	Euphydryas aurinia (Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+HABITATDIRECT-UA-ANNEX.II:050	HABITATDIRECT-UA-ANNEX.II:050	Euphydryas maturna (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+HABITATDIRECT-UA-ANNEX.II:051	HABITATDIRECT-UA-ANNEX.II:051	Maculinea teleius (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:052	HABITATDIRECT-UA-ANNEX.II:052	Maculinea nausithous (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:053	HABITATDIRECT-UA-ANNEX.II:053	Lycaena dispar (Haworth, 1803)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+HABITATDIRECT-UA-ANNEX.II:054	HABITATDIRECT-UA-ANNEX.II:054	Eriogaster catax (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species	
+HABITATDIRECT-UA-ANNEX.II:055	HABITATDIRECT-UA-ANNEX.II:055	Arytrura musculus Menetries, 1859	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species	
+HABITATDIRECT-UA-ANNEX.II:056	HABITATDIRECT-UA-ANNEX.II:056	Callimorpha quadripunctaria (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species	
+HABITATDIRECT-UA-ANNEX.II:057	HABITATDIRECT-UA-ANNEX.II:057	Limoniscus violaceus (P.W.J.Muller, 1821)	Animalia	Arthropoda	Insecta	Coleoptera	Elateridae	species	
+HABITATDIRECT-UA-ANNEX.II:058	HABITATDIRECT-UA-ANNEX.II:058	Glyphipterix loricatella (Treitschke, 1833)	Animalia	Arthropoda	Insecta	Lepidoptera	Glyphipterigidae	species	
+HABITATDIRECT-UA-ANNEX.II:059	HABITATDIRECT-UA-ANNEX.II:059	Lampetra planeri (Bloch, 1784)	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+HABITATDIRECT-UA-ANNEX.II:060	HABITATDIRECT-UA-ANNEX.II:060	Eudontomyzon danfordi Regan, 1911	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+HABITATDIRECT-UA-ANNEX.II:061	HABITATDIRECT-UA-ANNEX.II:061	Eudontomyzon mariae Berg, 1931	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+HABITATDIRECT-UA-ANNEX.II:062	HABITATDIRECT-UA-ANNEX.II:062	Acipenser sturio Linnaeus, 1758	Animalia	Chordata		Acipenseriformes	Acipenseridae	species	
+HABITATDIRECT-UA-ANNEX.II:063	HABITATDIRECT-UA-ANNEX.II:063	Alosa pontica (Eichwald, 1838)	Animalia	Chordata		Clupeiformes	Clupeidae	species	
+HABITATDIRECT-UA-ANNEX.II:064	HABITATDIRECT-UA-ANNEX.II:064	Alosa immaculata Bennett, 1835	Animalia	Chordata		Clupeiformes	Clupeidae	species	
+HABITATDIRECT-UA-ANNEX.II:065	HABITATDIRECT-UA-ANNEX.II:065	Alosa maeotica (Grimm, 1901)	Animalia	Chordata		Clupeiformes	Clupeidae	species	
+HABITATDIRECT-UA-ANNEX.II:066	HABITATDIRECT-UA-ANNEX.II:066	Alosa tanaica (Grimm, 1901)	Animalia	Chordata		Clupeiformes	Clupeidae	species	
+HABITATDIRECT-UA-ANNEX.II:067	HABITATDIRECT-UA-ANNEX.II:067	Rhodeus sericeus subsp. amarus (Bloch, 1782)	Animalia	Chordata		Cypriniformes	Cyprinidae	subspecies	
+HABITATDIRECT-UA-ANNEX.II:068	HABITATDIRECT-UA-ANNEX.II:068	Cottus gobio Linnaeus, 1758	Animalia	Chordata		Scorpaeniformes	Cottidae	species	
+HABITATDIRECT-UA-ANNEX.II:069	HABITATDIRECT-UA-ANNEX.II:069	Gobio uranoscopus (Agassiz, 1828)	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:070	HABITATDIRECT-UA-ANNEX.II:070	Romanogobio albipinnatus (Lukasch, 1933)	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:071	HABITATDIRECT-UA-ANNEX.II:071	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:072	HABITATDIRECT-UA-ANNEX.II:072	Umbra krameri Walbaum, 1792	Animalia	Chordata		Esociformes	Umbridae	species	
+HABITATDIRECT-UA-ANNEX.II:073	HABITATDIRECT-UA-ANNEX.II:073	Hucho hucho Linnaeus, 1758	Animalia	Chordata		Salmoniformes	Salmonidae	species	
+HABITATDIRECT-UA-ANNEX.II:074	HABITATDIRECT-UA-ANNEX.II:074	Zingel streber (Siebold, 1863)	Animalia	Chordata		Perciformes	Percidae	species	
+HABITATDIRECT-UA-ANNEX.II:075	HABITATDIRECT-UA-ANNEX.II:075	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:076	HABITATDIRECT-UA-ANNEX.II:076	Gymnocephalus baloni Holcik & Hensel, 1974	Animalia	Chordata		Perciformes	Percidae	species	
+HABITATDIRECT-UA-ANNEX.II:077	HABITATDIRECT-UA-ANNEX.II:077	Gymnocephalus schraetzer (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Percidae	species	
+HABITATDIRECT-UA-ANNEX.II:078	HABITATDIRECT-UA-ANNEX.II:078	Barbus meridionalis Risso, 1827	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:079	HABITATDIRECT-UA-ANNEX.II:079	Chalcalburnus chalcoides (Guldenstadt, 1772)	Animalia	Chordata		Cypriniformes	Cyprinidae	species	
+HABITATDIRECT-UA-ANNEX.II:080	HABITATDIRECT-UA-ANNEX.II:080	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cobitidae	species	
+HABITATDIRECT-UA-ANNEX.II:081	HABITATDIRECT-UA-ANNEX.II:081	Sabanejewia aurata (De Filippi, 1863)	Animalia	Chordata		Cypriniformes	Cobitidae	species	
+HABITATDIRECT-UA-ANNEX.II:082	HABITATDIRECT-UA-ANNEX.II:082	Cobitis taenia Linnaeus, 1758	Animalia	Chordata		Cypriniformes	Cobitidae	species	
+HABITATDIRECT-UA-ANNEX.II:083	HABITATDIRECT-UA-ANNEX.II:083	Neogobius kessleri (Gunther, 1861)	Animalia	Chordata		Perciformes	Gobiidae	species	
+HABITATDIRECT-UA-ANNEX.II:084	HABITATDIRECT-UA-ANNEX.II:084	Rhinolophus hipposideros (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+HABITATDIRECT-UA-ANNEX.II:085	HABITATDIRECT-UA-ANNEX.II:085	Rhinolophus ferrumequinum (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+HABITATDIRECT-UA-ANNEX.II:086	HABITATDIRECT-UA-ANNEX.II:086	Miniopterus schreibersii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Miniopteridae	species	
+HABITATDIRECT-UA-ANNEX.II:087	HABITATDIRECT-UA-ANNEX.II:087	Myotis blythii (Tomes, 1857)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:088	HABITATDIRECT-UA-ANNEX.II:088	Myotis myotis (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:089	HABITATDIRECT-UA-ANNEX.II:089	Myotis bechsteinii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:090	HABITATDIRECT-UA-ANNEX.II:090	Myotis emarginatus (Geoffroy, 1806)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:091	HABITATDIRECT-UA-ANNEX.II:091	Myotis dasycneme (Boie, 1825)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:092	HABITATDIRECT-UA-ANNEX.II:092	Barbastella barbastellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+HABITATDIRECT-UA-ANNEX.II:093	HABITATDIRECT-UA-ANNEX.II:093	Spermophilus citellus (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species	
+HABITATDIRECT-UA-ANNEX.II:094	HABITATDIRECT-UA-ANNEX.II:094	Spermophilus suslicus (Guldenstaedt, 1770)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species	
+HABITATDIRECT-UA-ANNEX.II:095	HABITATDIRECT-UA-ANNEX.II:095	Castor fiber Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Castoridae	species	
+HABITATDIRECT-UA-ANNEX.II:096	HABITATDIRECT-UA-ANNEX.II:096	Canis lupus Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Canidae	species	
+HABITATDIRECT-UA-ANNEX.II:097	HABITATDIRECT-UA-ANNEX.II:097	Microtus tatricus (Kratochvil, 1952)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species	
+HABITATDIRECT-UA-ANNEX.II:098	HABITATDIRECT-UA-ANNEX.II:098	Ursus arctos (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Ursidae	species	
+HABITATDIRECT-UA-ANNEX.II:099	HABITATDIRECT-UA-ANNEX.II:099	Vormela peregusna (Guldenstadt, 1770)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+HABITATDIRECT-UA-ANNEX.II:100	HABITATDIRECT-UA-ANNEX.II:100	Mustela lutreola Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+HABITATDIRECT-UA-ANNEX.II:101	HABITATDIRECT-UA-ANNEX.II:101	Mustela eversmanii Lesson, 1827	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+HABITATDIRECT-UA-ANNEX.II:102	HABITATDIRECT-UA-ANNEX.II:102	Lutra lutra Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+HABITATDIRECT-UA-ANNEX.II:103	HABITATDIRECT-UA-ANNEX.II:103	Lynx lynx (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Felidae	species	
+HABITATDIRECT-UA-ANNEX.II:104	HABITATDIRECT-UA-ANNEX.II:104	Monachus monachus (Hermann, 1779)	Animalia	Chordata	Mammalia	Carnivora	Phocidae	species	
+HABITATDIRECT-UA-ANNEX.II:105	HABITATDIRECT-UA-ANNEX.II:105	Tursiops truncatus (Montagu, 1821)	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species	
+HABITATDIRECT-UA-ANNEX.II:106	HABITATDIRECT-UA-ANNEX.II:106	Phocoena phocoena (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Cetacea	Phocoenidae	species	
+HABITATDIRECT-UA-ANNEX.II:107	HABITATDIRECT-UA-ANNEX.II:107	Bison bonasus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Bovidae	species	
+HABITATDIRECT-UA-ANNEX.II:108	HABITATDIRECT-UA-ANNEX.II:108	Marsilea quadrifolia L.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae	species	
+HABITATDIRECT-UA-ANNEX.II:109	HABITATDIRECT-UA-ANNEX.II:109	Caldesia parnassifolia (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species	
+HABITATDIRECT-UA-ANNEX.II:110	HABITATDIRECT-UA-ANNEX.II:110	Eleocharis carniolica W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species	
+HABITATDIRECT-UA-ANNEX.II:111	HABITATDIRECT-UA-ANNEX.II:111	Iris aphylla L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species	
+HABITATDIRECT-UA-ANNEX.II:112	HABITATDIRECT-UA-ANNEX.II:112	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:113	HABITATDIRECT-UA-ANNEX.II:113	Cypripedium calceolus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+HABITATDIRECT-UA-ANNEX.II:114	HABITATDIRECT-UA-ANNEX.II:114	Himantoglossum caprinum (M.Bieb.) Spreng.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+HABITATDIRECT-UA-ANNEX.II:115	HABITATDIRECT-UA-ANNEX.II:115	Liparis loeselii (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+HABITATDIRECT-UA-ANNEX.II:116	HABITATDIRECT-UA-ANNEX.II:116	Pontechium maculatum (L.) Bohle & Hilger	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species	
+HABITATDIRECT-UA-ANNEX.II:117	HABITATDIRECT-UA-ANNEX.II:117	Stipa zalesskii Wilensky	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species	
+HABITATDIRECT-UA-ANNEX.II:118	HABITATDIRECT-UA-ANNEX.II:118	Carlina acanthifolia subsp. utzka (Hacq.) Meusel & Kastner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies	
+HABITATDIRECT-UA-ANNEX.II:119	HABITATDIRECT-UA-ANNEX.II:119	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+HABITATDIRECT-UA-ANNEX.II:120	HABITATDIRECT-UA-ANNEX.II:120	Ligularia sibirica (L.) Cass.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+HABITATDIRECT-UA-ANNEX.II:121	HABITATDIRECT-UA-ANNEX.II:121	Klasea lycopifolia (Vill.) A.Love & D.Love	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+HABITATDIRECT-UA-ANNEX.II:122	HABITATDIRECT-UA-ANNEX.II:122	Crambe tataria Sebe?k	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+HABITATDIRECT-UA-ANNEX.II:123	HABITATDIRECT-UA-ANNEX.II:123	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species	
+HABITATDIRECT-UA-ANNEX.II:124	HABITATDIRECT-UA-ANNEX.II:124	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species	
+HABITATDIRECT-UA-ANNEX.II:125	HABITATDIRECT-UA-ANNEX.II:125	Tozzia alpina subsp. carpathica (Wo?.) Pawl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	subspecies	
+HABITATDIRECT-UA-ANNEX.II:126	HABITATDIRECT-UA-ANNEX.II:126	Dracocephalum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:127	HABITATDIRECT-UA-ANNEX.II:127	Syringa josikaea Jacq. ex Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species	Вид описаний у 1830 р. На той момент Reichenbach, Heinrich Gustav (1824-1889) було лише 6 років, отже вид описав Reichenbach, Heinrich Gottlieb Ludwig (1793-1879). Тому правильно більш коректна назва має бути Syringa josikaea J.Jacq. ex Rchb.
+HABITATDIRECT-UA-ANNEX.II:128	HABITATDIRECT-UA-ANNEX.II:128	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+HABITATDIRECT-UA-ANNEX.II:129	HABITATDIRECT-UA-ANNEX.II:129	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+HABITATDIRECT-UA-ANNEX.II:130	HABITATDIRECT-UA-ANNEX.II:130	Saxifraga hirculus L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species	
+HABITATDIRECT-UA-ANNEX.II:131	HABITATDIRECT-UA-ANNEX.II:131	Rhododendron luteum Sweet	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species	
+HABITATDIRECT-UA-ANNEX.II:132	HABITATDIRECT-UA-ANNEX.II:132	Campanula serrata (Kit. ex Schult.) Hendrych	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species	
+HABITATDIRECT-UA-ANNEX.II:133	HABITATDIRECT-UA-ANNEX.II:133	Thesium ebracteatum Hayne	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:134	HABITATDIRECT-UA-ANNEX.II:134	Hamatocaulis vernicosus (Mitt.) Hedenas	Plantae	Bryophyta	Bryopsida	Hypnales	Scorpidiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:135	HABITATDIRECT-UA-ANNEX.II:135	Buxbaumia viridis (Moug. ex DC.) Brid. ex Moug. & Nestl.	Plantae	Bryophyta	Bryopsida	Buxbaumiales	Buxbaumiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:136	HABITATDIRECT-UA-ANNEX.II:136	Dicranum viride (Sull. & Lesq.) Lindb.	Plantae	Bryophyta	Bryopsida	Dicranales	Dicranaceae	species	
+HABITATDIRECT-UA-ANNEX.II:137	HABITATDIRECT-UA-ANNEX.II:137	Meesia longiseta Hedw.	Plantae	Bryophyta	Bryopsida	Splachnales	Meesiaceae	species	
+HABITATDIRECT-UA-ANNEX.II:138	HABITATDIRECT-UA-ANNEX.II:138	Elaphe quatuorlineata Lacepede, 1789	Animalia	Chordata	Squamata		Colubridae	species	
+HABITATDIRECT-UA-ANNEX.II:139	HABITATDIRECT-UA-ANNEX.II:139	Triturus vulgaris subsp. ampelensis Fuhn, 1951	Animalia	Chordata	Amphibia	Caudata	Salamandridae	subspecies	
+HABITATDIRECT-UA-ANNEX.II:140	HABITATDIRECT-UA-ANNEX.II:140	Lampetra fluviatilis (Linnaeus, 1758)	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+HABITATDIRECT-UA-ANNEX.II:141	HABITATDIRECT-UA-ANNEX.II:141	Osmoderma eremita (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species	
+HABITATDIRECT-UA-ANNEX.II:142	HABITATDIRECT-UA-ANNEX.II:142	Poa granitica subsp. disparilis Nyar.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	subspecies	
+HABITATDIRECT-UA-ANNEX.II:143	HABITATDIRECT-UA-ANNEX.II:143	Plagiomnium drummondii (Bruch & Schimp.) T.J.Kop.	Plantae	Bryophyta	Bryopsida	Bryales	Mniaceae	species	https://publications.lnu.edu.ua/journals/index.php/biology/article/view/6878
+HABITATDIRECT-UA-ANNEX.II:144	HABITATDIRECT-UA-ANNEX.II:144	Agrimonia pilosa Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species	
+HABITATDIRECT-UA-ANNEX.II:145	HABITATDIRECT-UA-ANNEX.II:145	Iris arenaria Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species	
+HABITATDIRECT-UA-ANNEX.II:146	HABITATDIRECT-UA-ANNEX.II:146	Colchicum arenarium Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species	
+HABITATDIRECT-UA-ANNEX.II:147	HABITATDIRECT-UA-ANNEX.II:147	Moehringia lateriflora (L.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	

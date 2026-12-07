@@ -1,0 +1,381 @@
+{
+  "key": "e4576d89-8dad-481b-8e53-8d449ffb94f9",
+  "installationKey": "d0e2b9a9-8496-4959-8cba-a7fea22537eb",
+  "publishingOrganizationKey": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "doi": "10.15468/x2knyk",
+  "version": "1.1",
+  "external": false,
+  "numConstituents": 0,
+  "type": "CHECKLIST",
+  "title": "List of algae, fungi, and plant species included into the Red Data Book of Ukraine",
+  "description": "<p>A core part of the national legislation of Ukraine for the protection of rare and threatened species of animals, plants, and fungi is the Red Data Book of Ukraine (RDB). RDB is governed by the corresponding Law and issued once a decade as a scientific edition (Vol. 1 — Animals, Vol. 2 — Plants, Fungi, and Algae). Species listed in the RDB of Ukraine and in the international conservation agreements valid in the territory of Ukraine, such as IUCN Red List or Appendices of Bern Convention, might partly overlap.</p>\n<p>Although the RDB of Ukraine, as an edition, was issued for the last time back in 2009 y., in 2021, the Ministry of Environmental Protection and Natural Resources of Ukraine issued two Orders establishing lists of animal, plant, fungal, and algae species that must be included into the next edition of the RDB of Ukraine. Since then, mentioned species have acquired legal conservation statuses throughout all the territory of Ukraine and are considered protected according to the Law of the Red Dada Book of Ukraine.\nHere we present the list of algae, fungi, and plant species approved to be included in the Red Data Book of Ukraine by Order of the Ministry of Environmental Protection and Natural Resources of Ukraine № 111 as of 15 February 2021.</p>",
+  "language": "eng",
+  "citation": {
+    "text": "Prylutskyi O, Marushchak O, Vasyliuk O (2023). List of algae, fungi, and plant species included into the Red Data Book of Ukraine. Version 1.1. Ukrainian Nature Conservation Group (NGO). Checklist dataset https://doi.org/10.15468/x2knyk accessed via GBIF.org on 2026-12-06.",
+    "citationProvidedBySource": false
+  },
+  "contactsCitation": [
+    {
+      "key": 4316938,
+      "abbreviatedName": "Prylutskyi O",
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ]
+    },
+    {
+      "key": 4316939,
+      "abbreviatedName": "Marushchak O",
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": []
+    },
+    {
+      "key": 4316940,
+      "abbreviatedName": "Vasyliuk O",
+      "firstName": "Olexii",
+      "lastName": "Vasyliuk",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": []
+    }
+  ],
+  "lockedForAutoUpdate": false,
+  "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "modifiedBy": "crawler.gbif.org",
+  "created": "2023-04-24T11:02:50.326+00:00",
+  "modified": "2023-04-24T11:55:06.808+00:00",
+  "contacts": [
+    {
+      "key": 4316938,
+      "type": "ORIGINATOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.780+00:00",
+      "modified": "2023-04-24T11:55:06.780+00:00"
+    },
+    {
+      "key": 4316939,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [],
+      "city": "Kyiv",
+      "country": "UA",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.786+00:00",
+      "modified": "2023-04-24T11:55:06.786+00:00"
+    },
+    {
+      "key": 4316940,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexii",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [],
+      "city": "Kyiv",
+      "country": "UA",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.787+00:00",
+      "modified": "2023-04-24T11:55:06.787+00:00"
+    },
+    {
+      "key": 4316941,
+      "type": "METADATA_AUTHOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.788+00:00",
+      "modified": "2023-04-24T11:55:06.788+00:00"
+    },
+    {
+      "key": 4316942,
+      "type": "METADATA_AUTHOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexii",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [],
+      "city": "Kyiv",
+      "country": "UA",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.790+00:00",
+      "modified": "2023-04-24T11:55:06.790+00:00"
+    },
+    {
+      "key": 4316943,
+      "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.791+00:00",
+      "modified": "2023-04-24T11:55:06.791+00:00"
+    }
+  ],
+  "endpoints": [
+    {
+      "key": 855581,
+      "type": "DWC_ARCHIVE",
+      "url": "https://ukraine.ipt.gbif.no/archive.do?r=reddatabookofukraine_plants-fungi-algae_checklist",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2023-04-24T11:54:06.304+00:00",
+      "modified": "2023-04-24T11:54:06.304+00:00",
+      "machineTags": []
+    },
+    {
+      "key": 855580,
+      "type": "EML",
+      "url": "https://ukraine.ipt.gbif.no/eml.do?r=reddatabookofukraine_plants-fungi-algae_checklist",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2023-04-24T11:54:06.245+00:00",
+      "modified": "2023-04-24T11:54:06.245+00:00",
+      "machineTags": []
+    }
+  ],
+  "machineTags": [
+    {
+      "key": 33747961,
+      "namespace": "crawler.gbif.org",
+      "name": "crawl_attempt",
+      "value": "178",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-12-02T13:05:20.887+00:00"
+    }
+  ],
+  "tags": [],
+  "identifiers": [
+    {
+      "key": 390796,
+      "type": "CLB_DATASET_KEY",
+      "identifier": "254063",
+      "createdBy": "clb-bot",
+      "created": "2025-02-21T09:04:18.382+00:00",
+      "primary": false
+    },
+    {
+      "key": 338922,
+      "type": "UUID",
+      "identifier": "e4576d89-8dad-481b-8e53-8d449ffb94f9",
+      "createdBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:55:06.793+00:00",
+      "primary": false
+    },
+    {
+      "key": 338918,
+      "type": "URL",
+      "identifier": "https://ukraine.ipt.gbif.no/resource?r=reddatabookofukraine_plants-fungi-algae_checklist",
+      "createdBy": "crawler.gbif.org",
+      "created": "2023-04-24T11:03:51.529+00:00",
+      "primary": false
+    }
+  ],
+  "comments": [],
+  "bibliographicCitations": [
+    {
+      "text": "Про затвердження переліків видів рослин та грибів, що заносяться до Червоної книги України (рослинний світ), та видів рослин та грибів, що виключені з Червоної книги України (рослинний світ) / Наказ Міністерства захисту довкілля та природних ресурсів України від 15 лютого 2021 року № 111.",
+      "identifier": "https://zakon.rada.gov.ua/laws/show/z0370-21#Text",
+      "citationProvidedBySource": false
+    },
+    {
+      "text": "Перелік видів рослин та грибів, що заносяться до Червоної книги України (рослинний світ) / Додаток до Наказу Міністерства захисту довкілля та природних ресурсів України від 15 лютого 2021 року № 111.",
+      "identifier": "https://zakon.rada.gov.ua/laws/show/z0370-21#Text",
+      "citationProvidedBySource": false
+    },
+    {
+      "text": "Закон України \"Про Червону книгу України\" / 2002 р. (редакція від 08.08.2021)",
+      "identifier": "https://zakon.rada.gov.ua/laws/show/3055-14#Text",
+      "citationProvidedBySource": false
+    }
+  ],
+  "curatorialUnits": [],
+  "taxonomicCoverages": [
+    {
+      "coverages": [
+        {
+          "scientificName": "Chromista",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Fungi",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Plantae",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        }
+      ]
+    }
+  ],
+  "geographicCoverages": [
+    {
+      "description": "Ukraine",
+      "boundingBox": {
+        "minLatitude": 43.835,
+        "maxLatitude": 52.483,
+        "minLongitude": 22.061,
+        "maxLongitude": 40.342,
+        "globalCoverage": false
+      }
+    }
+  ],
+  "temporalCoverages": [],
+  "keywordCollections": [
+    {
+      "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+      "keywords": [
+        "Checklist"
+      ]
+    },
+    {
+      "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+      "keywords": [
+        "Inventorythematic"
+      ]
+    }
+  ],
+  "samplingDescription": {
+    "studyExtent": "All territory of Ukraine",
+    "sampling": "Scientific names were manually extracted from the Appendix of the Order of the Ministry of Environmental Protection and Natural Resources of Ukraine № 111 as of 15 February 2021 (hereafter the Order, https://zakon.rada.gov.ua/laws/show/z0260-21#Text). Only species shall be included into the Red Data Book of Ukraine listed. For each species, we also provided Ukrainian vernacular name (see \"Vernacular Name\" extension), and threat status (according to the system used in the Red Data Book of Ukraine, see \"Species Distribution\" extension), both exactly as it mentioned in the the Appendix of the Order.",
+    "qualityControl": "Scientific names, including authorship, are given exactly as it were written in the Appendix to the Order. Higher taxonomy (kingdom-order) acquired from the Order, too.",
+    "methodSteps": [
+      "Manual data transcribing from the document to the spreadsheet",
+      "Processing data according to the Darwin Core terms",
+      "Making three data tables, according to the GBIF's taxon core and extensions: taxon (providing scientific names and higher taxonomy), vernacular names (Ukrainian species names), and species distribution (providing threat status in the national system)"
+    ]
+  },
+  "countryCoverage": [],
+  "collections": [],
+  "dataDescriptions": [],
+  "dataLanguage": "eng",
+  "pubDate": "2023-04-24T00:00:00.000+00:00",
+  "maintenanceUpdateFrequency": "UNKOWN",
+  "maintenanceDescription": "",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "dwca": {
+    "coreType": "http://rs.tdwg.org/dwc/terms/Taxon",
+    "extensions": [
+      "http://rs.gbif.org/terms/1.0/Distribution",
+      "http://rs.gbif.org/terms/1.0/VernacularName"
+    ],
+    "modified": "2026-03-03T02:01:17.743+00:00"
+  },
+  "approximateCounts": {
+    "occurrenceCount": 0,
+    "nameUsageCount": 1369
+  }
+}

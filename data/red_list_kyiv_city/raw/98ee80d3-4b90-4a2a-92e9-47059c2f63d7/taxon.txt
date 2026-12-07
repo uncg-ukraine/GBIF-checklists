@@ -1,0 +1,138 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+Kyiv-RedList-UA-FAUNA:001	Kyiv-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+Kyiv-RedList-UA-FAUNA:002	Kyiv-RedList-UA-FAUNA:002	Vipera berus (Linnaeus, 1758)	Animalia	Chordata	Squamata		Viperidae	species
+Kyiv-RedList-UA-FAUNA:003	Kyiv-RedList-UA-FAUNA:003	Lacerta viridis (Laurenti, 1768)	Animalia	Chordata	Squamata		Lacertidae	species
+Kyiv-RedList-UA-FAUNA:004	Kyiv-RedList-UA-FAUNA:004	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+Kyiv-RedList-UA-FAUNA:005	Kyiv-RedList-UA-FAUNA:005	Bufo bufo (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+Kyiv-RedList-UA-FAUNA:006	Kyiv-RedList-UA-FAUNA:006	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+Kyiv-RedList-UA-FAUNA:007	Kyiv-RedList-UA-FAUNA:007	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+Kyiv-RedList-UA-FAUNA:008	Kyiv-RedList-UA-FAUNA:008	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+Kyiv-RedList-UA-FAUNA:009	Kyiv-RedList-UA-FAUNA:009	Lissotriton vulgaris (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+Kyiv-RedList-UA-FAUNA:010	Kyiv-RedList-UA-FAUNA:010	Cordulia aenea Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Corduliidae	species
+Kyiv-RedList-UA-FAUNA:011	Kyiv-RedList-UA-FAUNA:011	Leucorrhinia albifrons (Burmeister, 1832)	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:012	Kyiv-RedList-UA-FAUNA:012	Leucorrhinia pectoralis Charpentier, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:013	Kyiv-RedList-UA-FAUNA:013	Leucorrhinia caudalis Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:014	Kyiv-RedList-UA-FAUNA:014	Leucorrhinia dubia Vander Linden, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:015	Kyiv-RedList-UA-FAUNA:015	Leucorrhinia rubicunda Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:016	Kyiv-RedList-UA-FAUNA:016	Aeshna cyanea Muller, 1764	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+Kyiv-RedList-UA-FAUNA:017	Kyiv-RedList-UA-FAUNA:017	Aeshna grandis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+Kyiv-RedList-UA-FAUNA:018	Kyiv-RedList-UA-FAUNA:018	Brachytron pratense (Muller, 1764)	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+Kyiv-RedList-UA-FAUNA:019	Kyiv-RedList-UA-FAUNA:019	Sympetrum pedemontanum O.F.Muller, 1766	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:020	Kyiv-RedList-UA-FAUNA:020	Sympetrum danae (Sulzer, 1776)	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:021	Kyiv-RedList-UA-FAUNA:021	Sympetrum fonscolombii (Selys, 1840)	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:022	Kyiv-RedList-UA-FAUNA:022	Sympetrum meridionale (Selys, 1841)	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:023	Kyiv-RedList-UA-FAUNA:023	Somatochlora flavomaculata Vander Linden, 1825	Animalia	Arthropoda	Insecta	Odonata	Corduliidae	species
+Kyiv-RedList-UA-FAUNA:024	Kyiv-RedList-UA-FAUNA:024	Somatochlora metallica Vander Linden, 1825	Animalia	Arthropoda	Insecta	Odonata	Corduliidae	species
+Kyiv-RedList-UA-FAUNA:025	Kyiv-RedList-UA-FAUNA:025	Gomphus vulgatissimus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+Kyiv-RedList-UA-FAUNA:026	Kyiv-RedList-UA-FAUNA:026	Libellula fulva Muller, 1764	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Kyiv-RedList-UA-FAUNA:027	Kyiv-RedList-UA-FAUNA:027	Halyzia sedecimguttata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Coccinellidae	species
+Kyiv-RedList-UA-FAUNA:028	Kyiv-RedList-UA-FAUNA:028	Homorosoma validirostre (Gyllenhal, 1837)	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+Kyiv-RedList-UA-FAUNA:029	Kyiv-RedList-UA-FAUNA:029	Hypera diversipunctata (Schrank, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+Kyiv-RedList-UA-FAUNA:030	Kyiv-RedList-UA-FAUNA:030	Liparus glabrirostris Kuster, 1849	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+Kyiv-RedList-UA-FAUNA:031	Kyiv-RedList-UA-FAUNA:031	Minyops carinatus (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+Kyiv-RedList-UA-FAUNA:032	Kyiv-RedList-UA-FAUNA:032	Molorchus minor (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+Kyiv-RedList-UA-FAUNA:033	Kyiv-RedList-UA-FAUNA:033	Ontholestes tessellatus (Geoffroy, 1785)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+Kyiv-RedList-UA-FAUNA:034	Kyiv-RedList-UA-FAUNA:034	Oryctes nasicornis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+Kyiv-RedList-UA-FAUNA:035	Kyiv-RedList-UA-FAUNA:035	Oxymirus cursor Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+Kyiv-RedList-UA-FAUNA:036	Kyiv-RedList-UA-FAUNA:036	Platycerus caraboides (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+Kyiv-RedList-UA-FAUNA:037	Kyiv-RedList-UA-FAUNA:037	Platydracus fulvipes (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+Kyiv-RedList-UA-FAUNA:038	Kyiv-RedList-UA-FAUNA:038	Platydracus latebricola (Gravenhorst, 1806)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+Kyiv-RedList-UA-FAUNA:039	Kyiv-RedList-UA-FAUNA:039	Pyrrhidium sanguineum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+Kyiv-RedList-UA-FAUNA:040	Kyiv-RedList-UA-FAUNA:040	Sinodendron cylindricum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+Kyiv-RedList-UA-FAUNA:041	Kyiv-RedList-UA-FAUNA:041	Staphylinus caesareus Cederhjelm, 1798	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+Kyiv-RedList-UA-FAUNA:042	Kyiv-RedList-UA-FAUNA:042	Tasgius melanarius (Heer, 1839)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+Kyiv-RedList-UA-FAUNA:043	Kyiv-RedList-UA-FAUNA:043	Phryganea grandis Linnaeus, 1758	Animalia	Arthropoda	Insecta	Trichoptera	Phryganeidae	species
+Kyiv-RedList-UA-FAUNA:044	Kyiv-RedList-UA-FAUNA:044	Nineta vittata (Wesmael, 1841)	Animalia	Arthropoda	Insecta	Neuroptera	Chrysopidae	species
+Kyiv-RedList-UA-FAUNA:045	Kyiv-RedList-UA-FAUNA:045	Osmylus fulvicephalus (Scopoli, l763)	Animalia	Arthropoda	Insecta	Neuroptera	Osmylidae	species
+Kyiv-RedList-UA-FAUNA:046	Kyiv-RedList-UA-FAUNA:046	Sialis lutaria (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Megaloptera	Sialidae	species
+Kyiv-RedList-UA-FAUNA:047	Kyiv-RedList-UA-FAUNA:047	Bembecia ichneumoniformis (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Sesiidae	species
+Kyiv-RedList-UA-FAUNA:048	Kyiv-RedList-UA-FAUNA:048	Arctia hebe (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+Kyiv-RedList-UA-FAUNA:049	Kyiv-RedList-UA-FAUNA:049	Moma alpium (Osbeck, 1778)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+Kyiv-RedList-UA-FAUNA:050	Kyiv-RedList-UA-FAUNA:050	Neozephyrus quercus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+Kyiv-RedList-UA-FAUNA:051	Kyiv-RedList-UA-FAUNA:051	Rhyparia purpurata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+Kyiv-RedList-UA-FAUNA:052	Kyiv-RedList-UA-FAUNA:052	Aneugmenus fuerstenbergensis (Konow, 1885)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:053	Kyiv-RedList-UA-FAUNA:053	Apanteles validus (Thomson, 1895)	Animalia	Arthropoda	Insecta	Hymenoptera	Braconidae	species
+Kyiv-RedList-UA-FAUNA:054	Kyiv-RedList-UA-FAUNA:054	Microgaster procera Ruthe, 1860	Animalia	Arthropoda	Insecta	Hymenoptera	Braconidae	species
+Kyiv-RedList-UA-FAUNA:055	Kyiv-RedList-UA-FAUNA:055	Platycampus luridiventris (Fallen, 1808)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:056	Kyiv-RedList-UA-FAUNA:056	Protapanteles desueta (Papp, 1989)	Animalia	Arthropoda	Insecta	Hymenoptera	Braconidae	species
+Kyiv-RedList-UA-FAUNA:057	Kyiv-RedList-UA-FAUNA:057	Corynis amoena (Klug, 1834)	Animalia	Arthropoda	Insecta	Hymenoptera	Cimbicidae	species
+Kyiv-RedList-UA-FAUNA:058	Kyiv-RedList-UA-FAUNA:058	Trichiosoma latreillii Leach, 1817	Animalia	Arthropoda	Insecta	Hymenoptera	Cimbicidae	species
+Kyiv-RedList-UA-FAUNA:059	Kyiv-RedList-UA-FAUNA:059	Trichiosoma tibiale Stephens, 1835	Animalia	Arthropoda	Insecta	Hymenoptera	Cimbicidae	species
+Kyiv-RedList-UA-FAUNA:060	Kyiv-RedList-UA-FAUNA:060	Trichiosoma vitellina (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Hymenoptera	Cimbicidae	species
+Kyiv-RedList-UA-FAUNA:061	Kyiv-RedList-UA-FAUNA:061	Craesus alniastri (Scharfenberg, 1805)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:062	Kyiv-RedList-UA-FAUNA:062	Dolerus vernalis Ermolenko, 1964	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:063	Kyiv-RedList-UA-FAUNA:063	Heptamelus ochroleucus (Stephens, 1835)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:064	Kyiv-RedList-UA-FAUNA:064	Strongylogaster mixta (Klug, 1817)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:065	Kyiv-RedList-UA-FAUNA:065	Strongylogaster struthiopteridis (Malaise, 1931)	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+Kyiv-RedList-UA-FAUNA:066	Kyiv-RedList-UA-FAUNA:066	Laphria flava (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+Kyiv-RedList-UA-FAUNA:067	Kyiv-RedList-UA-FAUNA:067	Laphria gibbosa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+Kyiv-RedList-UA-FAUNA:068	Kyiv-RedList-UA-FAUNA:068	Tipula maxima Poda, 1761	Animalia	Arthropoda	Insecta	Diptera	Tipulidae	species
+Kyiv-RedList-UA-FAUNA:069	Kyiv-RedList-UA-FAUNA:069	Leuciscus leuciscus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Kyiv-RedList-UA-FAUNA:070	Kyiv-RedList-UA-FAUNA:070	Chondrostoma nasus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Kyiv-RedList-UA-FAUNA:071	Kyiv-RedList-UA-FAUNA:071	Vimba vimba (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Kyiv-RedList-UA-FAUNA:072	Kyiv-RedList-UA-FAUNA:072	Ixobrychus minutus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+Kyiv-RedList-UA-FAUNA:073	Kyiv-RedList-UA-FAUNA:073	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+Kyiv-RedList-UA-FAUNA:074	Kyiv-RedList-UA-FAUNA:074	Porzana porzana (Linnaeus, 1766)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+Kyiv-RedList-UA-FAUNA:075	Kyiv-RedList-UA-FAUNA:075	Porzana parva (Scopoli, 1769)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+Kyiv-RedList-UA-FAUNA:076	Kyiv-RedList-UA-FAUNA:076	Porzana pusilla (Pallas, 1776)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+Kyiv-RedList-UA-FAUNA:077	Kyiv-RedList-UA-FAUNA:077	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+Kyiv-RedList-UA-FAUNA:078	Kyiv-RedList-UA-FAUNA:078	Scolopax rusticola Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+Kyiv-RedList-UA-FAUNA:079	Kyiv-RedList-UA-FAUNA:079	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+Kyiv-RedList-UA-FAUNA:080	Kyiv-RedList-UA-FAUNA:080	Chlidonias leucopterus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+Kyiv-RedList-UA-FAUNA:081	Kyiv-RedList-UA-FAUNA:081	Alcedo atthis (Linnaeus, 1758)	Animalia	Chordata	Aves	Coraciiformes	Alcedinidae	species
+Kyiv-RedList-UA-FAUNA:082	Kyiv-RedList-UA-FAUNA:082	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+Kyiv-RedList-UA-FAUNA:083	Kyiv-RedList-UA-FAUNA:083	Botrychium multifidum (S.G. Gmel.) Rupr.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+Kyiv-RedList-UA-FAUNA:084	Kyiv-RedList-UA-FAUNA:084	Botrychium virginianum (L.) Sw.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+Kyiv-RedList-UA-FAUNA:085	Kyiv-RedList-UA-FAUNA:085	Dryopteris austriaca Schinz & Thell.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Kyiv-RedList-UA-FAUNA:086	Kyiv-RedList-UA-FAUNA:086	Juniperus communis L.	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae	species
+Kyiv-RedList-UA-FAUNA:087	Kyiv-RedList-UA-FAUNA:087	Gladiolus imbricatus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+Kyiv-RedList-UA-FAUNA:088	Kyiv-RedList-UA-FAUNA:088	Iris sibirica L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+Kyiv-RedList-UA-FAUNA:089	Kyiv-RedList-UA-FAUNA:089	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+Kyiv-RedList-UA-FAUNA:090	Kyiv-RedList-UA-FAUNA:090	Corispermum insulare Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+Kyiv-RedList-UA-FAUNA:091	Kyiv-RedList-UA-FAUNA:091	Pulsatilla latifolia Rupr.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:092	Kyiv-RedList-UA-FAUNA:092	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+Kyiv-RedList-UA-FAUNA:093	Kyiv-RedList-UA-FAUNA:093	Eriophorum angustifolium Honck.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Kyiv-RedList-UA-FAUNA:094	Kyiv-RedList-UA-FAUNA:094	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Kyiv-RedList-UA-FAUNA:095	Kyiv-RedList-UA-FAUNA:095	Dracocephalum ruyschiana L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Kyiv-RedList-UA-FAUNA:096	Kyiv-RedList-UA-FAUNA:096	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Kyiv-RedList-UA-FAUNA:097	Kyiv-RedList-UA-FAUNA:097	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:098	Kyiv-RedList-UA-FAUNA:098	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Kyiv-RedList-UA-FAUNA:099	Kyiv-RedList-UA-FAUNA:099	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Kyiv-RedList-UA-FAUNA:100	Kyiv-RedList-UA-FAUNA:100	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Kyiv-RedList-UA-FAUNA:101	Kyiv-RedList-UA-FAUNA:101	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:102	Kyiv-RedList-UA-FAUNA:102	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Kyiv-RedList-UA-FAUNA:103	Kyiv-RedList-UA-FAUNA:103	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Kyiv-RedList-UA-FAUNA:104	Kyiv-RedList-UA-FAUNA:104	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Kyiv-RedList-UA-FAUNA:105	Kyiv-RedList-UA-FAUNA:105	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Kyiv-RedList-UA-FAUNA:106	Kyiv-RedList-UA-FAUNA:106	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+Kyiv-RedList-UA-FAUNA:107	Kyiv-RedList-UA-FAUNA:107	Corydalis cava (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+Kyiv-RedList-UA-FAUNA:108	Kyiv-RedList-UA-FAUNA:108	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+Kyiv-RedList-UA-FAUNA:109	Kyiv-RedList-UA-FAUNA:109	Laserpitium latifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Kyiv-RedList-UA-FAUNA:110	Kyiv-RedList-UA-FAUNA:110	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Kyiv-RedList-UA-FAUNA:111	Kyiv-RedList-UA-FAUNA:111	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Kyiv-RedList-UA-FAUNA:112	Kyiv-RedList-UA-FAUNA:112	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Kyiv-RedList-UA-FAUNA:113	Kyiv-RedList-UA-FAUNA:113	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Kyiv-RedList-UA-FAUNA:114	Kyiv-RedList-UA-FAUNA:114	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:115	Kyiv-RedList-UA-FAUNA:115	Adonis vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:116	Kyiv-RedList-UA-FAUNA:116	Carex brizoides L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Kyiv-RedList-UA-FAUNA:117	Kyiv-RedList-UA-FAUNA:117	Batrachium aquatile (L.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:118	Kyiv-RedList-UA-FAUNA:118	Viola stagnina Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+Kyiv-RedList-UA-FAUNA:119	Kyiv-RedList-UA-FAUNA:119	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+Kyiv-RedList-UA-FAUNA:120	Kyiv-RedList-UA-FAUNA:120	Sparganium erectum L.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+Kyiv-RedList-UA-FAUNA:121	Kyiv-RedList-UA-FAUNA:121	Sparganium emersum Rehmann	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+Kyiv-RedList-UA-FAUNA:122	Kyiv-RedList-UA-FAUNA:122	Acorus calamus L.	Plantae	Tracheophyta	Liliopsida	Acorales	Acoraceae	species
+Kyiv-RedList-UA-FAUNA:123	Kyiv-RedList-UA-FAUNA:123	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Kyiv-RedList-UA-FAUNA:124	Kyiv-RedList-UA-FAUNA:124	Carex paniculata L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Kyiv-RedList-UA-FAUNA:125	Kyiv-RedList-UA-FAUNA:125	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Kyiv-RedList-UA-FAUNA:126	Kyiv-RedList-UA-FAUNA:126	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+Kyiv-RedList-UA-FAUNA:127	Kyiv-RedList-UA-FAUNA:127	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+Kyiv-RedList-UA-FAUNA:128	Kyiv-RedList-UA-FAUNA:128	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+Kyiv-RedList-UA-FAUNA:129	Kyiv-RedList-UA-FAUNA:129	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Kyiv-RedList-UA-FAUNA:130	Kyiv-RedList-UA-FAUNA:130	Iris pseudacorus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+Kyiv-RedList-UA-FAUNA:131	Kyiv-RedList-UA-FAUNA:131	Isopyrum thalictroides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Kyiv-RedList-UA-FAUNA:132	Kyiv-RedList-UA-FAUNA:132	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Kyiv-RedList-UA-FAUNA:133	Kyiv-RedList-UA-FAUNA:133	Scutellaria altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Kyiv-RedList-UA-FAUNA:134	Kyiv-RedList-UA-FAUNA:134	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Kyiv-RedList-UA-FAUNA:135	Kyiv-RedList-UA-FAUNA:135	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+Kyiv-RedList-UA-FAUNA:136	Kyiv-RedList-UA-FAUNA:136	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Kyiv-RedList-UA-FAUNA:137	Kyiv-RedList-UA-FAUNA:137	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species

@@ -1,0 +1,19 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+Invasive-species-UA-FAUNA:001	Invasive-species-UA-FAUNA:001	Trachemys scripta (Thunberg In Schoepff, 1792)	Animalia	Chordata	Testudines		Emydidae	species
+Invasive-species-UA-FAUNA:002	Invasive-species-UA-FAUNA:002	Podarcis muralis (Laurenti, 1768)	Animalia	Chordata	Squamata		Lacertidae	species
+Invasive-species-UA-FAUNA:003	Invasive-species-UA-FAUNA:003	Darevskia dahli (Darevsky, 1957)	Animalia	Chordata	Squamata		Lacertidae	species
+Invasive-species-UA-FAUNA:004	Invasive-species-UA-FAUNA:004	Darevskia armeniaca (Mehely, 1909)	Animalia	Chordata	Squamata		Lacertidae	species
+Invasive-species-UA-FAUNA:005	Invasive-species-UA-FAUNA:005	Oryctolagus cuniculus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Lagomorpha	Leporidae	species
+Invasive-species-UA-FAUNA:006	Invasive-species-UA-FAUNA:006	Ailanthus altissima (Mill.) Swingle	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Sapindales	species
+Invasive-species-UA-FAUNA:007	Invasive-species-UA-FAUNA:007	Aralia elata (Miq.) Seem.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae	species
+Invasive-species-UA-FAUNA:008	Invasive-species-UA-FAUNA:008	Ulmus pumila L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Ulmaceae	species
+Invasive-species-UA-FAUNA:009	Invasive-species-UA-FAUNA:009	Gleditsia triacanthos L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Invasive-species-UA-FAUNA:010	Invasive-species-UA-FAUNA:010	Juglans nigra L.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Juglandaceae	species
+Invasive-species-UA-FAUNA:011	Invasive-species-UA-FAUNA:011	Quercus rubra L.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+Invasive-species-UA-FAUNA:012	Invasive-species-UA-FAUNA:012	Celtis occidentalis L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Cannabaceae	species
+Invasive-species-UA-FAUNA:013	Invasive-species-UA-FAUNA:013	Acer negundo L.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Sapindaceae	species
+Invasive-species-UA-FAUNA:014	Invasive-species-UA-FAUNA:014	Elaeagnus angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Elaeagnaceae	species
+Invasive-species-UA-FAUNA:015	Invasive-species-UA-FAUNA:015	Paulownia tomentosa (Thunb.) Steud.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Paulowniaceae	species
+Invasive-species-UA-FAUNA:016	Invasive-species-UA-FAUNA:016	Robinia pseudoacacia L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Invasive-species-UA-FAUNA:017	Invasive-species-UA-FAUNA:017	Padus serotina (Ehrh.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Invasive-species-UA-FAUNA:018	Invasive-species-UA-FAUNA:018	Fraxinus pennsylvanica Marshall	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species

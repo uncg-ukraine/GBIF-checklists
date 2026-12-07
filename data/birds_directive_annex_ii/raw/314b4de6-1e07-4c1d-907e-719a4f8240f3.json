@@ -1,0 +1,477 @@
+{
+  "key": "314b4de6-1e07-4c1d-907e-719a4f8240f3",
+  "installationKey": "d0e2b9a9-8496-4959-8cba-a7fea22537eb",
+  "publishingOrganizationKey": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "doi": "10.15468/pwkrxw",
+  "version": "1.1",
+  "external": false,
+  "numConstituents": 0,
+  "type": "CHECKLIST",
+  "subtype": "INVENTORY_THEMATIC",
+  "shortName": "Birds Directive Annex II Ukraine",
+  "title": "List of representatives of avian species protected according to the Annex II of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive)",
+  "description": "<p>The checklist consists of avian species protected according to the Annex II of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive). The vast majority of these species can be registered in Ukraine - one of the countries that have ratified the Directive.</p>",
+  "language": "eng",
+  "citation": {
+    "text": "Marushchak O, Vasyliuk O, Prylutskyi O, Drebet M (2026). List of representatives of avian species protected according to the Annex II of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive). Version 1.1. Ukrainian Nature Conservation Group (NGO). Checklist dataset https://doi.org/10.15468/pwkrxw accessed via GBIF.org on 2026-12-06.",
+    "citationProvidedBySource": false
+  },
+  "contactsCitation": [
+    {
+      "key": 7016049,
+      "abbreviatedName": "Marushchak O",
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ]
+    },
+    {
+      "key": 7016050,
+      "abbreviatedName": "Vasyliuk O",
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": []
+    },
+    {
+      "key": 7016051,
+      "abbreviatedName": "Prylutskyi O",
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ]
+    },
+    {
+      "key": 7016052,
+      "abbreviatedName": "Drebet M",
+      "firstName": "Mykhailo",
+      "lastName": "Drebet",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0002-7639-8815"
+      ]
+    }
+  ],
+  "lockedForAutoUpdate": false,
+  "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "modifiedBy": "crawler.gbif.org",
+  "created": "2024-02-15T20:26:52.065+00:00",
+  "modified": "2026-05-15T21:13:09.663+00:00",
+  "contacts": [
+    {
+      "key": 7016049,
+      "type": "ORIGINATOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.635+00:00",
+      "modified": "2026-05-15T21:13:09.635+00:00"
+    },
+    {
+      "key": 7016050,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.638+00:00",
+      "modified": "2026-05-15T21:13:09.638+00:00"
+    },
+    {
+      "key": 7016051,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.640+00:00",
+      "modified": "2026-05-15T21:13:09.640+00:00"
+    },
+    {
+      "key": 7016052,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0002-7639-8815"
+      ],
+      "firstName": "Mykhailo",
+      "lastName": "Drebet",
+      "position": [],
+      "email": [
+        "mikedrebet@gmail.com"
+      ],
+      "phone": [
+        "+380979218346"
+      ],
+      "homepage": [],
+      "organization": "Podilski Tovtry National Nature Park",
+      "address": [],
+      "city": "Kamianets-Podilskyi",
+      "country": "UA",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.642+00:00",
+      "modified": "2026-05-15T21:13:09.642+00:00"
+    },
+    {
+      "key": 7016053,
+      "type": "METADATA_AUTHOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.643+00:00",
+      "modified": "2026-05-15T21:13:09.643+00:00"
+    },
+    {
+      "key": 7016054,
+      "type": "CUSTODIAN_STEWARD",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.645+00:00",
+      "modified": "2026-05-15T21:13:09.645+00:00"
+    },
+    {
+      "key": 7016055,
+      "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.646+00:00",
+      "modified": "2026-05-15T21:13:09.646+00:00"
+    }
+  ],
+  "endpoints": [
+    {
+      "key": 1288982,
+      "type": "DWC_ARCHIVE",
+      "url": "https://ukraine.ipt.gbif.no/archive.do?r=birdsdirectiveannexiiua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2026-05-15T21:12:08.481+00:00",
+      "modified": "2026-05-15T21:12:08.481+00:00",
+      "machineTags": []
+    },
+    {
+      "key": 1288981,
+      "type": "EML",
+      "url": "https://ukraine.ipt.gbif.no/eml.do?r=birdsdirectiveannexiiua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2026-05-15T21:12:08.424+00:00",
+      "modified": "2026-05-15T21:12:08.424+00:00",
+      "machineTags": []
+    }
+  ],
+  "machineTags": [
+    {
+      "key": 33743200,
+      "namespace": "crawler.gbif.org",
+      "name": "crawl_attempt",
+      "value": "134",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-12-01T08:38:55.453+00:00"
+    }
+  ],
+  "tags": [],
+  "identifiers": [
+    {
+      "key": 468137,
+      "type": "UUID",
+      "identifier": "314b4de6-1e07-4c1d-907e-719a4f8240f3",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-05-15T21:13:09.648+00:00",
+      "primary": false
+    },
+    {
+      "key": 386506,
+      "type": "CLB_DATASET_KEY",
+      "identifier": "288373",
+      "createdBy": "clb-bot",
+      "created": "2025-02-21T08:47:30.637+00:00",
+      "primary": false
+    },
+    {
+      "key": 360795,
+      "type": "URL",
+      "identifier": "https://ukraine.ipt.gbif.no/resource?r=birdsdirectiveannexiiua",
+      "createdBy": "crawler.gbif.org",
+      "created": "2024-02-15T20:27:57.981+00:00",
+      "primary": false
+    }
+  ],
+  "comments": [],
+  "bibliographicCitations": [],
+  "curatorialUnits": [],
+  "taxonomicCoverages": [
+    {
+      "description": "The Checklist consists of avian species only.",
+      "coverages": [
+        {
+          "scientificName": "Animalia",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Chordata",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Aves",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Anseriformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Charadriiformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Columbiformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Galliformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Gruiformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Passeriformes",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        }
+      ]
+    }
+  ],
+  "geographicCoverages": [
+    {
+      "description": "The Checklist covers the territory European Union and territory of the parties that ratified the Directive (Including Ukraine).",
+      "boundingBox": {
+        "minLatitude": 43.835,
+        "maxLatitude": 52.483,
+        "minLongitude": 22.061,
+        "maxLongitude": 40.342,
+        "globalCoverage": false
+      }
+    }
+  ],
+  "temporalCoverages": [],
+  "keywordCollections": [
+    {
+      "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+      "keywords": [
+        "avifauna",
+        "conservation",
+        "ornithofauna",
+        "European Union",
+        "Protected bird species",
+        "Ukraine",
+        "Checklist",
+        "Annex II",
+        "Birds Directive",
+        "animals",
+        "protected species"
+      ]
+    },
+    {
+      "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+      "keywords": [
+        "Inventorythematic"
+      ]
+    }
+  ],
+  "samplingDescription": {
+    "studyExtent": "The Checklist covers the entire territory of Ukraine.\nHydrobates pelagicus (Linnaeus, 1758) Качурка морська, рідкісний залітний (1911р). Виключити зі списку. \nДля виду Emberiza aureola Дубровник (Вівсянка), відсутні знахідки/реєстрації впродовж останніх 10 років в Україні. \nІнший вид Saxicola torquata (Linnaeus, 1766) у широкому розумінні, нині розглядають як надвид, а в Україні зустрічаються трав'янка європейська (Saxicola rubicola) та трав'янка білошия (Saxicola maurus), які раніше вважали підвидом. \nСоловейко рудохвостий Cercotrichas galactotes (Temminck, 1820) в Україні рідкісний залітний вид, спостерігався на заході країни. \nДрізд-короткодзьоб Свенсона Catharus ustulatus (Nuttall, 1840) в Україні – відсутній. Існує всього 1 давня реєстрація в Україні (1893 рік). \nSylvia ruppeli Кропив'янка Рюпеля. Відсутні відомості про вид за останні 35 років. Відоме одне спостереження з Придунав’я. Однак у книзі Любченка про бьордвотчінг вказано реєстрацію виду в Криму та на острові Зміїний.",
+    "sampling": "Scientific names were manually extracted from the species list indicated on the web site: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0147",
+    "qualityControl": "Scientific names, including authorship, are given using GBIF species matching tool.",
+    "methodSteps": [
+      "Manual data transcribing from the document to the spreadsheet."
+    ]
+  },
+  "countryCoverage": [],
+  "collections": [],
+  "dataDescriptions": [],
+  "dataLanguage": "eng",
+  "pubDate": "2026-05-15T00:00:00.000+00:00",
+  "maintenanceUpdateFrequency": "DAILY",
+  "maintenanceDescription": "",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "dwca": {
+    "coreType": "http://rs.tdwg.org/dwc/terms/Taxon",
+    "extensions": [
+      "http://rs.gbif.org/terms/1.0/VernacularName"
+    ],
+    "modified": "2026-05-15T21:13:09.559+00:00"
+  },
+  "approximateCounts": {
+    "occurrenceCount": 0,
+    "nameUsageCount": 93
+  }
+}

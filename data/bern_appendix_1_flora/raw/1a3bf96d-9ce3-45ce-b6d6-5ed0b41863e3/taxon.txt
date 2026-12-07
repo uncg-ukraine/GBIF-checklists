@@ -1,0 +1,66 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank	taxonRemarks
+BERNCONVENTION-UA-APPI:001	BERNCONVENTION-UA-APPI:001	Marsilea quadrifolia L.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae	species	
+BERNCONVENTION-UA-APPI:002	BERNCONVENTION-UA-APPI:002	Botrychium matricariifolium (Retz.) A.Braun ex W.D.J.Koch	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species	
+BERNCONVENTION-UA-APPI:003	BERNCONVENTION-UA-APPI:003	Sceptridium multifidum (S.G.Gmel.) M.Nishida ex Tagawa	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species	
+BERNCONVENTION-UA-APPI:004	BERNCONVENTION-UA-APPI:004	Caldesia parnassifolia (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species	
+BERNCONVENTION-UA-APPI:005	BERNCONVENTION-UA-APPI:005	Narcissus poeticus subsp. radiiflorus (Salisb.) Baker	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	subspecies	
+BERNCONVENTION-UA-APPI:006	BERNCONVENTION-UA-APPI:006	Colchicum arenarium Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species	У додатку є два види Colchicum arenarium Waldst. & Kit. Та  Colchicum fominii Bordz., але зараз Colchicum fominii зведений у синоніми до Colchicum arenarium.
+BERNCONVENTION-UA-APPI:007	BERNCONVENTION-UA-APPI:007	Carex secalina Willd. ex Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species	
+BERNCONVENTION-UA-APPI:008	BERNCONVENTION-UA-APPI:008	Eleocharis carniolica W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species	
+BERNCONVENTION-UA-APPI:009	BERNCONVENTION-UA-APPI:009	Fritillaria montana Hoppe ex W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species	
+BERNCONVENTION-UA-APPI:010	BERNCONVENTION-UA-APPI:010	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species	
+BERNCONVENTION-UA-APPI:011	BERNCONVENTION-UA-APPI:011	Himantoglossum comperianum (Steven) P.Delforge	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:012	BERNCONVENTION-UA-APPI:012	Cypripedium calceolus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:013	BERNCONVENTION-UA-APPI:013	Himantoglossum caprinum (M.Bieb.) Spreng.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:014	BERNCONVENTION-UA-APPI:014	Liparis loeselii (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:015	BERNCONVENTION-UA-APPI:015	Ophrys scolopax subsp. cornuta (Steven) E.G.Camus	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	subspecies	
+BERNCONVENTION-UA-APPI:016	BERNCONVENTION-UA-APPI:016	Ophrys sphegodes subsp. taurica (Aggeenko) Soo ex Niketic & Djordjevic	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	subspecies	
+BERNCONVENTION-UA-APPI:017	BERNCONVENTION-UA-APPI:017	Orchis provincialis Balb. ex Lam. & DC.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:018	BERNCONVENTION-UA-APPI:018	Orchis punctulata Steven ex Lindl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:019	BERNCONVENTION-UA-APPI:019	Steveniella satyrioides (Spreng.) Schltr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-APPI:020	BERNCONVENTION-UA-APPI:020	Stipa syreistschikowii P.A.Smirn.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species	
+BERNCONVENTION-UA-APPI:021	BERNCONVENTION-UA-APPI:021	Typha minima Funсk	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species	
+BERNCONVENTION-UA-APPI:022	BERNCONVENTION-UA-APPI:022	Achillea glaberrima Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-APPI:023	BERNCONVENTION-UA-APPI:023	Carlina acanthifolia subsp. utzka (Hacq.) Meusel & Kastner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies	
+BERNCONVENTION-UA-APPI:024	BERNCONVENTION-UA-APPI:024	Centaurea pseudoleucolepis Kleopow	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-APPI:025	BERNCONVENTION-UA-APPI:025	Crepis purpurea (Willd.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	На сайті EU вид неправильно зведено в синоніми до Crepis vesicaria subsp. bivonana (Soldano & F. Conti) Giardina & Raimondo. Оскільки в Додатку I вказано Crepis purpurea (Willd.) M.Bieb., то цей вид має так і залишитися, а синонімом є Crepis purpurea (Biv.) Steud.
+BERNCONVENTION-UA-APPI:026	BERNCONVENTION-UA-APPI:026	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-APPI:027	BERNCONVENTION-UA-APPI:027	Klasea radiata subsp. tanaitica (P.A.Smirn.) L.Martins	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies	У додатку вид вказано як Serratula tanaitica P.Smirn. З метою уточнення валідної назви має бути Klasea radiata subsp. tanaitica (P.A.Smirn.) L.Martins, а оскільки в Україні є ще інші види роду Serratula, то краще їх розділити і повернути їй назву клязея донська
+BERNCONVENTION-UA-APPI:028	BERNCONVENTION-UA-APPI:028	Ligularia sibirica (L.) Cass.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-APPI:029	BERNCONVENTION-UA-APPI:029	Onosma polyphylla Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species	
+BERNCONVENTION-UA-APPI:030	BERNCONVENTION-UA-APPI:030	Armoracia macrocarpa (Waldst. & Kit.) Kit. ex Baumg.	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+BERNCONVENTION-UA-APPI:031	BERNCONVENTION-UA-APPI:031	Crambe koktebelica (Junge) N.Busch	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+BERNCONVENTION-UA-APPI:032	BERNCONVENTION-UA-APPI:032	Draba podolica (Besser) Rupr.	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	У GBIF Schivereckia podolica (Besser) Andrz. зведена у синоніми до Draba hyperborea (L.) Desv., проте, деякі сайти такі як POWO та WFO, визнають самостійність цього виду і подають під назвою Draba podolica (Besser) Rupr. POWO для Draba hyperborea (L.) Desv. вказує природний ареал, який охоплює Alaska, Aleutian Is., British Columbia, Kamchatka, Kuril Is., Magadan.
+BERNCONVENTION-UA-APPI:033	BERNCONVENTION-UA-APPI:033	Lepidium meyeri subsp. turczaninowii (Lipsky) Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	subspecies	Lepidium turczaninowii Lipsky – У GBIF цей вид зведений у синоніми до Lepidium lacerum subsp. lacerum, але якщо дивитися ареал цього підвиду за POWO, то він немає жодного відношення до України (Native to: Inner Mongolia, Kazakhstan, Mongolia, Uzbekistan, Xinjiang). Тому пропонується подати дану одиницю як Lepidium meyeri subsp. turczaninowii (Lipsky) Schmalh.
+BERNCONVENTION-UA-APPI:034	BERNCONVENTION-UA-APPI:034	Dianthus hypanicus Andrz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-APPI:035	BERNCONVENTION-UA-APPI:035	Moehringia hypanica Grynj & Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-APPI:036	BERNCONVENTION-UA-APPI:036	Silene cretacea Fisch.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-APPI:037	BERNCONVENTION-UA-APPI:037	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species	
+BERNCONVENTION-UA-APPI:038	BERNCONVENTION-UA-APPI:038	Astragalus setosulus Gontsch.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-APPI:039	BERNCONVENTION-UA-APPI:039	Astragalus tanaiticus K.Koch	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-APPI:040	BERNCONVENTION-UA-APPI:040	Dracocephalum ruyschiana L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species	
+BERNCONVENTION-UA-APPI:041	BERNCONVENTION-UA-APPI:041	Genista tetragona Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-APPI:042	BERNCONVENTION-UA-APPI:042	Dracocephalum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species	
+BERNCONVENTION-UA-APPI:043	BERNCONVENTION-UA-APPI:043	Syringa josikaea Jacq. ex Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species	Вид описаний у 1830 р. На той момент Reichenbach, Heinrich Gustav (1824-1889) було лише 6 років, отже вид описав Reichenbach, Heinrich Gottlieb Ludwig (1793-1879). Тому правильно більш коректна назва має бути Syringa josikaea J.Jacq. ex Rchb.
+BERNCONVENTION-UA-APPI:044	BERNCONVENTION-UA-APPI:044	Paeonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Paeoniaceae	species	
+BERNCONVENTION-UA-APPI:045	BERNCONVENTION-UA-APPI:045	Cyclamen coum Mill.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species	
+BERNCONVENTION-UA-APPI:046	BERNCONVENTION-UA-APPI:046	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+BERNCONVENTION-UA-APPI:047	BERNCONVENTION-UA-APPI:047	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+BERNCONVENTION-UA-APPI:048	BERNCONVENTION-UA-APPI:048	Saxifraga hirculus L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species	
+BERNCONVENTION-UA-APPI:049	BERNCONVENTION-UA-APPI:049	Salvinia natans (L.) All.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Salviniaceae	species	
+BERNCONVENTION-UA-APPI:050	BERNCONVENTION-UA-APPI:050	Zostera marina L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Zosteraceae	species	
+BERNCONVENTION-UA-APPI:051	BERNCONVENTION-UA-APPI:051	Ferula orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species	
+BERNCONVENTION-UA-APPI:052	BERNCONVENTION-UA-APPI:052	Odontarrhena borzaeana (Nyar.) D.A.German	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	Alyssum borzaeanum Nyar. У GBIF пріоритетною назвою є Odontarrhena obtusifolia (Steven ex DC.) C.A.Mey., Пропонується залишити цей вид під назвою Odontarrhena borzeana (Nyar.) D.A.German, як пропонує EU, щоб уникнути таксономічної плутанини, оскільки цей таксон досить часто зводять у синоніми до різних видів.
+BERNCONVENTION-UA-APPI:053	BERNCONVENTION-UA-APPI:053	Lindernia procumbens (Krock.) Borbas	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Linderniaceae	species	
+BERNCONVENTION-UA-APPI:054	BERNCONVENTION-UA-APPI:054	Thesium ebracteatum Hayne	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species	
+BERNCONVENTION-UA-APPI:055	BERNCONVENTION-UA-APPI:055	Typha shuttleworthii W.D.J.Koch & Sond.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species	
+BERNCONVENTION-UA-APPI:056	BERNCONVENTION-UA-APPI:056	Campanula patula subsp. abietina (Griseb. & Schenk) Simonk.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	subspecies	
+BERNCONVENTION-UA-APPI:057	BERNCONVENTION-UA-APPI:057	Trapa natans L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species	
+BERNCONVENTION-UA-APPI:058	BERNCONVENTION-UA-APPI:058	Brassica sylvestris subsp. taurica Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	subspecies	Пропонується залишити у ранзі підвиду, оскільки якщо зводити до сучасних назв згідно з GBIF, то доведеться охороняти ріпак (Brassica napus L.). А цей підвид відрізняється від Brassica incana Ten., до якого прононують звести на сайті EU. Це реліктовий стародавньосередземноморський за походженням вид, який відрізняється від споріднених видів групи B. sylvestris густо опушеними в нижній частині стеблами та черешками нижніх листків (B. sylvestris s. str.) і розсіяно опушеною або майже голою їхньою пластинкою (B. incana) (Ільїнська, 2016).
+BERNCONVENTION-UA-APPI:059	BERNCONVENTION-UA-APPI:059	Poa granitica subsp. disparilis Nyar.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	subspecies	Оскільки в Карпатах росте лише один вид, а в різних додатках він написаний по різному складається ситуація з існуванням двох видів. Тому в даному списку пропонується з  метою уніфікації подати одиницю як Poa granitica subsp. disparillis Nyar.
+BERNCONVENTION-UA-APPI:060	BERNCONVENTION-UA-APPI:060	Hamatocaulis vernicosus (Mitt.) Hedenas	Plantae	Bryophyta	Bryopsida	Hypnales	Scorpidiaceae	species	
+BERNCONVENTION-UA-APPI:061	BERNCONVENTION-UA-APPI:061	Buxbaumia viridis (Moug. ex DC.) Brid. ex Moug. & Nestl.	Plantae	Bryophyta	Bryopsida	Buxbaumiales	Buxbaumiaceae	species	
+BERNCONVENTION-UA-APPI:062	BERNCONVENTION-UA-APPI:062	Dicranum viride (Sull. & Lesq.) Lindb.	Plantae	Bryophyta	Bryopsida	Dicranales	Dicranaceae	species	
+BERNCONVENTION-UA-APPI:063	BERNCONVENTION-UA-APPI:063	Meesia longiseta Hedw.	Plantae	Bryophyta	Bryopsida	Splachnales	Meesiaceae	species	
+BERNCONVENTION-UA-APPI:064	BERNCONVENTION-UA-APPI:064	Allium regelianum A.K.Becker	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species	
+BERNCONVENTION-UA-APPI:065	BERNCONVENTION-UA-APPI:065	Aconitum lasiocarpum Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	

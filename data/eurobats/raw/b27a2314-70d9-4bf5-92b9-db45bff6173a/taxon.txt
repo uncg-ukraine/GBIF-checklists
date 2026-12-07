@@ -1,0 +1,29 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank	taxonRemarks
+EUROBATS-UA-FAUNA:001	EUROBATS-UA-FAUNA:001	Rhinolophus hipposideros (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+EUROBATS-UA-FAUNA:002	EUROBATS-UA-FAUNA:002	Rhinolophus ferrumequinum (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+EUROBATS-UA-FAUNA:003	EUROBATS-UA-FAUNA:003	Miniopterus schreibersii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Miniopteridae	species	Вид присутній у списку, але вважається зниклим в Україні, не реєструвався впродовж останніх 10 років (відсутні дані у відкритих джерелах таких як GBIF). Остання відома знахідка із Закарпаття (1990-ті, з літ-них джерел).  У ЧКУ статус – зниклий. Відповідно принципу обережності і беручи до уваги, що вид був чисельним на початку минулого століття, Miniopterus schreibersii залишається у списку.
+EUROBATS-UA-FAUNA:004	EUROBATS-UA-FAUNA:004	Myotis blythii (Tomes, 1857)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:005	EUROBATS-UA-FAUNA:005	Myotis myotis (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:006	EUROBATS-UA-FAUNA:006	Myotis bechsteinii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:007	EUROBATS-UA-FAUNA:007	Myotis nattereri (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:008	EUROBATS-UA-FAUNA:008	Myotis emarginatus (Geoffroy, 1806)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:009	EUROBATS-UA-FAUNA:009	Myotis dasycneme (Boie, 1825)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:010	EUROBATS-UA-FAUNA:010	Myotis brandtii (Eversmann, 1845)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:011	EUROBATS-UA-FAUNA:011	Myotis mystacinus (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:012	EUROBATS-UA-FAUNA:012	Myotis aurascens Kuzyakin, 1935	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:013	EUROBATS-UA-FAUNA:013	Myotis alcathoe von Helversen & Heller, 2001	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:014	EUROBATS-UA-FAUNA:014	Myotis daubentonii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:015	EUROBATS-UA-FAUNA:015	Plecotus auritus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:016	EUROBATS-UA-FAUNA:016	Plecotus austriacus (Fischer, 1829)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:017	EUROBATS-UA-FAUNA:017	Barbastella barbastellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:018	EUROBATS-UA-FAUNA:018	Nyctalus noctula (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:019	EUROBATS-UA-FAUNA:019	Nyctalus leisleri (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:020	EUROBATS-UA-FAUNA:020	Nyctalus lasiopterus (Schreber, 1780)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:021	EUROBATS-UA-FAUNA:021	Pipistrellus pipistrellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	Наявні наукові дані свідчать про відсутність переконливих доказів широкого поширення Pipistrellus pipistrellus в Україні; більшість попередніх реєстрацій виду є наслідком помилкової ідентифікації в межах комплексу P.pipistrellus.
+EUROBATS-UA-FAUNA:022	EUROBATS-UA-FAUNA:022	Pipistrellus pygmaeus (Leach, 1825)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:023	EUROBATS-UA-FAUNA:023	Pipistrellus kuhlii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:024	EUROBATS-UA-FAUNA:024	Pipistrellus nathusii (Keyserling & Blasius, 1839)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:025	EUROBATS-UA-FAUNA:025	Hypsugo savii (Bonaparte, 1837)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:026	EUROBATS-UA-FAUNA:026	Vespertilio murinus Linnaeus,1758	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:027	EUROBATS-UA-FAUNA:027	Eptesicus serotinus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+EUROBATS-UA-FAUNA:028	EUROBATS-UA-FAUNA:028	Eptesicus nilssonii (Keyserling & Blasius, 1839)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	

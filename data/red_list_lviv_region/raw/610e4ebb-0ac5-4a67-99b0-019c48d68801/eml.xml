@@ -1,0 +1,266 @@
+    <eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+             xmlns:dc="http://purl.org/dc/terms/"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.2/eml.xsd"
+             packageId="610e4ebb-0ac5-4a67-99b0-019c48d68801/v1.1" system="http://gbif.org" scope="system"
+    xml:lang="eng">
+
+        <dataset>
+                <alternateIdentifier>610e4ebb-0ac5-4a67-99b0-019c48d68801</alternateIdentifier>
+                <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=lvivredlistua</alternateIdentifier>
+                <title xml:lang="eng">Red list of flora and fauna of Lviv region of Ukraine</title>
+                    <creator>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Olexiy</givenName>
+                <surName>Vasyliuk</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Oleh</givenName>
+                <surName>Prylutskyi</surName>
+            </individualName>
+            <organizationName>V. N. Karazin Kharkiv National University</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                    <deliveryPoint>Svobody sq. 4</deliveryPoint>
+                    <city>Kharkiv</city>
+                    <postalCode>61022</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+                    </creator>
+                    <metadataProvider>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </metadataProvider>
+                    <associatedParty>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+            <role>custodianSteward</role>
+                    </associatedParty>
+            <pubDate>
+                    2024-12-04
+            </pubDate>
+            <language>eng</language>
+                <abstract>
+                            <para>The checklist consists of species of animals and plants that are rare or endangered in the territory of the Lviv region of Ukraine. The checklist was implemented by the decision of the fourteenth session of the Lviv Regional Council of the fifth democratic convocation on June 13, 2007 #342 &quot;On measures to protect rare and endangered species of animals subject to special protection in the territory of Lviv Region&quot; and decision of the Lviv Regional Council of December 2, 2003 No. 193 &quot;On Measures to Protect Rare and Endangered Species of Plants in the Territory of Lviv Region&quot;.</para>
+                </abstract>
+                        <keywordSet>
+                                    <keyword>Checklist</keyword>
+                                    <keyword>regional red list</keyword>
+                                    <keyword>animals</keyword>
+                                    <keyword>plants</keyword>
+                                    <keyword>fauna</keyword>
+                                    <keyword>flora</keyword>
+                                    <keyword>Lviv region</keyword>
+                                    <keyword>Ukraine</keyword>
+                                    <keyword>biodiversity</keyword>
+                                    <keyword>regional conservation</keyword>
+                            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+                        </keywordSet>
+                        <keywordSet>
+                                    <keyword>Inventoryregional</keyword>
+                            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+                        </keywordSet>
+                <intellectualRights>
+                    <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+                </intellectualRights>
+                <distribution scope="document">
+                    <online>
+                        <url function="information">https://bioweb.lnu.edu.ua/wp-content/uploads/2017/11/CHK_L-vivshchyny-stysnuto.pdf</url>
+                    </online>
+                </distribution>
+                <coverage>
+                        <geographicCoverage>
+                                <geographicDescription>The checklist covers the territory of Lviv administrative region of Ukraine.</geographicDescription>
+                            <boundingCoordinates>
+                                <westBoundingCoordinate>22.72</westBoundingCoordinate>
+                                <eastBoundingCoordinate>25.47</eastBoundingCoordinate>
+                                <northBoundingCoordinate>50.77</northBoundingCoordinate>
+                                <southBoundingCoordinate>48.75</southBoundingCoordinate>
+                            </boundingCoordinates>
+                        </geographicCoverage>
+                                <taxonomicCoverage>
+                                        <generalTaxonomicCoverage>The checklist consists of species of animals and plants.</generalTaxonomicCoverage>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Animalia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Plantae</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Arthropoda</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Chordata</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Mollusca</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Tracheophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Testudines</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Amphibia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Insecta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Arachnida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Gastropoda</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Bivalvia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Aves</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Mammalia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Polypodiopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Liliopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Magnoliopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                </taxonomicCoverage>
+                </coverage>
+                <maintenance>
+                    <description>
+                        <para></para>
+                    </description>
+                    <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+                </maintenance>
+
+                    <contact>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </contact>
+                <methods>
+                            <methodStep>
+                                <description>
+                                    <para>Manual data transcribing from the document to the spreadsheet.</para>
+                                </description>
+                            </methodStep>
+                        <sampling>
+                            <studyExtent>
+                                <description>
+                                    <para>The Checklist covers the entire territory of Lviv administrative region of Ukraine.</para>
+                                </description>
+                            </studyExtent>
+                            <samplingDescription>
+                                <para>Scientific names were manually extracted from the species list indicated on the web site: https://bioweb.lnu.edu.ua/wp-content/uploads/2017/11/CHK_L-vivshchyny-stysnuto.pdf</para>
+                            </samplingDescription>
+                        </sampling>
+                        <qualityControl>
+                            <description>
+                                <para>Scientific names, including authorship, are given using GBIF species matching tool.</para>
+                            </description>
+                        </qualityControl>
+                </methods>
+        </dataset>
+            <additionalMetadata>
+                <metadata>
+                    <gbif>
+                            <dateStamp>2024-02-28T16:00:41.980+00:00</dateStamp>
+                            <hierarchyLevel>dataset</hierarchyLevel>
+                                <citation>Marushchak O, Vasyliuk O, Prylutskyi O (2024). Red list of flora and fauna of Lviv region of Ukraine. Version 1.1. Ukrainian Nature Conservation Group (NGO). Checklist dataset. https://ukraine.ipt.gbif.no/resource?r=lvivredlistua&amp;v=1.1</citation>
+                            <dc:replaces>610e4ebb-0ac5-4a67-99b0-019c48d68801/v1.1.xml</dc:replaces>
+                    </gbif>
+                </metadata>
+            </additionalMetadata>
+    </eml:eml>

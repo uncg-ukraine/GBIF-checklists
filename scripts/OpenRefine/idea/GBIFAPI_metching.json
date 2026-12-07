@@ -1,0 +1,158 @@
+[
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "description": "Fetch GBIF match only where scientificNameID is blank",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "scientificName",
+    "urlExpression": "grel:if(and(isBlank(cells['scientificNameID'].value), isNonBlank(value)), 'https:/' + '/api.gbif.org/v1/species/match?name=' + escape(value.trim(), 'url'), null)",
+    "onError": "store-error",
+    "newColumnName": "callAPIgbif",
+    "columnInsertIndex": 1,
+    "delay": 200,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "Accept",
+        "value": "application/json"
+      }
+    ]
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill acceptedScientificName from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "acceptedScientificName",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('species'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill taxonRank from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "taxonRank",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('rank').toLowercase(), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill kingdom from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "kingdom",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('kingdom'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill phylum from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "phylum",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('phylum'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill class from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "class",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('class'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill order from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "order",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('order'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill family from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "family",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('family'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill genus from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "genus",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('genus'), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill specificEpithet from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "specificEpithet",
+    "expression": "grel:if(and(isBlank(cells['scientificNameID'].value), isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('canonicalName').split(' ')[1], value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill scientificNameID from GBIF",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "scientificNameID",
+    "expression": "grel:if(and(isBlank(value), isNonBlank(cells['callAPIgbif'].value)), cells['callAPIgbif'].value.parseJson().get('usageKey').toString(), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove temporary callAPIgbif column",
+    "columnName": "callAPIgbif"
+  }
+]

@@ -1,0 +1,282 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank	taxonRemarks
+BERNCONVENTION-UA-Res.6:001	BERNCONVENTION-UA-Res.6:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Reptilia	Testudines	Emydidae	species	
+BERNCONVENTION-UA-Res.6:002	BERNCONVENTION-UA-Res.6:002	Elaphe sauromates (Pallas, 1811)	Animalia	Chordata	Reptilia	Squamata	Colubridae	species	
+BERNCONVENTION-UA-Res.6:003	BERNCONVENTION-UA-Res.6:003	Zamenis situla (Linnaeus, 1758)	Animalia	Chordata	Reptilia	Squamata	Colubridae	species	
+BERNCONVENTION-UA-Res.6:004	BERNCONVENTION-UA-Res.6:004	Vipera renardi (Christoph, 1861)	Animalia	Chordata	Reptilia	Squamata	Viperidae	species	
+BERNCONVENTION-UA-Res.6:005	BERNCONVENTION-UA-Res.6:005	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species	
+BERNCONVENTION-UA-Res.6:006	BERNCONVENTION-UA-Res.6:006	Bombina variegata (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species	
+BERNCONVENTION-UA-Res.6:007	BERNCONVENTION-UA-Res.6:007	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+BERNCONVENTION-UA-Res.6:008	BERNCONVENTION-UA-Res.6:008	Triturus dobrogicus (Kiritzescu, 1903)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+BERNCONVENTION-UA-Res.6:009	BERNCONVENTION-UA-Res.6:009	Triturus karelinii (Strauch, 1870)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+BERNCONVENTION-UA-Res.6:010	BERNCONVENTION-UA-Res.6:010	Lissotriton montandoni (Boulenger, 1880)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species	
+BERNCONVENTION-UA-Res.6:011	BERNCONVENTION-UA-Res.6:011	Anisus vorticulus (Troschel, 1834)	Animalia	Mollusca	Gastropoda		Planorbidae	species	
+BERNCONVENTION-UA-Res.6:012	BERNCONVENTION-UA-Res.6:012	Vertigo moulinsiana (Dupuy, 1849)	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+BERNCONVENTION-UA-Res.6:013	BERNCONVENTION-UA-Res.6:013	Vertigo geyeri Lindholm, 1925	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+BERNCONVENTION-UA-Res.6:014	BERNCONVENTION-UA-Res.6:014	Vertigo angustior Jeffreys, 1830	Animalia	Mollusca	Gastropoda	Stylommatophora	Vertiginidae	species	
+BERNCONVENTION-UA-Res.6:015	BERNCONVENTION-UA-Res.6:015	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species	
+BERNCONVENTION-UA-Res.6:016	BERNCONVENTION-UA-Res.6:016	Coenagrion ornatum Selys, 1850	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species	
+BERNCONVENTION-UA-Res.6:017	BERNCONVENTION-UA-Res.6:017	Isophya stysi Cejchan, 1957	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species	
+BERNCONVENTION-UA-Res.6:018	BERNCONVENTION-UA-Res.6:018	Pholidoptera transsylvanica (Fischer, 1853)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species	
+BERNCONVENTION-UA-Res.6:019	BERNCONVENTION-UA-Res.6:019	Stenobothrus eurasius Zubovski, 1898	Animalia	Arthropoda	Insecta	Orthoptera	Acrididae	species	
+BERNCONVENTION-UA-Res.6:020	BERNCONVENTION-UA-Res.6:020	Ophiogomphus cecilia (Fourcroy, 1785)	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species	
+BERNCONVENTION-UA-Res.6:021	BERNCONVENTION-UA-Res.6:021	Leucorrhinia pectoralis Charpentier, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species	
+BERNCONVENTION-UA-Res.6:022	BERNCONVENTION-UA-Res.6:022	Phryganophilus ruficollis (Fabricius, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Melandryidae	species	
+BERNCONVENTION-UA-Res.6:023	BERNCONVENTION-UA-Res.6:023	Probaticus subrugosus (Duftschmidt, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Tenebrionidae	species	
+BERNCONVENTION-UA-Res.6:024	BERNCONVENTION-UA-Res.6:024	Rhysodes sulcatus (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+BERNCONVENTION-UA-Res.6:025	BERNCONVENTION-UA-Res.6:025	Carabus hungaricus (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+BERNCONVENTION-UA-Res.6:026	BERNCONVENTION-UA-Res.6:026	Carabus hampei (Kuster, 1846)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+BERNCONVENTION-UA-Res.6:027	BERNCONVENTION-UA-Res.6:027	Carabus variolosus Fabricius, 1787	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+BERNCONVENTION-UA-Res.6:028	BERNCONVENTION-UA-Res.6:028	Carabus zawadzkii Kraatz, 1854	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species	
+BERNCONVENTION-UA-Res.6:029	BERNCONVENTION-UA-Res.6:029	Dytiscus latissimus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species	
+BERNCONVENTION-UA-Res.6:030	BERNCONVENTION-UA-Res.6:030	Graphoderus bilineatus (De Geer, 1774)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species	
+BERNCONVENTION-UA-Res.6:031	BERNCONVENTION-UA-Res.6:031	Bolbelasmus unicornis (Schrank, 1789)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species	
+BERNCONVENTION-UA-Res.6:032	BERNCONVENTION-UA-Res.6:032	Osmoderma barnabita (Motschulsky, 1845)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species	
+BERNCONVENTION-UA-Res.6:033	BERNCONVENTION-UA-Res.6:033	Lucanus cervus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species	
+BERNCONVENTION-UA-Res.6:034	BERNCONVENTION-UA-Res.6:034	Cerambyx cerdo (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+BERNCONVENTION-UA-Res.6:035	BERNCONVENTION-UA-Res.6:035	Rosalia alpina (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+BERNCONVENTION-UA-Res.6:036	BERNCONVENTION-UA-Res.6:036	Morimus funereus (Mulsant, 1863)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+BERNCONVENTION-UA-Res.6:037	BERNCONVENTION-UA-Res.6:037	Phytoecia tigrina (Mulsant, 1851)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+BERNCONVENTION-UA-Res.6:038	BERNCONVENTION-UA-Res.6:038	Pseudogaurotina excellens (Brancsik, 1874)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species	
+BERNCONVENTION-UA-Res.6:039	BERNCONVENTION-UA-Res.6:039	Cucujus cinnaberinus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Cucujidae	species	
+BERNCONVENTION-UA-Res.6:040	BERNCONVENTION-UA-Res.6:040	Boros schneideri (Panzer, 1795)	Animalia	Arthropoda	Insecta	Coleoptera	Boridae	species	
+BERNCONVENTION-UA-Res.6:041	BERNCONVENTION-UA-Res.6:041	Gortyna borelii subsp. lunata Freyer, 1837	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	subspecies	
+BERNCONVENTION-UA-Res.6:042	BERNCONVENTION-UA-Res.6:042	Leptidea morsei Fenton, 1881	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species	
+BERNCONVENTION-UA-Res.6:043	BERNCONVENTION-UA-Res.6:043	Xylomoia strix Mikkola, 1980	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species	
+BERNCONVENTION-UA-Res.6:044	BERNCONVENTION-UA-Res.6:044	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species	
+BERNCONVENTION-UA-Res.6:045	BERNCONVENTION-UA-Res.6:045	Lycaena helle (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+BERNCONVENTION-UA-Res.6:046	BERNCONVENTION-UA-Res.6:046	Pseudophilotes bavius (Eversmann, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+BERNCONVENTION-UA-Res.6:047	BERNCONVENTION-UA-Res.6:047	Coenonympha oedippus Fabricius, 1787	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+BERNCONVENTION-UA-Res.6:048	BERNCONVENTION-UA-Res.6:048	Euphydryas aurinia (Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+BERNCONVENTION-UA-Res.6:049	BERNCONVENTION-UA-Res.6:049	Euphydryas maturna (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species	
+BERNCONVENTION-UA-Res.6:050	BERNCONVENTION-UA-Res.6:050	Maculinea teleius (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+BERNCONVENTION-UA-Res.6:051	BERNCONVENTION-UA-Res.6:051	Maculinea nausithous (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+BERNCONVENTION-UA-Res.6:052	BERNCONVENTION-UA-Res.6:052	Lycaena dispar (Haworth, 1803)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species	
+BERNCONVENTION-UA-Res.6:053	BERNCONVENTION-UA-Res.6:053	Eriogaster catax (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species	
+BERNCONVENTION-UA-Res.6:054	BERNCONVENTION-UA-Res.6:054	Arytrura musculus Menetries, 1859	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species	
+BERNCONVENTION-UA-Res.6:055	BERNCONVENTION-UA-Res.6:055	Paracossulus thrips Hubner, 1818	Animalia	Arthropoda	Insecta	Lepidoptera	Cossidae	species	
+BERNCONVENTION-UA-Res.6:056	BERNCONVENTION-UA-Res.6:056	Callimorpha quadripunctaria (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species	
+BERNCONVENTION-UA-Res.6:057	BERNCONVENTION-UA-Res.6:057	Limoniscus violaceus (P.W.J.Muller, 1821)	Animalia	Arthropoda	Insecta	Coleoptera	Elateridae	species	
+BERNCONVENTION-UA-Res.6:058	BERNCONVENTION-UA-Res.6:058	Lampetra planeri (Bloch, 1784)	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+BERNCONVENTION-UA-Res.6:059	BERNCONVENTION-UA-Res.6:059	Eudontomyzon danfordi Regan, 1911	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+BERNCONVENTION-UA-Res.6:060	BERNCONVENTION-UA-Res.6:060	Eudontomyzon mariae Berg, 1931	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species	
+BERNCONVENTION-UA-Res.6:061	BERNCONVENTION-UA-Res.6:061	Alosa pontica (Eichwald, 1838)	Animalia	Chordata	Teleostei	Clupeiformes	Clupeidae	species	
+BERNCONVENTION-UA-Res.6:062	BERNCONVENTION-UA-Res.6:062	Alosa immaculata Bennett, 1835	Animalia	Chordata	Teleostei	Clupeiformes	Clupeidae	species	
+BERNCONVENTION-UA-Res.6:063	BERNCONVENTION-UA-Res.6:063	Alosa tanaica (Grimm, 1901)	Animalia	Chordata	Teleostei	Clupeiformes	Clupeidae	species	
+BERNCONVENTION-UA-Res.6:064	BERNCONVENTION-UA-Res.6:064	Rhodeus sericeus subsp. amarus (Bloch, 1782)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	subspecies	
+BERNCONVENTION-UA-Res.6:065	BERNCONVENTION-UA-Res.6:065	Telestes souffia Risso, 1827	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:066	BERNCONVENTION-UA-Res.6:066	Eupallasella percnurus (Pallas, 1814)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:067	BERNCONVENTION-UA-Res.6:067	Cottus gobio Linnaeus, 1758	Animalia	Chordata	Teleostei	Scorpaeniformes	Cottidae	species	
+BERNCONVENTION-UA-Res.6:068	BERNCONVENTION-UA-Res.6:068	Gobio uranoscopus (Agassiz, 1828)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:069	BERNCONVENTION-UA-Res.6:069	Romanogobio albipinnatus (Lukasch, 1933)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:070	BERNCONVENTION-UA-Res.6:070	Romanogobio kesslerii (Dybowski, 1862)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:071	BERNCONVENTION-UA-Res.6:071	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:072	BERNCONVENTION-UA-Res.6:072	Umbra krameri Walbaum, 1792	Animalia	Chordata	Teleostei	Esociformes	Umbridae	species	
+BERNCONVENTION-UA-Res.6:073	BERNCONVENTION-UA-Res.6:073	Hucho hucho Linnaeus, 1758	Animalia	Chordata	Teleostei	Salmoniformes	Salmonidae	species	
+BERNCONVENTION-UA-Res.6:074	BERNCONVENTION-UA-Res.6:074	Zingel zingel (Linnaeus, 1766)	Animalia	Chordata	Teleostei	Perciformes	Percidae	species	
+BERNCONVENTION-UA-Res.6:075	BERNCONVENTION-UA-Res.6:075	Zingel streber (Siebold, 1863)	Animalia	Chordata	Teleostei	Perciformes	Percidae	species	
+BERNCONVENTION-UA-Res.6:076	BERNCONVENTION-UA-Res.6:076	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:077	BERNCONVENTION-UA-Res.6:077	Gymnocephalus baloni Holcik & Hensel, 1974	Animalia	Chordata	Teleostei	Perciformes	Percidae	species	
+BERNCONVENTION-UA-Res.6:078	BERNCONVENTION-UA-Res.6:078	Gymnocephalus schraetzer (Linnaeus, 1758)	Animalia	Chordata	Teleostei	Perciformes	Percidae	species	
+BERNCONVENTION-UA-Res.6:079	BERNCONVENTION-UA-Res.6:079	Barbus meridionalis Risso, 1827	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:080	BERNCONVENTION-UA-Res.6:080	Chalcalburnus chalcoides (Guldenstadt, 1772)	Animalia	Chordata	Teleostei	Cypriniformes	Cyprinidae	species	
+BERNCONVENTION-UA-Res.6:081	BERNCONVENTION-UA-Res.6:081	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata	Teleostei	Cypriniformes	Cobitidae	species	
+BERNCONVENTION-UA-Res.6:082	BERNCONVENTION-UA-Res.6:082	Sabanejewia aurata (De Filippi, 1863)	Animalia	Chordata	Teleostei	Cypriniformes	Cobitidae	species	
+BERNCONVENTION-UA-Res.6:083	BERNCONVENTION-UA-Res.6:083	Cobitis taenia Linnaeus, 1758	Animalia	Chordata	Teleostei	Cypriniformes	Cobitidae	species	
+BERNCONVENTION-UA-Res.6:084	BERNCONVENTION-UA-Res.6:084	Podiceps auritus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species	
+BERNCONVENTION-UA-Res.6:085	BERNCONVENTION-UA-Res.6:085	Fulmarus glacialis (Linnaeus, 1761)	Animalia	Chordata	Aves	Procellariiformes	Procellariidae	species	
+BERNCONVENTION-UA-Res.6:086	BERNCONVENTION-UA-Res.6:086	Pelecanus crispus Bruch, 1832	Animalia	Chordata	Aves	Pelecaniformes	Pelecanidae	species	
+BERNCONVENTION-UA-Res.6:087	BERNCONVENTION-UA-Res.6:087	Botaurus stellaris (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:088	BERNCONVENTION-UA-Res.6:088	Ixobrychus minutus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:089	BERNCONVENTION-UA-Res.6:089	Nycticorax nycticorax (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:090	BERNCONVENTION-UA-Res.6:090	Phalacrocorax aristotelis (Linnaeus, 1761)	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae	species	
+BERNCONVENTION-UA-Res.6:091	BERNCONVENTION-UA-Res.6:091	Phalacrocorax pygmaeus (Pallas, 1773)	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae	species	
+BERNCONVENTION-UA-Res.6:092	BERNCONVENTION-UA-Res.6:092	Ardeola ralloides (Scopoli, 1769)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:093	BERNCONVENTION-UA-Res.6:093	Egretta garzetta (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:094	BERNCONVENTION-UA-Res.6:094	Casmerodius albus (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:095	BERNCONVENTION-UA-Res.6:095	Ardea purpurea Linnaeus, 1766	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species	
+BERNCONVENTION-UA-Res.6:096	BERNCONVENTION-UA-Res.6:096	Platalea leucorodia Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species	
+BERNCONVENTION-UA-Res.6:097	BERNCONVENTION-UA-Res.6:097	Plegadis falcinellus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species	
+BERNCONVENTION-UA-Res.6:098	BERNCONVENTION-UA-Res.6:098	Ciconia nigra (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species	
+BERNCONVENTION-UA-Res.6:099	BERNCONVENTION-UA-Res.6:099	Ciconia ciconia (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species	
+BERNCONVENTION-UA-Res.6:100	BERNCONVENTION-UA-Res.6:100	Rufibrenta ruficollis (Pallas, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:101	BERNCONVENTION-UA-Res.6:101	Anser erythropus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:102	BERNCONVENTION-UA-Res.6:102	Cygnus bewickii Yarrell, 1830	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:103	BERNCONVENTION-UA-Res.6:103	Cygnus cygnus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:104	BERNCONVENTION-UA-Res.6:104	Tadorna ferruginea (Pallas, 1764)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:105	BERNCONVENTION-UA-Res.6:105	Aythya nyroca (Guldenstadt, 1770)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:106	BERNCONVENTION-UA-Res.6:106	Oxyura leucocephala (Scopoli, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:107	BERNCONVENTION-UA-Res.6:107	Mergus albellus Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species	
+BERNCONVENTION-UA-Res.6:108	BERNCONVENTION-UA-Res.6:108	Pandion haliaetus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Pandionidae	species	
+BERNCONVENTION-UA-Res.6:109	BERNCONVENTION-UA-Res.6:109	Milvus milvus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:110	BERNCONVENTION-UA-Res.6:110	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:111	BERNCONVENTION-UA-Res.6:111	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:112	BERNCONVENTION-UA-Res.6:112	Circus aeruginosus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:113	BERNCONVENTION-UA-Res.6:113	Circus cyaneus (Linnaeus, 1766)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:114	BERNCONVENTION-UA-Res.6:114	Circus macrourus (Gmelin, 1771)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:115	BERNCONVENTION-UA-Res.6:115	Circus pygargus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:116	BERNCONVENTION-UA-Res.6:116	Accipiter brevipes (Severtzov, 1850)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:117	BERNCONVENTION-UA-Res.6:117	Buteo rufinus (Cretzschmar, 1827)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:118	BERNCONVENTION-UA-Res.6:118	Circaetus gallicus (Gmelin, 1788)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:119	BERNCONVENTION-UA-Res.6:119	Hieraaetus pennatus (Gmelin, 1788)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:120	BERNCONVENTION-UA-Res.6:120	Aquila clanga Pallas, 1811	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:121	BERNCONVENTION-UA-Res.6:121	Aquila pomarina Brehm, 1831	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:122	BERNCONVENTION-UA-Res.6:122	Aquila heliaca Savigny, 1809	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:123	BERNCONVENTION-UA-Res.6:123	Aquila chrysaetos (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:124	BERNCONVENTION-UA-Res.6:124	Haliaeetus allbicilla (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:125	BERNCONVENTION-UA-Res.6:125	Aegypius monachus (Linnaeus, 1766)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:126	BERNCONVENTION-UA-Res.6:126	Gyps fulvus (Hablizl, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species	
+BERNCONVENTION-UA-Res.6:127	BERNCONVENTION-UA-Res.6:127	Gavia stellata (Pontoppidan, 1763)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species	
+BERNCONVENTION-UA-Res.6:128	BERNCONVENTION-UA-Res.6:128	Gavia arctica (Linnaeus, 1758)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species	
+BERNCONVENTION-UA-Res.6:129	BERNCONVENTION-UA-Res.6:129	Falco cherrug Gray, 1834	Animalia	Chordata	Aves	Falconiformes	Falconidae	species	
+BERNCONVENTION-UA-Res.6:130	BERNCONVENTION-UA-Res.6:130	Falco peregrinus Tunstall, 1771	Animalia	Chordata	Aves	Falconiformes	Falconidae	species	
+BERNCONVENTION-UA-Res.6:131	BERNCONVENTION-UA-Res.6:131	Falco naumanni Fleischer, 1818	Animalia	Chordata	Aves	Falconiformes	Falconidae	species	
+BERNCONVENTION-UA-Res.6:132	BERNCONVENTION-UA-Res.6:132	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species	
+BERNCONVENTION-UA-Res.6:133	BERNCONVENTION-UA-Res.6:133	Falco columbarius Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species	
+BERNCONVENTION-UA-Res.6:134	BERNCONVENTION-UA-Res.6:134	Lyrurus tetrix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species	
+BERNCONVENTION-UA-Res.6:135	BERNCONVENTION-UA-Res.6:135	Tetrao urogallus (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species	
+BERNCONVENTION-UA-Res.6:136	BERNCONVENTION-UA-Res.6:136	Tetrastes bonasia (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species	
+BERNCONVENTION-UA-Res.6:137	BERNCONVENTION-UA-Res.6:137	Porzana porzana (Linnaeus, 1766)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species	
+BERNCONVENTION-UA-Res.6:138	BERNCONVENTION-UA-Res.6:138	Porzana parva (Scopoli, 1769)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species	
+BERNCONVENTION-UA-Res.6:139	BERNCONVENTION-UA-Res.6:139	Porzana pusilla (Pallas, 1776)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species	
+BERNCONVENTION-UA-Res.6:140	BERNCONVENTION-UA-Res.6:140	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species	
+BERNCONVENTION-UA-Res.6:141	BERNCONVENTION-UA-Res.6:141	Grus grus (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Gruidae	species	
+BERNCONVENTION-UA-Res.6:142	BERNCONVENTION-UA-Res.6:142	Otis tarda Linnaeus, 1758	Animalia	Chordata	Aves	Otidiformes	Otididae	species	
+BERNCONVENTION-UA-Res.6:143	BERNCONVENTION-UA-Res.6:143	Tetrax tetrax (Linnaeus, 1758)	Animalia	Chordata	Aves	Otidiformes	Otididae	species	
+BERNCONVENTION-UA-Res.6:144	BERNCONVENTION-UA-Res.6:144	Burhinus oedicnemus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Burhinidae	species	
+BERNCONVENTION-UA-Res.6:145	BERNCONVENTION-UA-Res.6:145	Charadrius alexandrinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species	
+BERNCONVENTION-UA-Res.6:146	BERNCONVENTION-UA-Res.6:146	Philomachus pugnax (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:147	BERNCONVENTION-UA-Res.6:147	Himantopus himantopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species	
+BERNCONVENTION-UA-Res.6:148	BERNCONVENTION-UA-Res.6:148	Recurvirostra avosetta Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species	
+BERNCONVENTION-UA-Res.6:149	BERNCONVENTION-UA-Res.6:149	Tringa glareola Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:150	BERNCONVENTION-UA-Res.6:150	Gallinago media (Latham, 1787)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:151	BERNCONVENTION-UA-Res.6:151	Numenius tenuirostris Vieillot, 1817	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:152	BERNCONVENTION-UA-Res.6:152	Limosa lapponica (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:153	BERNCONVENTION-UA-Res.6:153	Pluvialis apricaria (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species	
+BERNCONVENTION-UA-Res.6:154	BERNCONVENTION-UA-Res.6:154	Xenus cinereus (Guldenstadt, 1775)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:155	BERNCONVENTION-UA-Res.6:155	Phalaropus lobatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:156	BERNCONVENTION-UA-Res.6:156	Phalaropus fulicarius (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species	
+BERNCONVENTION-UA-Res.6:157	BERNCONVENTION-UA-Res.6:157	Glareola pratincola (Linnaeus, 1766)	Animalia	Chordata	Aves	Charadriiformes	Glareolidae	species	
+BERNCONVENTION-UA-Res.6:158	BERNCONVENTION-UA-Res.6:158	Larus melanocephalus Temminck, 1820	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:159	BERNCONVENTION-UA-Res.6:159	Larus minutus Pallas, 1776	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:160	BERNCONVENTION-UA-Res.6:160	Larus genei Breme, 1839	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:161	BERNCONVENTION-UA-Res.6:161	Gelochelidon nilotica (Gmelin, 1789)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:162	BERNCONVENTION-UA-Res.6:162	Sterna caspia Pallas, 1770	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:163	BERNCONVENTION-UA-Res.6:163	Sterna sandvicensis Latham, 1787	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:164	BERNCONVENTION-UA-Res.6:164	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:165	BERNCONVENTION-UA-Res.6:165	Sterna hirundo Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:166	BERNCONVENTION-UA-Res.6:166	Chlidonias hybridus (Pallas, 1811)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:167	BERNCONVENTION-UA-Res.6:167	Chlidonias niger (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:168	BERNCONVENTION-UA-Res.6:168	Chlidonias leucopterus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species	
+BERNCONVENTION-UA-Res.6:169	BERNCONVENTION-UA-Res.6:169	Bubo bubo (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:170	BERNCONVENTION-UA-Res.6:170	Asio flammeus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:171	BERNCONVENTION-UA-Res.6:171	Aegolius funereus (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:172	BERNCONVENTION-UA-Res.6:172	Glaucidium passerinum (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:173	BERNCONVENTION-UA-Res.6:173	Strix uralensis Pallas, 1771	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:174	BERNCONVENTION-UA-Res.6:174	Strix nebulosa Forster, 1772	Animalia	Chordata	Aves	Strigiformes	Strigidae	species	
+BERNCONVENTION-UA-Res.6:175	BERNCONVENTION-UA-Res.6:175	Caprimulgus europaeus Linnaeus, 1758	Animalia	Chordata	Aves	Caprimulgiformes	Caprimulgidae	species	
+BERNCONVENTION-UA-Res.6:176	BERNCONVENTION-UA-Res.6:176	Alcedo atthis (Linnaeus, 1758)	Animalia	Chordata	Aves	Coraciiformes	Alcedinidae	species	
+BERNCONVENTION-UA-Res.6:177	BERNCONVENTION-UA-Res.6:177	Coracias garrulus Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Coraciidae	species	
+BERNCONVENTION-UA-Res.6:178	BERNCONVENTION-UA-Res.6:178	Picus canus J.F.Gmelin, 1788	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:179	BERNCONVENTION-UA-Res.6:179	Dendrocopos leucotos (Bechstein, 1803)	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:180	BERNCONVENTION-UA-Res.6:180	Dryocopus martius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:181	BERNCONVENTION-UA-Res.6:181	Dendrocopos medius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:182	BERNCONVENTION-UA-Res.6:182	Picoides tridactylus (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:183	BERNCONVENTION-UA-Res.6:183	Melanocorypha calandra (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species	
+BERNCONVENTION-UA-Res.6:184	BERNCONVENTION-UA-Res.6:184	Calandrella brachydactyla (Leisler, 1814)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species	
+BERNCONVENTION-UA-Res.6:185	BERNCONVENTION-UA-Res.6:185	Lullula arborea (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species	
+BERNCONVENTION-UA-Res.6:186	BERNCONVENTION-UA-Res.6:186	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species	
+BERNCONVENTION-UA-Res.6:187	BERNCONVENTION-UA-Res.6:187	Luscinia svecica (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species	
+BERNCONVENTION-UA-Res.6:188	BERNCONVENTION-UA-Res.6:188	Sylvia nisoria (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species	
+BERNCONVENTION-UA-Res.6:189	BERNCONVENTION-UA-Res.6:189	Ficedula parva (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species	
+BERNCONVENTION-UA-Res.6:190	BERNCONVENTION-UA-Res.6:190	Ficedula albicollis (Temminck, 1815)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species	
+BERNCONVENTION-UA-Res.6:191	BERNCONVENTION-UA-Res.6:191	Dendrocopos syriacus (Hemprich & Ehrenberg, 1833)	Animalia	Chordata	Aves	Piciformes	Picidae	species	
+BERNCONVENTION-UA-Res.6:192	BERNCONVENTION-UA-Res.6:192	Oenanthe pleschanka (Lepechin, 1770)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species	
+BERNCONVENTION-UA-Res.6:193	BERNCONVENTION-UA-Res.6:193	Lanius collurio Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Laniidae	species	
+BERNCONVENTION-UA-Res.6:194	BERNCONVENTION-UA-Res.6:194	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species	
+BERNCONVENTION-UA-Res.6:195	BERNCONVENTION-UA-Res.6:195	Acrocephalus paludicola (Vieillot, 1817)	Animalia	Chordata	Aves	Passeriformes	Acrocephalidae	species	
+BERNCONVENTION-UA-Res.6:196	BERNCONVENTION-UA-Res.6:196	Acrocephalus melanopogon (Temminck, 1823)	Animalia	Chordata	Aves	Passeriformes	Acrocephalidae	species	
+BERNCONVENTION-UA-Res.6:197	BERNCONVENTION-UA-Res.6:197	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species	
+BERNCONVENTION-UA-Res.6:198	BERNCONVENTION-UA-Res.6:198	Desmana moschata (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Soricomorpha	Talpidae	species	
+BERNCONVENTION-UA-Res.6:199	BERNCONVENTION-UA-Res.6:199	Rhinolophus hipposideros (Bechstein, 1800)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+BERNCONVENTION-UA-Res.6:200	BERNCONVENTION-UA-Res.6:200	Rhinolophus ferrumequinum (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Rhinolophidae	species	
+BERNCONVENTION-UA-Res.6:201	BERNCONVENTION-UA-Res.6:201	Myotis blythii (Tomes, 1857)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:202	BERNCONVENTION-UA-Res.6:202	Myotis myotis (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:203	BERNCONVENTION-UA-Res.6:203	Myotis bechsteinii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:204	BERNCONVENTION-UA-Res.6:204	Myotis emarginatus (Geoffroy, 1806)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:205	BERNCONVENTION-UA-Res.6:205	Myotis dasycneme (Boie, 1825)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:206	BERNCONVENTION-UA-Res.6:206	Barbastella barbastellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species	
+BERNCONVENTION-UA-Res.6:207	BERNCONVENTION-UA-Res.6:207	Spermophilus citellus (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species	
+BERNCONVENTION-UA-Res.6:208	BERNCONVENTION-UA-Res.6:208	Spermophilus suslicus (Guldenstaedt, 1770)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species	
+BERNCONVENTION-UA-Res.6:209	BERNCONVENTION-UA-Res.6:209	Spalax graecus Nehring, 1898	Animalia	Chordata	Mammalia	Rodentia	Spalacidae	species	
+BERNCONVENTION-UA-Res.6:210	BERNCONVENTION-UA-Res.6:210	Sicista lorigera (Nordman, 1839)	Animalia	Chordata	Mammalia	Rodentia	Dipodidae	species	
+BERNCONVENTION-UA-Res.6:211	BERNCONVENTION-UA-Res.6:211	Castor fiber Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Castoridae	species	
+BERNCONVENTION-UA-Res.6:212	BERNCONVENTION-UA-Res.6:212	Canis lupus Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Canidae	species	
+BERNCONVENTION-UA-Res.6:213	BERNCONVENTION-UA-Res.6:213	Microtus tatricus (Kratochvil, 1952)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species	
+BERNCONVENTION-UA-Res.6:214	BERNCONVENTION-UA-Res.6:214	Ursus arctos (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Ursidae	species	
+BERNCONVENTION-UA-Res.6:215	BERNCONVENTION-UA-Res.6:215	Vormela peregusna (Guldenstadt, 1770)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+BERNCONVENTION-UA-Res.6:216	BERNCONVENTION-UA-Res.6:216	Mustela lutreola Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+BERNCONVENTION-UA-Res.6:217	BERNCONVENTION-UA-Res.6:217	Mustela eversmanii Lesson, 1827	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+BERNCONVENTION-UA-Res.6:218	BERNCONVENTION-UA-Res.6:218	Lutra lutra Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species	
+BERNCONVENTION-UA-Res.6:219	BERNCONVENTION-UA-Res.6:219	Lynx lynx (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Felidae	species	
+BERNCONVENTION-UA-Res.6:220	BERNCONVENTION-UA-Res.6:220	Tursiops truncatus (Montagu, 1821)	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species	
+BERNCONVENTION-UA-Res.6:221	BERNCONVENTION-UA-Res.6:221	Phocoena phocoena (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Cetacea	Phocoenidae	species	
+BERNCONVENTION-UA-Res.6:222	BERNCONVENTION-UA-Res.6:222	Bison bonasus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Bovidae	species	
+BERNCONVENTION-UA-Res.6:223	BERNCONVENTION-UA-Res.6:223	Marsilea quadrifolia L.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae	species	
+BERNCONVENTION-UA-Res.6:224	BERNCONVENTION-UA-Res.6:224	Allium regelianum A.K.Becker	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species	
+BERNCONVENTION-UA-Res.6:225	BERNCONVENTION-UA-Res.6:225	Colchicum arenarium Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species	
+BERNCONVENTION-UA-Res.6:226	BERNCONVENTION-UA-Res.6:226	Iris arenaria Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species	
+BERNCONVENTION-UA-Res.6:227	BERNCONVENTION-UA-Res.6:227	Iris aphylla L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species	
+BERNCONVENTION-UA-Res.6:228	BERNCONVENTION-UA-Res.6:228	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species	
+BERNCONVENTION-UA-Res.6:229	BERNCONVENTION-UA-Res.6:229	Cypripedium calceolus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-Res.6:230	BERNCONVENTION-UA-Res.6:230	Himantoglossum caprinum (M.Bieb.) Spreng.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-Res.6:231	BERNCONVENTION-UA-Res.6:231	Liparis loeselii (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-Res.6:232	BERNCONVENTION-UA-Res.6:232	Steveniella satyrioides (Spreng.) Schltr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species	
+BERNCONVENTION-UA-Res.6:233	BERNCONVENTION-UA-Res.6:233	Pontechium maculatum (L.) Bohle & Hilger	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species	
+BERNCONVENTION-UA-Res.6:234	BERNCONVENTION-UA-Res.6:234	Stipa syreistschikowii P.A.Smirn.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species	
+BERNCONVENTION-UA-Res.6:235	BERNCONVENTION-UA-Res.6:235	Stipa zalesskii Wilensky	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species	
+BERNCONVENTION-UA-Res.6:236	BERNCONVENTION-UA-Res.6:236	Achillea glaberrima Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:237	BERNCONVENTION-UA-Res.6:237	Centaurea pseudoleucolepis Kleopow	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:238	BERNCONVENTION-UA-Res.6:238	Crepis purpurea (Willd.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:239	BERNCONVENTION-UA-Res.6:239	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:240	BERNCONVENTION-UA-Res.6:240	Klasea radiata subsp. tanaitica (P.A.Smirn.) L.Martins	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies	Serratula tanaitica P.Smirn.                                        Klasea radiata subsp. tanaitica (P.A.Smirn.) L.Martins,                                       Serratula,
+BERNCONVENTION-UA-Res.6:241	BERNCONVENTION-UA-Res.6:241	Klasea lycopifolia (Vill.) A.Love & D.Love	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:242	BERNCONVENTION-UA-Res.6:242	Onosma polyphylla Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species	
+BERNCONVENTION-UA-Res.6:243	BERNCONVENTION-UA-Res.6:243	Armoracia macrocarpa (Waldst. & Kit.) Kit. ex Baumg.	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+BERNCONVENTION-UA-Res.6:244	BERNCONVENTION-UA-Res.6:244	Brassica sylvestris subsp. taurica Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	subspecies	,                                               GBIF,                              (Brassica napus L.).                            Brassica incana Ten.,                                    EU.                                                              ,                                           B. sylvestris                                                                   (B. sylvestris s. str.)                                                      (B. incana) (         , 2016).
+BERNCONVENTION-UA-Res.6:245	BERNCONVENTION-UA-Res.6:245	Crambe koktebelica (Junge) N.Busch	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+BERNCONVENTION-UA-Res.6:246	BERNCONVENTION-UA-Res.6:246	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	species	
+BERNCONVENTION-UA-Res.6:247	BERNCONVENTION-UA-Res.6:247	Draba podolica (Besser) Rupr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species	Draba podolica (Besser) Rupr.     GBIF Schivereckia podolica (Besser) Andrz.                      Draba hyperborea (L.) Desv.,      ,                   POWO    WFO,                                                     Draba podolica (Besser) Rupr. POWO     Draba hyperborea (L.) Desv.                      ,              Alaska, Aleutian Is., British Columbia, Kamchatka, Kuril Is., Magadan.
+BERNCONVENTION-UA-Res.6:248	BERNCONVENTION-UA-Res.6:248	Lepidium meyeri subsp. turczaninowii (Lipsky) Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Capparales	Brassicaceae	subspecies	Lepidium turczaninowii Lipsky     GBIF                               Lepidium lacerum subsp. lacerum,                                         POWO,                                        (Native to: Inner Mongolia, Kazakhstan, Mongolia, Uzbekistan, Xinjiang).                                         Lepidium meyeri subsp. turczaninowii (Lipsky) Schmalh.
+BERNCONVENTION-UA-Res.6:249	BERNCONVENTION-UA-Res.6:249	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species	
+BERNCONVENTION-UA-Res.6:250	BERNCONVENTION-UA-Res.6:250	Dianthus hypanicus Andrz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-Res.6:251	BERNCONVENTION-UA-Res.6:251	Moehringia hypanica Grynj & Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-Res.6:252	BERNCONVENTION-UA-Res.6:252	Silene cretacea Fisch.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	
+BERNCONVENTION-UA-Res.6:253	BERNCONVENTION-UA-Res.6:253	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species	
+BERNCONVENTION-UA-Res.6:254	BERNCONVENTION-UA-Res.6:254	Astragalus setosulus Gontsch.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-Res.6:255	BERNCONVENTION-UA-Res.6:255	Astragalus tanaiticus K.Koch	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-Res.6:256	BERNCONVENTION-UA-Res.6:256	Genista tetragona Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species	
+BERNCONVENTION-UA-Res.6:257	BERNCONVENTION-UA-Res.6:257	Cyclamen coum Mill.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species	
+BERNCONVENTION-UA-Res.6:258	BERNCONVENTION-UA-Res.6:258	Paeonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Paeoniaceae	species	
+BERNCONVENTION-UA-Res.6:259	BERNCONVENTION-UA-Res.6:259	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+BERNCONVENTION-UA-Res.6:260	BERNCONVENTION-UA-Res.6:260	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species	
+BERNCONVENTION-UA-Res.6:261	BERNCONVENTION-UA-Res.6:261	Caldesia parnassifolia (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species	
+BERNCONVENTION-UA-Res.6:262	BERNCONVENTION-UA-Res.6:262	Narcissus poeticus subsp. radiiflorus (Salisb.) Baker	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	subspecies	
+BERNCONVENTION-UA-Res.6:263	BERNCONVENTION-UA-Res.6:263	Campanula serrata (Kit. ex Schult.) Hendrych	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species	
+BERNCONVENTION-UA-Res.6:264	BERNCONVENTION-UA-Res.6:264	Carlina acanthifolia subsp. utzka (Hacq.) Meusel & Kastner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies	
+BERNCONVENTION-UA-Res.6:265	BERNCONVENTION-UA-Res.6:265	Ligularia sibirica (L.) Cass.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species	
+BERNCONVENTION-UA-Res.6:266	BERNCONVENTION-UA-Res.6:266	Eleocharis carniolica W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species	
+BERNCONVENTION-UA-Res.6:267	BERNCONVENTION-UA-Res.6:267	Rhododendron luteum Sweet	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species	
+BERNCONVENTION-UA-Res.6:268	BERNCONVENTION-UA-Res.6:268	Poa granitica subsp. disparillis Nyar.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	subspecies	
+BERNCONVENTION-UA-Res.6:269	BERNCONVENTION-UA-Res.6:269	Dracocephalum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species	
+BERNCONVENTION-UA-Res.6:270	BERNCONVENTION-UA-Res.6:270	Fritillaria montana Hoppe ex W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species	
+BERNCONVENTION-UA-Res.6:271	BERNCONVENTION-UA-Res.6:271	Syringa josikaea Jacq. ex Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species	1830  .               Reichenbach, Heinrich Gustav (1824-1889)           6     ,                 Reichenbach, Heinrich Gottlieb Ludwig (1793-1879).                                            Syringa josikaea J.Jacq. ex Rchb.
+BERNCONVENTION-UA-Res.6:272	BERNCONVENTION-UA-Res.6:272	Agrimonia pilosa Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species	
+BERNCONVENTION-UA-Res.6:273	BERNCONVENTION-UA-Res.6:273	Thesium ebracteatum Hayne	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species	
+BERNCONVENTION-UA-Res.6:274	BERNCONVENTION-UA-Res.6:274	Saxifraga hirculus L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species	
+BERNCONVENTION-UA-Res.6:275	BERNCONVENTION-UA-Res.6:275	Tozzia alpina subsp. carpathica (Wol.) Pawl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	subspecies	
+BERNCONVENTION-UA-Res.6:276	BERNCONVENTION-UA-Res.6:276	Buxbaumia viridis (Moug. ex DC.) Brid. ex Moug. & Nestl.	Plantae	Bryophyta	Bryopsida	Buxbaumiales	Buxbaumiaceae	species	
+BERNCONVENTION-UA-Res.6:277	BERNCONVENTION-UA-Res.6:277	Dicranum viride (Sull. & Lesq.) Lindb.	Plantae	Bryophyta	Bryopsida	Dicranales	Dicranaceae	species	
+BERNCONVENTION-UA-Res.6:278	BERNCONVENTION-UA-Res.6:278	Hamatocaulis vernicosus (Mitt.) Hedenas	Plantae	Bryophyta	Bryopsida	Hypnales	Scorpidiaceae	species	
+BERNCONVENTION-UA-Res.6:279	BERNCONVENTION-UA-Res.6:279	Meesia longiseta Hedw.	Plantae	Bryophyta	Bryopsida	Splachnales	Meesiaceae	species	
+BERNCONVENTION-UA-Res.6:280	BERNCONVENTION-UA-Res.6:280	Plagiomnium drummondii (Bruch & Schimp.) T.J.Kop.	Plantae	Bryophyta	Bryopsida	Bryales	Mniaceae	species	https://publications.lnu.edu.ua/journals/index.php/biology/article/view/6878
+BERNCONVENTION-UA-Res.6:281	BERNCONVENTION-UA-Res.6:281	Moehringia lateriflora (L.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species	

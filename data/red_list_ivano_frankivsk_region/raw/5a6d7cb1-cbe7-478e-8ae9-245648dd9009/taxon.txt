@@ -1,0 +1,409 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+Ivano-FrankivskReg-RedList-UA-FAUNA:001	Ivano-FrankivskReg-RedList-UA-FAUNA:001	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:002	Ivano-FrankivskReg-RedList-UA-FAUNA:002	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:003	Ivano-FrankivskReg-RedList-UA-FAUNA:003	Polystichum lonchitis (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:004	Ivano-FrankivskReg-RedList-UA-FAUNA:004	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:005	Ivano-FrankivskReg-RedList-UA-FAUNA:005	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+Ivano-FrankivskReg-RedList-UA-FAUNA:006	Ivano-FrankivskReg-RedList-UA-FAUNA:006	Luzula spicata (L.) DC.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:007	Ivano-FrankivskReg-RedList-UA-FAUNA:007	Gagea spathacea (Hayne) Salisb.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:008	Ivano-FrankivskReg-RedList-UA-FAUNA:008	Echium russicum J.F.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:009	Ivano-FrankivskReg-RedList-UA-FAUNA:009	Sesleria caerulea (L.) Ard.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:010	Ivano-FrankivskReg-RedList-UA-FAUNA:010	Heracleum palmatum Baumg.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:011	Ivano-FrankivskReg-RedList-UA-FAUNA:011	Carduus glaucinus Holub	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:012	Ivano-FrankivskReg-RedList-UA-FAUNA:012	Doronicum carpaticum (Griseb. & Schenk) Nyman	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:013	Ivano-FrankivskReg-RedList-UA-FAUNA:013	Chrysosplenium alpinum Schur	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:014	Ivano-FrankivskReg-RedList-UA-FAUNA:014	Serratula lycopifolia (Vill.) A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:015	Ivano-FrankivskReg-RedList-UA-FAUNA:015	Polygala sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:016	Ivano-FrankivskReg-RedList-UA-FAUNA:016	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:017	Ivano-FrankivskReg-RedList-UA-FAUNA:017	Asyneuma canescens (Waldst. & Kit.) Griseb. & Schenk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:018	Ivano-FrankivskReg-RedList-UA-FAUNA:018	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:019	Ivano-FrankivskReg-RedList-UA-FAUNA:019	Hypericum elegans Steph. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:020	Ivano-FrankivskReg-RedList-UA-FAUNA:020	Trinia multicaulis (Poir.) Schischk.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:021	Ivano-FrankivskReg-RedList-UA-FAUNA:021	Cicuta virosa L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:022	Ivano-FrankivskReg-RedList-UA-FAUNA:022	Salvia nutans L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:023	Ivano-FrankivskReg-RedList-UA-FAUNA:023	Centaurea ruthenica Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:024	Ivano-FrankivskReg-RedList-UA-FAUNA:024	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:025	Ivano-FrankivskReg-RedList-UA-FAUNA:025	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:026	Ivano-FrankivskReg-RedList-UA-FAUNA:026	Oxytropis pilosa (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:027	Ivano-FrankivskReg-RedList-UA-FAUNA:027	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:028	Ivano-FrankivskReg-RedList-UA-FAUNA:028	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:029	Ivano-FrankivskReg-RedList-UA-FAUNA:029	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:030	Ivano-FrankivskReg-RedList-UA-FAUNA:030	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:031	Ivano-FrankivskReg-RedList-UA-FAUNA:031	Elatine alsinastrum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:032	Ivano-FrankivskReg-RedList-UA-FAUNA:032	Galatella linosyris (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:033	Ivano-FrankivskReg-RedList-UA-FAUNA:033	Hippuris vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:034	Ivano-FrankivskReg-RedList-UA-FAUNA:034	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:035	Ivano-FrankivskReg-RedList-UA-FAUNA:035	Potentilla palustris (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:036	Ivano-FrankivskReg-RedList-UA-FAUNA:036	Naumburgia thyrsiflora (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:037	Ivano-FrankivskReg-RedList-UA-FAUNA:037	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:038	Ivano-FrankivskReg-RedList-UA-FAUNA:038	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:039	Ivano-FrankivskReg-RedList-UA-FAUNA:039	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:040	Ivano-FrankivskReg-RedList-UA-FAUNA:040	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:041	Ivano-FrankivskReg-RedList-UA-FAUNA:041	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:042	Ivano-FrankivskReg-RedList-UA-FAUNA:042	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:043	Ivano-FrankivskReg-RedList-UA-FAUNA:043	Carex buekii Wimm.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:044	Ivano-FrankivskReg-RedList-UA-FAUNA:044	Melica transsilvanica Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:045	Ivano-FrankivskReg-RedList-UA-FAUNA:045	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:046	Ivano-FrankivskReg-RedList-UA-FAUNA:046	Melampуrum herbichіi Wol.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:047	Ivano-FrankivskReg-RedList-UA-FAUNA:047	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:048	Ivano-FrankivskReg-RedList-UA-FAUNA:048	Cotoneaster integerrimus Medik.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:049	Ivano-FrankivskReg-RedList-UA-FAUNA:049	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:050	Ivano-FrankivskReg-RedList-UA-FAUNA:050	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:051	Ivano-FrankivskReg-RedList-UA-FAUNA:051	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:052	Ivano-FrankivskReg-RedList-UA-FAUNA:052	Centaurea maramarosiensis (Jav.) Czerep.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:053	Ivano-FrankivskReg-RedList-UA-FAUNA:053	Festuca filiformis Pourr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:054	Ivano-FrankivskReg-RedList-UA-FAUNA:054	Helictotrichon desertorum (Less.) Pilg.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:055	Ivano-FrankivskReg-RedList-UA-FAUNA:055	Trisetum alpestre (Host) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:056	Ivano-FrankivskReg-RedList-UA-FAUNA:056	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:057	Ivano-FrankivskReg-RedList-UA-FAUNA:057	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:058	Ivano-FrankivskReg-RedList-UA-FAUNA:058	Pedicularis hacquetii Graf	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:059	Ivano-FrankivskReg-RedList-UA-FAUNA:059	Tozzia carpathica Wolosz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:060	Ivano-FrankivskReg-RedList-UA-FAUNA:060	Phyteuma tetramerum Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:061	Ivano-FrankivskReg-RedList-UA-FAUNA:061	Trifolium badium Schreb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:062	Ivano-FrankivskReg-RedList-UA-FAUNA:062	Trifolium lupinaster L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:063	Ivano-FrankivskReg-RedList-UA-FAUNA:063	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:064	Ivano-FrankivskReg-RedList-UA-FAUNA:064	Swertia punctata Baumg.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:065	Ivano-FrankivskReg-RedList-UA-FAUNA:065	Hottonia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:066	Ivano-FrankivskReg-RedList-UA-FAUNA:066	Ribes carpaticum Schultes	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Grossulariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:067	Ivano-FrankivskReg-RedList-UA-FAUNA:067	Aconitum hosteanum Schur	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:068	Ivano-FrankivskReg-RedList-UA-FAUNA:068	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:069	Ivano-FrankivskReg-RedList-UA-FAUNA:069	Helleborus purpurascens Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:070	Ivano-FrankivskReg-RedList-UA-FAUNA:070	Ranunculus carpaticus Herbich	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:071	Ivano-FrankivskReg-RedList-UA-FAUNA:071	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:072	Ivano-FrankivskReg-RedList-UA-FAUNA:072	Ledum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:073	Ivano-FrankivskReg-RedList-UA-FAUNA:073	Campanula latifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:074	Ivano-FrankivskReg-RedList-UA-FAUNA:074	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:075	Ivano-FrankivskReg-RedList-UA-FAUNA:075	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:076	Ivano-FrankivskReg-RedList-UA-FAUNA:076	Aconitum bucovinense Zapal.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:077	Ivano-FrankivskReg-RedList-UA-FAUNA:077	Aconitum variegatum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:078	Ivano-FrankivskReg-RedList-UA-FAUNA:078	Aira caryophyllea L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:079	Ivano-FrankivskReg-RedList-UA-FAUNA:079	Actinotaenium palangula (Breb.) Teiling	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Desmidiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:080	Ivano-FrankivskReg-RedList-UA-FAUNA:080	Actinotaenium cucurbitinum (Bisset) Teiling	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Desmidiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:081	Ivano-FrankivskReg-RedList-UA-FAUNA:081	Actinotaenium clevei (P.Lundell) Teiling	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Desmidiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:082	Ivano-FrankivskReg-RedList-UA-FAUNA:082	Actinotaenium spinospermum (Joshua) Kouwets & Coesel	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Desmidiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:083	Ivano-FrankivskReg-RedList-UA-FAUNA:083	Alectoria mirabilis Motyka	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:084	Ivano-FrankivskReg-RedList-UA-FAUNA:084	Aloina rigida Limpricht, 1888	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:085	Ivano-FrankivskReg-RedList-UA-FAUNA:085	Anastrepta orcadensis (Hook.) Schiffn.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Anastrophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:086	Ivano-FrankivskReg-RedList-UA-FAUNA:086	Arctoparmelia incurva (Pers.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:087	Ivano-FrankivskReg-RedList-UA-FAUNA:087	Arthopyrenia inconspicua J.Lahm, 1865	Fungi	Ascomycota	Dothideomycetes	Microthyriales	Microthyriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:088	Ivano-FrankivskReg-RedList-UA-FAUNA:088	Asplenium viride Huds.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:089	Ivano-FrankivskReg-RedList-UA-FAUNA:089	Atragene alpina L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:090	Ivano-FrankivskReg-RedList-UA-FAUNA:090	Atrichum tenellum Bruch & W.P.Schimper, 1844	Plantae	Bryophyta	Polytrichopsida	Polytrichales	Polytrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:091	Ivano-FrankivskReg-RedList-UA-FAUNA:091	Aulacomnium androgynum Schwaegrichen, 1827	Plantae	Bryophyta	Bryopsida	Aulacomniales	Aulacomniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:092	Ivano-FrankivskReg-RedList-UA-FAUNA:092	Barbilophozia lycopodioides (Wallr.) Loeske	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Anastrophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:093	Ivano-FrankivskReg-RedList-UA-FAUNA:093	Barbula convoluta Hedwig, 1801	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:094	Ivano-FrankivskReg-RedList-UA-FAUNA:094	Bartsia alpina L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:095	Ivano-FrankivskReg-RedList-UA-FAUNA:095	Biatorina commutata (Ach.) Kbr.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:096	Ivano-FrankivskReg-RedList-UA-FAUNA:096	Heracleum carpaticum Porcius	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:097	Ivano-FrankivskReg-RedList-UA-FAUNA:097	Brachythecium mildeanum W.P.Schimper, 1862	Plantae	Bryophyta	Bryopsida	Hypnales	Brachytheciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:098	Ivano-FrankivskReg-RedList-UA-FAUNA:098	Brachythecium cirrosum (Schwagr.) Schimp.	Plantae	Bryophyta	Bryopsida	Hypnales	Brachytheciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:099	Ivano-FrankivskReg-RedList-UA-FAUNA:099	Bryoria vrangiana (Gyeln.) Brodo & D.Hawksw.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:100	Ivano-FrankivskReg-RedList-UA-FAUNA:100	Bryoria intricans (Vain.) Brodo & D.Hawksw.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:101	Ivano-FrankivskReg-RedList-UA-FAUNA:101	Bryoria positiva (Gyeln.) Bystrek	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:102	Ivano-FrankivskReg-RedList-UA-FAUNA:102	Bryum torquescens Bruch & Schimp.	Plantae	Bryophyta	Bryopsida	Bryales	Bryaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:103	Ivano-FrankivskReg-RedList-UA-FAUNA:103	Carduus kerneri Simonk.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:104	Ivano-FrankivskReg-RedList-UA-FAUNA:104	Bulbochaete mirabilis Wittr. ex Hirn	Plantae	Chlorophyta	Chlorophyceae	Oedogoniales	Oedogoniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:105	Ivano-FrankivskReg-RedList-UA-FAUNA:105	Alyssum gmelinii Jord. & Fourr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:106	Ivano-FrankivskReg-RedList-UA-FAUNA:106	Sedum alpestre Vill.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:107	Ivano-FrankivskReg-RedList-UA-FAUNA:107	Salix hastata L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:108	Ivano-FrankivskReg-RedList-UA-FAUNA:108	Salix daphnoides Vill.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:109	Ivano-FrankivskReg-RedList-UA-FAUNA:109	Salix rosmarinifolia L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:110	Ivano-FrankivskReg-RedList-UA-FAUNA:110	Veronica prostrata L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:111	Ivano-FrankivskReg-RedList-UA-FAUNA:111	Veronica spuria L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:112	Ivano-FrankivskReg-RedList-UA-FAUNA:112	Veronica alpina L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:113	Ivano-FrankivskReg-RedList-UA-FAUNA:113	Verrucaria fuscoatra Pers.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:114	Ivano-FrankivskReg-RedList-UA-FAUNA:114	Verrucaria glaucovirens Grummann	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:115	Ivano-FrankivskReg-RedList-UA-FAUNA:115	Verrucaria veronensis Massal.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:116	Ivano-FrankivskReg-RedList-UA-FAUNA:116	Helictotrichon schellianum (Hack.) Kitag.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:117	Ivano-FrankivskReg-RedList-UA-FAUNA:117	Orobanche elatior Sutton	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:118	Ivano-FrankivskReg-RedList-UA-FAUNA:118	Orobanche lutea Baumg.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:119	Ivano-FrankivskReg-RedList-UA-FAUNA:119	Batrachium aquatile (L.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:120	Ivano-FrankivskReg-RedList-UA-FAUNA:120	Centaurea stricta Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:121	Ivano-FrankivskReg-RedList-UA-FAUNA:121	Coronilla coronata L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:122	Ivano-FrankivskReg-RedList-UA-FAUNA:122	Dianthus carpathicus Wol.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:123	Ivano-FrankivskReg-RedList-UA-FAUNA:123	Geocalyx graveolens (Schrad.) Nees	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Geocalycaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:124	Ivano-FrankivskReg-RedList-UA-FAUNA:124	Gyalidea lecideopsis (A.Massal.) Lettau ex Vezda	Fungi	Ascomycota	Lecanoromycetes	Ostropales	Gomphillaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:125	Ivano-FrankivskReg-RedList-UA-FAUNA:125	Hyalotheca mucosa Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:126	Ivano-FrankivskReg-RedList-UA-FAUNA:126	Hyalotheca dissiliens Breb. ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:127	Ivano-FrankivskReg-RedList-UA-FAUNA:127	Hygrohypnum duriusculum Jamieson, 1980	Plantae	Bryophyta	Bryopsida	Hypnales	Amblystegiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:128	Ivano-FrankivskReg-RedList-UA-FAUNA:128	Hymenelia heteromorpha (Kremp.) Lutzoni	Fungi	Ascomycota	Lecanoromycetes	Hymeneliales	Hymeneliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:129	Ivano-FrankivskReg-RedList-UA-FAUNA:129	Gyroweisia tenuis W.P.Schimper, 1876	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:130	Ivano-FrankivskReg-RedList-UA-FAUNA:130	Pyrola carpatica Holub & Kr?sa	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:131	Ivano-FrankivskReg-RedList-UA-FAUNA:131	Arabis hornungiana Schur	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:132	Ivano-FrankivskReg-RedList-UA-FAUNA:132	Desmidium swartzii C.Agardh ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:133	Ivano-FrankivskReg-RedList-UA-FAUNA:133	Japewia subaurifera Muhr & Tonsberg	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Lecanoraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:134	Ivano-FrankivskReg-RedList-UA-FAUNA:134	Campanula serrata (Kit. ex Schult.) Hendrych	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:135	Ivano-FrankivskReg-RedList-UA-FAUNA:135	Didymodon acutus (Brid.) K.Saito	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:136	Ivano-FrankivskReg-RedList-UA-FAUNA:136	Didymodon insulanus (De Not.) M.O.Hill	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:137	Ivano-FrankivskReg-RedList-UA-FAUNA:137	Dicranum elongatum Schleicher ex Schwaegrichen, 1811	Plantae	Bryophyta	Bryopsida	Dicranales	Dicranaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:138	Ivano-FrankivskReg-RedList-UA-FAUNA:138	Dicranum muehlenbeckii Bruch & W.P.Schimper, 1847	Plantae	Bryophyta	Bryopsida	Dicranales	Dicranaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:139	Ivano-FrankivskReg-RedList-UA-FAUNA:139	Quercus petraea (Matt.) Liebl.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:140	Ivano-FrankivskReg-RedList-UA-FAUNA:140	Oedogonium borisianum (Le Clerk) Wittr.	Plantae	Chlorophyta	Chlorophyceae	Oedogoniales	Oedogoniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:141	Ivano-FrankivskReg-RedList-UA-FAUNA:141	Encalypta vulgaris Hedwig, 1801	Plantae	Bryophyta	Bryopsida	Encalyptales	Encalyptaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:142	Ivano-FrankivskReg-RedList-UA-FAUNA:142	Eremogone micradenia (P.A.Smirn.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:143	Ivano-FrankivskReg-RedList-UA-FAUNA:143	Euastrum ansatum Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:144	Ivano-FrankivskReg-RedList-UA-FAUNA:144	Euastrum affine Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:145	Ivano-FrankivskReg-RedList-UA-FAUNA:145	Ranunculus malinovskii Elenevsky & Derv.-Sokol.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:146	Ivano-FrankivskReg-RedList-UA-FAUNA:146	Senecio czernjaevii Minderova	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:147	Ivano-FrankivskReg-RedList-UA-FAUNA:147	Senecio papposus (Rchb.) Less.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:148	Ivano-FrankivskReg-RedList-UA-FAUNA:148	Senecio schvetzovii Korsh., 1898	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:149	Ivano-FrankivskReg-RedList-UA-FAUNA:149	Erysimum odoratum Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:150	Ivano-FrankivskReg-RedList-UA-FAUNA:150	Erysimum marschallianum Andrz. ex M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:151	Ivano-FrankivskReg-RedList-UA-FAUNA:151	Anthyllis vulneraria subsp. polyphylla (DC.) Nyman	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	subspecies
+Ivano-FrankivskReg-RedList-UA-FAUNA:152	Ivano-FrankivskReg-RedList-UA-FAUNA:152	Anthyllis schiwereckii (DC.) Blocki	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:153	Ivano-FrankivskReg-RedList-UA-FAUNA:153	Hypericum hirsutum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:154	Ivano-FrankivskReg-RedList-UA-FAUNA:154	Zygodon viridissimus Bridel, 1826	Plantae	Bryophyta	Bryopsida	Orthotrichales	Orthotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:155	Ivano-FrankivskReg-RedList-UA-FAUNA:155	Epilobium alsinifolium Vill.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:156	Ivano-FrankivskReg-RedList-UA-FAUNA:156	Gagea paczoskii (Zapal.) Grossh.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:157	Ivano-FrankivskReg-RedList-UA-FAUNA:157	Gagea fistulosa (Ramond ex DC.) Ker Gawl.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:158	Ivano-FrankivskReg-RedList-UA-FAUNA:158	Melittis melissophyllum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:159	Ivano-FrankivskReg-RedList-UA-FAUNA:159	Calliergon giganteum Kindberg, 1894	Plantae	Bryophyta	Bryopsida	Hypnales	Calliergonaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:160	Ivano-FrankivskReg-RedList-UA-FAUNA:160	Calypogeia muelleriana (Schiffn.) M?ll.Frib.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Calypogeiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:161	Ivano-FrankivskReg-RedList-UA-FAUNA:161	Calypogeia sphagnicola (Arnell & J.Perss.) Warnst. & Loeske	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Calypogeiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:162	Ivano-FrankivskReg-RedList-UA-FAUNA:162	Caloplaca borreri J.R.Laundon	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:163	Ivano-FrankivskReg-RedList-UA-FAUNA:163	Catapyrenium michelii (A.Massal.) R.Sant.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:164	Ivano-FrankivskReg-RedList-UA-FAUNA:164	Koeleria grandis S.Watson	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:165	Ivano-FrankivskReg-RedList-UA-FAUNA:165	Alopecurus laguriformis Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:166	Ivano-FrankivskReg-RedList-UA-FAUNA:166	Cladopodiella fluitans (Nees) H.Buch	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:167	Ivano-FrankivskReg-RedList-UA-FAUNA:167	Cladophora rivularis (L.) Kuntze	Plantae	Chlorophyta	Ulvophyceae	Cladophorales	Cladophoraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:168	Ivano-FrankivskReg-RedList-UA-FAUNA:168	Clevea hyalina (Sommerf.) Lindb.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Cleveaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:169	Ivano-FrankivskReg-RedList-UA-FAUNA:169	Closterium delpontei (G.A.Klebs) Wolle	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Closteriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:170	Ivano-FrankivskReg-RedList-UA-FAUNA:170	Closterium abruptum West	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Closteriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:171	Ivano-FrankivskReg-RedList-UA-FAUNA:171	Closterium idiosporum West & G.S.West	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Closteriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:172	Ivano-FrankivskReg-RedList-UA-FAUNA:172	Closterium juncidum Ralfs	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Closteriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:173	Ivano-FrankivskReg-RedList-UA-FAUNA:173	Cololejeunea calcarea (Lib.) Steph.	Plantae	Marchantiophyta	Jungermanniopsida	Porellales	Lejeuneaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:174	Ivano-FrankivskReg-RedList-UA-FAUNA:174	Trifolium ochroleucon Huds.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:175	Ivano-FrankivskReg-RedList-UA-FAUNA:175	Cosmarium hornavanense var. hornavanense Ruzicka	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:176	Ivano-FrankivskReg-RedList-UA-FAUNA:176	Cosmarium hornavanense var. mirabile Ruzicka	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:177	Ivano-FrankivskReg-RedList-UA-FAUNA:177	Cosmarium hornavanense var. alpinum (Schmidle) Messinkommer	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:178	Ivano-FrankivskReg-RedList-UA-FAUNA:178	Cosmarium hornavanense var. dubovianum (Lutkm.) Ruzicka.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:179	Ivano-FrankivskReg-RedList-UA-FAUNA:179	Cosmarium brebissonii Menegh. ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:180	Ivano-FrankivskReg-RedList-UA-FAUNA:180	Cosmarium anceps P.Lundell	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:181	Ivano-FrankivskReg-RedList-UA-FAUNA:181	Cosmarium angulosum Breb.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:182	Ivano-FrankivskReg-RedList-UA-FAUNA:182	Cosmarium isthmochondrum Nordst.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:183	Ivano-FrankivskReg-RedList-UA-FAUNA:183	Festuca inarmata Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:184	Ivano-FrankivskReg-RedList-UA-FAUNA:184	Festuca galiciensis Bednarska	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:185	Ivano-FrankivskReg-RedList-UA-FAUNA:185	Festuca carpatica F.Dietr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:186	Ivano-FrankivskReg-RedList-UA-FAUNA:186	Draba carinthiaca Hoppe	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:187	Ivano-FrankivskReg-RedList-UA-FAUNA:187	Taraxacum alpinum Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:188	Ivano-FrankivskReg-RedList-UA-FAUNA:188	Taraxacum fontanum Hand.-Mazz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:189	Ivano-FrankivskReg-RedList-UA-FAUNA:189	Bupleurum longifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:190	Ivano-FrankivskReg-RedList-UA-FAUNA:190	Leersia oryzoides (L.) Sw.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:191	Ivano-FrankivskReg-RedList-UA-FAUNA:191	Lecanora marginata (Schaer.) Hertel & Rambold	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Lecanoraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:192	Ivano-FrankivskReg-RedList-UA-FAUNA:192	Lecanora transcendens (Nyl.) Arnold	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Lecanoraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:193	Ivano-FrankivskReg-RedList-UA-FAUNA:193	Loeskeobryum brevirostre Fleischer, 1925	Plantae	Bryophyta	Bryopsida	Hypnales	Hylocomiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:194	Ivano-FrankivskReg-RedList-UA-FAUNA:194	Lescuraea radicosa (Mitt.) Monk.	Plantae	Bryophyta	Bryopsida	Hypnales	Pseudoleskeaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:195	Ivano-FrankivskReg-RedList-UA-FAUNA:195	Gypsophila fastigiata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:196	Ivano-FrankivskReg-RedList-UA-FAUNA:196	Tilia platyphyllos Scop.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:197	Ivano-FrankivskReg-RedList-UA-FAUNA:197	Lindernia procumbens (Krock.) Philcox	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Linderniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:198	Ivano-FrankivskReg-RedList-UA-FAUNA:198	Saxifraga adscendens L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:199	Ivano-FrankivskReg-RedList-UA-FAUNA:199	Saxifraga tridactylites L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:200	Ivano-FrankivskReg-RedList-UA-FAUNA:200	Leontodon croceus Haenke	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:201	Ivano-FrankivskReg-RedList-UA-FAUNA:201	Linum extraaxillare Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:202	Ivano-FrankivskReg-RedList-UA-FAUNA:202	Thesium ebracteatum Hayne	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:203	Ivano-FrankivskReg-RedList-UA-FAUNA:203	Thesium alpinum L.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:204	Ivano-FrankivskReg-RedList-UA-FAUNA:204	Mannia fragrans (Balb.) Frye & L.Clark	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Aytoniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:205	Ivano-FrankivskReg-RedList-UA-FAUNA:205	Pulmonaria filarszkyana Jav.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:206	Ivano-FrankivskReg-RedList-UA-FAUNA:206	Mesoptychia heterocolpos (Thed. ex Hartm.) L.Soderstr. & Vana	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Jungermanniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:207	Ivano-FrankivskReg-RedList-UA-FAUNA:207	Moerckia blyttii (Morch) Brockm.	Plantae	Marchantiophyta	Jungermanniopsida	Pallaviciniales	Pseudomoerckiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:208	Ivano-FrankivskReg-RedList-UA-FAUNA:208	Eryngium campestre L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:209	Ivano-FrankivskReg-RedList-UA-FAUNA:209	Micarea viridileprosa Coppins & van den Boom	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Byssolomataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:210	Ivano-FrankivskReg-RedList-UA-FAUNA:210	Micarea viridiatra Coppins	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Byssolomataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:211	Ivano-FrankivskReg-RedList-UA-FAUNA:211	Micarea incrassata Hedl.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Byssolomataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:212	Ivano-FrankivskReg-RedList-UA-FAUNA:212	Micrasterias americana Ehrenberg ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:213	Ivano-FrankivskReg-RedList-UA-FAUNA:213	Micrasterias papillifera Breb. ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:214	Ivano-FrankivskReg-RedList-UA-FAUNA:214	Milospium lacoizquetae Etayo & Diederich	Fungi	Ascomycota	Dothideomycetes	Pleosporales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:215	Ivano-FrankivskReg-RedList-UA-FAUNA:215	Minuartia thyraica (Zapal.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:216	Ivano-FrankivskReg-RedList-UA-FAUNA:216	Euphorbia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:217	Ivano-FrankivskReg-RedList-UA-FAUNA:217	Euphorbia villosa Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:218	Ivano-FrankivskReg-RedList-UA-FAUNA:218	Euphorbia lucida Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:219	Ivano-FrankivskReg-RedList-UA-FAUNA:219	Euphorbia carpatica Wol.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:220	Ivano-FrankivskReg-RedList-UA-FAUNA:220	Euphorbia jasiewiczii (Chrtek & Krisa) Radcl.-Sm.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:221	Ivano-FrankivskReg-RedList-UA-FAUNA:221	Montanelia disjuncta (Erichsen) Divakar, A.Crespo, Wedin & Essl.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:222	Ivano-FrankivskReg-RedList-UA-FAUNA:222	Multiclavula vernalis (Schwein.) R.H.Petersen	Fungi	Basidiomycota	Agaricomycetes	Cantharellales	Hydnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:223	Ivano-FrankivskReg-RedList-UA-FAUNA:223	Nasturtium officinale R.Br.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:224	Ivano-FrankivskReg-RedList-UA-FAUNA:224	Myosotis alpestris F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:225	Ivano-FrankivskReg-RedList-UA-FAUNA:225	Netrium oblongum (de Bary) Lutkem.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Mesotaeniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:226	Ivano-FrankivskReg-RedList-UA-FAUNA:226	Netrium oblongum var. cylindricum West & West	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Mesotaeniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:227	Ivano-FrankivskReg-RedList-UA-FAUNA:227	Netrium digitus (Ehrenberg ex Ralfs) Itzigsohn & Rothe	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Mesotaeniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:228	Ivano-FrankivskReg-RedList-UA-FAUNA:228	Nephroma arcticum (L.) Torss.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Nephromataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:229	Ivano-FrankivskReg-RedList-UA-FAUNA:229	Odontoschisma denudatum (Mart.) Dumort.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:230	Ivano-FrankivskReg-RedList-UA-FAUNA:230	Octacanthium octocorne (Ralfs) Compere	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:231	Ivano-FrankivskReg-RedList-UA-FAUNA:231	Inula conyza DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:232	Ivano-FrankivskReg-RedList-UA-FAUNA:232	Orthotrichum lyellii W.J.Hooker & Taylor, 1818	Plantae	Bryophyta	Bryopsida	Orthotrichales	Orthotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:233	Ivano-FrankivskReg-RedList-UA-FAUNA:233	Carex capillaris L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:234	Ivano-FrankivskReg-RedList-UA-FAUNA:234	Cirsium erisithales (Jacq.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:235	Ivano-FrankivskReg-RedList-UA-FAUNA:235	Cirsium pannonicum (L.fil.) Link	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:236	Ivano-FrankivskReg-RedList-UA-FAUNA:236	Cirsium decussatum Janka	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:237	Ivano-FrankivskReg-RedList-UA-FAUNA:237	Pediastrum angulosum Ehrenb. ex Menegh.	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Hydrodictyaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:238	Ivano-FrankivskReg-RedList-UA-FAUNA:238	Peltigera neckeri Hepp ex Mull.Arg.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:239	Ivano-FrankivskReg-RedList-UA-FAUNA:239	Peltigera neopolydactyla (Gyeln.) Gyeln.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:240	Ivano-FrankivskReg-RedList-UA-FAUNA:240	Primula acaulis (L.) Hill	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:241	Ivano-FrankivskReg-RedList-UA-FAUNA:241	Melampyrum cristatum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:242	Ivano-FrankivskReg-RedList-UA-FAUNA:242	Mercurialis ovata Sternb. & Hoppe	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:243	Ivano-FrankivskReg-RedList-UA-FAUNA:243	Potentilla collina Wibel	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:244	Ivano-FrankivskReg-RedList-UA-FAUNA:244	Potentilla crantzii (Crantz) Beck	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:245	Ivano-FrankivskReg-RedList-UA-FAUNA:245	Potentilla thyrsiflora Kern.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:246	Ivano-FrankivskReg-RedList-UA-FAUNA:246	Galium hercynicum Weigel	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:247	Ivano-FrankivskReg-RedList-UA-FAUNA:247	Galium tinctorium L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:248	Ivano-FrankivskReg-RedList-UA-FAUNA:248	Galium bellatulum Klokov	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:249	Ivano-FrankivskReg-RedList-UA-FAUNA:249	Plasteurhynchium striatulum (Spruce) M.Fleisch.	Plantae	Bryophyta	Bryopsida	Hypnales	Brachytheciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:250	Ivano-FrankivskReg-RedList-UA-FAUNA:250	Pleurospermum austriacum (L.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:251	Ivano-FrankivskReg-RedList-UA-FAUNA:251	Polyblastia abscondita (Nyl.) Arnold	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:252	Ivano-FrankivskReg-RedList-UA-FAUNA:252	Polytrichum pallidisetum Funck	Plantae	Bryophyta	Polytrichopsida	Polytrichales	Polytrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:253	Ivano-FrankivskReg-RedList-UA-FAUNA:253	Porina guentheri (Flot.) Zahlbr.	Fungi	Ascomycota	Lecanoromycetes	Ostropales	Porinaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:254	Ivano-FrankivskReg-RedList-UA-FAUNA:254	Alchemilla babiogorensis Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:255	Ivano-FrankivskReg-RedList-UA-FAUNA:255	Alchemilla braun-blanquetii Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:256	Ivano-FrankivskReg-RedList-UA-FAUNA:256	Alchemilla gorcensis Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:257	Ivano-FrankivskReg-RedList-UA-FAUNA:257	Alchemilla deylii Plocek ex Sojak	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:258	Ivano-FrankivskReg-RedList-UA-FAUNA:258	Alchemilla zapalowiczii Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:259	Ivano-FrankivskReg-RedList-UA-FAUNA:259	Alchemilla subconnivens Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:260	Ivano-FrankivskReg-RedList-UA-FAUNA:260	Alchemilla obtusa Buser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:261	Ivano-FrankivskReg-RedList-UA-FAUNA:261	Alchemilla smytniensis Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:262	Ivano-FrankivskReg-RedList-UA-FAUNA:262	Alchemilla czywezynensis Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:263	Ivano-FrankivskReg-RedList-UA-FAUNA:263	Ramalina carpatica Korb., 1870	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:264	Ivano-FrankivskReg-RedList-UA-FAUNA:264	Raphidiastrum monticulosum (Breb.) Pal.-Mordv.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:265	Ivano-FrankivskReg-RedList-UA-FAUNA:265	Potamogeton pusillus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:266	Ivano-FrankivskReg-RedList-UA-FAUNA:266	Rhizocarpon subgeminatum Eitner	Fungi	Ascomycota	Lecanoromycetes	Rhizocarpales	Rhizocarpaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:267	Ivano-FrankivskReg-RedList-UA-FAUNA:267	Rinodina excrescens Vainio	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Physciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:268	Ivano-FrankivskReg-RedList-UA-FAUNA:268	Riccia sorocarpa Bisch.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Ricciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:269	Ivano-FrankivskReg-RedList-UA-FAUNA:269	Typha shuttleworthii W.D.J.Koch & Sond.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:270	Ivano-FrankivskReg-RedList-UA-FAUNA:270	Cerastium lanatum Lam.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:271	Ivano-FrankivskReg-RedList-UA-FAUNA:271	Elatine triandra Schkuhr	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:272	Ivano-FrankivskReg-RedList-UA-FAUNA:272	Thalictrum lucidum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:273	Ivano-FrankivskReg-RedList-UA-FAUNA:273	Thalictrum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:274	Ivano-FrankivskReg-RedList-UA-FAUNA:274	Teucrium montanum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:275	Ivano-FrankivskReg-RedList-UA-FAUNA:275	Seligeria calcarea Bruch & W.P.Schimper, 1849	Plantae	Bryophyta	Bryopsida	Grimmiales	Seligeriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:276	Ivano-FrankivskReg-RedList-UA-FAUNA:276	Seligeria donniana C.Muller, 1848	Plantae	Bryophyta	Bryopsida	Grimmiales	Seligeriaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:277	Ivano-FrankivskReg-RedList-UA-FAUNA:277	Serpoleskea confervoides (Brid.) Loeske	Plantae	Bryophyta	Bryopsida	Hypnales	Amblystegiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:278	Ivano-FrankivskReg-RedList-UA-FAUNA:278	Juncus castaneus Sm.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:279	Ivano-FrankivskReg-RedList-UA-FAUNA:279	Juncus thomasii Ten.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:280	Ivano-FrankivskReg-RedList-UA-FAUNA:280	Juncus triglumis L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:281	Ivano-FrankivskReg-RedList-UA-FAUNA:281	Juncus atratus Krock.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:282	Ivano-FrankivskReg-RedList-UA-FAUNA:282	Eleocharis austriaca Hayek	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:283	Ivano-FrankivskReg-RedList-UA-FAUNA:283	Syntrichia virescens Ochyra, 1992	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:284	Ivano-FrankivskReg-RedList-UA-FAUNA:284	Scabiosa opaca Klokov	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:285	Ivano-FrankivskReg-RedList-UA-FAUNA:285	Crepis praemorsa (L.) Tausch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:286	Ivano-FrankivskReg-RedList-UA-FAUNA:286	Scorzonera hispanica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:287	Ivano-FrankivskReg-RedList-UA-FAUNA:287	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:288	Ivano-FrankivskReg-RedList-UA-FAUNA:288	Silene nemoralis Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:289	Ivano-FrankivskReg-RedList-UA-FAUNA:289	Peucedanum carvifolia Vill.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:290	Ivano-FrankivskReg-RedList-UA-FAUNA:290	Helianthemum grandiflorum (Scop.) DC.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:291	Ivano-FrankivskReg-RedList-UA-FAUNA:291	Spirogyra tenuissima (Hassall) Kutz.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:292	Ivano-FrankivskReg-RedList-UA-FAUNA:292	Spirogyra neglecta (Hassall) Kutz.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:293	Ivano-FrankivskReg-RedList-UA-FAUNA:293	Spirotaenia condensata Breb.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Mesotaeniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:294	Ivano-FrankivskReg-RedList-UA-FAUNA:294	Splachnum ampullaceum Hedwig, 1801	Plantae	Bryophyta	Bryopsida	Splachnales	Splachnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:295	Ivano-FrankivskReg-RedList-UA-FAUNA:295	Splachnum sphaericum Hedwig, 1801	Plantae	Bryophyta	Bryopsida	Splachnales	Splachnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:296	Ivano-FrankivskReg-RedList-UA-FAUNA:296	Spondylosium luethemuelleri Gronbl	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:297	Ivano-FrankivskReg-RedList-UA-FAUNA:297	Laserpitium prutenicum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:298	Ivano-FrankivskReg-RedList-UA-FAUNA:298	Stigeoclonium longipilum Kutz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:299	Ivano-FrankivskReg-RedList-UA-FAUNA:299	Stigeoclonium variabile Nageli	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:300	Ivano-FrankivskReg-RedList-UA-FAUNA:300	Staurastrum gracile Ralfs ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:301	Ivano-FrankivskReg-RedList-UA-FAUNA:301	Staurastrum cyrtocerum Breb.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:302	Ivano-FrankivskReg-RedList-UA-FAUNA:302	Sisymbrium strictissimum L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:303	Ivano-FrankivskReg-RedList-UA-FAUNA:303	Sphagnum riparium Angstrom, 1864	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:304	Ivano-FrankivskReg-RedList-UA-FAUNA:304	Sphagnum auriculatum Schimp.	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:305	Ivano-FrankivskReg-RedList-UA-FAUNA:305	Scytinium biatorinum (Nyl.) Otalora, P.M.Jorg. & Wedin	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Collemataceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:306	Ivano-FrankivskReg-RedList-UA-FAUNA:306	Sciuro-hypnum reflexum (Starke) Ignatov & Huttunen	Plantae	Bryophyta	Bryopsida	Hypnales	Brachytheciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:307	Ivano-FrankivskReg-RedList-UA-FAUNA:307	Sciuro-hypnum flotowianum (Sendtn.) Ignatov & Huttunen	Plantae	Bryophyta	Bryopsida	Hypnales	Brachytheciaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:308	Ivano-FrankivskReg-RedList-UA-FAUNA:308	Thlaspi dacicum Heuff.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:309	Ivano-FrankivskReg-RedList-UA-FAUNA:309	Thlaspi kovatsii Heuff.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:310	Ivano-FrankivskReg-RedList-UA-FAUNA:310	Tayloria tenuis (Dicks.) Schimp.	Plantae	Bryophyta	Bryopsida	Splachnales	Splachnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:311	Ivano-FrankivskReg-RedList-UA-FAUNA:311	Thelidium fontigenum A.Massal.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:312	Ivano-FrankivskReg-RedList-UA-FAUNA:312	Thelidium pyrenophorum (Ach.) Korb.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:313	Ivano-FrankivskReg-RedList-UA-FAUNA:313	Tetmemorus brebissonii Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:314	Ivano-FrankivskReg-RedList-UA-FAUNA:314	Tetmemorus granulatus (Breb.) Ralfs ex Ralfs	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+Ivano-FrankivskReg-RedList-UA-FAUNA:315	Ivano-FrankivskReg-RedList-UA-FAUNA:315	Tetraplodon mnioides Bruch & W.P.Schimper, 1844	Plantae	Bryophyta	Bryopsida	Splachnales	Splachnaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:316	Ivano-FrankivskReg-RedList-UA-FAUNA:316	Timmia bavarica Hessl.	Plantae	Bryophyta	Bryopsida	Timmiales	Timmiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:317	Ivano-FrankivskReg-RedList-UA-FAUNA:317	Poa hybrida Gaudin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:318	Ivano-FrankivskReg-RedList-UA-FAUNA:318	Poa deylii Chrtek & V.Jirasek	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:319	Ivano-FrankivskReg-RedList-UA-FAUNA:319	Poa versicolor Besser	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:320	Ivano-FrankivskReg-RedList-UA-FAUNA:320	Tortitaenia alpina (Schmidle) Brook	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Mesotaeniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:321	Ivano-FrankivskReg-RedList-UA-FAUNA:321	Tortula truncata Mitten, 1870	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:322	Ivano-FrankivskReg-RedList-UA-FAUNA:322	Tortula aestiva (Brid. ex Hedw.) P.Beauv.	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:323	Ivano-FrankivskReg-RedList-UA-FAUNA:323	Trentepohlia jolithus (L.) Wallr.	Plantae	Chlorophyta	Ulvophyceae	Trentepohliales	Trentepohliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:324	Ivano-FrankivskReg-RedList-UA-FAUNA:324	Trentepohlia jolithus (L.) Wallr. var. bovina (Flot.) Rabenh.	Plantae	Chlorophyta	Ulvophyceae	Trentepohliales	Trentepohliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:325	Ivano-FrankivskReg-RedList-UA-FAUNA:325	Trentepohlia aurea (L.) C.F.P.Martius	Plantae	Chlorophyta	Ulvophyceae	Trentepohliales	Trentepohliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:326	Ivano-FrankivskReg-RedList-UA-FAUNA:326	Trentepohlia aurea var. tomentosa Kutz.	Plantae	Chlorophyta	Ulvophyceae	Trentepohliales	Trentepohliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:327	Ivano-FrankivskReg-RedList-UA-FAUNA:327	Trentepohlia abietina (Flot.) Hansg.	Plantae	Chlorophyta	Ulvophyceae	Trentepohliales	Trentepohliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:328	Ivano-FrankivskReg-RedList-UA-FAUNA:328	Triglochin palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Juncaginaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:329	Ivano-FrankivskReg-RedList-UA-FAUNA:329	Trisetum ciliare (Kit.) Domin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:330	Ivano-FrankivskReg-RedList-UA-FAUNA:330	Tritomaria exsectiformis (Breidl.) Schiffn. ex Loeske	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Lophoziaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:331	Ivano-FrankivskReg-RedList-UA-FAUNA:331	Trichodon cylindricus W.P.Schimper, 1856	Plantae	Bryophyta	Bryopsida	Dicranales	Ditrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:332	Ivano-FrankivskReg-RedList-UA-FAUNA:332	Trichocolea tomentella (Ehrh.) Dumort.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Trichocoleaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:333	Ivano-FrankivskReg-RedList-UA-FAUNA:333	Trichostomum brachydontium Bruch, 1829	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:334	Ivano-FrankivskReg-RedList-UA-FAUNA:334	Ulothrix zonata var. rigia (Kutzing) Hansgirg	Plantae	Chlorophyta	Ulvophyceae	Ulotrichales	Ulotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:335	Ivano-FrankivskReg-RedList-UA-FAUNA:335	Ulothrix zonata var. inaequalis (Kutzing) Rabenhorst	Plantae	Chlorophyta	Ulvophyceae	Ulotrichales	Ulotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:336	Ivano-FrankivskReg-RedList-UA-FAUNA:336	Ulothrix aequalis Kutz.	Plantae	Chlorophyta	Ulvophyceae	Ulotrichales	Ulotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:337	Ivano-FrankivskReg-RedList-UA-FAUNA:337	Ulothrix moniliformis var. braunii (Kutzing) Hansgirg	Plantae	Chlorophyta	Ulvophyceae	Ulotrichales	Ulotrichaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:338	Ivano-FrankivskReg-RedList-UA-FAUNA:338	Umbilicaria subglabra (Nyl.) Harm.	Fungi	Ascomycota	Lecanoromycetes	Umbilicariales	Umbilicariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:339	Ivano-FrankivskReg-RedList-UA-FAUNA:339	Usnea faginea Motyka, 1936	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:340	Ivano-FrankivskReg-RedList-UA-FAUNA:340	Usnea motykana Bystrek & Wojciak, 1994	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:341	Ivano-FrankivskReg-RedList-UA-FAUNA:341	Usnea maxima Motyka, 1936	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:342	Ivano-FrankivskReg-RedList-UA-FAUNA:342	Usnea cavernosa subsp. sibirica (Rasanen) Mot.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	subspecies
+Ivano-FrankivskReg-RedList-UA-FAUNA:343	Ivano-FrankivskReg-RedList-UA-FAUNA:343	Usnea chaetophora Stirt.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:344	Ivano-FrankivskReg-RedList-UA-FAUNA:344	Usnea scrobiculata Motyka	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:345	Ivano-FrankivskReg-RedList-UA-FAUNA:345	Otites eugeniae (Kleopow) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:346	Ivano-FrankivskReg-RedList-UA-FAUNA:346	Farnoldia jurana (Schaer.) Hertel	Fungi	Ascomycota	Lecanoromycetes	Lecideales	Lecideaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:347	Ivano-FrankivskReg-RedList-UA-FAUNA:347	Viola palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:348	Ivano-FrankivskReg-RedList-UA-FAUNA:348	Viola stagnina Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:349	Ivano-FrankivskReg-RedList-UA-FAUNA:349	Viola saxatilis F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:350	Ivano-FrankivskReg-RedList-UA-FAUNA:350	Philonotis calcarea W.P.Schimper, 1856	Plantae	Bryophyta	Bryopsida	Bartramiales	Bartramiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:351	Ivano-FrankivskReg-RedList-UA-FAUNA:351	Philonotis tomentella Molendo, 1864	Plantae	Bryophyta	Bryopsida	Bartramiales	Bartramiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:352	Ivano-FrankivskReg-RedList-UA-FAUNA:352	Chamerion dodonaei (Vill.) Holub	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:353	Ivano-FrankivskReg-RedList-UA-FAUNA:353	Chaetophora incrassata (Hudson) Hazen	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:354	Ivano-FrankivskReg-RedList-UA-FAUNA:354	Chaetophora tuberculosa (Roth) C.Agardh	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:355	Ivano-FrankivskReg-RedList-UA-FAUNA:355	Cephaloziella spinigera (Lindb.) Warnst.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziellaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:356	Ivano-FrankivskReg-RedList-UA-FAUNA:356	Cephaloziella rubella (Nees) Warnst.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziellaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:357	Ivano-FrankivskReg-RedList-UA-FAUNA:357	Cephalozia pleniceps (Austin) Lindb.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:358	Ivano-FrankivskReg-RedList-UA-FAUNA:358	Cephalozia ambigua C.Massal.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Cephaloziaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:359	Ivano-FrankivskReg-RedList-UA-FAUNA:359	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:360	Ivano-FrankivskReg-RedList-UA-FAUNA:360	Allium rotundum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:361	Ivano-FrankivskReg-RedList-UA-FAUNA:361	Allium schoenoprasum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:362	Ivano-FrankivskReg-RedList-UA-FAUNA:362	Thymus moldavicus Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:363	Ivano-FrankivskReg-RedList-UA-FAUNA:363	Lathyrus palustris L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:364	Ivano-FrankivskReg-RedList-UA-FAUNA:364	Lathyrus pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:365	Ivano-FrankivskReg-RedList-UA-FAUNA:365	Lathyrus latifolius L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:366	Ivano-FrankivskReg-RedList-UA-FAUNA:366	Stachys recta L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:367	Ivano-FrankivskReg-RedList-UA-FAUNA:367	Salvia dumetorum Andrz. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:368	Ivano-FrankivskReg-RedList-UA-FAUNA:368	Rosa pimpinellifolia Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:369	Ivano-FrankivskReg-RedList-UA-FAUNA:369	Schismatomma cretaceum (Hue) J.R.Laundon	Fungi	Ascomycota	Arthoniomycetes	Arthoniales	Arthoniaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:370	Ivano-FrankivskReg-RedList-UA-FAUNA:370	Acinos alpinus (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:371	Ivano-FrankivskReg-RedList-UA-FAUNA:371	Jurinea mollissima Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:372	Ivano-FrankivskReg-RedList-UA-FAUNA:372	Dryopteris affinis (Lowe) Fraser-Jenk.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:373	Ivano-FrankivskReg-RedList-UA-FAUNA:373	Arnica montana L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:374	Ivano-FrankivskReg-RedList-UA-FAUNA:374	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:375	Ivano-FrankivskReg-RedList-UA-FAUNA:375	Astragalus danicus Retz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:376	Ivano-FrankivskReg-RedList-UA-FAUNA:376	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:377	Ivano-FrankivskReg-RedList-UA-FAUNA:377	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:378	Ivano-FrankivskReg-RedList-UA-FAUNA:378	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:379	Ivano-FrankivskReg-RedList-UA-FAUNA:379	Dianthus glabriusculus (Kit.) Borbas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:380	Ivano-FrankivskReg-RedList-UA-FAUNA:380	Gymnocarpium robertianum (Hoffm.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:381	Ivano-FrankivskReg-RedList-UA-FAUNA:381	Chamaecytisus lindemannii (Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:382	Ivano-FrankivskReg-RedList-UA-FAUNA:382	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:383	Ivano-FrankivskReg-RedList-UA-FAUNA:383	Eleocharis quinqueflora (Hartmann) O.Schwarz	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:384	Ivano-FrankivskReg-RedList-UA-FAUNA:384	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:385	Ivano-FrankivskReg-RedList-UA-FAUNA:385	Verbascum phoeniceum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:386	Ivano-FrankivskReg-RedList-UA-FAUNA:386	Senecio paludosus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:387	Ivano-FrankivskReg-RedList-UA-FAUNA:387	Crepis sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:388	Ivano-FrankivskReg-RedList-UA-FAUNA:388	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:389	Ivano-FrankivskReg-RedList-UA-FAUNA:389	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:390	Ivano-FrankivskReg-RedList-UA-FAUNA:390	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:391	Ivano-FrankivskReg-RedList-UA-FAUNA:391	Aconitum eulophum Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:392	Ivano-FrankivskReg-RedList-UA-FAUNA:392	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:393	Ivano-FrankivskReg-RedList-UA-FAUNA:393	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:394	Ivano-FrankivskReg-RedList-UA-FAUNA:394	Melica uniflora Retz.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:395	Ivano-FrankivskReg-RedList-UA-FAUNA:395	Iris graminea L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:396	Ivano-FrankivskReg-RedList-UA-FAUNA:396	Galium volhynicum Pobed.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:397	Ivano-FrankivskReg-RedList-UA-FAUNA:397	Phlomoides tuberosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:398	Ivano-FrankivskReg-RedList-UA-FAUNA:398	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:399	Ivano-FrankivskReg-RedList-UA-FAUNA:399	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:400	Ivano-FrankivskReg-RedList-UA-FAUNA:400	Potamogeton gramineus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:401	Ivano-FrankivskReg-RedList-UA-FAUNA:401	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:402	Ivano-FrankivskReg-RedList-UA-FAUNA:402	Juncus filiformis L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:403	Ivano-FrankivskReg-RedList-UA-FAUNA:403	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:404	Ivano-FrankivskReg-RedList-UA-FAUNA:404	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:405	Ivano-FrankivskReg-RedList-UA-FAUNA:405	Equisetum ramosissimum Desf.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:406	Ivano-FrankivskReg-RedList-UA-FAUNA:406	Equisetum pratense Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:407	Ivano-FrankivskReg-RedList-UA-FAUNA:407	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+Ivano-FrankivskReg-RedList-UA-FAUNA:408	Ivano-FrankivskReg-RedList-UA-FAUNA:408	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

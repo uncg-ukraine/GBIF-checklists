@@ -1,0 +1,123 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+VinnytsiaReg-RedList-UA-FAUNA:001	VinnytsiaReg-RedList-UA-FAUNA:001	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:002	VinnytsiaReg-RedList-UA-FAUNA:002	Carex dioica L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:003	VinnytsiaReg-RedList-UA-FAUNA:003	Crambe aspera M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:004	VinnytsiaReg-RedList-UA-FAUNA:004	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:005	VinnytsiaReg-RedList-UA-FAUNA:005	Polygala sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:006	VinnytsiaReg-RedList-UA-FAUNA:006	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:007	VinnytsiaReg-RedList-UA-FAUNA:007	Vinca herbacea Waldst. & Kit	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:008	VinnytsiaReg-RedList-UA-FAUNA:008	Parnassia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Celastrales	Parnassiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:009	VinnytsiaReg-RedList-UA-FAUNA:009	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:010	VinnytsiaReg-RedList-UA-FAUNA:010	Comarum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:011	VinnytsiaReg-RedList-UA-FAUNA:011	Eriophorum angustifolium Honck.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:012	VinnytsiaReg-RedList-UA-FAUNA:012	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:013	VinnytsiaReg-RedList-UA-FAUNA:013	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:014	VinnytsiaReg-RedList-UA-FAUNA:014	Persicaria bistorta (L.) Samp.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:015	VinnytsiaReg-RedList-UA-FAUNA:015	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:016	VinnytsiaReg-RedList-UA-FAUNA:016	Pyrola minor L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:017	VinnytsiaReg-RedList-UA-FAUNA:017	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:018	VinnytsiaReg-RedList-UA-FAUNA:018	Dentaria quinquefolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:019	VinnytsiaReg-RedList-UA-FAUNA:019	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:020	VinnytsiaReg-RedList-UA-FAUNA:020	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:021	VinnytsiaReg-RedList-UA-FAUNA:021	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:022	VinnytsiaReg-RedList-UA-FAUNA:022	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:023	VinnytsiaReg-RedList-UA-FAUNA:023	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:024	VinnytsiaReg-RedList-UA-FAUNA:024	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:025	VinnytsiaReg-RedList-UA-FAUNA:025	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:026	VinnytsiaReg-RedList-UA-FAUNA:026	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+VinnytsiaReg-RedList-UA-FAUNA:027	VinnytsiaReg-RedList-UA-FAUNA:027	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:028	VinnytsiaReg-RedList-UA-FAUNA:028	Orthilia secunda (L.) House	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:029	VinnytsiaReg-RedList-UA-FAUNA:029	Carex buekii Wimm.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:030	VinnytsiaReg-RedList-UA-FAUNA:030	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:031	VinnytsiaReg-RedList-UA-FAUNA:031	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:032	VinnytsiaReg-RedList-UA-FAUNA:032	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:033	VinnytsiaReg-RedList-UA-FAUNA:033	Monotropa hypopitys L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:034	VinnytsiaReg-RedList-UA-FAUNA:034	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:035	VinnytsiaReg-RedList-UA-FAUNA:035	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:036	VinnytsiaReg-RedList-UA-FAUNA:036	Eriophorum vaginatum L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:037	VinnytsiaReg-RedList-UA-FAUNA:037	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:038	VinnytsiaReg-RedList-UA-FAUNA:038	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:039	VinnytsiaReg-RedList-UA-FAUNA:039	Laserpitium latifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:040	VinnytsiaReg-RedList-UA-FAUNA:040	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:041	VinnytsiaReg-RedList-UA-FAUNA:041	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:042	VinnytsiaReg-RedList-UA-FAUNA:042	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:043	VinnytsiaReg-RedList-UA-FAUNA:043	Salvia betonicaefolia Etl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:044	VinnytsiaReg-RedList-UA-FAUNA:044	Salvia aethiopis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:045	VinnytsiaReg-RedList-UA-FAUNA:045	Xeranthemum annuum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:046	VinnytsiaReg-RedList-UA-FAUNA:046	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:047	VinnytsiaReg-RedList-UA-FAUNA:047	Schoenoplectus triqueter (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:048	VinnytsiaReg-RedList-UA-FAUNA:048	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:049	VinnytsiaReg-RedList-UA-FAUNA:049	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:050	VinnytsiaReg-RedList-UA-FAUNA:050	Trifolium rubens L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:051	VinnytsiaReg-RedList-UA-FAUNA:051	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:052	VinnytsiaReg-RedList-UA-FAUNA:052	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:053	VinnytsiaReg-RedList-UA-FAUNA:053	Aconitum lasiostomum Rchb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:054	VinnytsiaReg-RedList-UA-FAUNA:054	Spiraea pikoviensis Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:055	VinnytsiaReg-RedList-UA-FAUNA:055	Carex flacca Schreb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:056	VinnytsiaReg-RedList-UA-FAUNA:056	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:057	VinnytsiaReg-RedList-UA-FAUNA:057	Rosa uncinella Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:058	VinnytsiaReg-RedList-UA-FAUNA:058	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:059	VinnytsiaReg-RedList-UA-FAUNA:059	Carex pilosa Scop.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:060	VinnytsiaReg-RedList-UA-FAUNA:060	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:061	VinnytsiaReg-RedList-UA-FAUNA:061	Phyteuma orbiculare L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:062	VinnytsiaReg-RedList-UA-FAUNA:062	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:063	VinnytsiaReg-RedList-UA-FAUNA:063	Veronica orchidea Crantz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:064	VinnytsiaReg-RedList-UA-FAUNA:064	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:065	VinnytsiaReg-RedList-UA-FAUNA:065	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:066	VinnytsiaReg-RedList-UA-FAUNA:066	Primula elatior (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:067	VinnytsiaReg-RedList-UA-FAUNA:067	Hedera helix L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:068	VinnytsiaReg-RedList-UA-FAUNA:068	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:069	VinnytsiaReg-RedList-UA-FAUNA:069	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:070	VinnytsiaReg-RedList-UA-FAUNA:070	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:071	VinnytsiaReg-RedList-UA-FAUNA:071	Aconitum eulophum Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:072	VinnytsiaReg-RedList-UA-FAUNA:072	Asplenium germanicum Weiss	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:073	VinnytsiaReg-RedList-UA-FAUNA:073	Nardus stricta L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:074	VinnytsiaReg-RedList-UA-FAUNA:074	Vaccinium vitis-idaea L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:075	VinnytsiaReg-RedList-UA-FAUNA:075	Anchusa pseudoochroleuca Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:076	VinnytsiaReg-RedList-UA-FAUNA:076	Anchusa barrelieri (All.) Vitman	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:077	VinnytsiaReg-RedList-UA-FAUNA:077	Centaurea besseriana DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:078	VinnytsiaReg-RedList-UA-FAUNA:078	Cornus mas L.	Plantae	Tracheophyta	Magnoliopsida	Cornales	Cornaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:079	VinnytsiaReg-RedList-UA-FAUNA:079	Ranunculus stevenii Andrz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:080	VinnytsiaReg-RedList-UA-FAUNA:080	Sieglingia decumbens (L.) Bernh.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:081	VinnytsiaReg-RedList-UA-FAUNA:081	Galega officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:082	VinnytsiaReg-RedList-UA-FAUNA:082	Trifolium pannonicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:083	VinnytsiaReg-RedList-UA-FAUNA:083	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:084	VinnytsiaReg-RedList-UA-FAUNA:084	Bupleurum affine Sadler	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:085	VinnytsiaReg-RedList-UA-FAUNA:085	Linum linearifolium (Lindm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:086	VinnytsiaReg-RedList-UA-FAUNA:086	Linum tenuifolium L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:087	VinnytsiaReg-RedList-UA-FAUNA:087	Pyrethrum macrophyllum (Waldst. & Kit.) Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VinnytsiaReg-RedList-UA-FAUNA:088	VinnytsiaReg-RedList-UA-FAUNA:088	Holcus lanatus L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:089	VinnytsiaReg-RedList-UA-FAUNA:089	Hylebia nemorum (L.) Fourr.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:090	VinnytsiaReg-RedList-UA-FAUNA:090	Euphorbia klokovii Dubovik	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:091	VinnytsiaReg-RedList-UA-FAUNA:091	Trientalis europaea L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:092	VinnytsiaReg-RedList-UA-FAUNA:092	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:093	VinnytsiaReg-RedList-UA-FAUNA:093	Carex canescens L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:094	VinnytsiaReg-RedList-UA-FAUNA:094	Carex lasiocarpa Ehrh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:095	VinnytsiaReg-RedList-UA-FAUNA:095	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:096	VinnytsiaReg-RedList-UA-FAUNA:096	Sedum boloniense Loisel.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:097	VinnytsiaReg-RedList-UA-FAUNA:097	Melica uniflora Retz.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:098	VinnytsiaReg-RedList-UA-FAUNA:098	Hepatica nobilis Schreb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:099	VinnytsiaReg-RedList-UA-FAUNA:099	Iris pseudacorus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:100	VinnytsiaReg-RedList-UA-FAUNA:100	Iris graminea L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:101	VinnytsiaReg-RedList-UA-FAUNA:101	Sanicula europaea L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:102	VinnytsiaReg-RedList-UA-FAUNA:102	Galium volhynicum Pobed.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:103	VinnytsiaReg-RedList-UA-FAUNA:103	Galium tyraicum Klokov	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:104	VinnytsiaReg-RedList-UA-FAUNA:104	Isopyrum thalictroides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:105	VinnytsiaReg-RedList-UA-FAUNA:105	Ornithogalum gussonei Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:106	VinnytsiaReg-RedList-UA-FAUNA:106	Helianthemum hirsutum Kerner ex Janch.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:107	VinnytsiaReg-RedList-UA-FAUNA:107	Viola rupestris F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:108	VinnytsiaReg-RedList-UA-FAUNA:108	Asparagus verticillatus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:109	VinnytsiaReg-RedList-UA-FAUNA:109	Prunus padus L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:110	VinnytsiaReg-RedList-UA-FAUNA:110	Vaccinium myrtillus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:111	VinnytsiaReg-RedList-UA-FAUNA:111	Salvia glutinosa L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:112	VinnytsiaReg-RedList-UA-FAUNA:112	Rosa schmalhauseniana Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:113	VinnytsiaReg-RedList-UA-FAUNA:113	Phlomoides tuberosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:114	VinnytsiaReg-RedList-UA-FAUNA:114	Dentaria glandulosa Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:115	VinnytsiaReg-RedList-UA-FAUNA:115	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:116	VinnytsiaReg-RedList-UA-FAUNA:116	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:117	VinnytsiaReg-RedList-UA-FAUNA:117	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:118	VinnytsiaReg-RedList-UA-FAUNA:118	Scutellaria altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:119	VinnytsiaReg-RedList-UA-FAUNA:119	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:120	VinnytsiaReg-RedList-UA-FAUNA:120	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:121	VinnytsiaReg-RedList-UA-FAUNA:121	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VinnytsiaReg-RedList-UA-FAUNA:122	VinnytsiaReg-RedList-UA-FAUNA:122	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

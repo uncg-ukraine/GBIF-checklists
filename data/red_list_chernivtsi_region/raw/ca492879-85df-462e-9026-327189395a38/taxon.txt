@@ -1,0 +1,199 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+ChernivtsiReg-RedList-UA-FAUNA:001	ChernivtsiReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+ChernivtsiReg-RedList-UA-FAUNA:002	ChernivtsiReg-RedList-UA-FAUNA:002	Lacerta viridis (Laurenti, 1768)	Animalia	Chordata	Squamata		Lacertidae	species
+ChernivtsiReg-RedList-UA-FAUNA:003	ChernivtsiReg-RedList-UA-FAUNA:003	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+ChernivtsiReg-RedList-UA-FAUNA:004	ChernivtsiReg-RedList-UA-FAUNA:004	Bombina variegata (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+ChernivtsiReg-RedList-UA-FAUNA:005	ChernivtsiReg-RedList-UA-FAUNA:005	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+ChernivtsiReg-RedList-UA-FAUNA:006	ChernivtsiReg-RedList-UA-FAUNA:006	Pelobates fuscus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Pelobatidae	species
+ChernivtsiReg-RedList-UA-FAUNA:007	ChernivtsiReg-RedList-UA-FAUNA:007	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+ChernivtsiReg-RedList-UA-FAUNA:008	ChernivtsiReg-RedList-UA-FAUNA:008	Segmentina nitida (O.F.Muller, 1774)	Animalia	Mollusca	Gastropoda		Planorbidae	species
+ChernivtsiReg-RedList-UA-FAUNA:009	ChernivtsiReg-RedList-UA-FAUNA:009	Helix pomatia Linnaeus, 1758	Animalia	Mollusca	Gastropoda	Stylommatophora	Helicidae	species
+ChernivtsiReg-RedList-UA-FAUNA:010	ChernivtsiReg-RedList-UA-FAUNA:010	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:011	ChernivtsiReg-RedList-UA-FAUNA:011	Gomphus flavipes Selys, 1837	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+ChernivtsiReg-RedList-UA-FAUNA:012	ChernivtsiReg-RedList-UA-FAUNA:012	Carabus intricatus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+ChernivtsiReg-RedList-UA-FAUNA:013	ChernivtsiReg-RedList-UA-FAUNA:013	Dytiscus latissimus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+ChernivtsiReg-RedList-UA-FAUNA:014	ChernivtsiReg-RedList-UA-FAUNA:014	Onthophagus furcatus (Fabricius, 1781)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+ChernivtsiReg-RedList-UA-FAUNA:015	ChernivtsiReg-RedList-UA-FAUNA:015	Myrmeleon formicarius Linnaeus, 1767	Animalia	Arthropoda	Insecta	Neuroptera	Myrmeleontidae	species
+ChernivtsiReg-RedList-UA-FAUNA:016	ChernivtsiReg-RedList-UA-FAUNA:016	Plebeius argyrognomon (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+ChernivtsiReg-RedList-UA-FAUNA:017	ChernivtsiReg-RedList-UA-FAUNA:017	Phengaris alcon (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+ChernivtsiReg-RedList-UA-FAUNA:018	ChernivtsiReg-RedList-UA-FAUNA:018	Coenonympha oedippus Fabricius, 1787	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+ChernivtsiReg-RedList-UA-FAUNA:019	ChernivtsiReg-RedList-UA-FAUNA:019	Maculinea arion (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+ChernivtsiReg-RedList-UA-FAUNA:020	ChernivtsiReg-RedList-UA-FAUNA:020	Saturnia pyri (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+ChernivtsiReg-RedList-UA-FAUNA:021	ChernivtsiReg-RedList-UA-FAUNA:021	Formica rufa Linnaeus, 1761	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+ChernivtsiReg-RedList-UA-FAUNA:022	ChernivtsiReg-RedList-UA-FAUNA:022	Formica polyctena Foerster, 1850	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+ChernivtsiReg-RedList-UA-FAUNA:023	ChernivtsiReg-RedList-UA-FAUNA:023	Leuciscus idus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:024	ChernivtsiReg-RedList-UA-FAUNA:024	Leuciscus leuciscus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:025	ChernivtsiReg-RedList-UA-FAUNA:025	Leuciscus cephalus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:026	ChernivtsiReg-RedList-UA-FAUNA:026	Chondrostoma nasus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:027	ChernivtsiReg-RedList-UA-FAUNA:027	Alburnoides bipunctatus (Bloch, 1782)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:028	ChernivtsiReg-RedList-UA-FAUNA:028	Ballerus ballerus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:029	ChernivtsiReg-RedList-UA-FAUNA:029	Ballerus sapa (Pallas, 1814)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:030	ChernivtsiReg-RedList-UA-FAUNA:030	Phoxinus phoxinus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:031	ChernivtsiReg-RedList-UA-FAUNA:031	Vimba vimba (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:032	ChernivtsiReg-RedList-UA-FAUNA:032	Silurus glanis Linnaeus, 1758	Animalia	Chordata		Siluriformes	Siluridae	species
+ChernivtsiReg-RedList-UA-FAUNA:033	ChernivtsiReg-RedList-UA-FAUNA:033	Cottus gobio Linnaeus, 1758	Animalia	Chordata		Scorpaeniformes	Cottidae	species
+ChernivtsiReg-RedList-UA-FAUNA:034	ChernivtsiReg-RedList-UA-FAUNA:034	Romanogobio albipinnatus (Lukasch, 1933)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:035	ChernivtsiReg-RedList-UA-FAUNA:035	Romanogobio kesslerii (Dybowski, 1862)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:036	ChernivtsiReg-RedList-UA-FAUNA:036	Barbus barbus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:037	ChernivtsiReg-RedList-UA-FAUNA:037	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:038	ChernivtsiReg-RedList-UA-FAUNA:038	Carassius carassius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:039	ChernivtsiReg-RedList-UA-FAUNA:039	Cyprinus carpio Linnaeus, 1758	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:040	ChernivtsiReg-RedList-UA-FAUNA:040	Salmo trutta Linnaeus, 1758	Animalia	Chordata		Salmoniformes	Salmonidae	species
+ChernivtsiReg-RedList-UA-FAUNA:041	ChernivtsiReg-RedList-UA-FAUNA:041	Lota lota (Linnaeus, 1758)	Animalia	Chordata		Gadiformes	Lotidae	species
+ChernivtsiReg-RedList-UA-FAUNA:042	ChernivtsiReg-RedList-UA-FAUNA:042	Gasterosteus aculeatus Linnaeus, 1758	Animalia	Chordata		Gasterosteiformes	Gasterosteidae	species
+ChernivtsiReg-RedList-UA-FAUNA:043	ChernivtsiReg-RedList-UA-FAUNA:043	Cottus poecilopus Heckel, 1837	Animalia	Chordata		Scorpaeniformes	Cottidae	species
+ChernivtsiReg-RedList-UA-FAUNA:044	ChernivtsiReg-RedList-UA-FAUNA:044	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:045	ChernivtsiReg-RedList-UA-FAUNA:045	Gymnocephalus acerinus (Guldenstadt, 1774)	Animalia	Chordata		Perciformes	Percidae	species
+ChernivtsiReg-RedList-UA-FAUNA:046	ChernivtsiReg-RedList-UA-FAUNA:046	Barbus meridionalis Risso, 1827	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+ChernivtsiReg-RedList-UA-FAUNA:047	ChernivtsiReg-RedList-UA-FAUNA:047	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+ChernivtsiReg-RedList-UA-FAUNA:048	ChernivtsiReg-RedList-UA-FAUNA:048	Sabanejewia aurata (De Filippi, 1863)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+ChernivtsiReg-RedList-UA-FAUNA:049	ChernivtsiReg-RedList-UA-FAUNA:049	Neogobius fluviatilis (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+ChernivtsiReg-RedList-UA-FAUNA:050	ChernivtsiReg-RedList-UA-FAUNA:050	Neogobius kessleri (Gunther, 1861)	Animalia	Chordata		Perciformes	Gobiidae	species
+ChernivtsiReg-RedList-UA-FAUNA:051	ChernivtsiReg-RedList-UA-FAUNA:051	Neogobius melanostomus (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+ChernivtsiReg-RedList-UA-FAUNA:052	ChernivtsiReg-RedList-UA-FAUNA:052	Neogobius gymnotrachelus (Kessler, 1857)	Animalia	Chordata		Perciformes	Gobiidae	species
+ChernivtsiReg-RedList-UA-FAUNA:053	ChernivtsiReg-RedList-UA-FAUNA:053	Proterorhinus marmoratus (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+ChernivtsiReg-RedList-UA-FAUNA:054	ChernivtsiReg-RedList-UA-FAUNA:054	Egretta garzetta (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+ChernivtsiReg-RedList-UA-FAUNA:055	ChernivtsiReg-RedList-UA-FAUNA:055	Casmerodius albus (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+ChernivtsiReg-RedList-UA-FAUNA:056	ChernivtsiReg-RedList-UA-FAUNA:056	Anas strepera Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+ChernivtsiReg-RedList-UA-FAUNA:057	ChernivtsiReg-RedList-UA-FAUNA:057	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+ChernivtsiReg-RedList-UA-FAUNA:058	ChernivtsiReg-RedList-UA-FAUNA:058	Aythya fuligula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+ChernivtsiReg-RedList-UA-FAUNA:059	ChernivtsiReg-RedList-UA-FAUNA:059	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+ChernivtsiReg-RedList-UA-FAUNA:060	ChernivtsiReg-RedList-UA-FAUNA:060	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+ChernivtsiReg-RedList-UA-FAUNA:061	ChernivtsiReg-RedList-UA-FAUNA:061	Aquila pomarina Brehm, 1831	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+ChernivtsiReg-RedList-UA-FAUNA:062	ChernivtsiReg-RedList-UA-FAUNA:062	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+ChernivtsiReg-RedList-UA-FAUNA:063	ChernivtsiReg-RedList-UA-FAUNA:063	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+ChernivtsiReg-RedList-UA-FAUNA:064	ChernivtsiReg-RedList-UA-FAUNA:064	Lyrurus tetrix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+ChernivtsiReg-RedList-UA-FAUNA:065	ChernivtsiReg-RedList-UA-FAUNA:065	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+ChernivtsiReg-RedList-UA-FAUNA:066	ChernivtsiReg-RedList-UA-FAUNA:066	Scolopax rusticola Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+ChernivtsiReg-RedList-UA-FAUNA:067	ChernivtsiReg-RedList-UA-FAUNA:067	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+ChernivtsiReg-RedList-UA-FAUNA:068	ChernivtsiReg-RedList-UA-FAUNA:068	Chlidonias niger (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+ChernivtsiReg-RedList-UA-FAUNA:069	ChernivtsiReg-RedList-UA-FAUNA:069	Chlidonias leucopterus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+ChernivtsiReg-RedList-UA-FAUNA:070	ChernivtsiReg-RedList-UA-FAUNA:070	Asio flammeus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+ChernivtsiReg-RedList-UA-FAUNA:071	ChernivtsiReg-RedList-UA-FAUNA:071	Otus scops (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+ChernivtsiReg-RedList-UA-FAUNA:072	ChernivtsiReg-RedList-UA-FAUNA:072	Caprimulgus europaeus Linnaeus, 1758	Animalia	Chordata	Aves	Caprimulgiformes	Caprimulgidae	species
+ChernivtsiReg-RedList-UA-FAUNA:073	ChernivtsiReg-RedList-UA-FAUNA:073	Coracias garrulus Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Coraciidae	species
+ChernivtsiReg-RedList-UA-FAUNA:074	ChernivtsiReg-RedList-UA-FAUNA:074	Picus viridis Linnaeus, 1758	Animalia	Chordata	Aves	Piciformes	Picidae	species
+ChernivtsiReg-RedList-UA-FAUNA:075	ChernivtsiReg-RedList-UA-FAUNA:075	Picoides tridactylus (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+ChernivtsiReg-RedList-UA-FAUNA:076	ChernivtsiReg-RedList-UA-FAUNA:076	Melanocorypha calandra (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+ChernivtsiReg-RedList-UA-FAUNA:077	ChernivtsiReg-RedList-UA-FAUNA:077	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+ChernivtsiReg-RedList-UA-FAUNA:078	ChernivtsiReg-RedList-UA-FAUNA:078	Sylvia nisoria (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species
+ChernivtsiReg-RedList-UA-FAUNA:079	ChernivtsiReg-RedList-UA-FAUNA:079	Motacilla citreola Pallas, 1776	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+ChernivtsiReg-RedList-UA-FAUNA:080	ChernivtsiReg-RedList-UA-FAUNA:080	Motacilla feldegg Michahelles, 1830	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+ChernivtsiReg-RedList-UA-FAUNA:081	ChernivtsiReg-RedList-UA-FAUNA:081	Galerida cristata (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+ChernivtsiReg-RedList-UA-FAUNA:082	ChernivtsiReg-RedList-UA-FAUNA:082	Panurus biarmicus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Panuridae	species
+ChernivtsiReg-RedList-UA-FAUNA:083	ChernivtsiReg-RedList-UA-FAUNA:083	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+ChernivtsiReg-RedList-UA-FAUNA:084	ChernivtsiReg-RedList-UA-FAUNA:084	Myotis myotis (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:085	ChernivtsiReg-RedList-UA-FAUNA:085	Myotis mystacinus (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:086	ChernivtsiReg-RedList-UA-FAUNA:086	Myotis daubentonii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:087	ChernivtsiReg-RedList-UA-FAUNA:087	Plecotus auritus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:088	ChernivtsiReg-RedList-UA-FAUNA:088	Plecotus austriacus (Fischer, 1829)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:089	ChernivtsiReg-RedList-UA-FAUNA:089	Nyctalus noctula (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:090	ChernivtsiReg-RedList-UA-FAUNA:090	Pipistrellus pipistrellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:091	ChernivtsiReg-RedList-UA-FAUNA:091	Eptesicus serotinus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+ChernivtsiReg-RedList-UA-FAUNA:092	ChernivtsiReg-RedList-UA-FAUNA:092	Spermophilus suslicus (Guldenstaedt, 1770)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+ChernivtsiReg-RedList-UA-FAUNA:093	ChernivtsiReg-RedList-UA-FAUNA:093	Micromys minutus (Pallas, 1771)	Animalia	Chordata	Mammalia	Rodentia	Muridae	species
+ChernivtsiReg-RedList-UA-FAUNA:094	ChernivtsiReg-RedList-UA-FAUNA:094	Canis lupus Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Canidae	species
+ChernivtsiReg-RedList-UA-FAUNA:095	ChernivtsiReg-RedList-UA-FAUNA:095	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+ChernivtsiReg-RedList-UA-FAUNA:096	ChernivtsiReg-RedList-UA-FAUNA:096	Cricetus cricetus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+ChernivtsiReg-RedList-UA-FAUNA:097	ChernivtsiReg-RedList-UA-FAUNA:097	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+ChernivtsiReg-RedList-UA-FAUNA:098	ChernivtsiReg-RedList-UA-FAUNA:098	Sciurus vulgaris Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+ChernivtsiReg-RedList-UA-FAUNA:099	ChernivtsiReg-RedList-UA-FAUNA:099	Ursus arctos (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Ursidae	species
+ChernivtsiReg-RedList-UA-FAUNA:100	ChernivtsiReg-RedList-UA-FAUNA:100	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:101	ChernivtsiReg-RedList-UA-FAUNA:101	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:102	ChernivtsiReg-RedList-UA-FAUNA:102	Blechnum spicant (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Blechnaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:103	ChernivtsiReg-RedList-UA-FAUNA:103	Cystopteris sudetica A.Braun & Milde	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:104	ChernivtsiReg-RedList-UA-FAUNA:104	Polystichum lonchitis (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:105	ChernivtsiReg-RedList-UA-FAUNA:105	Botrychium multifidum (S.G. Gmel.) Rupr.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:106	ChernivtsiReg-RedList-UA-FAUNA:106	Botrychium virginianum (L.) Sw.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:107	ChernivtsiReg-RedList-UA-FAUNA:107	Pinus mugo Turra	Plantae	Tracheophyta	Pinopsida	Pinales	Pinaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:108	ChernivtsiReg-RedList-UA-FAUNA:108	Carex loliacea L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:109	ChernivtsiReg-RedList-UA-FAUNA:109	Iris brandzae Prodan	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:110	ChernivtsiReg-RedList-UA-FAUNA:110	Iris sibirica L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:111	ChernivtsiReg-RedList-UA-FAUNA:111	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+ChernivtsiReg-RedList-UA-FAUNA:112	ChernivtsiReg-RedList-UA-FAUNA:112	Muscari botryoides (L.) Mill.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:113	ChernivtsiReg-RedList-UA-FAUNA:113	Festuca saxatilis Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:114	ChernivtsiReg-RedList-UA-FAUNA:114	Galium transcarpaticum Stojko & Tasenk.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:115	ChernivtsiReg-RedList-UA-FAUNA:115	Heracleum palmatum Baumg.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:116	ChernivtsiReg-RedList-UA-FAUNA:116	Carduus glaucinus Holub	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:117	ChernivtsiReg-RedList-UA-FAUNA:117	Crepis jacquinii Tausch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:118	ChernivtsiReg-RedList-UA-FAUNA:118	Doronicum carpaticum (Griseb. & Schenk) Nyman	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:119	ChernivtsiReg-RedList-UA-FAUNA:119	Galatella punctata (Waldst. & Kit.) Nees	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:120	ChernivtsiReg-RedList-UA-FAUNA:120	Leontopodium alpinum Cass.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:121	ChernivtsiReg-RedList-UA-FAUNA:121	Chrysosplenium alpinum Schur	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:122	ChernivtsiReg-RedList-UA-FAUNA:122	Erysimum witmannii Zaw.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:123	ChernivtsiReg-RedList-UA-FAUNA:123	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:124	ChernivtsiReg-RedList-UA-FAUNA:124	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:125	ChernivtsiReg-RedList-UA-FAUNA:125	Comarum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:126	ChernivtsiReg-RedList-UA-FAUNA:126	Sorbus torminalis Crantz	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:127	ChernivtsiReg-RedList-UA-FAUNA:127	Sarothamnus scoparius (L.) Wimm. ex W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:128	ChernivtsiReg-RedList-UA-FAUNA:128	Dorycnium herbaceum Vill.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:129	ChernivtsiReg-RedList-UA-FAUNA:129	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:130	ChernivtsiReg-RedList-UA-FAUNA:130	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:131	ChernivtsiReg-RedList-UA-FAUNA:131	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:132	ChernivtsiReg-RedList-UA-FAUNA:132	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:133	ChernivtsiReg-RedList-UA-FAUNA:133	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:134	ChernivtsiReg-RedList-UA-FAUNA:134	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:135	ChernivtsiReg-RedList-UA-FAUNA:135	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:136	ChernivtsiReg-RedList-UA-FAUNA:136	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:137	ChernivtsiReg-RedList-UA-FAUNA:137	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:138	ChernivtsiReg-RedList-UA-FAUNA:138	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ChernivtsiReg-RedList-UA-FAUNA:139	ChernivtsiReg-RedList-UA-FAUNA:139	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:140	ChernivtsiReg-RedList-UA-FAUNA:140	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:141	ChernivtsiReg-RedList-UA-FAUNA:141	Cotoneaster integerrimus Medik.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:142	ChernivtsiReg-RedList-UA-FAUNA:142	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:143	ChernivtsiReg-RedList-UA-FAUNA:143	Laserpitium latifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:144	ChernivtsiReg-RedList-UA-FAUNA:144	Laserpitium alpinum Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:145	ChernivtsiReg-RedList-UA-FAUNA:145	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:146	ChernivtsiReg-RedList-UA-FAUNA:146	Leucanthemum raciborskii Popov & Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:147	ChernivtsiReg-RedList-UA-FAUNA:147	Centaurea maramarosiensis (Jav.) Czerep.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:148	ChernivtsiReg-RedList-UA-FAUNA:148	Centaurea ternopoliensis Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:149	ChernivtsiReg-RedList-UA-FAUNA:149	Centaurea kotschyana Heuff. ex W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:150	ChernivtsiReg-RedList-UA-FAUNA:150	Hieracium dentatum Hoppe	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:151	ChernivtsiReg-RedList-UA-FAUNA:151	Ptarmica vulgaris Blackw. ex DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:152	ChernivtsiReg-RedList-UA-FAUNA:152	Xeranthemum annuum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:153	ChernivtsiReg-RedList-UA-FAUNA:153	Senecio umbrosus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:154	ChernivtsiReg-RedList-UA-FAUNA:154	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernivtsiReg-RedList-UA-FAUNA:155	ChernivtsiReg-RedList-UA-FAUNA:155	Gagea pratensis (Pers.) Dumort.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:156	ChernivtsiReg-RedList-UA-FAUNA:156	Leopoldia comosa (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:157	ChernivtsiReg-RedList-UA-FAUNA:157	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:158	ChernivtsiReg-RedList-UA-FAUNA:158	Allium victorialis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:159	ChernivtsiReg-RedList-UA-FAUNA:159	Carex brevicollis DC.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:160	ChernivtsiReg-RedList-UA-FAUNA:160	Schoenoplectus triqueter (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:161	ChernivtsiReg-RedList-UA-FAUNA:161	Bromus ramosus Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:162	ChernivtsiReg-RedList-UA-FAUNA:162	Calamagrostis pseudophragmites (Haller f.) Koeler	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:163	ChernivtsiReg-RedList-UA-FAUNA:163	Festuca filiformis Pourr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:164	ChernivtsiReg-RedList-UA-FAUNA:164	Festuca makutrensis Zapal.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:165	ChernivtsiReg-RedList-UA-FAUNA:165	Helictotrichon desertorum (Less.) Pilg.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:166	ChernivtsiReg-RedList-UA-FAUNA:166	Melica ciliata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:167	ChernivtsiReg-RedList-UA-FAUNA:167	Poa sterilis M.Bieb.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:168	ChernivtsiReg-RedList-UA-FAUNA:168	Trisetum alpestre (Host) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:169	ChernivtsiReg-RedList-UA-FAUNA:169	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ChernivtsiReg-RedList-UA-FAUNA:170	ChernivtsiReg-RedList-UA-FAUNA:170	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:171	ChernivtsiReg-RedList-UA-FAUNA:171	Pedicularis hacquetii Graf	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:172	ChernivtsiReg-RedList-UA-FAUNA:172	Tozzia carpathica Wolosz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:173	ChernivtsiReg-RedList-UA-FAUNA:173	Acinos baumgartenii (Simonk.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:174	ChernivtsiReg-RedList-UA-FAUNA:174	Phyteuma tetramerum Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:175	ChernivtsiReg-RedList-UA-FAUNA:175	Phyteuma vagneri A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:176	ChernivtsiReg-RedList-UA-FAUNA:176	Gentiana utriculosa L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:177	ChernivtsiReg-RedList-UA-FAUNA:177	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:178	ChernivtsiReg-RedList-UA-FAUNA:178	Utricularia minor L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:179	ChernivtsiReg-RedList-UA-FAUNA:179	Limonium gmelini (Willd.) Kuntze	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:180	ChernivtsiReg-RedList-UA-FAUNA:180	Duschekia viridis (Chaix) Opiz	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:181	ChernivtsiReg-RedList-UA-FAUNA:181	Cortusa matthioli L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:182	ChernivtsiReg-RedList-UA-FAUNA:182	Hottonia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:183	ChernivtsiReg-RedList-UA-FAUNA:183	Ribes carpaticum Schultes	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Grossulariaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:184	ChernivtsiReg-RedList-UA-FAUNA:184	Aconitum pseudanthora Blocki ex Pacz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:185	ChernivtsiReg-RedList-UA-FAUNA:185	Aconitum degenii Gayer	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:186	ChernivtsiReg-RedList-UA-FAUNA:186	Aconitum hosteanum Schur	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:187	ChernivtsiReg-RedList-UA-FAUNA:187	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:188	ChernivtsiReg-RedList-UA-FAUNA:188	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:189	ChernivtsiReg-RedList-UA-FAUNA:189	Helleborus purpurascens Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:190	ChernivtsiReg-RedList-UA-FAUNA:190	Ranunculus carpaticus Herbich	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:191	ChernivtsiReg-RedList-UA-FAUNA:191	Ranunculus hornschuchii Hoppe	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:192	ChernivtsiReg-RedList-UA-FAUNA:192	Ranunculus platanifolius L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:193	ChernivtsiReg-RedList-UA-FAUNA:193	Ranunculus zapalowiczii Pacz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:194	ChernivtsiReg-RedList-UA-FAUNA:194	Saxifraga paniculata Mill.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:195	ChernivtsiReg-RedList-UA-FAUNA:195	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:196	ChernivtsiReg-RedList-UA-FAUNA:196	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:197	ChernivtsiReg-RedList-UA-FAUNA:197	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+ChernivtsiReg-RedList-UA-FAUNA:198	ChernivtsiReg-RedList-UA-FAUNA:198	Equisetum ramosissimum Desf.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species

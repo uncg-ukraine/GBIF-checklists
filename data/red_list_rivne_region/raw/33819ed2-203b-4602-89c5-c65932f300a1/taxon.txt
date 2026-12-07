@@ -1,0 +1,255 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+RivneReg-RedList-UA-FAUNA:001	RivneReg-RedList-UA-FAUNA:001	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+RivneReg-RedList-UA-FAUNA:002	RivneReg-RedList-UA-FAUNA:002	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+RivneReg-RedList-UA-FAUNA:003	RivneReg-RedList-UA-FAUNA:003	Angelica palustris (Besser) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:004	RivneReg-RedList-UA-FAUNA:004	Dianthus eugeniae Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:005	RivneReg-RedList-UA-FAUNA:005	Clematis recta L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:006	RivneReg-RedList-UA-FAUNA:006	Hypericum elegans Steph. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+RivneReg-RedList-UA-FAUNA:007	RivneReg-RedList-UA-FAUNA:007	Helianthemum nummularium (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+RivneReg-RedList-UA-FAUNA:008	RivneReg-RedList-UA-FAUNA:008	Centaurium pulchellum (Sw.) Druce	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+RivneReg-RedList-UA-FAUNA:009	RivneReg-RedList-UA-FAUNA:009	Gentianella lingulata (C.Agardh) N.M.Pritch.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+RivneReg-RedList-UA-FAUNA:010	RivneReg-RedList-UA-FAUNA:010	Salvia nutans L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:011	RivneReg-RedList-UA-FAUNA:011	Inula ensifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:012	RivneReg-RedList-UA-FAUNA:012	Potamogeton obtusifolius Mert. & W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+RivneReg-RedList-UA-FAUNA:013	RivneReg-RedList-UA-FAUNA:013	Allium flavescens Besser	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:014	RivneReg-RedList-UA-FAUNA:014	Bothriochloa ischaemum (L.) Keng	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:015	RivneReg-RedList-UA-FAUNA:015	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+RivneReg-RedList-UA-FAUNA:016	RivneReg-RedList-UA-FAUNA:016	Psephellus sumensis (Kalen.) Greuter	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:017	RivneReg-RedList-UA-FAUNA:017	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+RivneReg-RedList-UA-FAUNA:018	RivneReg-RedList-UA-FAUNA:018	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:019	RivneReg-RedList-UA-FAUNA:019	Hypericum montanum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+RivneReg-RedList-UA-FAUNA:020	RivneReg-RedList-UA-FAUNA:020	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+RivneReg-RedList-UA-FAUNA:021	RivneReg-RedList-UA-FAUNA:021	Dentaria bulbifera L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:022	RivneReg-RedList-UA-FAUNA:022	Galatella linosyris (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:023	RivneReg-RedList-UA-FAUNA:023	Hippuris vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:024	RivneReg-RedList-UA-FAUNA:024	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:025	RivneReg-RedList-UA-FAUNA:025	Pycreus flavescens (L.) P.Beauv. ex Rchb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:026	RivneReg-RedList-UA-FAUNA:026	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:027	RivneReg-RedList-UA-FAUNA:027	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:028	RivneReg-RedList-UA-FAUNA:028	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+RivneReg-RedList-UA-FAUNA:029	RivneReg-RedList-UA-FAUNA:029	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+RivneReg-RedList-UA-FAUNA:030	RivneReg-RedList-UA-FAUNA:030	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:031	RivneReg-RedList-UA-FAUNA:031	Linum perenne L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+RivneReg-RedList-UA-FAUNA:032	RivneReg-RedList-UA-FAUNA:032	Pulmonaria mollis Wulfen ex Hornem.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:033	RivneReg-RedList-UA-FAUNA:033	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:034	RivneReg-RedList-UA-FAUNA:034	Moneses uniflora (L.) A.Gray	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+RivneReg-RedList-UA-FAUNA:035	RivneReg-RedList-UA-FAUNA:035	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:036	RivneReg-RedList-UA-FAUNA:036	Melica transsilvanica Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:037	RivneReg-RedList-UA-FAUNA:037	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:038	RivneReg-RedList-UA-FAUNA:038	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+RivneReg-RedList-UA-FAUNA:039	RivneReg-RedList-UA-FAUNA:039	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:040	RivneReg-RedList-UA-FAUNA:040	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+RivneReg-RedList-UA-FAUNA:041	RivneReg-RedList-UA-FAUNA:041	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+RivneReg-RedList-UA-FAUNA:042	RivneReg-RedList-UA-FAUNA:042	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:043	RivneReg-RedList-UA-FAUNA:043	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+RivneReg-RedList-UA-FAUNA:044	RivneReg-RedList-UA-FAUNA:044	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+RivneReg-RedList-UA-FAUNA:045	RivneReg-RedList-UA-FAUNA:045	Trinia kitaibelii M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:046	RivneReg-RedList-UA-FAUNA:046	Lathyrus pannonicus (Jacq.) Garcke	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:047	RivneReg-RedList-UA-FAUNA:047	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:048	RivneReg-RedList-UA-FAUNA:048	Gagea pratensis (Pers.) Dumort.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+RivneReg-RedList-UA-FAUNA:049	RivneReg-RedList-UA-FAUNA:049	Festuca makutrensis Zapal.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:050	RivneReg-RedList-UA-FAUNA:050	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+RivneReg-RedList-UA-FAUNA:051	RivneReg-RedList-UA-FAUNA:051	Trifolium lupinaster L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:052	RivneReg-RedList-UA-FAUNA:052	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:053	RivneReg-RedList-UA-FAUNA:053	Aconitum lasiostomum Rchb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:054	RivneReg-RedList-UA-FAUNA:054	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:055	RivneReg-RedList-UA-FAUNA:055	Ranunculus zapalowiczii Pacz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:056	RivneReg-RedList-UA-FAUNA:056	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+RivneReg-RedList-UA-FAUNA:057	RivneReg-RedList-UA-FAUNA:057	Campanula latifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:058	RivneReg-RedList-UA-FAUNA:058	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:059	RivneReg-RedList-UA-FAUNA:059	Eremogone saxatilis (L.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:060	RivneReg-RedList-UA-FAUNA:060	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:061	RivneReg-RedList-UA-FAUNA:061	Carex montana L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:062	RivneReg-RedList-UA-FAUNA:062	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+RivneReg-RedList-UA-FAUNA:063	RivneReg-RedList-UA-FAUNA:063	Grossularia reclinata (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Grossulariaceae	species
+RivneReg-RedList-UA-FAUNA:064	RivneReg-RedList-UA-FAUNA:064	Astragalus onobrychis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:065	RivneReg-RedList-UA-FAUNA:065	Astrantia major L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:066	RivneReg-RedList-UA-FAUNA:066	Achyrophorus maculatus (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:067	RivneReg-RedList-UA-FAUNA:067	Pimpinella dissecta Sieber ex C.Presl	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:068	RivneReg-RedList-UA-FAUNA:068	Beckmannia eruciformis (L.) Host	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:069	RivneReg-RedList-UA-FAUNA:069	Alyssum alexandrae A. P. Iljinsk.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:070	RivneReg-RedList-UA-FAUNA:070	Valeriana simplicifolia (Rchb.) Kabath	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+RivneReg-RedList-UA-FAUNA:071	RivneReg-RedList-UA-FAUNA:071	Veronica beccabunga L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:072	RivneReg-RedList-UA-FAUNA:072	Avenella flexuosa (L.) Drejer	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:073	RivneReg-RedList-UA-FAUNA:073	Avenula pubescens (Huds.) Dumort.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:074	RivneReg-RedList-UA-FAUNA:074	Carlina vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:075	RivneReg-RedList-UA-FAUNA:075	Batrachium circinatum (Sibth.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:076	RivneReg-RedList-UA-FAUNA:076	Centaurea marschalliana Spreng.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:077	RivneReg-RedList-UA-FAUNA:077	Centaurea phrygia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:078	RivneReg-RedList-UA-FAUNA:078	Cerinthe minor L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:079	RivneReg-RedList-UA-FAUNA:079	Hackelia deflexa (Wahlenb.) Opiz	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:080	RivneReg-RedList-UA-FAUNA:080	Dianthus collinus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:081	RivneReg-RedList-UA-FAUNA:081	Dianthus armeria L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:082	RivneReg-RedList-UA-FAUNA:082	Dianthus membranaceus Borbas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:083	RivneReg-RedList-UA-FAUNA:083	Dianthus polonicus Zapal.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:084	RivneReg-RedList-UA-FAUNA:084	Geranium sylvaticum L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+RivneReg-RedList-UA-FAUNA:085	RivneReg-RedList-UA-FAUNA:085	Geranium sanguineum L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+RivneReg-RedList-UA-FAUNA:086	RivneReg-RedList-UA-FAUNA:086	Adonis aestivalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:087	RivneReg-RedList-UA-FAUNA:087	Vicia grandiflora Scop.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:088	RivneReg-RedList-UA-FAUNA:088	Vicia pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:089	RivneReg-RedList-UA-FAUNA:089	Geum aleppicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:090	RivneReg-RedList-UA-FAUNA:090	Achillea setacea Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:091	RivneReg-RedList-UA-FAUNA:091	Onobrychis arenaria (Kit.) DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:092	RivneReg-RedList-UA-FAUNA:092	Seseli libanotis (L.) W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:093	RivneReg-RedList-UA-FAUNA:093	Cardamine amara L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:094	RivneReg-RedList-UA-FAUNA:094	Symphytum microcalyx Opiz	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:095	RivneReg-RedList-UA-FAUNA:095	Lonicera xylosteum L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+RivneReg-RedList-UA-FAUNA:096	RivneReg-RedList-UA-FAUNA:096	Ranunculus bulbosus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:097	RivneReg-RedList-UA-FAUNA:097	Ranunculus reptans L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:098	RivneReg-RedList-UA-FAUNA:098	Hypericum tetrapterum Fr.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+RivneReg-RedList-UA-FAUNA:099	RivneReg-RedList-UA-FAUNA:099	Stellaria crassifolia Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:100	RivneReg-RedList-UA-FAUNA:100	Xanthoselinum alsaticum (L.) Schur	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:101	RivneReg-RedList-UA-FAUNA:101	Sparganium natans L.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+RivneReg-RedList-UA-FAUNA:102	RivneReg-RedList-UA-FAUNA:102	Malva excisa Rchb.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+RivneReg-RedList-UA-FAUNA:103	RivneReg-RedList-UA-FAUNA:103	Polygala amarella Crantz	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+RivneReg-RedList-UA-FAUNA:104	RivneReg-RedList-UA-FAUNA:104	Scirpus radicans Schkuhr	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:105	RivneReg-RedList-UA-FAUNA:105	Scirpoides holoschoenus (L.) Sojak	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:106	RivneReg-RedList-UA-FAUNA:106	Trifolium alpestre L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:107	RivneReg-RedList-UA-FAUNA:107	Trifolium montanum L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:108	RivneReg-RedList-UA-FAUNA:108	Epipactis leptochila (Godfery) Godfery	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+RivneReg-RedList-UA-FAUNA:109	RivneReg-RedList-UA-FAUNA:109	Festuca polesica Zapal.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:110	RivneReg-RedList-UA-FAUNA:110	Holosteum umbellatum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:111	RivneReg-RedList-UA-FAUNA:111	Nepeta pannonica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:112	RivneReg-RedList-UA-FAUNA:112	Petasites albus (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:113	RivneReg-RedList-UA-FAUNA:113	Telekia speciosa (Schreb.) Baumg.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:114	RivneReg-RedList-UA-FAUNA:114	Draba nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:115	RivneReg-RedList-UA-FAUNA:115	Melandrium dioicum (L.) Coss. & Germ.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:116	RivneReg-RedList-UA-FAUNA:116	Ceratophyllum submersum L.	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+RivneReg-RedList-UA-FAUNA:117	RivneReg-RedList-UA-FAUNA:117	Bupleurum falcatum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:118	RivneReg-RedList-UA-FAUNA:118	Gypsophila paniculata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:119	RivneReg-RedList-UA-FAUNA:119	Arctium nemorosum Lej.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:120	RivneReg-RedList-UA-FAUNA:120	Pyrethrum corymbosum (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:121	RivneReg-RedList-UA-FAUNA:121	Euphorbia angulata Jacq.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+RivneReg-RedList-UA-FAUNA:122	RivneReg-RedList-UA-FAUNA:122	Limosella aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+RivneReg-RedList-UA-FAUNA:123	RivneReg-RedList-UA-FAUNA:123	Centunculus minimus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+RivneReg-RedList-UA-FAUNA:124	RivneReg-RedList-UA-FAUNA:124	Myosotis lithuanica (Schmalh.) Besser ex Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:125	RivneReg-RedList-UA-FAUNA:125	Luzula sylvatica (Huds.) Gaudin	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+RivneReg-RedList-UA-FAUNA:126	RivneReg-RedList-UA-FAUNA:126	Rubus hirtus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:127	RivneReg-RedList-UA-FAUNA:127	Cervaria rivini Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:128	RivneReg-RedList-UA-FAUNA:128	Inula salicina Pall.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:129	RivneReg-RedList-UA-FAUNA:129	Inula hirta L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:130	RivneReg-RedList-UA-FAUNA:130	Inula aspera Poir.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:131	RivneReg-RedList-UA-FAUNA:131	Omphalodes scorpioides (Haenke) Schrank	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+RivneReg-RedList-UA-FAUNA:132	RivneReg-RedList-UA-FAUNA:132	Carex flacca Schreb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:133	RivneReg-RedList-UA-FAUNA:133	Carex michelii Host	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:134	RivneReg-RedList-UA-FAUNA:134	Sedum sexangulare L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+RivneReg-RedList-UA-FAUNA:135	RivneReg-RedList-UA-FAUNA:135	Dactylorhiza ochroleuca (Wustnei ex Boll) Holub	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+RivneReg-RedList-UA-FAUNA:136	RivneReg-RedList-UA-FAUNA:136	Potentilla obscura Willd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:137	RivneReg-RedList-UA-FAUNA:137	Potentilla sulphurea Lam.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:138	RivneReg-RedList-UA-FAUNA:138	Potentilla heptaphylla L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:139	RivneReg-RedList-UA-FAUNA:139	Elymus caninus (L.) L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:140	RivneReg-RedList-UA-FAUNA:140	Galium intermedium Schult.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+RivneReg-RedList-UA-FAUNA:141	RivneReg-RedList-UA-FAUNA:141	Potamogeton praelongus Wulfen	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+RivneReg-RedList-UA-FAUNA:142	RivneReg-RedList-UA-FAUNA:142	Potamogeton friesii Rupr.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+RivneReg-RedList-UA-FAUNA:143	RivneReg-RedList-UA-FAUNA:143	Najas minor All.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+RivneReg-RedList-UA-FAUNA:144	RivneReg-RedList-UA-FAUNA:144	Rhododendron luteum Sweet	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+RivneReg-RedList-UA-FAUNA:145	RivneReg-RedList-UA-FAUNA:145	Cerastium glomeratum Thuill.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:146	RivneReg-RedList-UA-FAUNA:146	Anthemis subtinctoria Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:147	RivneReg-RedList-UA-FAUNA:147	Thalictrum aquilegiifolium L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:148	RivneReg-RedList-UA-FAUNA:148	Teucrium scordium L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:149	RivneReg-RedList-UA-FAUNA:149	Knautia dipsacifolia (Host) Kreutzer	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+RivneReg-RedList-UA-FAUNA:150	RivneReg-RedList-UA-FAUNA:150	Serratula tinctoria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:151	RivneReg-RedList-UA-FAUNA:151	Syrenia cana (Piller & Mitterp.) Neilr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:152	RivneReg-RedList-UA-FAUNA:152	Juncus capitatus Weigel	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+RivneReg-RedList-UA-FAUNA:153	RivneReg-RedList-UA-FAUNA:153	Crepis paludosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:154	RivneReg-RedList-UA-FAUNA:154	Silene chlorantha (Willd.) Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:155	RivneReg-RedList-UA-FAUNA:155	Silene tatarica (L.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:156	RivneReg-RedList-UA-FAUNA:156	Ribes lucidum Kit.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Grossulariaceae	species
+RivneReg-RedList-UA-FAUNA:157	RivneReg-RedList-UA-FAUNA:157	Gnaphalium luteoalbum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:158	RivneReg-RedList-UA-FAUNA:158	Spiraea media F.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:159	RivneReg-RedList-UA-FAUNA:159	Aruncus dioicus (Walter) Fernald	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:160	RivneReg-RedList-UA-FAUNA:160	Teesdalia nudicaulis (L.) W.T.Aiton	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:161	RivneReg-RedList-UA-FAUNA:161	Phleum phleoides (L.) H.Karst.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:162	RivneReg-RedList-UA-FAUNA:162	Trisetum flavescens (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:163	RivneReg-RedList-UA-FAUNA:163	Viola ruppii All.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+RivneReg-RedList-UA-FAUNA:164	RivneReg-RedList-UA-FAUNA:164	Hierochloe australis (Schrad.) Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:165	RivneReg-RedList-UA-FAUNA:165	Hierochloe odorata (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:166	RivneReg-RedList-UA-FAUNA:166	Alisma lanceolatum With.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species
+RivneReg-RedList-UA-FAUNA:167	RivneReg-RedList-UA-FAUNA:167	Thymus marschallianus Viv.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:168	RivneReg-RedList-UA-FAUNA:168	Lathyrus niger (L.) Bernh.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:169	RivneReg-RedList-UA-FAUNA:169	Stachys germanica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:170	RivneReg-RedList-UA-FAUNA:170	Allium montanum F.W.Schmidt	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:171	RivneReg-RedList-UA-FAUNA:171	Allium sphaerocephalon L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:172	RivneReg-RedList-UA-FAUNA:172	Allium scorodoprasum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:173	RivneReg-RedList-UA-FAUNA:173	Circaea alpina L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+RivneReg-RedList-UA-FAUNA:174	RivneReg-RedList-UA-FAUNA:174	Rosa villosa L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:175	RivneReg-RedList-UA-FAUNA:175	Rosa mediata Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:176	RivneReg-RedList-UA-FAUNA:176	Spergula morisonii Boreau	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:177	RivneReg-RedList-UA-FAUNA:177	Dryopteris expansa (C.Presl) Fraser-Jenk. & Jermy	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+RivneReg-RedList-UA-FAUNA:178	RivneReg-RedList-UA-FAUNA:178	Jurinea pseudocyanoides Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:179	RivneReg-RedList-UA-FAUNA:179	Veronica prostrata L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:180	RivneReg-RedList-UA-FAUNA:180	Veronica spuria L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:181	RivneReg-RedList-UA-FAUNA:181	Batrachium aquatile (L.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:182	RivneReg-RedList-UA-FAUNA:182	Centaurea stricta Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:183	RivneReg-RedList-UA-FAUNA:183	Quercus petraea (Matt.) Liebl.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+RivneReg-RedList-UA-FAUNA:184	RivneReg-RedList-UA-FAUNA:184	Hypericum hirsutum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+RivneReg-RedList-UA-FAUNA:185	RivneReg-RedList-UA-FAUNA:185	Koeleria grandis S.Watson	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+RivneReg-RedList-UA-FAUNA:186	RivneReg-RedList-UA-FAUNA:186	Gypsophila fastigiata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:187	RivneReg-RedList-UA-FAUNA:187	Thesium ebracteatum Hayne	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+RivneReg-RedList-UA-FAUNA:188	RivneReg-RedList-UA-FAUNA:188	Euphorbia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+RivneReg-RedList-UA-FAUNA:189	RivneReg-RedList-UA-FAUNA:189	Nasturtium officinale R.Br.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:190	RivneReg-RedList-UA-FAUNA:190	Cirsium pannonicum (L.fil.) Link	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:191	RivneReg-RedList-UA-FAUNA:191	Teucrium montanum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:192	RivneReg-RedList-UA-FAUNA:192	Juncus atratus Krock.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+RivneReg-RedList-UA-FAUNA:193	RivneReg-RedList-UA-FAUNA:193	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:194	RivneReg-RedList-UA-FAUNA:194	Peucedanum carvifolia Vill.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:195	RivneReg-RedList-UA-FAUNA:195	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:196	RivneReg-RedList-UA-FAUNA:196	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+RivneReg-RedList-UA-FAUNA:197	RivneReg-RedList-UA-FAUNA:197	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+RivneReg-RedList-UA-FAUNA:198	RivneReg-RedList-UA-FAUNA:198	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+RivneReg-RedList-UA-FAUNA:199	RivneReg-RedList-UA-FAUNA:199	Gentianella amarella (L.) Borner	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+RivneReg-RedList-UA-FAUNA:200	RivneReg-RedList-UA-FAUNA:200	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+RivneReg-RedList-UA-FAUNA:201	RivneReg-RedList-UA-FAUNA:201	Dianthus glabriusculus (Kit.) Borbas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:202	RivneReg-RedList-UA-FAUNA:202	Gymnocarpium robertianum (Hoffm.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+RivneReg-RedList-UA-FAUNA:203	RivneReg-RedList-UA-FAUNA:203	Hypericum humifusum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+RivneReg-RedList-UA-FAUNA:204	RivneReg-RedList-UA-FAUNA:204	Chamaecytisus ratisbonensis (Schaeff.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:205	RivneReg-RedList-UA-FAUNA:205	Carex paniculata L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:206	RivneReg-RedList-UA-FAUNA:206	Pilosella aurantiaca (L.) F.W.Schultz & Sch.Bip.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:207	RivneReg-RedList-UA-FAUNA:207	Viola persicifolia Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+RivneReg-RedList-UA-FAUNA:208	RivneReg-RedList-UA-FAUNA:208	Phyteuma orbiculare L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:209	RivneReg-RedList-UA-FAUNA:209	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:210	RivneReg-RedList-UA-FAUNA:210	Veronica teucrium L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+RivneReg-RedList-UA-FAUNA:211	RivneReg-RedList-UA-FAUNA:211	Ranunculus trichophyllus Chaix	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:212	RivneReg-RedList-UA-FAUNA:212	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+RivneReg-RedList-UA-FAUNA:213	RivneReg-RedList-UA-FAUNA:213	Dianthus pineticola Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:214	RivneReg-RedList-UA-FAUNA:214	Dianthus campestris M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:215	RivneReg-RedList-UA-FAUNA:215	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+RivneReg-RedList-UA-FAUNA:216	RivneReg-RedList-UA-FAUNA:216	Chamaecytisus austriacus (L.) Link	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:217	RivneReg-RedList-UA-FAUNA:217	Polygala decipiens Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+RivneReg-RedList-UA-FAUNA:218	RivneReg-RedList-UA-FAUNA:218	Primula elatior (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+RivneReg-RedList-UA-FAUNA:219	RivneReg-RedList-UA-FAUNA:219	Hedera helix L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae	species
+RivneReg-RedList-UA-FAUNA:220	RivneReg-RedList-UA-FAUNA:220	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+RivneReg-RedList-UA-FAUNA:221	RivneReg-RedList-UA-FAUNA:221	Potamogeton rutilus Wolfg.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+RivneReg-RedList-UA-FAUNA:222	RivneReg-RedList-UA-FAUNA:222	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+RivneReg-RedList-UA-FAUNA:223	RivneReg-RedList-UA-FAUNA:223	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+RivneReg-RedList-UA-FAUNA:224	RivneReg-RedList-UA-FAUNA:224	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+RivneReg-RedList-UA-FAUNA:225	RivneReg-RedList-UA-FAUNA:225	Dianthus carthusianorum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:226	RivneReg-RedList-UA-FAUNA:226	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:227	RivneReg-RedList-UA-FAUNA:227	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+RivneReg-RedList-UA-FAUNA:228	RivneReg-RedList-UA-FAUNA:228	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+RivneReg-RedList-UA-FAUNA:229	RivneReg-RedList-UA-FAUNA:229	Galega officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+RivneReg-RedList-UA-FAUNA:230	RivneReg-RedList-UA-FAUNA:230	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+RivneReg-RedList-UA-FAUNA:231	RivneReg-RedList-UA-FAUNA:231	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:232	RivneReg-RedList-UA-FAUNA:232	Isopyrum thalictroides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+RivneReg-RedList-UA-FAUNA:233	RivneReg-RedList-UA-FAUNA:233	Viola rupestris F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+RivneReg-RedList-UA-FAUNA:234	RivneReg-RedList-UA-FAUNA:234	Geranium phaeum L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+RivneReg-RedList-UA-FAUNA:235	RivneReg-RedList-UA-FAUNA:235	Campanula bononiensis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:236	RivneReg-RedList-UA-FAUNA:236	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:237	RivneReg-RedList-UA-FAUNA:237	Phlomoides tuberosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:238	RivneReg-RedList-UA-FAUNA:238	Dentaria glandulosa Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+RivneReg-RedList-UA-FAUNA:239	RivneReg-RedList-UA-FAUNA:239	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:240	RivneReg-RedList-UA-FAUNA:240	Cotoneaster melanocarpus G.Lodd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+RivneReg-RedList-UA-FAUNA:241	RivneReg-RedList-UA-FAUNA:241	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+RivneReg-RedList-UA-FAUNA:242	RivneReg-RedList-UA-FAUNA:242	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:243	RivneReg-RedList-UA-FAUNA:243	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:244	RivneReg-RedList-UA-FAUNA:244	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+RivneReg-RedList-UA-FAUNA:245	RivneReg-RedList-UA-FAUNA:245	Juncus filiformis L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+RivneReg-RedList-UA-FAUNA:246	RivneReg-RedList-UA-FAUNA:246	Phyteuma spicatum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+RivneReg-RedList-UA-FAUNA:247	RivneReg-RedList-UA-FAUNA:247	Scutellaria altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+RivneReg-RedList-UA-FAUNA:248	RivneReg-RedList-UA-FAUNA:248	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+RivneReg-RedList-UA-FAUNA:249	RivneReg-RedList-UA-FAUNA:249	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+RivneReg-RedList-UA-FAUNA:250	RivneReg-RedList-UA-FAUNA:250	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+RivneReg-RedList-UA-FAUNA:251	RivneReg-RedList-UA-FAUNA:251	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+RivneReg-RedList-UA-FAUNA:252	RivneReg-RedList-UA-FAUNA:252	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+RivneReg-RedList-UA-FAUNA:253	RivneReg-RedList-UA-FAUNA:253	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+RivneReg-RedList-UA-FAUNA:254	RivneReg-RedList-UA-FAUNA:254	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

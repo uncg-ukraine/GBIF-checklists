@@ -1,0 +1,199 @@
+<eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+         xmlns:dc="http://purl.org/dc/terms/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.1/eml.xsd"
+         packageId="e4576d89-8dad-481b-8e53-8d449ffb94f9/v1.1" system="http://gbif.org" scope="system"
+         xml:lang="eng">
+
+<dataset>
+  <alternateIdentifier>e4576d89-8dad-481b-8e53-8d449ffb94f9</alternateIdentifier>
+  <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=reddatabookofukraine_plants-fungi-algae_checklist</alternateIdentifier>
+  <title xml:lang="eng">List of algae, fungi, and plant species included into the Red Data Book of Ukraine</title>
+      <creator>
+    <individualName>
+        <givenName>Oleh</givenName>
+      <surName>Prylutskyi</surName>
+    </individualName>
+    <organizationName>V.N. Karazin Kharkiv National University</organizationName>
+    <positionName>Associate Professor</positionName>
+    <address>
+        <deliveryPoint>Svobody sq. 4</deliveryPoint>
+        <city>Kharkiv</city>
+        <postalCode>61022</postalCode>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+          <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+      </creator>
+      <creator>
+    <individualName>
+        <givenName>Oleksii</givenName>
+      <surName>Marushchak</surName>
+    </individualName>
+    <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+    <positionName>junior researcher</positionName>
+    <address>
+        <city>Kyiv</city>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+      </creator>
+      <creator>
+    <individualName>
+        <givenName>Olexii</givenName>
+      <surName>Vasyliuk</surName>
+    </individualName>
+    <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+    <positionName>junior researcher</positionName>
+    <address>
+        <city>Kyiv</city>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+      </creator>
+      <metadataProvider>
+    <individualName>
+        <givenName>Oleh</givenName>
+      <surName>Prylutskyi</surName>
+    </individualName>
+    <organizationName>V.N. Karazin Kharkiv National University</organizationName>
+    <positionName>Associate Professor</positionName>
+    <address>
+        <deliveryPoint>Svobody sq. 4</deliveryPoint>
+        <city>Kharkiv</city>
+        <postalCode>61022</postalCode>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+          <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+      </metadataProvider>
+      <metadataProvider>
+    <individualName>
+        <givenName>Olexii</givenName>
+      <surName>Vasyliuk</surName>
+    </individualName>
+    <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+    <positionName>junior researcher</positionName>
+    <address>
+        <city>Kyiv</city>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+      </metadataProvider>
+  <pubDate>
+      2023-04-24
+  </pubDate>
+  <language>eng</language>
+  <abstract>
+    <para>A core part of the national legislation of Ukraine for the protection of rare and threatened species of animals, plants, and fungi is the Red Data Book of Ukraine (RDB). RDB is governed by the corresponding Law and issued once a decade as a scientific edition (Vol. 1 — Animals, Vol. 2 — Plants, Fungi, and Algae). Species listed in the RDB of Ukraine and in the international conservation agreements valid in the territory of Ukraine, such as IUCN Red List or Appendices of Bern Convention, might partly overlap.</para>
+    <para>Although the RDB of Ukraine, as an edition, was issued for the last time back in 2009 y., in 2021, the Ministry of Environmental Protection and Natural Resources of Ukraine issued two Orders establishing lists of animal, plant, fungal, and algae species that must be included into the next edition of the RDB of Ukraine. Since then, mentioned species have acquired legal conservation statuses throughout all the territory of Ukraine and are considered protected according to the Law of the Red Dada Book of Ukraine.
+Here we present the list of algae, fungi, and plant species approved to be included in the Red Data Book of Ukraine by Order of the Ministry of Environmental Protection and Natural Resources of Ukraine № 111 as of 15 February 2021.</para>
+  </abstract>
+      <keywordSet>
+            <keyword>Checklist</keyword>
+        <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+      </keywordSet>
+      <keywordSet>
+            <keyword>Inventorythematic</keyword>
+        <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+      </keywordSet>
+  <intellectualRights>
+    <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+  </intellectualRights>
+  <coverage>
+      <geographicCoverage>
+          <geographicDescription>Ukraine</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>22.061</westBoundingCoordinate>
+          <eastBoundingCoordinate>40.342</eastBoundingCoordinate>
+          <northBoundingCoordinate>52.483</northBoundingCoordinate>
+          <southBoundingCoordinate>43.835</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+          <taxonomicCoverage>
+              <taxonomicClassification>
+                  <taxonRankName>kingdom</taxonRankName>
+                <taxonRankValue>Chromista</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>kingdom</taxonRankName>
+                <taxonRankValue>Fungi</taxonRankValue>
+              </taxonomicClassification>
+              <taxonomicClassification>
+                  <taxonRankName>kingdom</taxonRankName>
+                <taxonRankValue>Plantae</taxonRankValue>
+              </taxonomicClassification>
+          </taxonomicCoverage>
+  </coverage>
+  <maintenance>
+    <description>
+      <para></para>
+    </description>
+    <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+  </maintenance>
+
+      <contact>
+    <individualName>
+        <givenName>Oleh</givenName>
+      <surName>Prylutskyi</surName>
+    </individualName>
+    <organizationName>V.N. Karazin Kharkiv National University</organizationName>
+    <positionName>Associate Professor</positionName>
+    <address>
+        <deliveryPoint>Svobody sq. 4</deliveryPoint>
+        <city>Kharkiv</city>
+        <postalCode>61022</postalCode>
+        <country>UA</country>
+    </address>
+    <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+          <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+      </contact>
+  <methods>
+        <methodStep>
+          <description>
+            <para>Manual data transcribing from the document to the spreadsheet</para>
+          </description>
+        </methodStep>
+        <methodStep>
+          <description>
+            <para>Processing data according to the Darwin Core terms</para>
+          </description>
+        </methodStep>
+        <methodStep>
+          <description>
+            <para>Making three data tables, according to the GBIF&apos;s taxon core and extensions: taxon (providing scientific names and higher taxonomy), vernacular names (Ukrainian species names), and species distribution (providing threat status in the national system)</para>
+          </description>
+        </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>All territory of Ukraine</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>Scientific names were manually extracted from the Appendix of the Order of the Ministry of Environmental Protection and Natural Resources of Ukraine № 111 as of 15 February 2021 (hereafter the Order, https://zakon.rada.gov.ua/laws/show/z0260-21#Text). Only species shall be included into the Red Data Book of Ukraine listed. For each species, we also provided Ukrainian vernacular name (see &quot;Vernacular Name&quot; extension), and threat status (according to the system used in the Red Data Book of Ukraine, see &quot;Species Distribution&quot; extension), both exactly as it mentioned in the the Appendix of the Order.</para>
+        </samplingDescription>
+      </sampling>
+      <qualityControl>
+        <description>
+          <para>Scientific names, including authorship, are given exactly as it were written in the Appendix to the Order. Higher taxonomy (kingdom-order) acquired from the Order, too.</para>
+        </description>
+      </qualityControl>
+  </methods>
+</dataset>
+  <additionalMetadata>
+    <metadata>
+      <gbif>
+          <dateStamp>2023-03-09T13:31:07.911+00:00</dateStamp>
+          <hierarchyLevel>dataset</hierarchyLevel>
+            <citation>Prylutskyi O, Marushchak O, Vasyliuk O (2023): List of algae, fungi, and plant species included into the Red Data Book of Ukraine. v1.1. Ukrainian Nature Conservation Group (NGO). Dataset/Checklist. https://ukraine.ipt.gbif.no/resource?r=reddatabookofukraine_plants-fungi-algae_checklist&amp;v=1.1</citation>
+          <bibliography>
+                <citation identifier="https://zakon.rada.gov.ua/laws/show/z0370-21#Text">Про затвердження переліків видів рослин та грибів, що заносяться до Червоної книги України (рослинний світ), та видів рослин та грибів, що виключені з Червоної книги України (рослинний світ) / Наказ Міністерства захисту довкілля та природних ресурсів України від 15 лютого 2021 року № 111.</citation>
+                <citation identifier="https://zakon.rada.gov.ua/laws/show/z0370-21#Text">Перелік видів рослин та грибів, що заносяться до Червоної книги України (рослинний світ) / Додаток до Наказу Міністерства захисту довкілля та природних ресурсів України від 15 лютого 2021 року № 111.</citation>
+                <citation identifier="https://zakon.rada.gov.ua/laws/show/3055-14#Text">Закон України &quot;Про Червону книгу України&quot; / 2002 р. (редакція від 08.08.2021)</citation>
+          </bibliography>
+          <dc:replaces>e4576d89-8dad-481b-8e53-8d449ffb94f9/v1.1.xml</dc:replaces>
+      </gbif>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

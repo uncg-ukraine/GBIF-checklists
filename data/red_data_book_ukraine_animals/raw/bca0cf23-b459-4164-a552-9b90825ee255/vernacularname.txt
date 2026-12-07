@@ -1,0 +1,688 @@
+id	vernacularName	source	language	countryCode
+RDB-UA-Animals:001	Археобдела каспійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:002	Жабоп’явка алжирська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:003	Глотківка Щоголева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:004	Глотківка віленська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:005	Псевдотрохета п’ятикільчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:006	П’явка медична	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:007	П’явка аптечна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:008	Трохета струмкова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:009	Трохета дністровська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:010	Трохета потайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:011	Ейзенія Гордєєва	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:012	Офелія дворога	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:013	Скорпіон кримський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:014	Сольпуга звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:015	Бранхінекта лякаюча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:016	Бранхінекта маленька	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:017	Бранхінекта східна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:018	Бранхінектела середня	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:019	Бранхіпус Шаффера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:021	Дрепанозурус дволикий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:023	Фалокриптус колючий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:024	Танімастикс ставковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:020	Цизикус чотиривусий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:022	Лімнадія опукла	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:025	Моруліна бородавчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:026	Протафорура Яношіка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:029	Таврогаструра скельська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:030	Тетродонтофора блакитна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:027	Пігмаропалітес карпатський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:028	Пігмаропалітес таврійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:031	Акарція Маргалефа	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:032	Аномалоцера Патерсона	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:035	Гемідіаптом Рилова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:036	Лабідоцера брунатна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:038	Понтела середземноморська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:040	Спеодіаптомус Бірштейна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:033	Кольпоциклоп прісноводний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:034	Кольпоциклоп шипуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:037	Ойтона карликова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:039	Смірновіела редукована	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:041	Лептоюлус Семенкевича	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:043	Сиріоюлус Коваля	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:042	Багатозв’яз гірський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:048	Гнойовичок двоплямистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:051	Ковалик Паррейса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:070	Вусач мускусний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:076	Больбелязм однорогий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:089	Борос Шнайдера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:091	Брахіцерус зморшкуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:094	Златка блискуча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:103	Красотіл пахучий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:105	Турун бесарабський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:106	Турун Ештрайхера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:107	Турун угорський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:108	Турун Менетріє	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:109	Турун блискучий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:110	Турун кримський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:111	Турун Щеглова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:112	Жужелиця дама	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:119	Чекініола пластисцелідина	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:122	Стрибун темний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:123	Стрибун Бессера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:125	Вусач великий дубовий західний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:126	Цератофій багаторогий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:131	Хризоліна карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:145	Вусачик чотирикрапковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:151	Плоскотілка червона	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:165	Вусач земляний хрестоносець	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:166	Земляний вусач Мокржецького	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:167	Плавунець широкий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:169	Ковалик іржаво-бурий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:172	Стафілін волохатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:187	Евритирея золота	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:188	Евритирея дубова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:192	Плавунець дволінійний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:213	Лакон дубовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:218	Левкомігус білосніжний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:224	Жиряк гладенький	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:225	Ліксус катрановий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:226	Жук-олень	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:246	Міскодера арктична	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:247	Морімус темний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:250	Ковалик сплощений	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:251	Бистрик короткокрилий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:255	Вертик сутінковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:256	Ореїна плагіата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:257	Ореїна зелена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:261	Жук-самітник	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:268	Жужелиця Шевролата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:271	Педилюс червоногорлий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:280	Стеблівниця тигрова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:294	Бронзівка особлива	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:298	Вусачик чудовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:300	Псевдофенопс Якобсона	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:302	Вусач-червонокрил Келера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:303	Кведій карпатський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:306	Різодес борозенчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:308	Вусач-булавоніг кленовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:309	Вусач-булавоніг дубовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:310	Вусач альпійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:330	Стафілін Плігінського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:331	Турун печерний Дублянського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:340	Вусач-волосяник блідий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:072	Ктир шершенеподібний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:097	Каліпробола особлива	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:098	Красновуска Маккара	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:149	Ктенофора прикрашена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:175	Еріозона сирфоподібна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:242	Зубарик грубоклубий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:243	Зубарик стегнуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:244	Зубарик чорнолапий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:273	Пелекоцера широколоба	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:282	Покота химерна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:296	Псарус черевастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:312	Ктир велетенський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:332	Пилкоротиця південна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:343	Урофора Дідушицького	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:195	Ембія реліктова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:073	Бетопус ніжний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:090	Брахіцеркус Харриса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:168	Екдіонурус єдиний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:199	Гептагенія Самоха	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:205	Ізоніхія невідома	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:245	Метрелетус балканський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:264	Палінгенія димчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:265	Палінгенія довгохвоста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:065	Афелохерій (плавт) літній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:066	Водомірка наяда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:092	Брахінема Ґермара	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:142	Коранус сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:209	Ялла овальна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:252	Онкоцефал кримський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:292	Кошеніль польська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:344	Велія Саулі	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:044	Абія виблискуюча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:045	Абія блискуча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:047	Акантоліда жовтоголова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:052	Амофіла сарептська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:055	Андрена золотонога	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:056	Андрена велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:057	Андрена ошатна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:058	Андрена степова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:059	Андрена червоноплямиста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:060	Андрена тризубчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:061	Аноплій самарський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:062	Антофора чорновійчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:063	Антофора коренаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:067	Архірилея чорна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:068	Арге Беккера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:069	Арге терновий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:075	Бластикотома папоротева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:080	Джміль глинистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:081	Джміль вірменський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:082	Джміль пахучий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:083	Джміль лезус	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:084	Джміль моховий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:085	Джміль яскравий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:086	Джміль червонуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:087	Джміль оперезаний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:095	Ценоліда сітчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:096	Каламевта жовта	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:104	Кампсосколія жовтоволоса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:120	Целонітес кримський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:124	Цефус Загайкевича	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:127	Церцеріс горбкуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:128	Харакопіг скіфський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:135	Колеоцентрус різноніг	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:139	Колет каспійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:140	Колет Ґреффе	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:141	Колет пунктирований	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:146	Кориніс блідо-жовтий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:147	Криптохіл кільчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:148	Криптохіл червонуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:150	Кубіталія чорна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:157	Дазипода куляста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:158	Дазипода шипоносна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:160	Дисцелія зональна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:162	Долерус степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:163	Долерус короткокрилий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:164	Доліхомітус головастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:177	Евцера вірменська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:183	Евмен трикрапковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:189	Евілей блискучий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:190	Евілей чотирьохплямистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:193	Галікт луганський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:201	Гоплітіс рудий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:203	Горіхотворка велетенська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:210	Янус червононогий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:214	Лярра анафемська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:215	Лазіоглос смугастенький	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:223	Ліометопум звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:228	Макрофія тевтонська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:231	Бджола-листоріз Жіро	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:232	Бджола-муляр Лефебвра	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:233	Мегалодонт середній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:234	Мегарисса перлата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:235	Мегарисcа сперечальниця	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:236	Мегарисса рогохвостова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:237	Мегарисcа блукальниця	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:238	Сколія-гігант	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:240	Меліта чорнохвіста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:241	Мелітурга булавоуса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:253	Оніхоптерохеілюс Паласа	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:259	Орусcус паразитичний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:260	Орусcус чорний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:263	Пахіцефус степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:267	Паравеспа царська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:281	Плероневра хвойна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:287	Сапіга-полохрум	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:307	Рисcа Кріхбаумера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:315	Сколія односмугова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:316	Селадонія напіввкрита	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:317	Сіобла бальзамінова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:319	Сфекс жовтокрилий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:320	Сфекс рудуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:323	Стеліс кільчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:324	Стефанус пильшик	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:325	Стизоїд тризубий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:326	Стиз двокрапковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:327	Стиз смугастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:329	Тапінома кінбурнська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:333	Трач схожий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:334	Тетрамеза пунктирована	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:337	Трахуза скабіозова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:338	Трахуза мохната	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:339	Трихіозома бронзована	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:342	Рогохвіст-авгур	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:346	Коновія Маркевича	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:347	Ксифідрія строката	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:348	Ксилокопа райдужна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:349	Ксилокопа звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:350	Ксилокопа фіолетова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:351	Зарея перев’язанокрила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:049	Совка залізнякова рожева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:050	Синявець Дарданус	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:064	Райдужниця велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:071	Аритрура мишаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:078	Перлівець північний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:079	Перлівець Евномія	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:100	Ведмедиця-господиня	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:113	Стрічкарка велика червона	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:114	Стрічкарка диз’юнктивна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:115	Стрічкарка червоно-жовта	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:116	Стрічкарка жовта східна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:117	Стрічкарка рожева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:118	Стрічкарка орденська малинова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:121	Листовійка Єрмоленка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:129	Сатир Бризеїда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:130	Ведмедиця плямиста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:133	Прочанок Геро	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:134	Прочанок Едип	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:136	Жовтюх золотистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:137	Жовтюх шапранець	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:138	Жовтюх торф’яний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:152	Каптурниця срібна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:153	Каптурниця срібляста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:154	Каптурниця молочно-біла	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:155	Каптурниця пишна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:156	Каптурниця блискуча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:159	Металовидка родовикова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:161	Совка Гайварда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:173	Гірняк Манто	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:174	Коконопряд золотистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:178	Евхальція різнобарвна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:179	Аврора біла	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:180	Сатурнія мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:181	Сатурнія середня	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:182	Листовійка Медведєва	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:184	Рябець Авринія	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:185	Рябець матурна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:186	Міль перистовуса букова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:191	Гліфіптерикс півниковий угорський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:194	Люцина	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:196	Совка лещицева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:197	Бражник хорватський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:198	Бражник скабіозовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:200	Сатир залізний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:202	Бражник південний молочайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:211	Клімена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:212	Синявець Пілаон	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:216	Шовкопряд белліона	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:217	Шовкопряд кульбабовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:222	Стрічкарка тополева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:227	Дукачик блакитнуватий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:230	Бражник дубовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:239	Мереживниця руська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:248	Совка велика похмура	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:258	Китицехвіст степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:266	Панхризія золочена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:269	Аполлон	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:270	Мнемозина	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:272	Листовійка півонієва Віри	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:274	Ведмедиця велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:275	Совка рутвицева денна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:276	Совка Трейчке	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:277	Синявець Алькон	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:278	Совка агатова зелена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:288	Синявець Дамон	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:289	Синявець Дамоне	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:290	Синявець туркусовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:291	Синявець Ерос	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:293	Бражник Прозерпіна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:295	Гірняк Феґея	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:297	Сатир евксинський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:301	Синявець Бавій	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:304	Совка Люціпета	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:305	Ведмедиця Метелькана	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:313	Сатурнія велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:314	Міль трутовикова велетенська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:321	Бражник карликовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:322	Совка розкішна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:335	Томарес Каллімах	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:336	Томарес Ногеля	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:341	Трифіза Фрина	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:345	Ведмедиця чиста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:352	Зегрис Евфема	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:353	Поліксена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:354	Красик веселий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:355	Красик понтійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:077	Боліварія короткокрила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:170	Емпуза смугаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:171	Емпуза піщана	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:204	Ірис плямистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:074	Комарівка італійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:088	Льодовичник Вествуда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:046	Велетенський мурашиний лев західний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:221	Аскалаф строкатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:229	Мантіспа штирійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:054	Дозорець-імператор	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:101	Красуня блискуча кримська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:102	Красуня-діва	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:132	Стрілка озброєна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:143	Кордулегастер двозубчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:144	Кордулегастер кільчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:176	Стрілка Ліндена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:219	Левкоринія білолоба	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:249	Негаленія чудова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:254	Офіогомфус Цецилія	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:318	Зеленотілка північна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:328	Бабка перев’язана	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:053	Анадримадуза Ретовського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:093	Тріскачка ширококрила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:099	Коник-товстун	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:207	Ізофія непримітна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:208	Ізофія Зубовського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:279	Фолідоптера Фрівальдського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:283	Пилкохвіст Плігінського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:284	Пилкохвіст лісовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:285	Пилкохвіст скіфський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:286	Пилкохвіст український	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:299	Цвіркун візантійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:311	Дибка степова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:206	Ізоперла Прокопова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:220	Левктра кримська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:262	Оксієтира жовтовуса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:360	Іфігенела колючконога	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:361	Іфігенела Андрусова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:362	Іфігенела шаблінська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:364	Гмеліна Кузнецова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:366	Ніфаргогамарус середній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:367	Ніфаргус Вадима	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:356	Рак широкопалий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:357	Рак товстопалий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:358	Краб кам’яний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:365	Лісмата щетинконога	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:368	Краб мармуровий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:369	Краб прісноводний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:370	Тифлолігідіум сліпий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:359	Мізида зубчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:363	Мізида Варпаховського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:371	Осетер російський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:372	Осетер шип	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:373	Стерлядь прісноводна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:374	Севрюга звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:375	Осетер атлантичний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:413	Білуга звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:378	Вугор європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:376	Шемая кримська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:377	Бистрянка російська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:380	Синець звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:381	Клепець європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:382	Марена звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:383	Марена дніпровська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:384	Марена карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:385	Марена кримська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:386	Марена Валецького	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:393	Карась золотий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:396	Підуст звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:397	Підуст волзький	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:404	Гольян озерний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:406	Пічкур дунайський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:417	Ялець Данилевського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:418	В’язь звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:419	Ялець звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:426	Білоперий пічкур дністровський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:427	Вирезуб причорноморський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:428	Плітка паннонська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:437	Ялець-андруга європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:442	Рибець малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:440	Умбра звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:422	Минь річковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:402	Короткопера риба-присосок двоплямиста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:415	Риба-присосок товсторила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:416	Риба-присосок європейська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:421	Морський чорт європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:420	Кефаль рамада	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:387	Бичок-пуголовочок Браунера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:388	Бичок-пуголовок азовський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:389	Бичок-пуголовок зірчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:390	Бопс смугастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:391	Піскара бура	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:392	Піскара сіра	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:394	Бичок-каспіосома каспійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:398	Морська ластівка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:399	Хромогобіус чотирьохсмугий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:400	Гребінчастий губань золотистий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:401	Лаврак європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:403	Зубарик звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:405	Бичок Штайниця	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:407	"Бичок Букчича	uk	Бичок рись"	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021
+RDB-UA-Animals:408	Бичок паганель	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:409	Йорж носар	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:410	Йорж смугастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:414	Губань зелений	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:423	Пагель червоний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:424	Перкарина чорноморська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:425	Перкарина азовська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:430	Судак морський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:431	Судак волзький	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:432	Горбань темний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:433	Кам’яний окунь зебра	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:434	Зеленушка носата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:439	Трьохперка чорноголова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:441	Горбань світлий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:444	Чоп малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:445	Чоп звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:379	Камбала Кесслера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:412	Головатиця	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:429	Лосось чорноморський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:438	Харіус європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:395	Морський півень жовтий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:411	Морський коник довгорилий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:435	Морська голка тонкорила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:436	Морська голка товсторила	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:443	Сонцевик звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:446	Кумка жовточерева	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:447	Ропуха очеретяна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:450	Жаба прудка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:448	Тритон карпатський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:449	Тритон альпійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:451	Саламандра вогняна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:452	Тритон гребінчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:453	Тритон дунайський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:454	Тритон Кареліна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:455	Яструб коротконогий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:458	Гриф чорний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:462	Беркут	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:463	Підорлик великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:464	Могильник	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:465	Підорлик малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:466	Орел степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:473	Канюк степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:478	Змієїд	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:479	Лунь польовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:480	Лунь степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:481	Лунь лучний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:497	Сип білоголовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:499	Орлан-білохвіст	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:500	Орел-карлик	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:508	Шуліка чорний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:509	Шуліка рудий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:511	Стерв’ятник	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:519	Скопа	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:459	Нерозень	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:460	Гуска мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:469	Чернь білоока	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:471	Гоголь	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:484	Лебідь малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:507	Крех середній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:512	Чернь червонодзьоба	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:518	Савка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:533	Казарка червоновола	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:534	Пухівка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:540	Огар	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:472	Лежень	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:475	Пісочник морський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:476	Пісочник великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:492	Баранець великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:493	Дерихвіст степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:494	Дерихвіст лучний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:498	Кулик-сорока	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:501	Кулик-довгоніг	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:504	Мартин каспійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:505	Грицик великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:513	Кульон великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:514	Кульон середній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:515	Кульон тонкодзьобий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:531	Чоботар	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:535	Крячок малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:536	Крячок каспійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:544	Коловодник ставковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:477	Лелека чорний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:482	Голуб-синяк	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:483	Сиворакша	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:488	Балабан	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:489	Боривітер степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:490	Сапсан	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:506	Тетерук	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:541	Глушець	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:542	Орябок	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:461	Журавель степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:496	Журавель сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:516	Дрохва	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:543	Хохітва	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:456	Очеретянка прудка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:474	Жайворонок сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:486	Вівсянка лучна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:487	Вівсянка чорноголова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:502	Сорокопуд сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:503	Сорокопуд червоноголовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:510	Скеляр строкатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:520	Синиця біла	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:530	Тинівка альпійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:532	Золотомушка червоночуба	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:539	Шпак рожевий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:467	Чапля жовта	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:521	Пелікан кучерявий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:526	Косар	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:527	Коровайка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:485	Дятел білоспинний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:524	Дятел трипалий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:525	Жовна зелена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:528	Пірникоза червоношия	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:529	Пірникоза сірощока	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:491	Буревісник кочівний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:457	Сич волохатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:468	Сова болотяна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:470	Пугач	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:495	Сичик-горобець	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:517	Совка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:537	Сова бородата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:538	Сова довгохвоста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:545	Сипуха	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:522	Баклан чубатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:523	Баклан малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:546	Лось європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:549	Зубр	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:560	Кіт лісовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:565	Видра річкова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:566	Рись	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:570	Тюлень-монах	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:571	Горностай	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:572	Тхір степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:573	Норка європейська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:574	Тхір лісовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:615	Ведмідь бурий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:617	Перегузня	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:618	Корсак	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:553	Дельфін звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:592	Морська свиня	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:614	Афаліна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:548	Широковух європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:557	Кажан північний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:558	Кажан пізній	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:562	Нетопир скельний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:569	Довгокрил європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:575	Нічниця мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:576	Нічниця степова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:577	Нічниця довговуха	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:578	Нічниця гостровуха	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:579	Нічниця Брандта	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:580	Нічниця ставкова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:581	Нічниця водяна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:582	Нічниця триколірна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:583	Нічниця велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:584	Нічниця вусата	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:585	Нічниця Наттерера	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:589	Вечірниця велетенська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:590	Вечірниця мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:591	Вечірниця руда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:593	Нетопир білосмугий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:594	Нетопир Натузіуса	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:595	Нетопир малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:596	Нетопир пігмей	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:597	Вухань бурий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:598	Вухань сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:599	Підковоніс великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:600	Підковоніс малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:616	Лилик двоколірний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:561	Їжак вухатий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:564	Заєць білий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:559	Кінь дикий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:547	Тушканчик великий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:550	Полівка снігова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:551	Хом’як звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:555	Соня садова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:556	Сліпачок звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:563	Строкатка степова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:567	Бабак степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:568	Полівка татранська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:586	Сліпак білозубий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:588	Хом’ячок сірий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:601	Мишівка лісова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:602	Мишівка цимлянська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:603	Мишівка Нордмана	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:604	Мишівка Штранда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:606	Сліпак піщаний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:607	Сліпак буковинський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:608	Сліпак подільський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:609	Ховрах європейський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:610	Ховрах одеський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:611	Ховрах малий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:612	Ховрах крапчастий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:613	Ємуранчик звичайний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:552	Білозубка велика	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:554	Хохуля руська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:587	Кутора мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:605	Бурозубка альпійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:619	Мінога карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:620	Мінога українська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:621	Мідянка звичайна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:622	Ящірка Ліндгольма	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:623	Полоз каспійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:624	Полоз візерунковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:625	Полоз сарматський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:626	Ящірка зелена	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:627	Гекон кримський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:628	Жовтопуз безногий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:629	Гадюка степова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:630	Ескулапів полоз	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:631	Леопардовий полоз	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:633	Меризія азовська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:632	Азовець облямований	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:635	Бужанка гладенька	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:636	Бужанка складчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:637	Устриця їстівна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:639	Кулька кісточка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:634	Беззубка лебедина	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:638	Беззубка вузька	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:640	Перлівниця товста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:641	Скалочка карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:665	Скалочка крихітна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:666	Скалочка блискуча	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:654	Петрик свердлоподібний	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:656	Петрик таврійський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:644	Каспія Кніповича	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:655	Вежка льодяникова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:660	Водяничка інсубрійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:668	Кругловустик струмковий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:642	Аргна карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:643	Аріанта чорна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:645	Бескидниця аркадійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:646	Заслонниця деревна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:647	Заслонниця мала	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:648	Даудебардія коротконога	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:649	Даудебардія руда	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:650	Пупкалик пралісовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:651	Дробація банатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:652	Елія нагольняньська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:653	Бескидниця сутінкова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:657	Пралісниця північна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:658	Пралісниця струнка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:659	Пралісниця карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:661	Обжерка карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:662	Лищак степовий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:663	Лищак велетенський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:664	Круглозубка ущелинна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:667	Волохатик Любомирського	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:669	Простеномфалія карпатська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:670	Веретенка оманлива	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:671	Крихітка альпійська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:672	Крихітка скельова	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:673	Крихітка тризуба	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:674	Пелюшниця струнка	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:675	Бескидниця родоська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:676	Русинка тендітна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:677	Серуліна зубчаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:678	Бочівка шипаста	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:679	Таврінелятко бабуганське	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:680	Волохатик карпатський	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:681	Волохатик довговолосий	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:682	Циліндриця південна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:683	Закрутка вузькорота	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:684	Закрутка болотяна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:685	Закрутка трав’яна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:686	Вестія шляхетна	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA
+RDB-UA-Animals:687	Кришталівка кримська	Order of the Ministry of Ecology and Natural Resources of Ukraine № 29 as of 19.01.2021	uk	UA

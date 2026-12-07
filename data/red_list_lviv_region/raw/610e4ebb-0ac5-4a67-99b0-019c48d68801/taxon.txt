@@ -1,0 +1,404 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+LvivReg-RedList-UA-FAUNA:001	LvivReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+LvivReg-RedList-UA-FAUNA:002	LvivReg-RedList-UA-FAUNA:002	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+LvivReg-RedList-UA-FAUNA:003	LvivReg-RedList-UA-FAUNA:003	Bufotes viridis (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+LvivReg-RedList-UA-FAUNA:004	LvivReg-RedList-UA-FAUNA:004	Bombina variegata (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+LvivReg-RedList-UA-FAUNA:005	LvivReg-RedList-UA-FAUNA:005	Carabus irregularis Fabricius, 1792	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:006	LvivReg-RedList-UA-FAUNA:006	Liocola lugubris (Herbst, 1786)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+LvivReg-RedList-UA-FAUNA:007	LvivReg-RedList-UA-FAUNA:007	Eurythyrea austriaca (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+LvivReg-RedList-UA-FAUNA:008	LvivReg-RedList-UA-FAUNA:008	Pieris bryoniae (Hubner, 1806)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+LvivReg-RedList-UA-FAUNA:009	LvivReg-RedList-UA-FAUNA:009	Hipparchia hermione Linnaeus, 1764	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:010	LvivReg-RedList-UA-FAUNA:010	Scolitantides orion (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:011	LvivReg-RedList-UA-FAUNA:011	Glaucopsyche alexis (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:012	LvivReg-RedList-UA-FAUNA:012	Plebejus optilete (Knoch, 1781)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:013	LvivReg-RedList-UA-FAUNA:013	Arctia villica Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+LvivReg-RedList-UA-FAUNA:014	LvivReg-RedList-UA-FAUNA:014	Diachrysia chryson (Esper, 1789)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+LvivReg-RedList-UA-FAUNA:015	LvivReg-RedList-UA-FAUNA:015	Dolomedes plantarius (Clerck, 1757)	Animalia	Arthropoda	Arachnida	Araneae	Pisauridae	species
+LvivReg-RedList-UA-FAUNA:016	LvivReg-RedList-UA-FAUNA:016	Saloca kulczynskii Miller & Kratochv?l, 1939	Animalia	Arthropoda	Arachnida	Araneae	Linyphiidae	species
+LvivReg-RedList-UA-FAUNA:017	LvivReg-RedList-UA-FAUNA:017	Daudebardia rufa (Draparnaud, 1805)	Animalia	Mollusca	Gastropoda	Stylommatophora	Oxychilidae	species
+LvivReg-RedList-UA-FAUNA:018	LvivReg-RedList-UA-FAUNA:018	Daudebardia brevipes (Draparnaud, 1805)	Animalia	Mollusca	Gastropoda	Stylommatophora	Oxychilidae	species
+LvivReg-RedList-UA-FAUNA:019	LvivReg-RedList-UA-FAUNA:019	Lymnaea glutinosa (Muller, 1774)	Animalia	Mollusca	Gastropoda		Lymnaeidae	species
+LvivReg-RedList-UA-FAUNA:020	LvivReg-RedList-UA-FAUNA:020	Pisidium pulchellum (Jenyns, 1832)	Animalia	Mollusca	Bivalvia	Sphaeriida	Sphaeriidae	species
+LvivReg-RedList-UA-FAUNA:021	LvivReg-RedList-UA-FAUNA:021	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species
+LvivReg-RedList-UA-FAUNA:022	LvivReg-RedList-UA-FAUNA:022	Pseudanodonta complanata Rossmassler, 1835	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species
+LvivReg-RedList-UA-FAUNA:023	LvivReg-RedList-UA-FAUNA:023	Ophiogomphus cecilia (Fourcroy, 1785)	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+LvivReg-RedList-UA-FAUNA:024	LvivReg-RedList-UA-FAUNA:024	Leucorrhinia albifrons (Burmeister, 1832)	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+LvivReg-RedList-UA-FAUNA:025	LvivReg-RedList-UA-FAUNA:025	Leucorrhinia pectoralis Charpentier, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+LvivReg-RedList-UA-FAUNA:026	LvivReg-RedList-UA-FAUNA:026	Leucorrhinia caudalis Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+LvivReg-RedList-UA-FAUNA:027	LvivReg-RedList-UA-FAUNA:027	Sympecma braueri Yakobson & Bianki, 1904	Animalia	Arthropoda	Insecta	Odonata	Lestidae	species
+LvivReg-RedList-UA-FAUNA:028	LvivReg-RedList-UA-FAUNA:028	Aeshna viridis Eversmann, 1836	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+LvivReg-RedList-UA-FAUNA:029	LvivReg-RedList-UA-FAUNA:029	Gomphus flavipes Selys, 1837	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+LvivReg-RedList-UA-FAUNA:030	LvivReg-RedList-UA-FAUNA:030	Buprestis octoguttata Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+LvivReg-RedList-UA-FAUNA:031	LvivReg-RedList-UA-FAUNA:031	Carabus estreicheri (Fischer von Waldheim, 1822)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:032	LvivReg-RedList-UA-FAUNA:032	Carabus menetriesi (Hummel, 1827)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:033	LvivReg-RedList-UA-FAUNA:033	Carabus nitens Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:034	LvivReg-RedList-UA-FAUNA:034	Carabus clatratus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:035	LvivReg-RedList-UA-FAUNA:035	Carabus excellens Fabricius, 1798	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:036	LvivReg-RedList-UA-FAUNA:036	Carabus intricatus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+LvivReg-RedList-UA-FAUNA:037	LvivReg-RedList-UA-FAUNA:037	Dytiscus latissimus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+LvivReg-RedList-UA-FAUNA:038	LvivReg-RedList-UA-FAUNA:038	Eurythyrea quercus (Herbst, 1780)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+LvivReg-RedList-UA-FAUNA:039	LvivReg-RedList-UA-FAUNA:039	Cucujus cinnaberinus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Cucujidae	species
+LvivReg-RedList-UA-FAUNA:040	LvivReg-RedList-UA-FAUNA:040	Elater ferrugineus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Elateridae	species
+LvivReg-RedList-UA-FAUNA:041	LvivReg-RedList-UA-FAUNA:041	Ergates faber (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+LvivReg-RedList-UA-FAUNA:042	LvivReg-RedList-UA-FAUNA:042	Ovalisia rutilans (Fabricius, 1777)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+LvivReg-RedList-UA-FAUNA:043	LvivReg-RedList-UA-FAUNA:043	Protaetia aeruginosa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+LvivReg-RedList-UA-FAUNA:044	LvivReg-RedList-UA-FAUNA:044	Arctia festiva (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+LvivReg-RedList-UA-FAUNA:045	LvivReg-RedList-UA-FAUNA:045	Catocala promissa (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+LvivReg-RedList-UA-FAUNA:046	LvivReg-RedList-UA-FAUNA:046	Hemaris fuciformis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+LvivReg-RedList-UA-FAUNA:047	LvivReg-RedList-UA-FAUNA:047	Hyphoraia aulica (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+LvivReg-RedList-UA-FAUNA:048	LvivReg-RedList-UA-FAUNA:048	Lemonia dumi (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Brahmaeidae	species
+LvivReg-RedList-UA-FAUNA:049	LvivReg-RedList-UA-FAUNA:049	Lopinga achine (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:050	LvivReg-RedList-UA-FAUNA:050	Melitaea phoebe (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:051	LvivReg-RedList-UA-FAUNA:051	Minois dryas (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:052	LvivReg-RedList-UA-FAUNA:052	Neptis sappho (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:053	LvivReg-RedList-UA-FAUNA:053	Phyllodesma ilicifolium (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+LvivReg-RedList-UA-FAUNA:054	LvivReg-RedList-UA-FAUNA:054	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+LvivReg-RedList-UA-FAUNA:055	LvivReg-RedList-UA-FAUNA:055	Lycaena helle (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:056	LvivReg-RedList-UA-FAUNA:056	Phengaris alcon (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:057	LvivReg-RedList-UA-FAUNA:057	Polyommatus damon (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:058	LvivReg-RedList-UA-FAUNA:058	Polyommatus dorylas (Denis & Schifferm?ller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:059	LvivReg-RedList-UA-FAUNA:059	Euphydryas aurinia (Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:060	LvivReg-RedList-UA-FAUNA:060	Euphydryas maturna (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:061	LvivReg-RedList-UA-FAUNA:061	Maculinea teleius (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:062	LvivReg-RedList-UA-FAUNA:062	Maculinea nausithous (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:063	LvivReg-RedList-UA-FAUNA:063	Maculinea arion (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+LvivReg-RedList-UA-FAUNA:064	LvivReg-RedList-UA-FAUNA:064	Boloria aquilonaris (Stichel, 1908)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:065	LvivReg-RedList-UA-FAUNA:065	Boloria eunomia (Esper, 1800)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:066	LvivReg-RedList-UA-FAUNA:066	Saturnia pyri (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+LvivReg-RedList-UA-FAUNA:067	LvivReg-RedList-UA-FAUNA:067	Eriogaster catax (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+LvivReg-RedList-UA-FAUNA:068	LvivReg-RedList-UA-FAUNA:068	Mormo maura (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+LvivReg-RedList-UA-FAUNA:069	LvivReg-RedList-UA-FAUNA:069	Diachrysia zosimi (Hubner, 1822)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+LvivReg-RedList-UA-FAUNA:070	LvivReg-RedList-UA-FAUNA:070	Argynnis laodice Pallas, 1771	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+LvivReg-RedList-UA-FAUNA:071	LvivReg-RedList-UA-FAUNA:071	Romanogobio kesslerii (Dybowski, 1862)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+LvivReg-RedList-UA-FAUNA:072	LvivReg-RedList-UA-FAUNA:072	Carassius carassius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+LvivReg-RedList-UA-FAUNA:073	LvivReg-RedList-UA-FAUNA:073	Lota lota (Linnaeus, 1758)	Animalia	Chordata		Gadiformes	Lotidae	species
+LvivReg-RedList-UA-FAUNA:074	LvivReg-RedList-UA-FAUNA:074	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+LvivReg-RedList-UA-FAUNA:075	LvivReg-RedList-UA-FAUNA:075	Scardinius erythrophthalmus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+LvivReg-RedList-UA-FAUNA:076	LvivReg-RedList-UA-FAUNA:076	Botaurus stellaris (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+LvivReg-RedList-UA-FAUNA:077	LvivReg-RedList-UA-FAUNA:077	Ixobrychus minutus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+LvivReg-RedList-UA-FAUNA:078	LvivReg-RedList-UA-FAUNA:078	Nycticorax nycticorax (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+LvivReg-RedList-UA-FAUNA:079	LvivReg-RedList-UA-FAUNA:079	Ardea purpurea Linnaeus, 1766	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+LvivReg-RedList-UA-FAUNA:080	LvivReg-RedList-UA-FAUNA:080	Anser erythropus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:081	LvivReg-RedList-UA-FAUNA:081	Tadorna tadorna (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:082	LvivReg-RedList-UA-FAUNA:082	Anas strepera Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:083	LvivReg-RedList-UA-FAUNA:083	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:084	LvivReg-RedList-UA-FAUNA:084	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:085	LvivReg-RedList-UA-FAUNA:085	Mergus albellus Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+LvivReg-RedList-UA-FAUNA:086	LvivReg-RedList-UA-FAUNA:086	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+LvivReg-RedList-UA-FAUNA:087	LvivReg-RedList-UA-FAUNA:087	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+LvivReg-RedList-UA-FAUNA:088	LvivReg-RedList-UA-FAUNA:088	Circus pygargus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+LvivReg-RedList-UA-FAUNA:089	LvivReg-RedList-UA-FAUNA:089	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+LvivReg-RedList-UA-FAUNA:090	LvivReg-RedList-UA-FAUNA:090	Falco columbarius Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+LvivReg-RedList-UA-FAUNA:091	LvivReg-RedList-UA-FAUNA:091	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+LvivReg-RedList-UA-FAUNA:092	LvivReg-RedList-UA-FAUNA:092	Lyrurus tetrix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+LvivReg-RedList-UA-FAUNA:093	LvivReg-RedList-UA-FAUNA:093	Tetrastes bonasia (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+LvivReg-RedList-UA-FAUNA:094	LvivReg-RedList-UA-FAUNA:094	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+LvivReg-RedList-UA-FAUNA:095	LvivReg-RedList-UA-FAUNA:095	Charadrius hiaticula Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+LvivReg-RedList-UA-FAUNA:096	LvivReg-RedList-UA-FAUNA:096	Tringa nebularia (Gunnerus, 1767)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+LvivReg-RedList-UA-FAUNA:097	LvivReg-RedList-UA-FAUNA:097	Tringa ochropus Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+LvivReg-RedList-UA-FAUNA:098	LvivReg-RedList-UA-FAUNA:098	Gallinago media (Latham, 1787)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+LvivReg-RedList-UA-FAUNA:099	LvivReg-RedList-UA-FAUNA:099	Limosa limosa (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+LvivReg-RedList-UA-FAUNA:100	LvivReg-RedList-UA-FAUNA:100	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+LvivReg-RedList-UA-FAUNA:101	LvivReg-RedList-UA-FAUNA:101	Chlidonias niger (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+LvivReg-RedList-UA-FAUNA:102	LvivReg-RedList-UA-FAUNA:102	Columba oenas Linnaeus, 1758	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+LvivReg-RedList-UA-FAUNA:103	LvivReg-RedList-UA-FAUNA:103	Asio flammeus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+LvivReg-RedList-UA-FAUNA:104	LvivReg-RedList-UA-FAUNA:104	Otus scops (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+LvivReg-RedList-UA-FAUNA:105	LvivReg-RedList-UA-FAUNA:105	Caprimulgus europaeus Linnaeus, 1758	Animalia	Chordata	Aves	Caprimulgiformes	Caprimulgidae	species
+LvivReg-RedList-UA-FAUNA:106	LvivReg-RedList-UA-FAUNA:106	Merops apiaster Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Meropidae	species
+LvivReg-RedList-UA-FAUNA:107	LvivReg-RedList-UA-FAUNA:107	Merops superciliosus Linnaeus, 1766	Animalia	Chordata	Aves	Coraciiformes	Meropidae	species
+LvivReg-RedList-UA-FAUNA:108	LvivReg-RedList-UA-FAUNA:108	Coracias garrulus Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Coraciidae	species
+LvivReg-RedList-UA-FAUNA:109	LvivReg-RedList-UA-FAUNA:109	Picoides tridactylus (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+LvivReg-RedList-UA-FAUNA:110	LvivReg-RedList-UA-FAUNA:110	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+LvivReg-RedList-UA-FAUNA:111	LvivReg-RedList-UA-FAUNA:111	Luscinia svecica (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+LvivReg-RedList-UA-FAUNA:112	LvivReg-RedList-UA-FAUNA:112	Sylvia nisoria (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species
+LvivReg-RedList-UA-FAUNA:113	LvivReg-RedList-UA-FAUNA:113	Locustella naevia (Boddaert, 1783)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+LvivReg-RedList-UA-FAUNA:114	LvivReg-RedList-UA-FAUNA:114	Certhia brachydactyla C.L.Brehm, 1820	Animalia	Chordata	Aves	Passeriformes	Certhiidae	species
+LvivReg-RedList-UA-FAUNA:115	LvivReg-RedList-UA-FAUNA:115	Panurus biarmicus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Panuridae	species
+LvivReg-RedList-UA-FAUNA:116	LvivReg-RedList-UA-FAUNA:116	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+LvivReg-RedList-UA-FAUNA:117	LvivReg-RedList-UA-FAUNA:117	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+LvivReg-RedList-UA-FAUNA:118	LvivReg-RedList-UA-FAUNA:118	Crocidura leucodon (Hermann, 1780)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+LvivReg-RedList-UA-FAUNA:119	LvivReg-RedList-UA-FAUNA:119	Myotis myotis (Borkhausen, 1797)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:120	LvivReg-RedList-UA-FAUNA:120	Myotis brandtii (Eversmann, 1845)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:121	LvivReg-RedList-UA-FAUNA:121	Myotis mystacinus (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:122	LvivReg-RedList-UA-FAUNA:122	Plecotus auritus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:123	LvivReg-RedList-UA-FAUNA:123	Plecotus austriacus (Fischer, 1829)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:124	LvivReg-RedList-UA-FAUNA:124	Vespertilio murinus Linnaeus,1758	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:125	LvivReg-RedList-UA-FAUNA:125	Eptesicus nilssonii (Keyserling & Blasius, 1839)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+LvivReg-RedList-UA-FAUNA:126	LvivReg-RedList-UA-FAUNA:126	Spermophilus suslicus (Guldenstaedt, 1770)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+LvivReg-RedList-UA-FAUNA:127	LvivReg-RedList-UA-FAUNA:127	Sicista betulina (Pallas, 1779)	Animalia	Chordata	Mammalia	Rodentia	Dipodidae	species
+LvivReg-RedList-UA-FAUNA:128	LvivReg-RedList-UA-FAUNA:128	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+LvivReg-RedList-UA-FAUNA:129	LvivReg-RedList-UA-FAUNA:129	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+LvivReg-RedList-UA-FAUNA:130	LvivReg-RedList-UA-FAUNA:130	Glis glis (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+LvivReg-RedList-UA-FAUNA:131	LvivReg-RedList-UA-FAUNA:131	Alces alces (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+LvivReg-RedList-UA-FAUNA:132	LvivReg-RedList-UA-FAUNA:132	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LvivReg-RedList-UA-FAUNA:133	LvivReg-RedList-UA-FAUNA:133	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+LvivReg-RedList-UA-FAUNA:134	LvivReg-RedList-UA-FAUNA:134	Gagea spathacea (Hayne) Salisb.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+LvivReg-RedList-UA-FAUNA:135	LvivReg-RedList-UA-FAUNA:135	Angelica palustris (Besser) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:136	LvivReg-RedList-UA-FAUNA:136	Echium russicum J.F.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LvivReg-RedList-UA-FAUNA:137	LvivReg-RedList-UA-FAUNA:137	Carduus glaucinus Holub	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:138	LvivReg-RedList-UA-FAUNA:138	Jurinea arachnoidea Bunge	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:139	LvivReg-RedList-UA-FAUNA:139	Serratula lycopifolia (Vill.) A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:140	LvivReg-RedList-UA-FAUNA:140	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LvivReg-RedList-UA-FAUNA:141	LvivReg-RedList-UA-FAUNA:141	Asyneuma canescens (Waldst. & Kit.) Griseb. & Schenk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LvivReg-RedList-UA-FAUNA:142	LvivReg-RedList-UA-FAUNA:142	Hypericum elegans Steph. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+LvivReg-RedList-UA-FAUNA:143	LvivReg-RedList-UA-FAUNA:143	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:144	LvivReg-RedList-UA-FAUNA:144	Trinia multicaulis (Poir.) Schischk.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:145	LvivReg-RedList-UA-FAUNA:145	Salvia nutans L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:146	LvivReg-RedList-UA-FAUNA:146	Potamogeton obtusifolius Mert. & W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:147	LvivReg-RedList-UA-FAUNA:147	Caulinia minor (All.) Coss. & Germ.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+LvivReg-RedList-UA-FAUNA:148	LvivReg-RedList-UA-FAUNA:148	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LvivReg-RedList-UA-FAUNA:149	LvivReg-RedList-UA-FAUNA:149	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:150	LvivReg-RedList-UA-FAUNA:150	Pyrola minor L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:151	LvivReg-RedList-UA-FAUNA:151	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:152	LvivReg-RedList-UA-FAUNA:152	Alisma gramineum Lej.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species
+LvivReg-RedList-UA-FAUNA:153	LvivReg-RedList-UA-FAUNA:153	Elatine alsinastrum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+LvivReg-RedList-UA-FAUNA:154	LvivReg-RedList-UA-FAUNA:154	Galatella linosyris (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:155	LvivReg-RedList-UA-FAUNA:155	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+LvivReg-RedList-UA-FAUNA:156	LvivReg-RedList-UA-FAUNA:156	Naumburgia thyrsiflora (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LvivReg-RedList-UA-FAUNA:157	LvivReg-RedList-UA-FAUNA:157	Rubus saxatilis L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:158	LvivReg-RedList-UA-FAUNA:158	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:159	LvivReg-RedList-UA-FAUNA:159	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+LvivReg-RedList-UA-FAUNA:160	LvivReg-RedList-UA-FAUNA:160	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+LvivReg-RedList-UA-FAUNA:161	LvivReg-RedList-UA-FAUNA:161	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:162	LvivReg-RedList-UA-FAUNA:162	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:163	LvivReg-RedList-UA-FAUNA:163	Linum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+LvivReg-RedList-UA-FAUNA:164	LvivReg-RedList-UA-FAUNA:164	Linum perenne L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+LvivReg-RedList-UA-FAUNA:165	LvivReg-RedList-UA-FAUNA:165	Pulmonaria mollis Wulfen ex Hornem.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LvivReg-RedList-UA-FAUNA:166	LvivReg-RedList-UA-FAUNA:166	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LvivReg-RedList-UA-FAUNA:167	LvivReg-RedList-UA-FAUNA:167	Carex buekii Wimm.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:168	LvivReg-RedList-UA-FAUNA:168	Carex rhizina Blytt ex Lindblom	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:169	LvivReg-RedList-UA-FAUNA:169	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:170	LvivReg-RedList-UA-FAUNA:170	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:171	LvivReg-RedList-UA-FAUNA:171	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+LvivReg-RedList-UA-FAUNA:172	LvivReg-RedList-UA-FAUNA:172	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+LvivReg-RedList-UA-FAUNA:173	LvivReg-RedList-UA-FAUNA:173	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:174	LvivReg-RedList-UA-FAUNA:174	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:175	LvivReg-RedList-UA-FAUNA:175	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+LvivReg-RedList-UA-FAUNA:176	LvivReg-RedList-UA-FAUNA:176	Lathyrus pannonicus (Jacq.) Garcke	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:177	LvivReg-RedList-UA-FAUNA:177	Senecio umbrosus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:178	LvivReg-RedList-UA-FAUNA:178	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:179	LvivReg-RedList-UA-FAUNA:179	Gagea pratensis (Pers.) Dumort.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+LvivReg-RedList-UA-FAUNA:180	LvivReg-RedList-UA-FAUNA:180	Leopoldia comosa (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LvivReg-RedList-UA-FAUNA:181	LvivReg-RedList-UA-FAUNA:181	Calamagrostis pseudophragmites (Haller f.) Koeler	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:182	LvivReg-RedList-UA-FAUNA:182	Festuca filiformis Pourr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:183	LvivReg-RedList-UA-FAUNA:183	Festuca makutrensis Zapal.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:184	LvivReg-RedList-UA-FAUNA:184	Helictotrichon desertorum (Less.) Pilg.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:185	LvivReg-RedList-UA-FAUNA:185	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LvivReg-RedList-UA-FAUNA:186	LvivReg-RedList-UA-FAUNA:186	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:187	LvivReg-RedList-UA-FAUNA:187	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:188	LvivReg-RedList-UA-FAUNA:188	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:189	LvivReg-RedList-UA-FAUNA:189	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:190	LvivReg-RedList-UA-FAUNA:190	Ribes carpaticum Schultes	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Grossulariaceae	species
+LvivReg-RedList-UA-FAUNA:191	LvivReg-RedList-UA-FAUNA:191	Aconitum degenii Gayer	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:192	LvivReg-RedList-UA-FAUNA:192	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:193	LvivReg-RedList-UA-FAUNA:193	Ranunculus zapalowiczii Pacz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:194	LvivReg-RedList-UA-FAUNA:194	Rosa czackiana Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:195	LvivReg-RedList-UA-FAUNA:195	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:196	LvivReg-RedList-UA-FAUNA:196	Ledum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:197	LvivReg-RedList-UA-FAUNA:197	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:198	LvivReg-RedList-UA-FAUNA:198	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LvivReg-RedList-UA-FAUNA:199	LvivReg-RedList-UA-FAUNA:199	Carex juncella (Fr.) Th.Fr.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:200	LvivReg-RedList-UA-FAUNA:200	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LvivReg-RedList-UA-FAUNA:201	LvivReg-RedList-UA-FAUNA:201	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LvivReg-RedList-UA-FAUNA:202	LvivReg-RedList-UA-FAUNA:202	Aconitum bucovinense Zapal.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:203	LvivReg-RedList-UA-FAUNA:203	Aconitum variegatum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:204	LvivReg-RedList-UA-FAUNA:204	Asplenium viride Huds.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LvivReg-RedList-UA-FAUNA:205	LvivReg-RedList-UA-FAUNA:205	Atragene alpina L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:206	LvivReg-RedList-UA-FAUNA:206	Alyssum gmelinii Jord. & Fourr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:207	LvivReg-RedList-UA-FAUNA:207	Beckmannia eruciformis (L.) Host	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:208	LvivReg-RedList-UA-FAUNA:208	Dianthus armeria L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:209	LvivReg-RedList-UA-FAUNA:209	Dianthus membranaceus Borbas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:210	LvivReg-RedList-UA-FAUNA:210	Vicia pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:211	LvivReg-RedList-UA-FAUNA:211	Carex diandra Schrank	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:212	LvivReg-RedList-UA-FAUNA:212	Euphorbia sojakii (Chrtek & Krisa) Dubovik	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LvivReg-RedList-UA-FAUNA:213	LvivReg-RedList-UA-FAUNA:213	Ferulago sylvatica (Besser) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:214	LvivReg-RedList-UA-FAUNA:214	Galium rubioides L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+LvivReg-RedList-UA-FAUNA:215	LvivReg-RedList-UA-FAUNA:215	Glyceria declinata Breb.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:216	LvivReg-RedList-UA-FAUNA:216	Oenanthe banatica Heuff.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:217	LvivReg-RedList-UA-FAUNA:217	Orobanche alsatica Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:218	LvivReg-RedList-UA-FAUNA:218	Orobanche teucrii Holandre	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:219	LvivReg-RedList-UA-FAUNA:219	Phelipanche purpurea (Jacq.) Sojak	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:220	LvivReg-RedList-UA-FAUNA:220	Poa remota Forselles	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:221	LvivReg-RedList-UA-FAUNA:221	Potamogeton acutifolius Link ex Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:222	LvivReg-RedList-UA-FAUNA:222	Seseli libanotis (L.) W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:223	LvivReg-RedList-UA-FAUNA:223	Symphytum microcalyx Opiz	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LvivReg-RedList-UA-FAUNA:224	LvivReg-RedList-UA-FAUNA:224	Stellaria crassifolia Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:225	LvivReg-RedList-UA-FAUNA:225	Xanthoselinum alsaticum (L.) Schur	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:226	LvivReg-RedList-UA-FAUNA:226	Scirpus radicans Schkuhr	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:227	LvivReg-RedList-UA-FAUNA:227	Scirpoides holoschoenus (L.) Sojak	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:228	LvivReg-RedList-UA-FAUNA:228	Epipactis leptochila (Godfery) Godfery	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+LvivReg-RedList-UA-FAUNA:229	LvivReg-RedList-UA-FAUNA:229	Nepeta pannonica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:230	LvivReg-RedList-UA-FAUNA:230	Draba nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:231	LvivReg-RedList-UA-FAUNA:231	Ceratophyllum submersum L.	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+LvivReg-RedList-UA-FAUNA:232	LvivReg-RedList-UA-FAUNA:232	Potamogeton praelongus Wulfen	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:233	LvivReg-RedList-UA-FAUNA:233	Potamogeton friesii Rupr.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:234	LvivReg-RedList-UA-FAUNA:234	Teucrium scordium L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:235	LvivReg-RedList-UA-FAUNA:235	Teesdalia nudicaulis (L.) W.T.Aiton	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:236	LvivReg-RedList-UA-FAUNA:236	Hierochloe australis (Schrad.) Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:237	LvivReg-RedList-UA-FAUNA:237	Alisma lanceolatum With.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species
+LvivReg-RedList-UA-FAUNA:238	LvivReg-RedList-UA-FAUNA:238	Allium scorodoprasum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+LvivReg-RedList-UA-FAUNA:239	LvivReg-RedList-UA-FAUNA:239	Spergula morisonii Boreau	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:240	LvivReg-RedList-UA-FAUNA:240	Veronica spuria L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LvivReg-RedList-UA-FAUNA:241	LvivReg-RedList-UA-FAUNA:241	Helictotrichon schellianum (Hack.) Kitag.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:242	LvivReg-RedList-UA-FAUNA:242	Schoenus nigricans L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:243	LvivReg-RedList-UA-FAUNA:243	Orobanche elatior Sutton	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:244	LvivReg-RedList-UA-FAUNA:244	Orobanche lutea Baumg.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:245	LvivReg-RedList-UA-FAUNA:245	Batrachium aquatile (L.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:246	LvivReg-RedList-UA-FAUNA:246	Centaurea stricta Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:247	LvivReg-RedList-UA-FAUNA:247	Coronilla coronata L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:248	LvivReg-RedList-UA-FAUNA:248	Quercus petraea (Matt.) Liebl.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+LvivReg-RedList-UA-FAUNA:249	LvivReg-RedList-UA-FAUNA:249	Senecio schvetzovii Korsh., 1898	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:250	LvivReg-RedList-UA-FAUNA:250	Erysimum odoratum Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:251	LvivReg-RedList-UA-FAUNA:251	Melittis melissophyllum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:252	LvivReg-RedList-UA-FAUNA:252	Koeleria grandis S.Watson	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:253	LvivReg-RedList-UA-FAUNA:253	Trifolium ochroleucon Huds.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:254	LvivReg-RedList-UA-FAUNA:254	Bupleurum longifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:255	LvivReg-RedList-UA-FAUNA:255	Gypsophila fastigiata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:256	LvivReg-RedList-UA-FAUNA:256	Tilia platyphyllos Scop.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+LvivReg-RedList-UA-FAUNA:257	LvivReg-RedList-UA-FAUNA:257	Saxifraga tridactylites L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+LvivReg-RedList-UA-FAUNA:258	LvivReg-RedList-UA-FAUNA:258	Euphorbia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LvivReg-RedList-UA-FAUNA:259	LvivReg-RedList-UA-FAUNA:259	Nasturtium officinale R.Br.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:260	LvivReg-RedList-UA-FAUNA:260	Inula conyza DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:261	LvivReg-RedList-UA-FAUNA:261	Cirsium erisithales (Jacq.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:262	LvivReg-RedList-UA-FAUNA:262	Cirsium pannonicum (L.fil.) Link	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:263	LvivReg-RedList-UA-FAUNA:263	Cirsium decussatum Janka	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:264	LvivReg-RedList-UA-FAUNA:264	Primula acaulis (L.) Hill	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LvivReg-RedList-UA-FAUNA:265	LvivReg-RedList-UA-FAUNA:265	Mercurialis ovata Sternb. & Hoppe	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LvivReg-RedList-UA-FAUNA:266	LvivReg-RedList-UA-FAUNA:266	Galium bellatulum Klokov	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+LvivReg-RedList-UA-FAUNA:267	LvivReg-RedList-UA-FAUNA:267	Pleurospermum austriacum (L.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:268	LvivReg-RedList-UA-FAUNA:268	Typha shuttleworthii W.D.J.Koch & Sond.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+LvivReg-RedList-UA-FAUNA:269	LvivReg-RedList-UA-FAUNA:269	Thalictrum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:270	LvivReg-RedList-UA-FAUNA:270	Juncus atratus Krock.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+LvivReg-RedList-UA-FAUNA:271	LvivReg-RedList-UA-FAUNA:271	Crepis praemorsa (L.) Tausch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:272	LvivReg-RedList-UA-FAUNA:272	Scorzonera hispanica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:273	LvivReg-RedList-UA-FAUNA:273	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:274	LvivReg-RedList-UA-FAUNA:274	Peucedanum carvifolia Vill.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LvivReg-RedList-UA-FAUNA:275	LvivReg-RedList-UA-FAUNA:275	Sisymbrium strictissimum L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:276	LvivReg-RedList-UA-FAUNA:276	Viola palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LvivReg-RedList-UA-FAUNA:277	LvivReg-RedList-UA-FAUNA:277	Chamerion dodonaei (Vill.) Holub	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+LvivReg-RedList-UA-FAUNA:278	LvivReg-RedList-UA-FAUNA:278	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+LvivReg-RedList-UA-FAUNA:279	LvivReg-RedList-UA-FAUNA:279	Lathyrus palustris L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:280	LvivReg-RedList-UA-FAUNA:280	Lathyrus pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:281	LvivReg-RedList-UA-FAUNA:281	Rosa pimpinellifolia Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:282	LvivReg-RedList-UA-FAUNA:282	Dryopteris affinis (Lowe) Fraser-Jenk.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+LvivReg-RedList-UA-FAUNA:283	LvivReg-RedList-UA-FAUNA:283	Saxifraga paniculata Mill.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+LvivReg-RedList-UA-FAUNA:284	LvivReg-RedList-UA-FAUNA:284	Arnica montana L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:285	LvivReg-RedList-UA-FAUNA:285	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+LvivReg-RedList-UA-FAUNA:286	LvivReg-RedList-UA-FAUNA:286	Ajuga pyramidalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:287	LvivReg-RedList-UA-FAUNA:287	Alchemilla glabricaulis H.Lindb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:288	LvivReg-RedList-UA-FAUNA:288	Alchemilla glaucescens Wallr.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:289	LvivReg-RedList-UA-FAUNA:289	Allium carinatum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+LvivReg-RedList-UA-FAUNA:290	LvivReg-RedList-UA-FAUNA:290	Alopecurus arundinaceus Poir.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:291	LvivReg-RedList-UA-FAUNA:291	Alyssum montanum L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:292	LvivReg-RedList-UA-FAUNA:292	Androsace elongata L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LvivReg-RedList-UA-FAUNA:293	LvivReg-RedList-UA-FAUNA:293	Armeria vulgaris Willd.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+LvivReg-RedList-UA-FAUNA:294	LvivReg-RedList-UA-FAUNA:294	Arum alpinum Schott & Kotschy	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LvivReg-RedList-UA-FAUNA:295	LvivReg-RedList-UA-FAUNA:295	Athyrium distentifolium Tausch ex Opiz	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Athyriaceae	species
+LvivReg-RedList-UA-FAUNA:296	LvivReg-RedList-UA-FAUNA:296	Bolboschoenus yagara (Ohwi) Y.C.Yang & M.Zhan	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:297	LvivReg-RedList-UA-FAUNA:297	Bromopsis erecta (Huds.) Fourr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:298	LvivReg-RedList-UA-FAUNA:298	Bruckenthalia spiculifolia (Salisb.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:299	LvivReg-RedList-UA-FAUNA:299	Calamagrostis varia (Schrad.) Host	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:300	LvivReg-RedList-UA-FAUNA:300	Callitriche hamulata W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LvivReg-RedList-UA-FAUNA:301	LvivReg-RedList-UA-FAUNA:301	Callitriche stagnalis Scop.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LvivReg-RedList-UA-FAUNA:302	LvivReg-RedList-UA-FAUNA:302	Campanula abietina Griseb. & Schenk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LvivReg-RedList-UA-FAUNA:303	LvivReg-RedList-UA-FAUNA:303	Cardamine hirsuta L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:304	LvivReg-RedList-UA-FAUNA:304	Carex atherodes Spreng.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:305	LvivReg-RedList-UA-FAUNA:305	Carex bigelowii Torr. ex Schwein.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:306	LvivReg-RedList-UA-FAUNA:306	Carex demissa Hornem.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:307	LvivReg-RedList-UA-FAUNA:307	Carex ornithopoda Willd.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:308	LvivReg-RedList-UA-FAUNA:308	Carex stenophylla Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:309	LvivReg-RedList-UA-FAUNA:309	Carex supina Willd. ex Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:310	LvivReg-RedList-UA-FAUNA:310	Centaurea dominii (Dostal) Dubovik	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:311	LvivReg-RedList-UA-FAUNA:311	Centaurea mollis Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:312	LvivReg-RedList-UA-FAUNA:312	Crepis mollis (Jacq.) Asch.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:313	LvivReg-RedList-UA-FAUNA:313	Dactylorhiza ambigua (A.Kerner) H.Sundermann	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+LvivReg-RedList-UA-FAUNA:314	LvivReg-RedList-UA-FAUNA:314	Dactylorhiza aschersoniana (Hausskn.) Borbos et Soo	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+LvivReg-RedList-UA-FAUNA:315	LvivReg-RedList-UA-FAUNA:315	Dactylorhiza lapponica (Laest. ex Hartm.) Soo	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+LvivReg-RedList-UA-FAUNA:316	LvivReg-RedList-UA-FAUNA:316	Dactylorhiza pulchella (Druce) Aver.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+LvivReg-RedList-UA-FAUNA:317	LvivReg-RedList-UA-FAUNA:317	Dianthus borbasii Vandas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:318	LvivReg-RedList-UA-FAUNA:318	Dianthus superbus L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:319	LvivReg-RedList-UA-FAUNA:319	Elatine hydropiper L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+LvivReg-RedList-UA-FAUNA:320	LvivReg-RedList-UA-FAUNA:320	Erucastrum armoracioides (Czern. ex Turcz.) Cruchet	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:321	LvivReg-RedList-UA-FAUNA:321	Erysimum diffusum Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:322	LvivReg-RedList-UA-FAUNA:322	Euphorbia seguieriana Neck.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LvivReg-RedList-UA-FAUNA:323	LvivReg-RedList-UA-FAUNA:323	Festuca psammophila (Hack. ex Celak.) Fritsch	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:324	LvivReg-RedList-UA-FAUNA:324	Galium polonicum Blocki	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+LvivReg-RedList-UA-FAUNA:325	LvivReg-RedList-UA-FAUNA:325	Galium rotundifolium L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+LvivReg-RedList-UA-FAUNA:326	LvivReg-RedList-UA-FAUNA:326	Gentianella lutescens (Velen.) Holub	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:327	LvivReg-RedList-UA-FAUNA:327	Glyceria nemoralis (R.Uechtr.) R.Uechtr. & Koern.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:328	LvivReg-RedList-UA-FAUNA:328	Groenlandia densa (L.) Fourr.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:329	LvivReg-RedList-UA-FAUNA:329	Hesperis candida Kit. ex Muggenb., Kanitz & Knapp	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LvivReg-RedList-UA-FAUNA:330	LvivReg-RedList-UA-FAUNA:330	Hylotelephium decumbens (Luc?) V.V.Byalt	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+LvivReg-RedList-UA-FAUNA:331	LvivReg-RedList-UA-FAUNA:331	Hylotelephium maximum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+LvivReg-RedList-UA-FAUNA:332	LvivReg-RedList-UA-FAUNA:332	Iris aphylla L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+LvivReg-RedList-UA-FAUNA:333	LvivReg-RedList-UA-FAUNA:333	Juncus alpinoarticulatus Chaix	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+LvivReg-RedList-UA-FAUNA:334	LvivReg-RedList-UA-FAUNA:334	Juncus squarrosus L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+LvivReg-RedList-UA-FAUNA:335	LvivReg-RedList-UA-FAUNA:335	Koeleria glauca (Spreng.) DC.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:336	LvivReg-RedList-UA-FAUNA:336	Lerchenfeldia flexuosa (L.) Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:337	LvivReg-RedList-UA-FAUNA:337	Luronium natans (L.) Raf.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species
+LvivReg-RedList-UA-FAUNA:338	LvivReg-RedList-UA-FAUNA:338	Najas major All.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+LvivReg-RedList-UA-FAUNA:339	LvivReg-RedList-UA-FAUNA:339	Orobanche alba Steph. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:340	LvivReg-RedList-UA-FAUNA:340	Orobanche coerulescens Stephan ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:341	LvivReg-RedList-UA-FAUNA:341	Orobanche gracilis Sm.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:342	LvivReg-RedList-UA-FAUNA:342	Orobanche picridis F.W.Schultz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:343	LvivReg-RedList-UA-FAUNA:343	Otites borysthenica (Gruner) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:344	LvivReg-RedList-UA-FAUNA:344	Phelipanche laevis (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LvivReg-RedList-UA-FAUNA:345	LvivReg-RedList-UA-FAUNA:345	Poa bulbosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:346	LvivReg-RedList-UA-FAUNA:346	Polypodium interjectum Shivas	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+LvivReg-RedList-UA-FAUNA:347	LvivReg-RedList-UA-FAUNA:347	Potamogeton compressus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:348	LvivReg-RedList-UA-FAUNA:348	Potentilla neumanniana Rchb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:349	LvivReg-RedList-UA-FAUNA:349	Potentilla pusilla Host	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:350	LvivReg-RedList-UA-FAUNA:350	Rosa caesia Smith	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:351	LvivReg-RedList-UA-FAUNA:351	Rosa frutetorum Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:352	LvivReg-RedList-UA-FAUNA:352	Rosa gallica L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:353	LvivReg-RedList-UA-FAUNA:353	Rosa glauca Pourr.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:354	LvivReg-RedList-UA-FAUNA:354	Rosa parviuscula Chrshan. & Lasebna	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:355	LvivReg-RedList-UA-FAUNA:355	Rosa porrectidens Chrshan. & Lasebna	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:356	LvivReg-RedList-UA-FAUNA:356	Rosa uncinella Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:357	LvivReg-RedList-UA-FAUNA:357	Scabiosa columbaria L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+LvivReg-RedList-UA-FAUNA:358	LvivReg-RedList-UA-FAUNA:358	Viola montana L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LvivReg-RedList-UA-FAUNA:359	LvivReg-RedList-UA-FAUNA:359	Silene dubia Herbich ex Rohrb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LvivReg-RedList-UA-FAUNA:360	LvivReg-RedList-UA-FAUNA:360	Stachys alpina L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:361	LvivReg-RedList-UA-FAUNA:361	Taraxacum polonicum Matecka & Soest	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:362	LvivReg-RedList-UA-FAUNA:362	Tephroseris czernjaevii (Minderova) Holub	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:363	LvivReg-RedList-UA-FAUNA:363	Tephroseris papposa (Rchb.) Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:364	LvivReg-RedList-UA-FAUNA:364	Tephroseris rivularis (Waldst. & Kit.) Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:365	LvivReg-RedList-UA-FAUNA:365	Thalictrum bauhini Crantz	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:366	LvivReg-RedList-UA-FAUNA:366	Trollius altissimus Crantz	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LvivReg-RedList-UA-FAUNA:367	LvivReg-RedList-UA-FAUNA:367	Gentianella amarella (L.) Borner	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:368	LvivReg-RedList-UA-FAUNA:368	Astragalus danicus Retz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:369	LvivReg-RedList-UA-FAUNA:369	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+LvivReg-RedList-UA-FAUNA:370	LvivReg-RedList-UA-FAUNA:370	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+LvivReg-RedList-UA-FAUNA:371	LvivReg-RedList-UA-FAUNA:371	Gymnocarpium robertianum (Hoffm.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+LvivReg-RedList-UA-FAUNA:372	LvivReg-RedList-UA-FAUNA:372	Hypericum humifusum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+LvivReg-RedList-UA-FAUNA:373	LvivReg-RedList-UA-FAUNA:373	Chamaecytisus lindemannii (Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:374	LvivReg-RedList-UA-FAUNA:374	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:375	LvivReg-RedList-UA-FAUNA:375	Eleocharis quinqueflora (Hartmann) O.Schwarz	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:376	LvivReg-RedList-UA-FAUNA:376	Viola persicifolia Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LvivReg-RedList-UA-FAUNA:377	LvivReg-RedList-UA-FAUNA:377	Viola epipsila Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LvivReg-RedList-UA-FAUNA:378	LvivReg-RedList-UA-FAUNA:378	Phyteuma orbiculare L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LvivReg-RedList-UA-FAUNA:379	LvivReg-RedList-UA-FAUNA:379	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:380	LvivReg-RedList-UA-FAUNA:380	Veronica austriaca L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LvivReg-RedList-UA-FAUNA:381	LvivReg-RedList-UA-FAUNA:381	Veronica orchidea Crantz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LvivReg-RedList-UA-FAUNA:382	LvivReg-RedList-UA-FAUNA:382	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+LvivReg-RedList-UA-FAUNA:383	LvivReg-RedList-UA-FAUNA:383	Verbascum phoeniceum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+LvivReg-RedList-UA-FAUNA:384	LvivReg-RedList-UA-FAUNA:384	Senecio paludosus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:385	LvivReg-RedList-UA-FAUNA:385	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:386	LvivReg-RedList-UA-FAUNA:386	Crepis sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LvivReg-RedList-UA-FAUNA:387	LvivReg-RedList-UA-FAUNA:387	Trifolium pannonicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LvivReg-RedList-UA-FAUNA:388	LvivReg-RedList-UA-FAUNA:388	Trientalis europaea L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LvivReg-RedList-UA-FAUNA:389	LvivReg-RedList-UA-FAUNA:389	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:390	LvivReg-RedList-UA-FAUNA:390	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:391	LvivReg-RedList-UA-FAUNA:391	Melica uniflora Retz.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LvivReg-RedList-UA-FAUNA:392	LvivReg-RedList-UA-FAUNA:392	Centaurium uliginosum (Waldst. & Kit.) Fritsch	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LvivReg-RedList-UA-FAUNA:393	LvivReg-RedList-UA-FAUNA:393	Pyrola media Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:394	LvivReg-RedList-UA-FAUNA:394	Phlomoides tuberosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LvivReg-RedList-UA-FAUNA:395	LvivReg-RedList-UA-FAUNA:395	Cotoneaster melanocarpus G.Lodd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LvivReg-RedList-UA-FAUNA:396	LvivReg-RedList-UA-FAUNA:396	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LvivReg-RedList-UA-FAUNA:397	LvivReg-RedList-UA-FAUNA:397	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:398	LvivReg-RedList-UA-FAUNA:398	Potamogeton gramineus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:399	LvivReg-RedList-UA-FAUNA:399	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LvivReg-RedList-UA-FAUNA:400	LvivReg-RedList-UA-FAUNA:400	Zannichellia palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LvivReg-RedList-UA-FAUNA:401	LvivReg-RedList-UA-FAUNA:401	Equisetum pratense Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+LvivReg-RedList-UA-FAUNA:402	LvivReg-RedList-UA-FAUNA:402	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+LvivReg-RedList-UA-FAUNA:403	LvivReg-RedList-UA-FAUNA:403	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

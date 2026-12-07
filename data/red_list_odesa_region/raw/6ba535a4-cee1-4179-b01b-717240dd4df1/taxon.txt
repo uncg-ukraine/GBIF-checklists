@@ -1,0 +1,615 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+OdesaReg-RedList-UA-FAUNA:001	OdesaReg-RedList-UA-FAUNA:001	Elaphe sauromates (Pallas, 1811)	Animalia	Chordata	Squamata		Colubridae	species
+OdesaReg-RedList-UA-FAUNA:002	OdesaReg-RedList-UA-FAUNA:002	Dolichophis caspius (Gmelin, 1789)	Animalia	Chordata	Squamata		Colubridae	species
+OdesaReg-RedList-UA-FAUNA:003	OdesaReg-RedList-UA-FAUNA:003	Zamenis longissimus (Laurenti, 1768)	Animalia	Chordata	Squamata		Colubridae	species
+OdesaReg-RedList-UA-FAUNA:004	OdesaReg-RedList-UA-FAUNA:004	Coronella austriaca Laurenti, 1768	Animalia	Chordata	Squamata		Colubridae	species
+OdesaReg-RedList-UA-FAUNA:005	OdesaReg-RedList-UA-FAUNA:005	Lacerta viridis (Laurenti, 1768)	Animalia	Chordata	Squamata		Lacertidae	species
+OdesaReg-RedList-UA-FAUNA:006	OdesaReg-RedList-UA-FAUNA:006	Podarcis tauricus (Pallas, 1814)	Animalia	Chordata	Squamata		Lacertidae	species
+OdesaReg-RedList-UA-FAUNA:007	OdesaReg-RedList-UA-FAUNA:007	Eremias arguta (Pallas, 1773)	Animalia	Chordata	Squamata		Lacertidae	species
+OdesaReg-RedList-UA-FAUNA:008	OdesaReg-RedList-UA-FAUNA:008	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+OdesaReg-RedList-UA-FAUNA:009	OdesaReg-RedList-UA-FAUNA:009	Bufo bufo (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+OdesaReg-RedList-UA-FAUNA:010	OdesaReg-RedList-UA-FAUNA:010	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+OdesaReg-RedList-UA-FAUNA:011	OdesaReg-RedList-UA-FAUNA:011	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+OdesaReg-RedList-UA-FAUNA:012	OdesaReg-RedList-UA-FAUNA:012	Pelobates fuscus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Pelobatidae	species
+OdesaReg-RedList-UA-FAUNA:013	OdesaReg-RedList-UA-FAUNA:013	Triturus dobrogicus (Kiritzescu, 1903)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+OdesaReg-RedList-UA-FAUNA:014	OdesaReg-RedList-UA-FAUNA:014	Lissotriton vulgaris (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+OdesaReg-RedList-UA-FAUNA:015	OdesaReg-RedList-UA-FAUNA:015	Olindias inexpectata (Ostroumov, 1896)	Animalia	Cnidaria	Hydrozoa	Limnomedusae	Olindiidae	species
+OdesaReg-RedList-UA-FAUNA:016	OdesaReg-RedList-UA-FAUNA:016	Moerisia maeotica (Ostroumoff, 1896)	Animalia	Cnidaria	Hydrozoa	Anthoathecata	Moerisiidae	species
+OdesaReg-RedList-UA-FAUNA:017	OdesaReg-RedList-UA-FAUNA:017	Sympetrum depressiusculum Selys, 1841	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+OdesaReg-RedList-UA-FAUNA:018	OdesaReg-RedList-UA-FAUNA:018	Hirudo verbana Carena, 1820	Animalia	Annelida	Clitellata	Arhynchobdellida	Hirudinidae	species
+OdesaReg-RedList-UA-FAUNA:019	OdesaReg-RedList-UA-FAUNA:019	Archaeobdella esmonti Grimm, 1876	Animalia	Annelida	Clitellata	Arhynchobdellida	Erpobdellidae	species
+OdesaReg-RedList-UA-FAUNA:020	OdesaReg-RedList-UA-FAUNA:020	Dina stschegolewi (Lukin & Epstein, 1960)	Animalia	Annelida	Clitellata	Arhynchobdellida	Erpobdellidae	species
+OdesaReg-RedList-UA-FAUNA:021	OdesaReg-RedList-UA-FAUNA:021	Trocheta subviridis Dutrochet, 1817	Animalia	Annelida	Clitellata	Arhynchobdellida	Erpobdellidae	species
+OdesaReg-RedList-UA-FAUNA:022	OdesaReg-RedList-UA-FAUNA:022	Laevicaspia lincta (Milaschewitsch, 1908)	Animalia	Mollusca	Gastropoda	Littorinimorpha	Hydrobiidae	species
+OdesaReg-RedList-UA-FAUNA:023	OdesaReg-RedList-UA-FAUNA:023	Hypanis laeviuscula (Eichwald, 1829)	Animalia	Mollusca	Bivalvia	Cardiida	Cardiidae	species
+OdesaReg-RedList-UA-FAUNA:024	OdesaReg-RedList-UA-FAUNA:024	Hypanis plicata (Eichwald, 1829)	Animalia	Mollusca	Bivalvia	Cardiida	Cardiidae	species
+OdesaReg-RedList-UA-FAUNA:025	OdesaReg-RedList-UA-FAUNA:025	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species
+OdesaReg-RedList-UA-FAUNA:026	OdesaReg-RedList-UA-FAUNA:026	Ostrea edulis Linnaeus, 1758	Animalia	Mollusca	Bivalvia	Ostreida	Ostreidae	species
+OdesaReg-RedList-UA-FAUNA:027	OdesaReg-RedList-UA-FAUNA:027	Branchinecta ferox (Milne-Edwards, 1840)	Animalia	Arthropoda	Branchiopoda	Anostraca	Branchinectidae	species
+OdesaReg-RedList-UA-FAUNA:028	OdesaReg-RedList-UA-FAUNA:028	Branchinecta orientalis Sars, 1901	Animalia	Arthropoda	Branchiopoda	Anostraca	Branchinectidae	species
+OdesaReg-RedList-UA-FAUNA:029	OdesaReg-RedList-UA-FAUNA:029	Phallocryptus spinosa (Milne-Edwards, 1840)	Animalia	Arthropoda	Branchiopoda	Anostraca	Thamnocephalidae	species
+OdesaReg-RedList-UA-FAUNA:030	OdesaReg-RedList-UA-FAUNA:030	Branchinectella media (Schmankewitsch, 1873)	Animalia	Arthropoda	Branchiopoda	Anostraca	Chirocephalidae	species
+OdesaReg-RedList-UA-FAUNA:031	OdesaReg-RedList-UA-FAUNA:031	Colpocyclops longispinosus (Monchenko, 1974)	Animalia	Arthropoda	Copepoda	Cyclopoida	Halicyclopidae	species
+OdesaReg-RedList-UA-FAUNA:032	OdesaReg-RedList-UA-FAUNA:032	Katamysis warpachowskyi Sars, 1893	Animalia	Arthropoda	Malacostraca	Mysida	Mysidae	species
+OdesaReg-RedList-UA-FAUNA:033	OdesaReg-RedList-UA-FAUNA:033	Niphargogammarus intermedius (Carausu, 1943)	Animalia	Arthropoda	Malacostraca	Amphipoda	Pontogammaridae	species
+OdesaReg-RedList-UA-FAUNA:034	OdesaReg-RedList-UA-FAUNA:034	Iphigenella shablensis Carausu, 1943	Animalia	Arthropoda	Malacostraca	Amphipoda	Gammaridae	species
+OdesaReg-RedList-UA-FAUNA:035	OdesaReg-RedList-UA-FAUNA:035	Iphigenella acanthopoda Sars, 1896	Animalia	Arthropoda	Malacostraca	Amphipoda	Iphigenellidae	species
+OdesaReg-RedList-UA-FAUNA:036	OdesaReg-RedList-UA-FAUNA:036	Iphigenella andrussowi Sars, 1894	Animalia	Arthropoda	Malacostraca	Amphipoda	Gammaridae	species
+OdesaReg-RedList-UA-FAUNA:037	OdesaReg-RedList-UA-FAUNA:037	Diogenes pugilator (Roux, 1829)	Animalia	Arthropoda	Malacostraca	Decapoda	Diogenidae	species
+OdesaReg-RedList-UA-FAUNA:038	OdesaReg-RedList-UA-FAUNA:038	Eriphia verrucosa (Forskel, 1775)	Animalia	Arthropoda	Malacostraca	Decapoda	Eriphiidae	species
+OdesaReg-RedList-UA-FAUNA:039	OdesaReg-RedList-UA-FAUNA:039	Pachygrapsus marmoratus (Fabricius, 1787)	Animalia	Arthropoda	Malacostraca	Decapoda	Grapsidae	species
+OdesaReg-RedList-UA-FAUNA:040	OdesaReg-RedList-UA-FAUNA:040	Carcinus aestuarii Nardo, 1847	Animalia	Arthropoda	Malacostraca	Decapoda	Carcinidae	species
+OdesaReg-RedList-UA-FAUNA:041	OdesaReg-RedList-UA-FAUNA:041	Hemimysis anomala G.O.Sars, 1907	Animalia	Arthropoda	Malacostraca	Mysida	Mysidae	species
+OdesaReg-RedList-UA-FAUNA:042	OdesaReg-RedList-UA-FAUNA:042	Xantho poressa (Olivi, 1792)	Animalia	Arthropoda	Malacostraca	Decapoda	Xanthidae	species
+OdesaReg-RedList-UA-FAUNA:043	OdesaReg-RedList-UA-FAUNA:043	Scutigera coleoptrata (Linnaeus, 1758)	Animalia	Arthropoda	Chilopoda	Scutigeromorpha	Scutigeridae	species
+OdesaReg-RedList-UA-FAUNA:044	OdesaReg-RedList-UA-FAUNA:044	Coenagrion ornatum Selys, 1850	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+OdesaReg-RedList-UA-FAUNA:045	OdesaReg-RedList-UA-FAUNA:045	Erythromma lindenii (Selys, 1840)	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+OdesaReg-RedList-UA-FAUNA:046	OdesaReg-RedList-UA-FAUNA:046	Anax imperator Leach, 1815	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+OdesaReg-RedList-UA-FAUNA:047	OdesaReg-RedList-UA-FAUNA:047	Sympetrum pedemontanum O.F.Muller, 1766	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+OdesaReg-RedList-UA-FAUNA:048	OdesaReg-RedList-UA-FAUNA:048	Empusa fasciata Brulle, 1832	Animalia	Arthropoda	Insecta	Mantodea	Empusidae	species
+OdesaReg-RedList-UA-FAUNA:049	OdesaReg-RedList-UA-FAUNA:049	Iris polystictica (Fischer-Waldheim, 1846)	Animalia	Arthropoda	Insecta	Mantodea	Eremiaphilidae	species
+OdesaReg-RedList-UA-FAUNA:050	OdesaReg-RedList-UA-FAUNA:050	Bolivaria brachyptera (Pallas, 1773)	Animalia	Arthropoda	Insecta	Mantodea	Rivetinidae	species
+OdesaReg-RedList-UA-FAUNA:051	OdesaReg-RedList-UA-FAUNA:051	Poecilimon ukrainicus Bey-Bienko, 1951	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species
+OdesaReg-RedList-UA-FAUNA:052	OdesaReg-RedList-UA-FAUNA:052	Saga pedo (Pallas, 1771)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species
+OdesaReg-RedList-UA-FAUNA:053	OdesaReg-RedList-UA-FAUNA:053	Callimenus multituberculatus (Fischer-Waldheim, 1833)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species
+OdesaReg-RedList-UA-FAUNA:054	OdesaReg-RedList-UA-FAUNA:054	Palingenia longicauda (Olivier, 1791)	Animalia	Arthropoda	Insecta	Ephemeroptera	Palingeniidae	species
+OdesaReg-RedList-UA-FAUNA:055	OdesaReg-RedList-UA-FAUNA:055	Porphyrophora polonica (Linneaeus, 1758)	Animalia	Arthropoda	Insecta	Hemiptera	Margarodidae	species
+OdesaReg-RedList-UA-FAUNA:056	OdesaReg-RedList-UA-FAUNA:056	Aphelocheirus aestivalis (Fabricius, 1794)	Animalia	Arthropoda	Insecta	Hemiptera	Aphelocheiridae	species
+OdesaReg-RedList-UA-FAUNA:057	OdesaReg-RedList-UA-FAUNA:057	Cephalota besseri (Dejean, 1826)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:058	OdesaReg-RedList-UA-FAUNA:058	Calosoma sycophanta (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:059	OdesaReg-RedList-UA-FAUNA:059	Carabus estreicheri (Fischer von Waldheim, 1822)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:060	OdesaReg-RedList-UA-FAUNA:060	Cerocoma schreberi Fabricius, 1781	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+OdesaReg-RedList-UA-FAUNA:061	OdesaReg-RedList-UA-FAUNA:061	Parazuphium chevrolatii (Laporte, 1833)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:062	OdesaReg-RedList-UA-FAUNA:062	Carterus dama (Rossi, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:063	OdesaReg-RedList-UA-FAUNA:063	Orectochilus villosus (Muller, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Gyrinidae	species
+OdesaReg-RedList-UA-FAUNA:064	OdesaReg-RedList-UA-FAUNA:064	Emus hirtus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+OdesaReg-RedList-UA-FAUNA:065	OdesaReg-RedList-UA-FAUNA:065	Tasgius pliginskii (Bernhauer, 1915)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+OdesaReg-RedList-UA-FAUNA:066	OdesaReg-RedList-UA-FAUNA:066	Bolbelasmus unicornis (Schrank, 1789)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species
+OdesaReg-RedList-UA-FAUNA:067	OdesaReg-RedList-UA-FAUNA:067	Osmoderma barnabita (Motschulsky, 1845)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+OdesaReg-RedList-UA-FAUNA:068	OdesaReg-RedList-UA-FAUNA:068	Lucanus cervus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+OdesaReg-RedList-UA-FAUNA:069	OdesaReg-RedList-UA-FAUNA:069	Purpuricenus kaehleri (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+OdesaReg-RedList-UA-FAUNA:070	OdesaReg-RedList-UA-FAUNA:070	Dorcadion equestre (Laxmann, 1770)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+OdesaReg-RedList-UA-FAUNA:071	OdesaReg-RedList-UA-FAUNA:071	Aromia moschata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+OdesaReg-RedList-UA-FAUNA:072	OdesaReg-RedList-UA-FAUNA:072	Morimus funereus (Mulsant, 1863)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+OdesaReg-RedList-UA-FAUNA:073	OdesaReg-RedList-UA-FAUNA:073	Eurythyrea aurata (Pallas, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+OdesaReg-RedList-UA-FAUNA:074	OdesaReg-RedList-UA-FAUNA:074	Cucujus cinnaberinus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Cucujidae	species
+OdesaReg-RedList-UA-FAUNA:075	OdesaReg-RedList-UA-FAUNA:075	Elater ferrugineus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Elateridae	species
+OdesaReg-RedList-UA-FAUNA:076	OdesaReg-RedList-UA-FAUNA:076	Lestes macrostigma (Eversmann, 1836)	Animalia	Arthropoda	Insecta	Odonata	Lestidae	species
+OdesaReg-RedList-UA-FAUNA:077	OdesaReg-RedList-UA-FAUNA:077	Coenagrion scitulum (Rambur, 1842)	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+OdesaReg-RedList-UA-FAUNA:078	OdesaReg-RedList-UA-FAUNA:078	Cicindela nordmanni Chaudoir, 1848	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:079	OdesaReg-RedList-UA-FAUNA:079	Cicindela contorta Fischer von Waldheim, 1828	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:080	OdesaReg-RedList-UA-FAUNA:080	Cicindela trisignata Dejean, 1822	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+OdesaReg-RedList-UA-FAUNA:081	OdesaReg-RedList-UA-FAUNA:081	Agabus fuscipennis (Paykull, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:082	OdesaReg-RedList-UA-FAUNA:082	Agabus didymus (Olivier, 1795)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:083	OdesaReg-RedList-UA-FAUNA:083	Agabus biguttatus (Olivier, 1795)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:084	OdesaReg-RedList-UA-FAUNA:084	Agabus paludosus (Fabricius, 1801)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:085	OdesaReg-RedList-UA-FAUNA:085	Platambus maculatus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:086	OdesaReg-RedList-UA-FAUNA:086	Rhantus grapii (Gyllenhal, 1808)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:087	OdesaReg-RedList-UA-FAUNA:087	Rhantus latitans Sharp, 1882	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:088	OdesaReg-RedList-UA-FAUNA:088	Rhantus exsoletus (Forster, 1771)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:089	OdesaReg-RedList-UA-FAUNA:089	Colymbetes striatus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:090	OdesaReg-RedList-UA-FAUNA:090	Dytiscus circumcinctus Ahrens, 1811	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:091	OdesaReg-RedList-UA-FAUNA:091	Dytiscus marginalis Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:092	OdesaReg-RedList-UA-FAUNA:092	Hydroporus obscurus Sturm, 1835	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:093	OdesaReg-RedList-UA-FAUNA:093	Herophydrus musicus (Klug, 1834)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:094	OdesaReg-RedList-UA-FAUNA:094	Hydaticus grammicus (Germar, 1827)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:095	OdesaReg-RedList-UA-FAUNA:095	Hydroporus discretus Fairmaire et Brisout, 1859	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:096	OdesaReg-RedList-UA-FAUNA:096	Hydroporus memnonius Nicolai, 1822	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:097	OdesaReg-RedList-UA-FAUNA:097	Hydroporus palustris (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:098	OdesaReg-RedList-UA-FAUNA:098	Hydroporus pubescens (Gyllenhal, 1808)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:099	OdesaReg-RedList-UA-FAUNA:099	Hydroporus tristis (Paykull, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:100	OdesaReg-RedList-UA-FAUNA:100	Hygrotus enneagrammus (Ahrens, 1833)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:101	OdesaReg-RedList-UA-FAUNA:101	Hygrotus pallidulus (Aube, 1850)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:102	OdesaReg-RedList-UA-FAUNA:102	Hygrotus parallelogrammus (Ahrens, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:103	OdesaReg-RedList-UA-FAUNA:103	Hygrotus quinquelineatus (Zetterstedt, 1828)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:104	OdesaReg-RedList-UA-FAUNA:104	Hygrotus versicolor (Schaller, 1783)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:105	OdesaReg-RedList-UA-FAUNA:105	Ilybius chalconatus (Panzer, 1796)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:106	OdesaReg-RedList-UA-FAUNA:106	Ilybius similis Thomson, 1856	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:107	OdesaReg-RedList-UA-FAUNA:107	Laccophilus hyalinus (De Geer, 1774)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:108	OdesaReg-RedList-UA-FAUNA:108	Nebrioporus ceresyi (Aube, 1838)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+OdesaReg-RedList-UA-FAUNA:109	OdesaReg-RedList-UA-FAUNA:109	Haliplus flavicollis Sturm, 1834	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:110	OdesaReg-RedList-UA-FAUNA:110	Haliplus fulvicollis Erichson, 1837	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:111	OdesaReg-RedList-UA-FAUNA:111	Haliplus fulvus (Fabricius, 1801)	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:112	OdesaReg-RedList-UA-FAUNA:112	Haliplus furcatus Seidlitz, 1887	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:113	OdesaReg-RedList-UA-FAUNA:113	Haliplus heydeni Wehcke, 1875	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:114	OdesaReg-RedList-UA-FAUNA:114	Haliplus immaculatus Gerhardt,1877	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:115	OdesaReg-RedList-UA-FAUNA:115	Haliplus lineaticollis (Marsham, 1802)	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:116	OdesaReg-RedList-UA-FAUNA:116	Haliplus maculatus Motschulsky, 1860	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:117	OdesaReg-RedList-UA-FAUNA:117	Haliplus obliquus (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:118	OdesaReg-RedList-UA-FAUNA:118	Haliplus sibiricus Motschulsky, 1860	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:119	OdesaReg-RedList-UA-FAUNA:119	Haliplus variegatus Sturm, 1834	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:120	OdesaReg-RedList-UA-FAUNA:120	Hygrobia hermanni (Fabriciusm 1775)	Animalia	Arthropoda	Insecta	Coleoptera	Hygrobiidae	species
+OdesaReg-RedList-UA-FAUNA:121	OdesaReg-RedList-UA-FAUNA:121	Aulonogyrus concinnus (Klug, 1834)	Animalia	Arthropoda	Insecta	Coleoptera	Gyrinidae	species
+OdesaReg-RedList-UA-FAUNA:122	OdesaReg-RedList-UA-FAUNA:122	Gyrinus caspius Menetries, 1832	Animalia	Arthropoda	Insecta	Coleoptera	Gyrinidae	species
+OdesaReg-RedList-UA-FAUNA:123	OdesaReg-RedList-UA-FAUNA:123	Gyrinus paykulli Ochs, 1937	Animalia	Arthropoda	Insecta	Coleoptera	Gyrinidae	species
+OdesaReg-RedList-UA-FAUNA:124	OdesaReg-RedList-UA-FAUNA:124	Gyrinus suffriani Scriba, 1855	Animalia	Arthropoda	Insecta	Coleoptera	Gyrinidae	species
+OdesaReg-RedList-UA-FAUNA:125	OdesaReg-RedList-UA-FAUNA:125	Ocypus brunnipes (Fabricius, 1781)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+OdesaReg-RedList-UA-FAUNA:126	OdesaReg-RedList-UA-FAUNA:126	Ocypus tenebricosus (Gravenhorst, 1846)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+OdesaReg-RedList-UA-FAUNA:127	OdesaReg-RedList-UA-FAUNA:127	Tasgius solskyi (Fauvel, 1875)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+OdesaReg-RedList-UA-FAUNA:128	OdesaReg-RedList-UA-FAUNA:128	Cerocoma schaefferi (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+OdesaReg-RedList-UA-FAUNA:129	OdesaReg-RedList-UA-FAUNA:129	Epicauta rufidorsum (Goeze, 1777)	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+OdesaReg-RedList-UA-FAUNA:130	OdesaReg-RedList-UA-FAUNA:130	Mylabris fabricii Sumakov, 1924	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+OdesaReg-RedList-UA-FAUNA:131	OdesaReg-RedList-UA-FAUNA:131	Clytra atraphaxidis (Pallas, 1773)	Animalia	Arthropoda	Insecta	Coleoptera	Chrysomelidae	species
+OdesaReg-RedList-UA-FAUNA:132	OdesaReg-RedList-UA-FAUNA:132	Exosoma collare (Hummel, 1825)	Animalia	Arthropoda	Insecta	Coleoptera	Chrysomelidae	species
+OdesaReg-RedList-UA-FAUNA:133	OdesaReg-RedList-UA-FAUNA:133	Brachycerus foveicollis Gyllenhal, 1833	Animalia	Arthropoda	Insecta	Coleoptera	Brachyceridae	species
+OdesaReg-RedList-UA-FAUNA:134	OdesaReg-RedList-UA-FAUNA:134	Plebejus pylaon (Fischer de Waldheim, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+OdesaReg-RedList-UA-FAUNA:135	OdesaReg-RedList-UA-FAUNA:135	Proterebia afra (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+OdesaReg-RedList-UA-FAUNA:136	OdesaReg-RedList-UA-FAUNA:136	Sрhex funerarіus Gussakovskіj, 1934	Animalia	Arthropoda	Insecta	Hymenoptera	Sphecidae	species
+OdesaReg-RedList-UA-FAUNA:137	OdesaReg-RedList-UA-FAUNA:137	Haliplus zacharenkoi Gramma, Prisny, 1973	Animalia	Arthropoda	Insecta	Coleoptera	Haliplidae	species
+OdesaReg-RedList-UA-FAUNA:138	OdesaReg-RedList-UA-FAUNA:138	Acherontia atropos (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+OdesaReg-RedList-UA-FAUNA:139	OdesaReg-RedList-UA-FAUNA:139	Aglia tau (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+OdesaReg-RedList-UA-FAUNA:140	OdesaReg-RedList-UA-FAUNA:140	Iphiclides podalirius (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+OdesaReg-RedList-UA-FAUNA:141	OdesaReg-RedList-UA-FAUNA:141	Papilio machaon (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+OdesaReg-RedList-UA-FAUNA:142	OdesaReg-RedList-UA-FAUNA:142	Brachycerus sinuatus (Olivier, 1807)	Animalia	Arthropoda	Insecta	Coleoptera	Brachyceridae	species
+OdesaReg-RedList-UA-FAUNA:143	OdesaReg-RedList-UA-FAUNA:143	Leucomigus candidatus (Pallas, 1771)	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+OdesaReg-RedList-UA-FAUNA:144	OdesaReg-RedList-UA-FAUNA:144	Acanthaclisis occitanica (Villers, 1789)	Animalia	Arthropoda	Insecta	Neuroptera	Myrmeleontidae	species
+OdesaReg-RedList-UA-FAUNA:145	OdesaReg-RedList-UA-FAUNA:145	Mantispa styriaca (Poda, 1761)	Animalia	Arthropoda	Insecta	Neuroptera	Mantispidae	species
+OdesaReg-RedList-UA-FAUNA:146	OdesaReg-RedList-UA-FAUNA:146	Zerynthia polyxena (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+OdesaReg-RedList-UA-FAUNA:147	OdesaReg-RedList-UA-FAUNA:147	Parnassius mnemosyne (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+OdesaReg-RedList-UA-FAUNA:148	OdesaReg-RedList-UA-FAUNA:148	Euchloe ausonia (Hubner, 1804)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+OdesaReg-RedList-UA-FAUNA:149	OdesaReg-RedList-UA-FAUNA:149	Zegris eupheme (Esper, 1805)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+OdesaReg-RedList-UA-FAUNA:150	OdesaReg-RedList-UA-FAUNA:150	Hamearis lucina (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Riodinidae	species
+OdesaReg-RedList-UA-FAUNA:151	OdesaReg-RedList-UA-FAUNA:151	Tomares nogelii (Herrich-Schaffer, 1851)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+OdesaReg-RedList-UA-FAUNA:152	OdesaReg-RedList-UA-FAUNA:152	Pseudophilotes bavius (Eversmann, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+OdesaReg-RedList-UA-FAUNA:153	OdesaReg-RedList-UA-FAUNA:153	Hipparchia statilinus (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+OdesaReg-RedList-UA-FAUNA:154	OdesaReg-RedList-UA-FAUNA:154	Marumba quercus (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+OdesaReg-RedList-UA-FAUNA:155	OdesaReg-RedList-UA-FAUNA:155	Hemaris tityus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+OdesaReg-RedList-UA-FAUNA:156	OdesaReg-RedList-UA-FAUNA:156	Proserpinus proserpina (Pallas, 1772)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+OdesaReg-RedList-UA-FAUNA:157	OdesaReg-RedList-UA-FAUNA:157	Saturnia pyri (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+OdesaReg-RedList-UA-FAUNA:158	OdesaReg-RedList-UA-FAUNA:158	Eudia pavonia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+OdesaReg-RedList-UA-FAUNA:159	OdesaReg-RedList-UA-FAUNA:159	Eudia spini (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+OdesaReg-RedList-UA-FAUNA:160	OdesaReg-RedList-UA-FAUNA:160	Catocala fraxini (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+OdesaReg-RedList-UA-FAUNA:161	OdesaReg-RedList-UA-FAUNA:161	Catocala sponsa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+OdesaReg-RedList-UA-FAUNA:162	OdesaReg-RedList-UA-FAUNA:162	Cucullia magnifica (Freyer, 1840)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+OdesaReg-RedList-UA-FAUNA:163	OdesaReg-RedList-UA-FAUNA:163	Cucullia argentina (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+OdesaReg-RedList-UA-FAUNA:164	OdesaReg-RedList-UA-FAUNA:164	Cucullia argentea (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+OdesaReg-RedList-UA-FAUNA:165	OdesaReg-RedList-UA-FAUNA:165	Periphanes delphinii (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+OdesaReg-RedList-UA-FAUNA:166	OdesaReg-RedList-UA-FAUNA:166	Zygaena laeta (Hubner, 1790)	Animalia	Arthropoda	Insecta	Lepidoptera	Zygaenidae	species
+OdesaReg-RedList-UA-FAUNA:167	OdesaReg-RedList-UA-FAUNA:167	Pachycephus cruentatus (Eversmann, 1847)	Animalia	Arthropoda	Insecta	Hymenoptera	Cephidae	species
+OdesaReg-RedList-UA-FAUNA:168	OdesaReg-RedList-UA-FAUNA:168	Archirileya inopinata Silvestri, 1920	Animalia	Arthropoda	Insecta	Hymenoptera	Eurytomidae	species
+OdesaReg-RedList-UA-FAUNA:169	OdesaReg-RedList-UA-FAUNA:169	Megascolia maculata (Drury, 1773)	Animalia	Arthropoda	Insecta	Hymenoptera	Scoliidae	species
+OdesaReg-RedList-UA-FAUNA:170	OdesaReg-RedList-UA-FAUNA:170	Discoelius zonalis (Panzer, 1801)	Animalia	Arthropoda	Insecta	Hymenoptera	Eumenidae	species
+OdesaReg-RedList-UA-FAUNA:171	OdesaReg-RedList-UA-FAUNA:171	Anoplius samariensis (Pallas, 1771)	Animalia	Arthropoda	Insecta	Hymenoptera	Pompilidae	species
+OdesaReg-RedList-UA-FAUNA:172	OdesaReg-RedList-UA-FAUNA:172	Ammophila sareptana Kohl, 1884	Animalia	Arthropoda	Insecta	Hymenoptera	Sphecidae	species
+OdesaReg-RedList-UA-FAUNA:173	OdesaReg-RedList-UA-FAUNA:173	Cerceris tuberculata (Villers, 1787)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+OdesaReg-RedList-UA-FAUNA:174	OdesaReg-RedList-UA-FAUNA:174	Larra anathema (Rossi, 1790)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+OdesaReg-RedList-UA-FAUNA:175	OdesaReg-RedList-UA-FAUNA:175	Stizus bipunctatus (Smith, 1856)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+OdesaReg-RedList-UA-FAUNA:176	OdesaReg-RedList-UA-FAUNA:176	Stizus fasciatus (Fabricius, 1781)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+OdesaReg-RedList-UA-FAUNA:177	OdesaReg-RedList-UA-FAUNA:177	Stizoides tridentatus (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+OdesaReg-RedList-UA-FAUNA:178	OdesaReg-RedList-UA-FAUNA:178	Melitturga clavicornis (Latreille, 1806)	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+OdesaReg-RedList-UA-FAUNA:179	OdesaReg-RedList-UA-FAUNA:179	Dasypoda spinigera Kohl, 1905	Animalia	Arthropoda	Insecta	Hymenoptera	Melittidae	species
+OdesaReg-RedList-UA-FAUNA:180	OdesaReg-RedList-UA-FAUNA:180	Xylocopa valga Gerstaecker, 1872	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:181	OdesaReg-RedList-UA-FAUNA:181	Xylocopa violacea (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:182	OdesaReg-RedList-UA-FAUNA:182	Xylocopa iris (Christ, 1791)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:183	OdesaReg-RedList-UA-FAUNA:183	Bombus muscorum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:184	OdesaReg-RedList-UA-FAUNA:184	Bombus fragrans (Pallas, 1771)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:185	OdesaReg-RedList-UA-FAUNA:185	Bombus argillaceus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:186	OdesaReg-RedList-UA-FAUNA:186	Bombus laesus Morawitz, 1875	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:187	OdesaReg-RedList-UA-FAUNA:187	Bombus zonatus Smith, 1854	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+OdesaReg-RedList-UA-FAUNA:188	OdesaReg-RedList-UA-FAUNA:188	Liometopum microcephalum (Panzer, 1798)	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+OdesaReg-RedList-UA-FAUNA:189	OdesaReg-RedList-UA-FAUNA:189	Satanas gigas (Eversmann, 1855)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+OdesaReg-RedList-UA-FAUNA:190	OdesaReg-RedList-UA-FAUNA:190	Asilus crabroniformis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+OdesaReg-RedList-UA-FAUNA:191	OdesaReg-RedList-UA-FAUNA:191	Eudontomyzon mariae Berg, 1931	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species
+OdesaReg-RedList-UA-FAUNA:192	OdesaReg-RedList-UA-FAUNA:192	Acipenser nudiventris Lovetsky, 1828	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:193	OdesaReg-RedList-UA-FAUNA:193	Acipenser ruthenus Linnaeus, 1758	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:194	OdesaReg-RedList-UA-FAUNA:194	Acipenser sturio Linnaeus, 1758	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:195	OdesaReg-RedList-UA-FAUNA:195	Acipenser gueldenstaedtii Brandt & Ratzeburg, 1833	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:196	OdesaReg-RedList-UA-FAUNA:196	Acipenser stellatus Pallas, 1771	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:197	OdesaReg-RedList-UA-FAUNA:197	Huso huso (Linnaeus, 1758)	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+OdesaReg-RedList-UA-FAUNA:198	OdesaReg-RedList-UA-FAUNA:198	Leuciscus leuciscus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:199	OdesaReg-RedList-UA-FAUNA:199	Rutilus frisii (Nordmann, 1840)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:200	OdesaReg-RedList-UA-FAUNA:200	Alburnoides rossicus Berg, 1924	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:201	OdesaReg-RedList-UA-FAUNA:201	Alburnus sarmaticus Freyhof & Kottelat, 2007	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:202	OdesaReg-RedList-UA-FAUNA:202	Barbus barbus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:203	OdesaReg-RedList-UA-FAUNA:203	Barbus borysthenicus Dybowski, 1862	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:204	OdesaReg-RedList-UA-FAUNA:204	Carassius carassius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+OdesaReg-RedList-UA-FAUNA:205	OdesaReg-RedList-UA-FAUNA:205	Umbra krameri Walbaum, 1792	Animalia	Chordata		Esociformes	Umbridae	species
+OdesaReg-RedList-UA-FAUNA:206	OdesaReg-RedList-UA-FAUNA:206	Salmo labrax Pallas, 1814	Animalia	Chordata		Salmoniformes	Salmonidae	species
+OdesaReg-RedList-UA-FAUNA:207	OdesaReg-RedList-UA-FAUNA:207	Hucho hucho Linnaeus, 1758	Animalia	Chordata		Salmoniformes	Salmonidae	species
+OdesaReg-RedList-UA-FAUNA:208	OdesaReg-RedList-UA-FAUNA:208	Lota lota (Linnaeus, 1758)	Animalia	Chordata		Gadiformes	Lotidae	species
+OdesaReg-RedList-UA-FAUNA:209	OdesaReg-RedList-UA-FAUNA:209	Liza ramada (Risso, 1827)	Animalia	Chordata		Mugiliformes	Mugilidae	species
+OdesaReg-RedList-UA-FAUNA:210	OdesaReg-RedList-UA-FAUNA:210	Lophius piscatorius Linnaeus, 1758	Animalia	Chordata		Lophiiformes	Lophiidae	species
+OdesaReg-RedList-UA-FAUNA:211	OdesaReg-RedList-UA-FAUNA:211	Zeus faber Linnaeus, 1758	Animalia	Chordata		Zeiformes	Zeidae	species
+OdesaReg-RedList-UA-FAUNA:212	OdesaReg-RedList-UA-FAUNA:212	Syngnathus variegatus Pallas, 1814	Animalia	Chordata		Syngnathiformes	Syngnathidae	species
+OdesaReg-RedList-UA-FAUNA:213	OdesaReg-RedList-UA-FAUNA:213	Syngnathus tenuirostris Rathke, 1837	Animalia	Chordata		Syngnathiformes	Syngnathidae	species
+OdesaReg-RedList-UA-FAUNA:214	OdesaReg-RedList-UA-FAUNA:214	Hippocampus guttulatus Cuvier, 1829	Animalia	Chordata		Syngnathiformes	Syngnathidae	species
+OdesaReg-RedList-UA-FAUNA:215	OdesaReg-RedList-UA-FAUNA:215	Chelidonichthys lucerna (Linnaeus, 1758)	Animalia	Chordata		Scorpaeniformes	Triglidae	species
+OdesaReg-RedList-UA-FAUNA:216	OdesaReg-RedList-UA-FAUNA:216	Dicentrarchus labrax (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Moronidae	species
+OdesaReg-RedList-UA-FAUNA:217	OdesaReg-RedList-UA-FAUNA:217	Serranus scriba (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Serranidae	species
+OdesaReg-RedList-UA-FAUNA:218	OdesaReg-RedList-UA-FAUNA:218	Sander marinus (Cuvier, 1828)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:219	OdesaReg-RedList-UA-FAUNA:219	Sander volgensis (Gmelin, 1789)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:220	OdesaReg-RedList-UA-FAUNA:220	Zingel zingel (Linnaeus, 1766)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:221	OdesaReg-RedList-UA-FAUNA:221	Zingel streber (Siebold, 1863)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:222	OdesaReg-RedList-UA-FAUNA:222	Percarina demidoffii Nordmann, 1840	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:223	OdesaReg-RedList-UA-FAUNA:223	Gymnocephalus baloni Holcik & Hensel, 1974	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:224	OdesaReg-RedList-UA-FAUNA:224	Gymnocephalus acerinus (Guldenstadt, 1774)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:225	OdesaReg-RedList-UA-FAUNA:225	Gymnocephalus schraetzer (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Percidae	species
+OdesaReg-RedList-UA-FAUNA:226	OdesaReg-RedList-UA-FAUNA:226	Pagellus erythrinus (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Sparidae	species
+OdesaReg-RedList-UA-FAUNA:227	OdesaReg-RedList-UA-FAUNA:227	Sciaena umbra Linnaeus, 1758	Animalia	Chordata		Perciformes	Sciaenidae	species
+OdesaReg-RedList-UA-FAUNA:228	OdesaReg-RedList-UA-FAUNA:228	Umbrina cirrosa (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Sciaenidae	species
+OdesaReg-RedList-UA-FAUNA:229	OdesaReg-RedList-UA-FAUNA:229	Ctenolabrus rupestris (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Labridae	species
+OdesaReg-RedList-UA-FAUNA:230	OdesaReg-RedList-UA-FAUNA:230	Lepadogaster lepadogaster (Bonnaterre, 1788)	Animalia	Chordata		Gobiesociformes	Gobiesocidae	species
+OdesaReg-RedList-UA-FAUNA:231	OdesaReg-RedList-UA-FAUNA:231	Lepadogaster candolii Risso, 1810	Animalia	Chordata		Gobiesociformes	Gobiesocidae	species
+OdesaReg-RedList-UA-FAUNA:232	OdesaReg-RedList-UA-FAUNA:232	Diplecogaster bimaculatus (Bonnaterre, 1788)	Animalia	Chordata		Gobiesociformes	Gobiesocidae	species
+OdesaReg-RedList-UA-FAUNA:233	OdesaReg-RedList-UA-FAUNA:233	Callionymus risso Lesueur, 1814	Animalia	Chordata		Perciformes	Callionymidae	species
+OdesaReg-RedList-UA-FAUNA:234	OdesaReg-RedList-UA-FAUNA:234	Callionymus pusillus Delaroche, 1809	Animalia	Chordata		Perciformes	Callionymidae	species
+OdesaReg-RedList-UA-FAUNA:235	OdesaReg-RedList-UA-FAUNA:235	Gobius paganellus Linnaeus, 1758	Animalia	Chordata		Perciformes	Gobiidae	species
+OdesaReg-RedList-UA-FAUNA:236	OdesaReg-RedList-UA-FAUNA:236	Gobius bucchichi Steindachner, 1870	Animalia	Chordata		Perciformes	Gobiidae	species
+OdesaReg-RedList-UA-FAUNA:237	OdesaReg-RedList-UA-FAUNA:237	Caspiosoma caspium (Kesssler, 1877)	Animalia	Chordata		Perciformes	Gobiidae	species
+OdesaReg-RedList-UA-FAUNA:238	OdesaReg-RedList-UA-FAUNA:238	Benthophiloides brauneri Beling & Iljin, 1927	Animalia	Chordata		Perciformes	Gobiidae	species
+OdesaReg-RedList-UA-FAUNA:239	OdesaReg-RedList-UA-FAUNA:239	Benthophilus stellatus (Sauvage, 1874)	Animalia	Chordata		Perciformes	Gobiidae	species
+OdesaReg-RedList-UA-FAUNA:240	OdesaReg-RedList-UA-FAUNA:240	Pelecanus crispus Bruch, 1832	Animalia	Chordata	Aves	Pelecaniformes	Pelecanidae	species
+OdesaReg-RedList-UA-FAUNA:241	OdesaReg-RedList-UA-FAUNA:241	Phalacrocorax pygmaeus (Pallas, 1773)	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae	species
+OdesaReg-RedList-UA-FAUNA:242	OdesaReg-RedList-UA-FAUNA:242	Ardeola ralloides (Scopoli, 1769)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+OdesaReg-RedList-UA-FAUNA:243	OdesaReg-RedList-UA-FAUNA:243	Platalea leucorodia Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species
+OdesaReg-RedList-UA-FAUNA:244	OdesaReg-RedList-UA-FAUNA:244	Plegadis falcinellus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species
+OdesaReg-RedList-UA-FAUNA:245	OdesaReg-RedList-UA-FAUNA:245	Ciconia nigra (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species
+OdesaReg-RedList-UA-FAUNA:246	OdesaReg-RedList-UA-FAUNA:246	Rufibrenta ruficollis (Pallas, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:247	OdesaReg-RedList-UA-FAUNA:247	Cygnus cygnus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:248	OdesaReg-RedList-UA-FAUNA:248	Tadorna ferruginea (Pallas, 1764)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:249	OdesaReg-RedList-UA-FAUNA:249	Tadorna tadorna (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:250	OdesaReg-RedList-UA-FAUNA:250	Anas strepera Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:251	OdesaReg-RedList-UA-FAUNA:251	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:252	OdesaReg-RedList-UA-FAUNA:252	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:253	OdesaReg-RedList-UA-FAUNA:253	Netta rufina (Pallas, 1773)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:254	OdesaReg-RedList-UA-FAUNA:254	Aythya nyroca (Guldenstadt, 1770)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:255	OdesaReg-RedList-UA-FAUNA:255	Bucephala clangula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:256	OdesaReg-RedList-UA-FAUNA:256	Mergus serrator Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+OdesaReg-RedList-UA-FAUNA:257	OdesaReg-RedList-UA-FAUNA:257	Pandion haliaetus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Pandionidae	species
+OdesaReg-RedList-UA-FAUNA:258	OdesaReg-RedList-UA-FAUNA:258	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:259	OdesaReg-RedList-UA-FAUNA:259	Circus cyaneus (Linnaeus, 1766)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:260	OdesaReg-RedList-UA-FAUNA:260	Circus macrourus (Gmelin, 1771)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:261	OdesaReg-RedList-UA-FAUNA:261	Circus pygargus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:262	OdesaReg-RedList-UA-FAUNA:262	Aquila clanga Pallas, 1811	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:263	OdesaReg-RedList-UA-FAUNA:263	Aquila heliaca Savigny, 1809	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:264	OdesaReg-RedList-UA-FAUNA:264	Haliaeetus allbicilla (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+OdesaReg-RedList-UA-FAUNA:265	OdesaReg-RedList-UA-FAUNA:265	Falco cherrug Gray, 1834	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+OdesaReg-RedList-UA-FAUNA:266	OdesaReg-RedList-UA-FAUNA:266	Falco peregrinus Tunstall, 1771	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+OdesaReg-RedList-UA-FAUNA:267	OdesaReg-RedList-UA-FAUNA:267	Falco naumanni Fleischer, 1818	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+OdesaReg-RedList-UA-FAUNA:268	OdesaReg-RedList-UA-FAUNA:268	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+OdesaReg-RedList-UA-FAUNA:269	OdesaReg-RedList-UA-FAUNA:269	Grus grus (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Gruidae	species
+OdesaReg-RedList-UA-FAUNA:270	OdesaReg-RedList-UA-FAUNA:270	Anthropoides virgo (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Gruidae	species
+OdesaReg-RedList-UA-FAUNA:271	OdesaReg-RedList-UA-FAUNA:271	Otis tarda Linnaeus, 1758	Animalia	Chordata	Aves	Otidiformes	Otididae	species
+OdesaReg-RedList-UA-FAUNA:272	OdesaReg-RedList-UA-FAUNA:272	Tetrax tetrax (Linnaeus, 1758)	Animalia	Chordata	Aves	Otidiformes	Otididae	species
+OdesaReg-RedList-UA-FAUNA:273	OdesaReg-RedList-UA-FAUNA:273	Burhinus oedicnemus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Burhinidae	species
+OdesaReg-RedList-UA-FAUNA:274	OdesaReg-RedList-UA-FAUNA:274	Charadrius hiaticula Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+OdesaReg-RedList-UA-FAUNA:275	OdesaReg-RedList-UA-FAUNA:275	Charadrius alexandrinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+OdesaReg-RedList-UA-FAUNA:276	OdesaReg-RedList-UA-FAUNA:276	Charadrius dubius Scopoli, 1786	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+OdesaReg-RedList-UA-FAUNA:277	OdesaReg-RedList-UA-FAUNA:277	Himantopus himantopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species
+OdesaReg-RedList-UA-FAUNA:278	OdesaReg-RedList-UA-FAUNA:278	Recurvirostra avosetta Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species
+OdesaReg-RedList-UA-FAUNA:279	OdesaReg-RedList-UA-FAUNA:279	Haematopus ostralegus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Haematopodidae	species
+OdesaReg-RedList-UA-FAUNA:280	OdesaReg-RedList-UA-FAUNA:280	Tringa stagnatilis (Bechstein, 1803)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+OdesaReg-RedList-UA-FAUNA:281	OdesaReg-RedList-UA-FAUNA:281	Gallinago media (Latham, 1787)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+OdesaReg-RedList-UA-FAUNA:282	OdesaReg-RedList-UA-FAUNA:282	Numenius tenuirostris Vieillot, 1817	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+OdesaReg-RedList-UA-FAUNA:283	OdesaReg-RedList-UA-FAUNA:283	Numenius arquata (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+OdesaReg-RedList-UA-FAUNA:284	OdesaReg-RedList-UA-FAUNA:284	Numenius phaeopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+OdesaReg-RedList-UA-FAUNA:285	OdesaReg-RedList-UA-FAUNA:285	Glareola pratincola (Linnaeus, 1766)	Animalia	Chordata	Aves	Charadriiformes	Glareolidae	species
+OdesaReg-RedList-UA-FAUNA:286	OdesaReg-RedList-UA-FAUNA:286	Glareola nordmanni Nordmann, 1842	Animalia	Chordata	Aves	Charadriiformes	Glareolidae	species
+OdesaReg-RedList-UA-FAUNA:287	OdesaReg-RedList-UA-FAUNA:287	Larus ichthyaetus Pallas, 1773	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+OdesaReg-RedList-UA-FAUNA:288	OdesaReg-RedList-UA-FAUNA:288	Gelochelidon nilotica (Gmelin, 1789)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+OdesaReg-RedList-UA-FAUNA:289	OdesaReg-RedList-UA-FAUNA:289	Sterna caspia Pallas, 1770	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+OdesaReg-RedList-UA-FAUNA:290	OdesaReg-RedList-UA-FAUNA:290	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+OdesaReg-RedList-UA-FAUNA:291	OdesaReg-RedList-UA-FAUNA:291	Columba oenas Linnaeus, 1758	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+OdesaReg-RedList-UA-FAUNA:292	OdesaReg-RedList-UA-FAUNA:292	Bubo bubo (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+OdesaReg-RedList-UA-FAUNA:293	OdesaReg-RedList-UA-FAUNA:293	Asio flammeus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+OdesaReg-RedList-UA-FAUNA:294	OdesaReg-RedList-UA-FAUNA:294	Otus scops (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+OdesaReg-RedList-UA-FAUNA:295	OdesaReg-RedList-UA-FAUNA:295	Tyto alba (Scopoli, 1769)	Animalia	Chordata	Aves	Strigiformes	Tytonidae	species
+OdesaReg-RedList-UA-FAUNA:296	OdesaReg-RedList-UA-FAUNA:296	Picus viridis Linnaeus, 1758	Animalia	Chordata	Aves	Piciformes	Picidae	species
+OdesaReg-RedList-UA-FAUNA:297	OdesaReg-RedList-UA-FAUNA:297	Calandrella cinerea (Gmelin, 1789)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+OdesaReg-RedList-UA-FAUNA:298	OdesaReg-RedList-UA-FAUNA:298	Lanius senator Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+OdesaReg-RedList-UA-FAUNA:299	OdesaReg-RedList-UA-FAUNA:299	Lanius excubitor Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+OdesaReg-RedList-UA-FAUNA:300	OdesaReg-RedList-UA-FAUNA:300	Sturnus roseus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Sturnidae	species
+OdesaReg-RedList-UA-FAUNA:301	OdesaReg-RedList-UA-FAUNA:301	Regulus regulus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Regulidae	species
+OdesaReg-RedList-UA-FAUNA:302	OdesaReg-RedList-UA-FAUNA:302	Monticola saxatilis (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+OdesaReg-RedList-UA-FAUNA:303	OdesaReg-RedList-UA-FAUNA:303	Parus cyanus Pallas, 1770	Animalia	Chordata	Aves	Passeriformes	Paridae	species
+OdesaReg-RedList-UA-FAUNA:304	OdesaReg-RedList-UA-FAUNA:304	Emberiza melanocephala Scopoli, 1769	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+OdesaReg-RedList-UA-FAUNA:305	OdesaReg-RedList-UA-FAUNA:305	Neomys anomalus (Cabrera, 1907)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+OdesaReg-RedList-UA-FAUNA:306	OdesaReg-RedList-UA-FAUNA:306	Myotis blythii (Tomes, 1857)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:307	OdesaReg-RedList-UA-FAUNA:307	Myotis nattereri (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:308	OdesaReg-RedList-UA-FAUNA:308	Myotis mystacinus (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:309	OdesaReg-RedList-UA-FAUNA:309	Myotis daubentonii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:310	OdesaReg-RedList-UA-FAUNA:310	Plecotus auritus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:311	OdesaReg-RedList-UA-FAUNA:311	Plecotus austriacus (Fischer, 1829)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:312	OdesaReg-RedList-UA-FAUNA:312	Nyctalus noctula (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:313	OdesaReg-RedList-UA-FAUNA:313	Nyctalus lasiopterus (Schreber, 1780)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:314	OdesaReg-RedList-UA-FAUNA:314	Pipistrellus pipistrellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:315	OdesaReg-RedList-UA-FAUNA:315	Pipistrellus kuhlii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+OdesaReg-RedList-UA-FAUNA:316	OdesaReg-RedList-UA-FAUNA:316	Spermophilus odessanus Nordmann, 1840	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+OdesaReg-RedList-UA-FAUNA:317	OdesaReg-RedList-UA-FAUNA:317	Cricetus cricetus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+OdesaReg-RedList-UA-FAUNA:318	OdesaReg-RedList-UA-FAUNA:318	Nothocricetulus migratorius (Pallas, 1773)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+OdesaReg-RedList-UA-FAUNA:319	OdesaReg-RedList-UA-FAUNA:319	Mustela erminea (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+OdesaReg-RedList-UA-FAUNA:320	OdesaReg-RedList-UA-FAUNA:320	Mustela lutreola Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+OdesaReg-RedList-UA-FAUNA:321	OdesaReg-RedList-UA-FAUNA:321	Mustela eversmanii Lesson, 1827	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+OdesaReg-RedList-UA-FAUNA:322	OdesaReg-RedList-UA-FAUNA:322	Mustela putorius Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+OdesaReg-RedList-UA-FAUNA:323	OdesaReg-RedList-UA-FAUNA:323	Lutra lutra Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+OdesaReg-RedList-UA-FAUNA:324	OdesaReg-RedList-UA-FAUNA:324	Felis silvestris Schreber, 1777	Animalia	Chordata	Mammalia	Carnivora	Felidae	species
+OdesaReg-RedList-UA-FAUNA:325	OdesaReg-RedList-UA-FAUNA:325	Tursiops truncatus (Montagu, 1821)	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species
+OdesaReg-RedList-UA-FAUNA:326	OdesaReg-RedList-UA-FAUNA:326	Phocoena phocoena (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Cetacea	Phocoenidae	species
+OdesaReg-RedList-UA-FAUNA:327	OdesaReg-RedList-UA-FAUNA:327	Delphinus delphis Linnaeus, 1758	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species
+OdesaReg-RedList-UA-FAUNA:328	OdesaReg-RedList-UA-FAUNA:328	Marsilea quadrifolia L.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae	species
+OdesaReg-RedList-UA-FAUNA:329	OdesaReg-RedList-UA-FAUNA:329	Pilularia globulifera L.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Marsileaceae	species
+OdesaReg-RedList-UA-FAUNA:330	OdesaReg-RedList-UA-FAUNA:330	Taxus baccata L.	Plantae	Tracheophyta	Pinopsida	Pinales	Taxaceae	species
+OdesaReg-RedList-UA-FAUNA:331	OdesaReg-RedList-UA-FAUNA:331	Ginkgo biloba L.	Plantae	Tracheophyta	Ginkgoopsida	Ginkgoales	Ginkgoaceae	species
+OdesaReg-RedList-UA-FAUNA:332	OdesaReg-RedList-UA-FAUNA:332	Allium regelianum A.Becker ex Iljin	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:333	OdesaReg-RedList-UA-FAUNA:333	Allium savranicum (Nyman) Oxner	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:334	OdesaReg-RedList-UA-FAUNA:334	Allium sphaeropodum Klokov	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:335	OdesaReg-RedList-UA-FAUNA:335	Allium ursinum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:336	OdesaReg-RedList-UA-FAUNA:336	Galanthus elwesii Hook.f.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:337	OdesaReg-RedList-UA-FAUNA:337	Galanthus nivalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:338	OdesaReg-RedList-UA-FAUNA:338	Leucojum aestivum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:339	OdesaReg-RedList-UA-FAUNA:339	Sternbergia colchiciflora Waldst. & Kit.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:340	OdesaReg-RedList-UA-FAUNA:340	Asparagus pallasii Miscz.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:341	OdesaReg-RedList-UA-FAUNA:341	Colchicum fominii Bordz.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species
+OdesaReg-RedList-UA-FAUNA:342	OdesaReg-RedList-UA-FAUNA:342	Carex liparocarpos Gaud.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:343	OdesaReg-RedList-UA-FAUNA:343	Carex secalina Willd. ex Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:344	OdesaReg-RedList-UA-FAUNA:344	Cladium mariscus (L.) Pohl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:345	OdesaReg-RedList-UA-FAUNA:345	Hyacinthella pallasiana (Steven) Losinsk.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:346	OdesaReg-RedList-UA-FAUNA:346	Ornithogalum amphibolum Zahar.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:347	OdesaReg-RedList-UA-FAUNA:347	Ornithogalum boucheanum (Kunth) Asch.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:348	OdesaReg-RedList-UA-FAUNA:348	Ornithogalum oreoides Zahar.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:349	OdesaReg-RedList-UA-FAUNA:349	Ornithogalum refractum Schlecht.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:350	OdesaReg-RedList-UA-FAUNA:350	Crocus heuffelianus Herb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:351	OdesaReg-RedList-UA-FAUNA:351	Crocus reticulatus Steven ex Adams	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:352	OdesaReg-RedList-UA-FAUNA:352	Gladiolus imbricatus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:353	OdesaReg-RedList-UA-FAUNA:353	Iris pontica Zapa?.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:354	OdesaReg-RedList-UA-FAUNA:354	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+OdesaReg-RedList-UA-FAUNA:355	OdesaReg-RedList-UA-FAUNA:355	Fritillaria montana Hoppe	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:356	OdesaReg-RedList-UA-FAUNA:356	Fritillaria ruthenica Wikstr.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:357	OdesaReg-RedList-UA-FAUNA:357	Lilium martagon L.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:358	OdesaReg-RedList-UA-FAUNA:358	Tulipa hypanica Klokov & Zoz	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:359	OdesaReg-RedList-UA-FAUNA:359	Tulipa quercetorum Klokov & Zoz	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:360	OdesaReg-RedList-UA-FAUNA:360	Tulipa schrenkii Regel	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+OdesaReg-RedList-UA-FAUNA:361	OdesaReg-RedList-UA-FAUNA:361	Anacamptis laxiflora (Lam.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:362	OdesaReg-RedList-UA-FAUNA:362	Anacamptis morio (L.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:363	OdesaReg-RedList-UA-FAUNA:363	Anacamptis palustris (Jacq.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:364	OdesaReg-RedList-UA-FAUNA:364	Angelica palustris (Besser) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:365	OdesaReg-RedList-UA-FAUNA:365	Cephalanthera damasonium (Mill.) Druce	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:366	OdesaReg-RedList-UA-FAUNA:366	Dactylorhiza incarnata (L.) Soу	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:367	OdesaReg-RedList-UA-FAUNA:367	Dactylorhiza majalis (Rchb.) P.F.Hunt & Summerhayes	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:368	OdesaReg-RedList-UA-FAUNA:368	Epipactis helleborine (L.) Crantz	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:369	OdesaReg-RedList-UA-FAUNA:369	Epipactis palustris (L.) Crantz	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:370	OdesaReg-RedList-UA-FAUNA:370	Epipactis purpurata Smith	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:371	OdesaReg-RedList-UA-FAUNA:371	Neottia nidus-avis (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:372	OdesaReg-RedList-UA-FAUNA:372	Orchis militaris L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:373	OdesaReg-RedList-UA-FAUNA:373	Platanthera bifolia (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:374	OdesaReg-RedList-UA-FAUNA:374	Platanthera chlorantha (Cust.) Rchb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+OdesaReg-RedList-UA-FAUNA:375	OdesaReg-RedList-UA-FAUNA:375	Chrysopogon gryllus (L.) Trin.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:376	OdesaReg-RedList-UA-FAUNA:376	Stipa asperella Klokov & Ossycznjuk	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:377	OdesaReg-RedList-UA-FAUNA:377	Stipa borysthenica Klokov ex Prokudin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:378	OdesaReg-RedList-UA-FAUNA:378	Stipa capillata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:379	OdesaReg-RedList-UA-FAUNA:379	Stipa dasyphylla (Czern. ex Lindem.) Trautv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:380	OdesaReg-RedList-UA-FAUNA:380	Stipa lessingiana Trin. & Rupr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:381	OdesaReg-RedList-UA-FAUNA:381	Stipa majalis Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:382	OdesaReg-RedList-UA-FAUNA:382	Stipa pennata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:383	OdesaReg-RedList-UA-FAUNA:383	Stipa pulcherrima K.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:384	OdesaReg-RedList-UA-FAUNA:384	Stipa tirsa Steven	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:385	OdesaReg-RedList-UA-FAUNA:385	Stipa ucrainica P.Smirn.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:386	OdesaReg-RedList-UA-FAUNA:386	Rhaponticum serratuloides (Georgi) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:387	OdesaReg-RedList-UA-FAUNA:387	Typha minima Funk.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+OdesaReg-RedList-UA-FAUNA:388	OdesaReg-RedList-UA-FAUNA:388	Astrodaucus littoralis (M.Bieb.) Drude	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:389	OdesaReg-RedList-UA-FAUNA:389	Bupleurum tenuissimum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:390	OdesaReg-RedList-UA-FAUNA:390	Palimbia salsa (L. f.) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:391	OdesaReg-RedList-UA-FAUNA:391	Trachomitum venetum (L.) Woodson	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+OdesaReg-RedList-UA-FAUNA:392	OdesaReg-RedList-UA-FAUNA:392	Carlina onopordifolia Besser ex Szafer, Kulcz. & Pawl.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:393	OdesaReg-RedList-UA-FAUNA:393	Doronicum hungaricum Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:394	OdesaReg-RedList-UA-FAUNA:394	Leucanthemella serotina (L.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:395	OdesaReg-RedList-UA-FAUNA:395	Gymnospermium odessanum (DC.) Takht.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Berberidaceae	species
+OdesaReg-RedList-UA-FAUNA:396	OdesaReg-RedList-UA-FAUNA:396	Crambe aspera M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:397	OdesaReg-RedList-UA-FAUNA:397	Crambe maritima L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:398	OdesaReg-RedList-UA-FAUNA:398	Crambe pinnatifida R. Br.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:399	OdesaReg-RedList-UA-FAUNA:399	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:400	OdesaReg-RedList-UA-FAUNA:400	Isatis littoralis Steven ex DC.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:401	OdesaReg-RedList-UA-FAUNA:401	Schivereckia podolica (Besser) Andrz.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:402	OdesaReg-RedList-UA-FAUNA:402	Lepidium syvaschicum Kleopow	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:403	OdesaReg-RedList-UA-FAUNA:403	Raphanus maritimus Smith	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:404	OdesaReg-RedList-UA-FAUNA:404	Dianthus bessarabicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:405	OdesaReg-RedList-UA-FAUNA:405	Dianthus hypanicus Andrz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:406	OdesaReg-RedList-UA-FAUNA:406	Eremogone cephalotes (M.Bieb.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:407	OdesaReg-RedList-UA-FAUNA:407	Gypsophila glomerata Pall. ex Adams	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:408	OdesaReg-RedList-UA-FAUNA:408	Moehringia hypanica Grynj & Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:409	OdesaReg-RedList-UA-FAUNA:409	Euonymus nanus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Celastrales	Celastraceae	species
+OdesaReg-RedList-UA-FAUNA:410	OdesaReg-RedList-UA-FAUNA:410	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+OdesaReg-RedList-UA-FAUNA:411	OdesaReg-RedList-UA-FAUNA:411	Euphorbia paralias L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+OdesaReg-RedList-UA-FAUNA:412	OdesaReg-RedList-UA-FAUNA:412	Euphorbia valdevillosocarpa Arvat & Nyar.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+OdesaReg-RedList-UA-FAUNA:413	OdesaReg-RedList-UA-FAUNA:413	Astragalus borysthenicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:414	OdesaReg-RedList-UA-FAUNA:414	Astragalus dasyanthus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:415	OdesaReg-RedList-UA-FAUNA:415	Astragalus excapus L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:416	OdesaReg-RedList-UA-FAUNA:416	Astragalus glaucus L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:417	OdesaReg-RedList-UA-FAUNA:417	Astragalus henningii (Steven) Boriss.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:418	OdesaReg-RedList-UA-FAUNA:418	Astragalus odessanus Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:419	OdesaReg-RedList-UA-FAUNA:419	Astragalus ponticus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:420	OdesaReg-RedList-UA-FAUNA:420	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:421	OdesaReg-RedList-UA-FAUNA:421	Valeriana exaltata J.C.Mikan	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+OdesaReg-RedList-UA-FAUNA:422	OdesaReg-RedList-UA-FAUNA:422	Sorbus torminalis Crantz	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:423	OdesaReg-RedList-UA-FAUNA:423	Helianthemum nummularium (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+OdesaReg-RedList-UA-FAUNA:424	OdesaReg-RedList-UA-FAUNA:424	Crambe pontica Steven ex Rupr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:425	OdesaReg-RedList-UA-FAUNA:425	Glaux maritima L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+OdesaReg-RedList-UA-FAUNA:426	OdesaReg-RedList-UA-FAUNA:426	Spiraea crenata L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:427	OdesaReg-RedList-UA-FAUNA:427	Hedysarum grandiflorum Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:428	OdesaReg-RedList-UA-FAUNA:428	Dictamnus albus L.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+OdesaReg-RedList-UA-FAUNA:429	OdesaReg-RedList-UA-FAUNA:429	Valeriana officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+OdesaReg-RedList-UA-FAUNA:430	OdesaReg-RedList-UA-FAUNA:430	Valeriana stolonifera Czern.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+OdesaReg-RedList-UA-FAUNA:431	OdesaReg-RedList-UA-FAUNA:431	Centaurea ruthenica Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:432	OdesaReg-RedList-UA-FAUNA:432	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:433	OdesaReg-RedList-UA-FAUNA:433	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:434	OdesaReg-RedList-UA-FAUNA:434	Crataegus ucrainica Pojark.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:435	OdesaReg-RedList-UA-FAUNA:435	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+OdesaReg-RedList-UA-FAUNA:436	OdesaReg-RedList-UA-FAUNA:436	Senecio borysthenicus (DC.) Andrz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:437	OdesaReg-RedList-UA-FAUNA:437	Dracocephalum ruyschiana L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+OdesaReg-RedList-UA-FAUNA:438	OdesaReg-RedList-UA-FAUNA:438	Ceratophyllum tanaiticum Sapegin	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:439	OdesaReg-RedList-UA-FAUNA:439	Tragopogon borystenicus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:440	OdesaReg-RedList-UA-FAUNA:440	Tragopogon ucrainicus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:441	OdesaReg-RedList-UA-FAUNA:441	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:442	OdesaReg-RedList-UA-FAUNA:442	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+OdesaReg-RedList-UA-FAUNA:443	OdesaReg-RedList-UA-FAUNA:443	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+OdesaReg-RedList-UA-FAUNA:444	OdesaReg-RedList-UA-FAUNA:444	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+OdesaReg-RedList-UA-FAUNA:445	OdesaReg-RedList-UA-FAUNA:445	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:446	OdesaReg-RedList-UA-FAUNA:446	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:447	OdesaReg-RedList-UA-FAUNA:447	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+OdesaReg-RedList-UA-FAUNA:448	OdesaReg-RedList-UA-FAUNA:448	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+OdesaReg-RedList-UA-FAUNA:449	OdesaReg-RedList-UA-FAUNA:449	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:450	OdesaReg-RedList-UA-FAUNA:450	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:451	OdesaReg-RedList-UA-FAUNA:451	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:452	OdesaReg-RedList-UA-FAUNA:452	Chroodactylon ramosum (Twaites) Hansgirg	Plantae	Rhodophyta	Stylonematophyceae	Stylonematales	Stylonemataceae	species
+OdesaReg-RedList-UA-FAUNA:453	OdesaReg-RedList-UA-FAUNA:453	Dasyopsis apiculata (C. Agardh) Zinova	Plantae	Rhodophyta	Florideophyceae	Ceramiales	Dasyaceae	species
+OdesaReg-RedList-UA-FAUNA:454	OdesaReg-RedList-UA-FAUNA:454	Batrachospermum gelatinosum (L.) DC.	Plantae	Rhodophyta	Florideophyceae	Batrachospermales	Batrachospermaceae	species
+OdesaReg-RedList-UA-FAUNA:455	OdesaReg-RedList-UA-FAUNA:455	Polysiphonia spinulosa Greville	Plantae	Rhodophyta	Florideophyceae	Ceramiales	Rhodomelaceae	species
+OdesaReg-RedList-UA-FAUNA:456	OdesaReg-RedList-UA-FAUNA:456	Peyssonnelia dubyi Crouan	Plantae	Rhodophyta	Florideophyceae	Peyssonneliales	Peyssonneliaceae	species
+OdesaReg-RedList-UA-FAUNA:457	OdesaReg-RedList-UA-FAUNA:457	Phyllophora crispa (Hudson) P.S.Dixon	Plantae	Rhodophyta	Florideophyceae	Gigartinales	Phyllophoraceae	species
+OdesaReg-RedList-UA-FAUNA:458	OdesaReg-RedList-UA-FAUNA:458	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+OdesaReg-RedList-UA-FAUNA:459	OdesaReg-RedList-UA-FAUNA:459	Spiraea hypericifolia L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:460	OdesaReg-RedList-UA-FAUNA:460	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+OdesaReg-RedList-UA-FAUNA:461	OdesaReg-RedList-UA-FAUNA:461	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:462	OdesaReg-RedList-UA-FAUNA:462	Rumex ucranicus Fisch.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+OdesaReg-RedList-UA-FAUNA:463	OdesaReg-RedList-UA-FAUNA:463	Caragana scythica (Kom.) Pojark.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:464	OdesaReg-RedList-UA-FAUNA:464	Chamaecytisus paczoskii (V.Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:465	OdesaReg-RedList-UA-FAUNA:465	Chamaecytisus rochelii (Wierzb.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:466	OdesaReg-RedList-UA-FAUNA:466	Genista scythica Pacz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:467	OdesaReg-RedList-UA-FAUNA:467	Genista tetragona Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:468	OdesaReg-RedList-UA-FAUNA:468	Glycyrrhiza glabra L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:469	OdesaReg-RedList-UA-FAUNA:469	Lathyrus venetus (Mill.) Wohlf.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:470	OdesaReg-RedList-UA-FAUNA:470	Securigera elegans (Pancic) Lassen	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:471	OdesaReg-RedList-UA-FAUNA:471	Frankenia pulverulenta L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Frankeniaceae	species
+OdesaReg-RedList-UA-FAUNA:472	OdesaReg-RedList-UA-FAUNA:472	Allium guttatum Steven	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+OdesaReg-RedList-UA-FAUNA:473	OdesaReg-RedList-UA-FAUNA:473	Hornungia petraea (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:474	OdesaReg-RedList-UA-FAUNA:474	Hymenolobus procumbens (L.) Nutt. ex Schinz & Thell.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:475	OdesaReg-RedList-UA-FAUNA:475	Arenaria leptoclados (Rchb.) Guss.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:476	OdesaReg-RedList-UA-FAUNA:476	Arenaria serpyllifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:477	OdesaReg-RedList-UA-FAUNA:477	Arenaria zozii Kleop.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:478	OdesaReg-RedList-UA-FAUNA:478	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:479	OdesaReg-RedList-UA-FAUNA:479	Thymus littoralis Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+OdesaReg-RedList-UA-FAUNA:480	OdesaReg-RedList-UA-FAUNA:480	Utricularia minor L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+OdesaReg-RedList-UA-FAUNA:481	OdesaReg-RedList-UA-FAUNA:481	Goniolimon graminifolium (Aiton) Boiss.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+OdesaReg-RedList-UA-FAUNA:482	OdesaReg-RedList-UA-FAUNA:482	Linum basarabicum (Savul. & Rayss) Klokov ex Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+OdesaReg-RedList-UA-FAUNA:483	OdesaReg-RedList-UA-FAUNA:483	Nymphoides peltata (S.G.Gmel.) O.Kuntze	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+OdesaReg-RedList-UA-FAUNA:484	OdesaReg-RedList-UA-FAUNA:484	Fraxinus ornus L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species
+OdesaReg-RedList-UA-FAUNA:485	OdesaReg-RedList-UA-FAUNA:485	Cymbochasma borysthenica (Pall. ex Schlecht.) Klokov &et Zoz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+OdesaReg-RedList-UA-FAUNA:486	OdesaReg-RedList-UA-FAUNA:486	Paeonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Paeoniaceae	species
+OdesaReg-RedList-UA-FAUNA:487	OdesaReg-RedList-UA-FAUNA:487	Glaucium flavum Crantz	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+OdesaReg-RedList-UA-FAUNA:488	OdesaReg-RedList-UA-FAUNA:488	Adonis vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:489	OdesaReg-RedList-UA-FAUNA:489	Adonis wolgensis Steven	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:490	OdesaReg-RedList-UA-FAUNA:490	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:491	OdesaReg-RedList-UA-FAUNA:491	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:492	OdesaReg-RedList-UA-FAUNA:492	Pulsatilla pratensis (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+OdesaReg-RedList-UA-FAUNA:493	OdesaReg-RedList-UA-FAUNA:493	Rhamnus tinctoria Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rhamnaceae	species
+OdesaReg-RedList-UA-FAUNA:494	OdesaReg-RedList-UA-FAUNA:494	Urtica kioviensis Rogow.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+OdesaReg-RedList-UA-FAUNA:495	OdesaReg-RedList-UA-FAUNA:495	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+OdesaReg-RedList-UA-FAUNA:496	OdesaReg-RedList-UA-FAUNA:496	Ceratophyllum submersum L.	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:497	OdesaReg-RedList-UA-FAUNA:497	Anthericum ramosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:498	OdesaReg-RedList-UA-FAUNA:498	Ornithogalum fimbriatum Willd.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:499	OdesaReg-RedList-UA-FAUNA:499	Polygonatum odoratum (Mill.) Druce	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:500	OdesaReg-RedList-UA-FAUNA:500	Bolboschoenus maritimus (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:501	OdesaReg-RedList-UA-FAUNA:501	Schoenus nigricans L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:502	OdesaReg-RedList-UA-FAUNA:502	Juncus acutiflorus L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+OdesaReg-RedList-UA-FAUNA:503	OdesaReg-RedList-UA-FAUNA:503	Bulbocodium versicolor (Ker Gawl.) Spreng.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species
+OdesaReg-RedList-UA-FAUNA:504	OdesaReg-RedList-UA-FAUNA:504	Colchicum ancyrense B.L.Burtt	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species
+OdesaReg-RedList-UA-FAUNA:505	OdesaReg-RedList-UA-FAUNA:505	Najas marina L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+OdesaReg-RedList-UA-FAUNA:506	OdesaReg-RedList-UA-FAUNA:506	Zostera marina L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Zosteraceae	species
+OdesaReg-RedList-UA-FAUNA:507	OdesaReg-RedList-UA-FAUNA:507	Zostera noltii Hornem.	Plantae	Tracheophyta	Liliopsida	Alismatales	Zosteraceae	species
+OdesaReg-RedList-UA-FAUNA:508	OdesaReg-RedList-UA-FAUNA:508	Elytrigia bessarabica (Savul. & Rayss) Holub	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:509	OdesaReg-RedList-UA-FAUNA:509	Elytrigia stipifolia (Trautv.) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:510	OdesaReg-RedList-UA-FAUNA:510	Koeleria moldavica M.Alexeenko	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:511	OdesaReg-RedList-UA-FAUNA:511	Melica chrysolepis Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+OdesaReg-RedList-UA-FAUNA:512	OdesaReg-RedList-UA-FAUNA:512	Typha grossheimii Pobed.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+OdesaReg-RedList-UA-FAUNA:513	OdesaReg-RedList-UA-FAUNA:513	Bufonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:514	OdesaReg-RedList-UA-FAUNA:514	Eryngium maritimum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:515	OdesaReg-RedList-UA-FAUNA:515	Ferula orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:516	OdesaReg-RedList-UA-FAUNA:516	Ferula tatarica Fisch. ex Spreng.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:517	OdesaReg-RedList-UA-FAUNA:517	Seseli peucedanifolium Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+OdesaReg-RedList-UA-FAUNA:518	OdesaReg-RedList-UA-FAUNA:518	Achillea neilreichii A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:519	OdesaReg-RedList-UA-FAUNA:519	Centaurea savranica Klok.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:520	OdesaReg-RedList-UA-FAUNA:520	Helichrysum arenarium (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:521	OdesaReg-RedList-UA-FAUNA:521	Leontodon danubialis Jacq.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:522	OdesaReg-RedList-UA-FAUNA:522	Alnus glutinosa (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+OdesaReg-RedList-UA-FAUNA:523	OdesaReg-RedList-UA-FAUNA:523	Heliotropium intermedium Andrz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Heliotropiaceae	species
+OdesaReg-RedList-UA-FAUNA:524	OdesaReg-RedList-UA-FAUNA:524	Onosma lipskyi Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+OdesaReg-RedList-UA-FAUNA:525	OdesaReg-RedList-UA-FAUNA:525	Rindera umbellata (Waldst. & Kit.) Bunge	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+OdesaReg-RedList-UA-FAUNA:526	OdesaReg-RedList-UA-FAUNA:526	Campanula glomerata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+OdesaReg-RedList-UA-FAUNA:527	OdesaReg-RedList-UA-FAUNA:527	Alyssum borzaeanum Nyar.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:528	OdesaReg-RedList-UA-FAUNA:528	Alyssum calycocarpum Rupr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:529	OdesaReg-RedList-UA-FAUNA:529	Alyssum savranicum Andrz.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+OdesaReg-RedList-UA-FAUNA:530	OdesaReg-RedList-UA-FAUNA:530	Cerastium schmalhauseni Pacz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:531	OdesaReg-RedList-UA-FAUNA:531	Dianthus lanceolatus Steven ex Eichw.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:532	OdesaReg-RedList-UA-FAUNA:532	Herniaria hirsuta L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:533	OdesaReg-RedList-UA-FAUNA:533	Kohlrauschia prolifera (L.) Kunth	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:534	OdesaReg-RedList-UA-FAUNA:534	Minuartia bilykiana Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:535	OdesaReg-RedList-UA-FAUNA:535	Minuartia hypanica Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:536	OdesaReg-RedList-UA-FAUNA:536	Otites artemisetorum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:537	OdesaReg-RedList-UA-FAUNA:537	Paronychia cephalotes (M.Bieb.) Besser	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:538	OdesaReg-RedList-UA-FAUNA:538	Silene hypanica Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:539	OdesaReg-RedList-UA-FAUNA:539	Salsola mutica C.A.Mey. ex Becker	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+OdesaReg-RedList-UA-FAUNA:540	OdesaReg-RedList-UA-FAUNA:540	Glinus lotoides L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Molluginaceae	species
+OdesaReg-RedList-UA-FAUNA:541	OdesaReg-RedList-UA-FAUNA:541	Fumana procumbens (Dunal) Gren. & Godr.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+OdesaReg-RedList-UA-FAUNA:542	OdesaReg-RedList-UA-FAUNA:542	Euphorbia peplis L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+OdesaReg-RedList-UA-FAUNA:543	OdesaReg-RedList-UA-FAUNA:543	Astragalus galegiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:544	OdesaReg-RedList-UA-FAUNA:544	Astragalus hypanicus Krytzka	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:545	OdesaReg-RedList-UA-FAUNA:545	Chamaecytisus kreczetoviczii (E.D.Wissjul.) Holub	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:546	OdesaReg-RedList-UA-FAUNA:546	Melilotus arenarius Grecescu	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:547	OdesaReg-RedList-UA-FAUNA:547	Ononis arvensis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:548	OdesaReg-RedList-UA-FAUNA:548	Ononis procurrens Wallr.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:549	OdesaReg-RedList-UA-FAUNA:549	Tetragonolobus maritimus (L.) Roth	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:550	OdesaReg-RedList-UA-FAUNA:550	Trifolium vesiculosum Savi	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:551	OdesaReg-RedList-UA-FAUNA:551	Periploca graeca L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+OdesaReg-RedList-UA-FAUNA:552	OdesaReg-RedList-UA-FAUNA:552	Phlomis hybrida Zelen.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+OdesaReg-RedList-UA-FAUNA:553	OdesaReg-RedList-UA-FAUNA:553	Lythrum melanospermum Savul. & Zahar.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+OdesaReg-RedList-UA-FAUNA:554	OdesaReg-RedList-UA-FAUNA:554	Viola lavrenskoana Klok.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+OdesaReg-RedList-UA-FAUNA:555	OdesaReg-RedList-UA-FAUNA:555	Corydalis paczoskii N.Busch	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+OdesaReg-RedList-UA-FAUNA:556	OdesaReg-RedList-UA-FAUNA:556	Corydalis solida (L.) Clairv.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+OdesaReg-RedList-UA-FAUNA:557	OdesaReg-RedList-UA-FAUNA:557	Limonium danubiale Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+OdesaReg-RedList-UA-FAUNA:558	OdesaReg-RedList-UA-FAUNA:558	Polygala moldavica Kotov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+OdesaReg-RedList-UA-FAUNA:559	OdesaReg-RedList-UA-FAUNA:559	Rumex halacsyi Rech	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+OdesaReg-RedList-UA-FAUNA:560	OdesaReg-RedList-UA-FAUNA:560	Rumex palustris Smith	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+OdesaReg-RedList-UA-FAUNA:561	OdesaReg-RedList-UA-FAUNA:561	Vitis sylvestris Hegetschw.	Plantae	Tracheophyta	Magnoliopsida	Vitales	Vitaceae	species
+OdesaReg-RedList-UA-FAUNA:562	OdesaReg-RedList-UA-FAUNA:562	Crataegus popovii Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:563	OdesaReg-RedList-UA-FAUNA:563	Prunus moldavica Kotov	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:564	OdesaReg-RedList-UA-FAUNA:564	Rosa diacantha Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+OdesaReg-RedList-UA-FAUNA:565	OdesaReg-RedList-UA-FAUNA:565	Phyllophora truncata (Pallas) A.D.Zinova	Plantae	Rhodophyta	Florideophyceae	Gigartinales	Phyllophoraceae	species
+OdesaReg-RedList-UA-FAUNA:566	OdesaReg-RedList-UA-FAUNA:566	Monostroma obscurum (Kutzing) J.Agardh	Plantae	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	species
+OdesaReg-RedList-UA-FAUNA:567	OdesaReg-RedList-UA-FAUNA:567	Cladophora hutchinsiae (Dillwyn) Kutz.	Plantae	Chlorophyta	Ulvophyceae	Cladophorales	Cladophoraceae	species
+OdesaReg-RedList-UA-FAUNA:568	OdesaReg-RedList-UA-FAUNA:568	Cladophora vadorum (Areschoug) Kutzing	Plantae	Chlorophyta	Ulvophyceae	Cladophorales	Cladophoraceae	species
+OdesaReg-RedList-UA-FAUNA:569	OdesaReg-RedList-UA-FAUNA:569	Phaeophila dendroides (P.Crouan & H.Crouan) Batters	Plantae	Chlorophyta	Ulvophyceae	Ulvales	Phaeophilaceae	species
+OdesaReg-RedList-UA-FAUNA:570	OdesaReg-RedList-UA-FAUNA:570	Enteromorpha maeotica Proschk.–Lavr.	Plantae	Chlorophyta	Ulvophyceae	Ulvales	Ulvaceae	species
+OdesaReg-RedList-UA-FAUNA:571	OdesaReg-RedList-UA-FAUNA:571	Bolbocoleon piliferum Pringsh.	Plantae	Chlorophyta	Ulvophyceae	Ulvales	Bolbocoleonaceae	species
+OdesaReg-RedList-UA-FAUNA:572	OdesaReg-RedList-UA-FAUNA:572	Cetraria steppae (Savicz) Karnef.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+OdesaReg-RedList-UA-FAUNA:573	OdesaReg-RedList-UA-FAUNA:573	Neofuscelia ryssolea (Ach.) Essl.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+OdesaReg-RedList-UA-FAUNA:574	OdesaReg-RedList-UA-FAUNA:574	Typha shuttleworthii W.D.J.Koch & Sond.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+OdesaReg-RedList-UA-FAUNA:575	OdesaReg-RedList-UA-FAUNA:575	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+OdesaReg-RedList-UA-FAUNA:576	OdesaReg-RedList-UA-FAUNA:576	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+OdesaReg-RedList-UA-FAUNA:577	OdesaReg-RedList-UA-FAUNA:577	Ornithogalum kochii Parl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+OdesaReg-RedList-UA-FAUNA:578	OdesaReg-RedList-UA-FAUNA:578	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+OdesaReg-RedList-UA-FAUNA:579	OdesaReg-RedList-UA-FAUNA:579	Chamaecytisus lindemannii (Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+OdesaReg-RedList-UA-FAUNA:580	OdesaReg-RedList-UA-FAUNA:580	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+OdesaReg-RedList-UA-FAUNA:581	OdesaReg-RedList-UA-FAUNA:581	Centaurea besseriana DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+OdesaReg-RedList-UA-FAUNA:582	OdesaReg-RedList-UA-FAUNA:582	Linum linearifolium (Lindm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+OdesaReg-RedList-UA-FAUNA:583	OdesaReg-RedList-UA-FAUNA:583	Carex canescens L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+OdesaReg-RedList-UA-FAUNA:584	OdesaReg-RedList-UA-FAUNA:584	Iris graminea L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+OdesaReg-RedList-UA-FAUNA:585	OdesaReg-RedList-UA-FAUNA:585	Potamogeton gramineus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+OdesaReg-RedList-UA-FAUNA:586	OdesaReg-RedList-UA-FAUNA:586	Linaria bessarabica Kotov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+OdesaReg-RedList-UA-FAUNA:587	OdesaReg-RedList-UA-FAUNA:587	Staphylea pinnata L.	Plantae	Tracheophyta	Magnoliopsida	Crossosomatales	Staphyleaceae	species
+OdesaReg-RedList-UA-FAUNA:588	OdesaReg-RedList-UA-FAUNA:588	Viola alba Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+OdesaReg-RedList-UA-FAUNA:589	OdesaReg-RedList-UA-FAUNA:589	Vaucheria litorea Hoffm.-Bang. & C. Agardh	Chromista	Ochrophyta	Xanthophyceae	Vaucheriales	Vaucheriaceae	species
+OdesaReg-RedList-UA-FAUNA:590	OdesaReg-RedList-UA-FAUNA:590	Pylaiella littoralis (L.) Kjellm.	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Acinetosporaceae	species
+OdesaReg-RedList-UA-FAUNA:591	OdesaReg-RedList-UA-FAUNA:591	Punctaria latifolia Grev.	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Chordariaceae	species
+OdesaReg-RedList-UA-FAUNA:592	OdesaReg-RedList-UA-FAUNA:592	Punctaria tenuissima (C. Agardh) Grev.	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Chordariaceae	species
+OdesaReg-RedList-UA-FAUNA:593	OdesaReg-RedList-UA-FAUNA:593	Stilophora tenella (Esper) P.C. Silva	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Chordariaceae	species
+OdesaReg-RedList-UA-FAUNA:594	OdesaReg-RedList-UA-FAUNA:594	Dictyota dichotoma (Huds.) J.V. Lamour.	Chromista	Ochrophyta	Phaeophyceae	Dictyotales	Dictyotaceae	species
+OdesaReg-RedList-UA-FAUNA:595	OdesaReg-RedList-UA-FAUNA:595	Ectocarpus siliculosus (Dillw.) Lyngb. var. hiemalis (P.Crouan & H.Crouan ex Kjellman) Gallardo  (Crouan ex Kjellm.) Gallardo	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Ectocarpaceae	species
+OdesaReg-RedList-UA-FAUNA:596	OdesaReg-RedList-UA-FAUNA:596	Sphacelaria nana Nageli ex Kutz.	Chromista	Ochrophyta	Phaeophyceae	Sphacelariales	Sphacelariaceae	species
+OdesaReg-RedList-UA-FAUNA:597	OdesaReg-RedList-UA-FAUNA:597	Petalonia zosterifolia (Reinke) Kuntze	Chromista	Ochrophyta	Phaeophyceae	Scytosiphonales	Scytosiphonaceae	species
+OdesaReg-RedList-UA-FAUNA:598	OdesaReg-RedList-UA-FAUNA:598	Cladostephus verticillatus (Lightfoot) Lyngbye	Chromista	Ochrophyta	Phaeophyceae	Sphacelariales	Cladostephaceae	species
+OdesaReg-RedList-UA-FAUNA:599	OdesaReg-RedList-UA-FAUNA:599	Cystoseira barbata (Stackhouse) C.Agardh	Chromista	Ochrophyta	Phaeophyceae	Fucales	Sargassaceae	species
+OdesaReg-RedList-UA-FAUNA:600	OdesaReg-RedList-UA-FAUNA:600	Callithamnion granulatum (Ducl.) Agardh	Plantae	Rhodophyta	Florideophyceae	Ceramiales	Callithamniaceae	species
+OdesaReg-RedList-UA-FAUNA:601	OdesaReg-RedList-UA-FAUNA:601	Helminthora divaricata (C. Agardh) J. Agardh	Plantae	Rhodophyta	Florideophyceae	Nemaliales	Liagoraceae	species
+OdesaReg-RedList-UA-FAUNA:602	OdesaReg-RedList-UA-FAUNA:602	Nemalion helminthoides (Velley) Batters	Plantae	Rhodophyta	Florideophyceae	Nemaliales	Nemaliaceae	species
+OdesaReg-RedList-UA-FAUNA:603	OdesaReg-RedList-UA-FAUNA:603	Phyllophora pseudoceranoides (S.G. Gmel.) Newroth & R. Taylor ex P.S. Dixon & L.M. Irvine	Plantae	Rhodophyta	Florideophyceae	Gigartinales	Phyllophoraceae	species
+OdesaReg-RedList-UA-FAUNA:604	OdesaReg-RedList-UA-FAUNA:604	Rhodochorton purpureum (Lighth.) Rosenv.	Plantae	Rhodophyta	Florideophyceae	Acrochaetiales	Rhodochortonaceae	species
+OdesaReg-RedList-UA-FAUNA:605	OdesaReg-RedList-UA-FAUNA:605	Lophosiphonia reptabunda (Suhr.) Kylin	Plantae	Rhodophyta	Florideophyceae	Ceramiales	Rhodomelaceae	species
+OdesaReg-RedList-UA-FAUNA:606	OdesaReg-RedList-UA-FAUNA:606	Trapa natans L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+OdesaReg-RedList-UA-FAUNA:607	OdesaReg-RedList-UA-FAUNA:607	Chroodactylon wolleanum Hansg.	Plantae	Rhodophyta	Stylonematophyceae	Stylonematales	Stylonemataceae	species
+OdesaReg-RedList-UA-FAUNA:608	OdesaReg-RedList-UA-FAUNA:608	Stylonema alsidii (Zanardini) K.M. Drew	Plantae	Rhodophyta	Stylonematophyceae	Stylonematales	Stylonemataceae	species
+OdesaReg-RedList-UA-FAUNA:609	OdesaReg-RedList-UA-FAUNA:609	Stigeoclonium fasciculare Kutz.	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+OdesaReg-RedList-UA-FAUNA:610	OdesaReg-RedList-UA-FAUNA:610	Cladophora dalmatica Kutzing	Plantae	Chlorophyta	Ulvophyceae	Cladophorales	Cladophoraceae	species
+OdesaReg-RedList-UA-FAUNA:611	OdesaReg-RedList-UA-FAUNA:611	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+OdesaReg-RedList-UA-FAUNA:612	OdesaReg-RedList-UA-FAUNA:612	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species
+OdesaReg-RedList-UA-FAUNA:613	OdesaReg-RedList-UA-FAUNA:613	Xanthoparmelia camtschadalis (Ach.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+OdesaReg-RedList-UA-FAUNA:614	OdesaReg-RedList-UA-FAUNA:614	Tornabea scutellifera (With.) Laund.	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Physciaceae	species

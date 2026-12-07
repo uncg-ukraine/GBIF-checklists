@@ -1,0 +1,220 @@
+    <eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+             xmlns:dc="http://purl.org/dc/terms/"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.2/eml.xsd"
+             packageId="https://ukraine.ipt.gbif.no/resource?id=invasivespeciesua/v1.0" system="http://gbif.org" scope="system"
+    xml:lang="eng">
+
+        <dataset>
+                <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=invasivespeciesua</alternateIdentifier>
+                <title xml:lang="eng">List of invasive flora and fauna species from the territory of Ukraine</title>
+                    <creator>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>0964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Olexiy</givenName>
+                <surName>Vasyliuk</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Oleh</givenName>
+                <surName>Prylutskyi</surName>
+            </individualName>
+            <organizationName>V. N. Karazin Kharkiv National University</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                    <deliveryPoint>Svobody sq. 4</deliveryPoint>
+                    <city>Kharkiv</city>
+                    <postalCode>61022</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+                    </creator>
+                    <metadataProvider>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>0964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </metadataProvider>
+                    <associatedParty>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+            <role>custodianSteward</role>
+                    </associatedParty>
+            <pubDate>
+                    2024-03-05
+            </pubDate>
+            <language>eng</language>
+                <abstract>
+                            <para>The checklist consists of species of animals and plants that are considered invasive on the territory of Ukraine. The checklist is regularly updated and new species can be added to it in future. A part of the list was implemented by the Order of the Ministry of Environmental Protection and Natural Resources of Ukraine dated April 3, 2023 №184 &quot;On Approval of the List of Invasive Tree Species with a Significant Ability to Uncontrolled Spread, Prohibited for Use in Forest Reproduction&quot;</para>
+                </abstract>
+                        <keywordSet>
+                                    <keyword>Checklist</keyword>
+                                    <keyword>animals</keyword>
+                                    <keyword>plants</keyword>
+                                    <keyword>fauna</keyword>
+                                    <keyword>flora</keyword>
+                                    <keyword>invasive</keyword>
+                                    <keyword>alien species</keyword>
+                                    <keyword>Ukraine</keyword>
+                                    <keyword>biodiversity</keyword>
+                            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+                        </keywordSet>
+                        <keywordSet>
+                                    <keyword>Inventoryregional</keyword>
+                            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+                        </keywordSet>
+                <intellectualRights>
+                    <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+                </intellectualRights>
+                <distribution scope="document">
+                    <online>
+                        <url function="information">https://zakon.rada.gov.ua/laws/show/z0641-23#Text</url>
+                    </online>
+                </distribution>
+                <coverage>
+                        <geographicCoverage>
+                                <geographicDescription>The Checklist covers the entire territory of Ukraine.</geographicDescription>
+                            <boundingCoordinates>
+                                <westBoundingCoordinate>22.061</westBoundingCoordinate>
+                                <eastBoundingCoordinate>40.342</eastBoundingCoordinate>
+                                <northBoundingCoordinate>52.483</northBoundingCoordinate>
+                                <southBoundingCoordinate>43.835</southBoundingCoordinate>
+                            </boundingCoordinates>
+                        </geographicCoverage>
+                                <taxonomicCoverage>
+                                        <generalTaxonomicCoverage>The Checklist consists of species of plants and animals.</generalTaxonomicCoverage>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Animalia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Plantae</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Tracheophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Squamata</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Testudines</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum, class</taxonRankName>
+                                            <taxonRankValue>Chordata, Magnoliopsida</taxonRankValue>
+                                                <commonName>, </commonName>
+                                        </taxonomicClassification>
+                                </taxonomicCoverage>
+                </coverage>
+                <maintenance>
+                    <description>
+                        <para></para>
+                    </description>
+                    <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+                </maintenance>
+
+                    <contact>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>0964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </contact>
+                <methods>
+                            <methodStep>
+                                <description>
+                                    <para>Manual data transcribing from the document to the spreadsheet.</para>
+                                </description>
+                            </methodStep>
+                        <sampling>
+                            <studyExtent>
+                                <description>
+                                    <para>The Checklist covers the entire territory of Ukraine.</para>
+                                </description>
+                            </studyExtent>
+                            <samplingDescription>
+                                <para>Scientific names were manually extracted from the species list indicated on the web sites: https://zakon.rada.gov.ua/laws/show/z0641-23#Text</para>
+                            </samplingDescription>
+                        </sampling>
+                        <qualityControl>
+                            <description>
+                                <para>Scientific names, including authorship, are given using GBIF species matching tool.</para>
+                            </description>
+                        </qualityControl>
+                </methods>
+        </dataset>
+            <additionalMetadata>
+                <metadata>
+                    <gbif>
+                            <dateStamp>2024-03-05T20:49:09.513+00:00</dateStamp>
+                            <hierarchyLevel>dataset</hierarchyLevel>
+                                <citation>Marushchak O, Vasyliuk O, Prylutskyi O (2024). List of invasive flora and fauna species from the territory of Ukraine. Version 1.0. Ukrainian Nature Conservation Group (NGO). Checklist dataset. https://ukraine.ipt.gbif.no/resource?r=invasivespeciesua&amp;v=1.0</citation>
+                    </gbif>
+                </metadata>
+            </additionalMetadata>
+    </eml:eml>

@@ -1,0 +1,122 @@
+[
+  {
+    "op": "core/column-removal",
+    "description": "Remove colFamily column",
+    "columnName": "colFamily"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colOrder column",
+    "columnName": "colOrder"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colClass column",
+    "columnName": "colClass"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colPhylum column",
+    "columnName": "colPhylum"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colKingdom column",
+    "columnName": "colKingdom"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedSpecificEpithet column",
+    "columnName": "colAcceptedSpecificEpithet"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedGenericName column",
+    "columnName": "colAcceptedGenericName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedRank column",
+    "columnName": "colAcceptedRank"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedAuthorship column",
+    "columnName": "colAcceptedAuthorship"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedCanonicalName column",
+    "columnName": "colAcceptedCanonicalName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedName column",
+    "columnName": "colAcceptedName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colAcceptedUsageKey column",
+    "columnName": "colAcceptedUsageKey"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedSpecificEpithet column",
+    "columnName": "colMatchedSpecificEpithet"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedGenericName column",
+    "columnName": "colMatchedGenericName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedStatus column",
+    "columnName": "colMatchedStatus"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedRank column",
+    "columnName": "colMatchedRank"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedAuthorship column",
+    "columnName": "colMatchedAuthorship"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedCanonicalName column",
+    "columnName": "colMatchedCanonicalName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchedName column",
+    "columnName": "colMatchedName"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colUsageKey column",
+    "columnName": "colUsageKey"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchTimeTaken column",
+    "columnName": "colMatchTimeTaken"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchConfidence column",
+    "columnName": "colMatchConfidence"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colMatchType column",
+    "columnName": "colMatchType"
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove colKey column",
+    "columnName": "colKey"
+  }
+]

@@ -1,0 +1,394 @@
+id	vernacularName	source	language	countryCode
+BERNCONVENTION-UA-APPII:001	Черепаха болотяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:002	Вуж водяний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:003	Полоз сарматський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:004	Полоз каспійський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:005	Ескулапів полоз	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:006	Леопардовий полоз	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:007	Мідянка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:008	Гадюка степова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:009	Жовтопуз безногий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:010	Ящірка прудка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:011	Ящірка зелена	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:012	Ящірка кримська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:013	Гекон кримський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:014	Жаба гостроморда	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:015	Жаба прудка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:016	Ропуха зелена	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:017	Ропуха очеретяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:018	Кумка червоночерева	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:019	Кумка жовточерева	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:020	Райка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:021	Часничниця звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:022	Тритон гребінчастий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:023	Тритон дунайський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:024	Тритон Кареліна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:025	Тритон карпатський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:026	Офіогомфус Цецилія	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:027	Левкоринія білолоба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:028	Білоноска болотна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:029	Білоноска товтстохвоста	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:030	Симпекма Брауера	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:031	Коромисло зелене	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:032	Дідок жовтоногий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:033	Дибка степова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:034	Палінгенія довгохвоста	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:035	Плавунець широкий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:036	Жук-самітник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:037	Вусач альпійський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:038	Плоскотілка червона	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:039	Мінливець Метис	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:040	Осадець-білозір	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:041	Поліксена	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:042	Аполлон	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:043	Мнемозина	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:044	Прочанок Геро	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:045	Прочанок Едип	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:046	Рябець Авринія	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:047	Рябець матурна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:048	Синявець Телей	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:049	Синявець чорнуватий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:050	Синявець Аріон	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:051	Червінець непарний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:052	Бражник Прозерпіна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:053	Коконопряд золотистий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:054	Осетер атлантичний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:055	Умбра звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:056	Пірникоза червоношия	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:057	Пірникоза сірощока	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:058	Пірникоза чорношия	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:059	Пірникоза мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:060	Буревісник середземноморський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:061	Буревісник малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:062	Пелікан рожевий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:063	Пелікан кучерявий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:064	Бугай водяний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:065	Бугайчик звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:066	Квак звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:067	Баклан чубатий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:068	Баклан малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:069	Чапля жовта	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:070	Чепура мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:071	Чепура велика	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:072	Чапля руда	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:073	Чапля єгипетська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:074	Косар	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:075	Коровайка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:076	Лелека чорний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:077	Лелека білий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:078	Фламінго	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:079	Казарка червоновола	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:080	Гуска мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:081	Каменярка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:082	Лебідь малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:083	Лебідь-кликун	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:084	Огар	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:085	Галагаз	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:086	Савка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:087	Крех малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:088	Скопа	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:089	Шуліка рудий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:090	Шуліка чорний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:091	Осоїд євразійський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:092	Лунь очеретяний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:093	Лунь польовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:094	Лунь степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:095	Лунь лучний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:096	Яструб коротконогий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:097	Яструб великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:098	Яструб малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:099	Канюк степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:100	Канюк звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:101	Зимняк	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:102	Змієїд	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:103	Орел-карлик	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:104	Орел степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:105	Підорлик великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:106	Підорлик малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:107	Могильник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:108	Беркут	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:109	Орлан-білохвіст	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:110	Орлан-довгохвіст	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:111	Стерв’ятник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:112	Гриф чорний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:113	Сип білоголовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:114	Гагара червоношия	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:115	Гагара чорношия	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:116	Гагара білодзьоба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:117	Балабан	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:118	Сапсан	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:119	Боривітер степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:120	Кібчик червононогий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:121	Підсоколик малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:122	Підсоколик великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:123	Боривітер звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:124	Ягнятник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:125	Глушець	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:126	Погонич звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:127	Погонич малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:128	Погонич-крихітка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:129	Журавель білий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:130	Деркач лучний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:131	Журавель сірий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:132	Журавель степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:133	Джек східний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:134	Дрохва	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:135	Султанка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:136	Хохітва	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:137	Лежень	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:138	Пісочник великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:139	Пісочник морський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:140	Набережник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:141	Крем’яшник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:142	Побережник білий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:143	Побережник чорногрудий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:144	Побережник червоногрудий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:145	Побережник морський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:146	Побережник малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:147	Побережник білохвостий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:148	Пісочник малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:149	Пісочник товстодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:150	Кулик-довгоніг	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:151	Чоботар	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:152	Коловодник ставковий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:153	Коловодник болотяний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:154	Коловодник лісовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:155	Зозуля чубата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:156	Баранець великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:157	Кульон тонкодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:158	Мородунка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:159	Плавунець круглодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:160	Плавунець плоскодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:161	Дерихвіст лучний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:162	Дерихвіст степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:163	Чайка шпорова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:164	Мартин середземноморський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:165	Мартин малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:166	Мартин тонкодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:167	Побережник болотяний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:168	Крячок чорнодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:169	Крячок каспійський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:170	Крячок полярний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:171	Крячок рябодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:172	Крячок малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:173	Крячок річковий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:174	Крячок білощокий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:175	Крячок чорний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:176	Крячок білокрилий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:177	Бігунець	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:178	Хрустан	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:179	Баранець звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:180	Рябок білочеревий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:181	Рябок чорночеревий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:182	Саджа	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:183	Сич хатній	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:184	Сова вухата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:185	Пугач	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:186	Сова болотяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:187	Совка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:188	Сич волохатий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:189	Сичик-горобець	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:190	Сова довгохвоста	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:191	Сова бородата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:192	Сипуха	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:193	Сова біла	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:194	Сова сіра	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:195	Сова яструбина	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:196	Дрімлюга звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:197	Рибалочка блакитний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:198	Рибалочка строкатий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:199	Бджолоїдка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:200	Одуд	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:201	Сиворакша	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:202	Серпокрилець білочеревий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:203	Берестянка мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:204	Берестянка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:205	Берестянка оливкова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:206	Берестянка бліда	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:207	Ластівка даурська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:208	Ластівка сільська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:209	Жовна зелена	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:210	Жовна сива	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:211	Дятел білоспинний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:212	Жовна чорна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:213	Дятел середній	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:214	Дятел звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:215	Дятел малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:216	Крутиголовка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:217	Дятел трипалий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:218	Коноплянка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:219	Чечітка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:220	Чечітка гірська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:221	Чечітка біла	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:222	Очеретянка індійська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:223	Очеретянка велика	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:224	Очеретянка садова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:225	Очеретянка чагарникова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:226	Очеретянка лучна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:227	Очеретянка ставкова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:228	Жайворонок степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:229	Жайворонок білокрилий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:230	Жайворонок чорний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:231	Скеляр синій	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:232	Мухоловка сіра	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:233	Горіхівка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:234	Щеврик польовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:235	Щеврик червоногрудий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:236	Щеврик оливковий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:237	Щеврик лучний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:238	Щеврик гірський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:239	Щеврик лісови	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:240	Омелюх	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:241	Синьошийка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:242	Соловейко східний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:243	Соловейко західний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:244	Очеретянка тонкодзьоба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:245	Вивільга	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:246	Кропив'янка рябогруда	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:247	Кропив’янка Рюппеля	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:248	Кропив’янка чорноголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:249	Кропив’янка садова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:250	Кропив’янка червоновола	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:251	Кропив’янка сіра	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:252	Кропив’янка прудка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:253	Кропив’янка середземноморська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:254	Кропив’янка пустельна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:255	Повзик	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:256	Синьохвіст тайговий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:257	Стінолаз	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:258	Волове очко	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:259	Дрізд гірський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:260	Кобилочка річкова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:261	Кобилочка солов’їна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:262	Кобилочка-цвіркун	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:263	Шишкар ялиновий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:264	Шишкар білокрилий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:265	Шишкар сосновий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:266	Мухоловка мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:267	Мухоловка білошия	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:268	Мухоловка строката	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:269	Дятел сирійський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:270	Кам'янка лиса	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:271	Кам’янка іспанська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:272	Кам’янка попеляста	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:273	Кам’янка білогуза	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:274	Кам’янка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:275	Плиска біла	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:276	Плиска гірська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:277	Плиска жовтоголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:278	Плиска чорноголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:279	Плиска жовта	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:280	Жайворонок сірий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:281	Подорожник лапландський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:282	Щиглик	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:283	Чечевиця	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:284	Соловейко рудохвостий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:285	Підкоришник короткопалий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:286	Підкоришник звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:287	Очеретянка середземноморська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:288	Зеленяк	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:289	Пронурок	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:290	Костогриз	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:291	Ластівка міська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:292	Синиця вусата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:293	Синиця чорна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:294	Синиця блакитна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:295	Синиця чубата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:296	Синиця велика	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:297	Гаїчка-пухляк	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:298	Гаїчка болотяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:299	Кукша	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:300	Горобець скельний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:301	Горихвістка чорна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:302	Горихвістка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:303	Жайворонок рогатий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:304	Вільшанка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:305	Сорокопуд червоноголовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:306	Сорокопуд сірий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:307	Сорокопуд терновий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:308	Сорокопуд чорнолобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:309	Шпак рожевий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:310	Тинівка альпійська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:311	Очеретянка прудка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:312	Очеретянка тонкодзьоба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:313	Вівчарик світлочеревий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:314	Вівчарик-ковалик	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:315	Вівчарик лісовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:316	Вівчарик жовточеревий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:317	Вівчарик золотомушковий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:318	Вівчарик товстодзьобий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:319	Вівчарик жовтобровий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:320	Вівчарик зелений	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:321	Вівчарик весняний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:322	Смеречник	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:323	Пуночка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:324	Тинівка лісова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:325	Тинівка сибірська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:326	Ластівка скельна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:327	Галка альпійська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:328	Золотомушка жовточуба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:329	Ремез	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:330	Ластівка берегова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:331	Трав’янка лучна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:332	Трав’янка чорноголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:333	Щедрик	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:334	Золотомушка червоночуба	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:335	Скеляр строкатий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:336	Чиж	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:337	Синиця біла	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:338	Вівсянка лучна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:339	Вівсянка сивоголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:340	Вівсянка гірська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:341	Вівсянка городня	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:342	Вівсянка звичайна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:343	Вівсянка білоголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:344	Вівсянка-крихітка	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:345	Вівсянка-ремез	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:346	Вівсянка очеретяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:347	Вівсянка чорноголова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:348	Хохуля руська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:349	Підковоніс малий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:350	Підковоніс великий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:351	Довгокрил європейський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:352	Нічниця гостровуха	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:353	Нічниця велика	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:354	Нічниця довговуха	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:355	Нічниця Наттерера	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:356	Нічниця триколірна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:357	Нічниця ставкова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:358	Нічниця Брандта	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:359	Нічниця вусата	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:360	Нічниця степова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:361	Нічниця мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:362	Нічниця водяна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:363	Вухань бурий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:364	Вухань сірий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:365	Широковух європейський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:366	Вечірниця руда	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:367	Вечірниця мала	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:368	Вечірниця велетенська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:369	Нетопир пігмей	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:370	Нетопир білосмугий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:371	Нетопир Натузіуса	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:372	Нетопир скельний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:373	Лилик двоколірний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:374	Кажан пізній	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:375	Кажан північний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:376	Ховрах європейський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:377	Ховрах крапчастий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:378	Сліпак буковинський	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:379	Мишівка лісова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:380	Мишівка Нордмана	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:381	Вовк	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:382	Хом’як звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:383	Полівка татранська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:384	Ведмідь бурий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:385	Перегузня	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:386	Норка європейська	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:387	Тхір степовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:388	Видра річкова	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:389	Кіт лісовий	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:390	Тюлень-монах	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:391	Афаліна	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:392	Морська свиня	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPII:393	Дельфін звичайний	Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA

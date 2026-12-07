@@ -1,0 +1,282 @@
+id	vernacularName	source	language	countryCode
+BERNCONVENTION-UA-Res.6:001	черепаха болотяна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:002	полоз сарматський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:003	полоз леопардовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:004	гадюка степова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:005	кумка червоночерева	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:006	кумка жовточерева	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:007	тритон гребінчастий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:008	тритон дунайський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:009	тритон Кареліна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:010	тритон карпатський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:011	котушка загорнута безкільова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:012	закрутка трав’яна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:013	закрутка болотяна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:014	закрутка вузькорота	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:015	перлівниця товста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:016	стрілка прикрашена	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:017		Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:018	фолідоптера трансильванська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:019	трав'янка євразійська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:020	офіогомфус Цецилія	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:021	білоноска болотна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:022	тіньолюб рудовусий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:023	чорнотілка зморшкувата	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:024	різодес борозенчастий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:025	турун угорський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:026	турун нерегулярно-ямковий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:027	турун мінливий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:028	турун Завадського	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:029	плавунець широкий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:030	плавунець дволінійний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:031	больбелязм однорогий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:032	жук-самітник	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:033	жук-олень	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:034	вусач великий дубовий західний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:035	вусач альпійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:036	морімус темний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:037	стеблівниця тигрова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:038	вусачик чудовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:039	плоскотілка червона	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:040	борос Шнайдера	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:041	совка смовдева	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:042	білюшок Морзе	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:043	ксиломоя стрікс	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:044	жовтюх шапранець	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:045	дукачик блакитнуватий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:046	синявець Бавій	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:047	прочанок Едип	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:048	рябець Авринія	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:049	рябець матурна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:050	синявець Телей	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:051	синявець чорнуватий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:052	червінець непарний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:053	коконопряд золотистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:054	аритрура мишаста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:055	червиця трипс	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:056	ведмедиця Гера	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:057	ковалик фіолетовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:058	мінога струмкова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:059	мінога карпатська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:060	мінога українська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:061	оселедець чорноморський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:062	оселедець дунайський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:063	пузанок азовський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:064	гірчак європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:065	ялець-андруга європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:066	гольян озерний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:067	бабець європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:068	пічкур дунайський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:069	пічкур білоперий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:070	білоперий пічкур дністровський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:071	чехоня	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:072	умбра звичайна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:073	головатиця	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:074	чоп звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:075	чоп малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:076	білизна звичайна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:077	йорж дунайський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:078	йорж смугастий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:079	марена середземноморська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:080	шемая	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:081	в'юн звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:082	щипавка золотиста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:083	щипавка звичайна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:084	пірникоза червоношия	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:085	буревісник кочівний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:086	пелікан кучерявий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:087	бугай водяний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:088	бугайчик звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:089	квак звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:090	баклан чубатий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:091	баклан малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:092	чапля жовта	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:093	чепура мала	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:094	чепура велика	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:095	чапля руда	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:096	косар	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:097	коровайка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:098	лелека чорний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:099	лелека білий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:100	казарка червоновола	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:101	гуска мала	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:102	лебідь малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:103	лебідь-кликун	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:104	огар	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:105	чернь білоока	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:106	савка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:107	крех малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:108	скопа	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:109	шуліка рудий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:110	шуліка чорний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:111	осоїд євразійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:112	лунь очеретяний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:113	лунь польовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:114	лунь степовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:115	лунь лучний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:116	яструб коротконогий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:117	канюк степовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:118	змієїд	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:119	орел-карлик	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:120	підорлик великий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:121	підорлик малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:122	могильник	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:123	беркут	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:124	орлан-білохвіст	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:125	гриф чорний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:126	сип білоголовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:127	гагара червоношия	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:128	гагара чорношия	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:129	балабан	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:130	сапсан	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:131	боривітер степовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:132	кібчик червононогий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:133	підсоколик малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:134	тетерук	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:135	глушець	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:136	орябок	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:137	погонич звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:138	погонич малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:139	погонич-крихітка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:140	деркач лучний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:141	журавель сірий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:142	дрохва	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:143	хохітва	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:144	лежень	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:145	пісочник морський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:146	брижач	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:147	кулик-довгоніг	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:148	чоботар	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:149	коловодник болотяний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:150	баранець великий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:151	кульон тонкодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:152	грицик малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:153	сивка звичайна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:154	мородунка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:155	плавунець круглодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:156	плавунець плоскодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:157	дерихвіст лучний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:158	мартин середземноморський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:159	мартин малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:160	мартин тонкодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:161	крячок чорнодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:162	крячок каспійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:163	крячок рябодзьобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:164	крячок малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:165	крячок річковий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:166	крячок білощокий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:167	крячок чорний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:168	крячок білокрилий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:169	пугач	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:170	сова болотяна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:171	сич волохатий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:172	сичик-горобець	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:173	сова довгохвоста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:174	сова бородата	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:175	дрімлюга звичайний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:176	рибалочка блакитний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:177	сиворакша	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:178	жовна сива	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:179	дятел білоспинний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:180	жовна чорна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:181	дятел середній	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:182	дятел трипалий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:183	жайворонок степовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:184	жайворонок малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:185	жайворонок лісовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:186	щеврик польовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:187	синьошийка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:188	кропив'янка рябогруда	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:189	мухоловка мала	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:190	мухоловка білошия	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:191	дятел сирійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:192	кам'янка лиса	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:193	сорокопуд терновий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:194	сорокопуд чорнолобий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:195	очеретянка прудка	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:196	очеретянка тонкодзьоба	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:197	вівсянка садова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:198	хохуля руська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:199	підковоніс малий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:200	підковоніс великий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:201	нічниця гостровуха	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:202	нічниця велика	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:203	нічниця довговуха	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:204	нічниця триколірна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:205	нічниця ставкова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:206	широковух європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:207	ховрах європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:208	ховрах крапчастий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:209	сліпак буковинський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:210	мишівка Нордмана	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:211	бобер європейський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:212	вовк	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:213	полівка татранська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:214	ведмідь бурий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:215	перегузня	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:216	норка європейська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:217	тхір степовий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:218	видра річкова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:219	рись	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:220	афаліна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:221	морська свиня	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:222	зубр	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:223	марсилія чотирилиста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:224	цибуля Реґеля	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:225	пiзньоцвіт пiсковий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:226	півники піскові	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:227	півники безлисті	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:228	маточник болотяний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:229	зозулині черевички справжні	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:230	Ремнепелюстник козячий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:231	жировик Льозеля	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:232	стевенієла сатирієподібна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:233	синяк плямистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:234	ковила Сирейщикова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:235	ковила Залеського	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:236	деревій голий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:237	волошка несправжньоблідолускова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:238	скереда пурпурова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:239	юринея волошкоподібна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:240	клязея донська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:241	клязея вовконоголистa	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:242	громовик багатолистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:243	хрін великоплодий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:244	капуста кримська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:245	катран коктебельський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:246	катран татарський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:247	крупка подільська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:248	хрінниця Турчанінова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:249	аденофора лілієлиста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:250	гвоздика бузька	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:251	меринґія бузька	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:252	смілка крейдяна	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:253	альдрованда пухирчаста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:254	астрагал щетинистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:255	астрагал донський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:256	дрік чотиригранний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:257	цикламен коський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:258	півонія тонколиста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:259	сон великий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:260	сон розкритий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:261	кальдезія білозоролиста	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:262	нарцис вузьколистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:263	дзвоники пилчасті	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:264	відкасник татарниколистий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:265	язичник сибірський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:266	ситняг карніолійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:267	рододендрон жовтий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:268	тонконіг вiдмінний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:269	змієголовник австрійський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:270	рябчик гірський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:271	бузок угорський	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:272	парило волосисте	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:273	льонолисник безприквітковий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:274	ломикамінь болотяний	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:275	тоція карпатська	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:276	буксбаумія зелена	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:277	дикран зелений	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:278	гаматокауліс глянсуватий	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:279	меезія довгоніжкова	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:280	плагіомній  Драммонда	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-Res.6:281	меринґiя бокоцвіта	Resolution 6 (1998) of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
