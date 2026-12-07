@@ -1,0 +1,871 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+DnipropetrovskReg-RedList-UA-FAUNA:001	DnipropetrovskReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:002	DnipropetrovskReg-RedList-UA-FAUNA:002	Natrix natrix subsp. persa (Pallas, 1814)	Animalia	Chordata	Squamata		Colubridae	subspecies
+DnipropetrovskReg-RedList-UA-FAUNA:003	DnipropetrovskReg-RedList-UA-FAUNA:003	Elaphe dione (Pallas, 1773)	Animalia	Chordata	Squamata		Colubridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:004	DnipropetrovskReg-RedList-UA-FAUNA:004	Elaphe sauromates (Pallas, 1811)	Animalia	Chordata	Squamata		Colubridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:005	DnipropetrovskReg-RedList-UA-FAUNA:005	Dolichophis caspius (Gmelin, 1789)	Animalia	Chordata	Squamata		Colubridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:006	DnipropetrovskReg-RedList-UA-FAUNA:006	Coronella austriaca Laurenti, 1768	Animalia	Chordata	Squamata		Colubridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:007	DnipropetrovskReg-RedList-UA-FAUNA:007	Vipera berus (Linnaeus, 1758)	Animalia	Chordata	Squamata		Viperidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:008	DnipropetrovskReg-RedList-UA-FAUNA:008	Vipera renardi (Christoph, 1861)	Animalia	Chordata	Squamata		Viperidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:009	DnipropetrovskReg-RedList-UA-FAUNA:009	Zootoca vivipara (Lichtenstein, 1823)	Animalia	Chordata	Squamata		Lacertidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:010	DnipropetrovskReg-RedList-UA-FAUNA:010	Lacerta viridis (Laurenti, 1768)	Animalia	Chordata	Squamata		Lacertidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:011	DnipropetrovskReg-RedList-UA-FAUNA:011	Eremias arguta (Pallas, 1773)	Animalia	Chordata	Squamata		Lacertidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:012	DnipropetrovskReg-RedList-UA-FAUNA:012	Pelophylax lessonae (Camerano, 1882)	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:013	DnipropetrovskReg-RedList-UA-FAUNA:013	Pelophylax esculentus (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:014	DnipropetrovskReg-RedList-UA-FAUNA:014	Rana temporaria Linnaeus, 1758	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:015	DnipropetrovskReg-RedList-UA-FAUNA:015	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:016	DnipropetrovskReg-RedList-UA-FAUNA:016	Bufo bufo (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:017	DnipropetrovskReg-RedList-UA-FAUNA:017	Bufotes viridis (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:018	DnipropetrovskReg-RedList-UA-FAUNA:018	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:019	DnipropetrovskReg-RedList-UA-FAUNA:019	Lissotriton vulgaris (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:020	DnipropetrovskReg-RedList-UA-FAUNA:020	Cordylophora caspia (Pallas, 1771)	Animalia	Cnidaria	Hydrozoa	Anthoathecata	Cordylophoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:021	DnipropetrovskReg-RedList-UA-FAUNA:021	Phaenops formaneki (Jakobson, 1913)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:022	DnipropetrovskReg-RedList-UA-FAUNA:022	Anthaxia senicula (Schrank, 1789)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:023	DnipropetrovskReg-RedList-UA-FAUNA:023	Scolitantides orion (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:024	DnipropetrovskReg-RedList-UA-FAUNA:024	Pseudophilotes vicrama (Moore, 1865)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:025	DnipropetrovskReg-RedList-UA-FAUNA:025	Hecatera cappa (Hubner, 1809)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:026	DnipropetrovskReg-RedList-UA-FAUNA:026	Pseudapis femoralis (Pallas, 1773)	Animalia	Arthropoda	Insecta	Hymenoptera	Halictidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:027	DnipropetrovskReg-RedList-UA-FAUNA:027	Megachile octosignata Nylander, 1852	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:028	DnipropetrovskReg-RedList-UA-FAUNA:028	Colletes nasutus Smith, 1853	Animalia	Arthropoda	Insecta	Hymenoptera	Colletidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:029	DnipropetrovskReg-RedList-UA-FAUNA:029	Bombus serrisquama Morawitz, 1888	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:030	DnipropetrovskReg-RedList-UA-FAUNA:030	Eisenia gordejeffi Michaelsen, 1899	Animalia	Annelida	Clitellata	Crassiclitellata	Lumbricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:031	DnipropetrovskReg-RedList-UA-FAUNA:031	Hirudo medicinalis Linnaeus, 1758	Animalia	Annelida	Clitellata	Arhynchobdellida	Hirudinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:032	DnipropetrovskReg-RedList-UA-FAUNA:032	Fadejewobdella quinqueannulata (Lukin, 1929)	Animalia	Annelida	Clitellata	Arhynchobdellida	Erpobdellidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:033	DnipropetrovskReg-RedList-UA-FAUNA:033	Chromadorina bioculata (Schultze, 1857) Wieser, 1954	Animalia	Nematoda	Chromadorea	Chromadorida	Chromadoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:034	DnipropetrovskReg-RedList-UA-FAUNA:034	Cochlodina laminata (Montagu, 1803)	Animalia	Mollusca	Gastropoda	Stylommatophora	Clausiliidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:035	DnipropetrovskReg-RedList-UA-FAUNA:035	Branchinecta minuta Smirnov, 1948	Animalia	Arthropoda	Branchiopoda	Anostraca	Branchinectidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:036	DnipropetrovskReg-RedList-UA-FAUNA:036	Branchinectella media (Schmankewitsch, 1873)	Animalia	Arthropoda	Branchiopoda	Anostraca	Chirocephalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:037	DnipropetrovskReg-RedList-UA-FAUNA:037	Alonella exigua (Lilljeborg, 1853)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:038	DnipropetrovskReg-RedList-UA-FAUNA:038	Alonopsis elongata (G.O.Sars, 1862)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:039	DnipropetrovskReg-RedList-UA-FAUNA:039	Anchistropus emarginatus Sars, 1862	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:040	DnipropetrovskReg-RedList-UA-FAUNA:040	Bytotrephes cederstoemi Schoeder, 1877	Animalia	Arthropoda	Branchiopoda	Diplostraca	Cercopagidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:041	DnipropetrovskReg-RedList-UA-FAUNA:041	Camptocercus lilljeborgi Schodler, 1862	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:042	DnipropetrovskReg-RedList-UA-FAUNA:042	Cercopagis tenera Sars, 1897	Animalia	Arthropoda	Branchiopoda	Diplostraca	Cercopagidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:043	DnipropetrovskReg-RedList-UA-FAUNA:043	Ceriodaphnia rotunda (Straus, 1820)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Daphniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:044	DnipropetrovskReg-RedList-UA-FAUNA:044	Ilyocryptus sordidus (Lievin, 1848)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Ilyocryptidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:045	DnipropetrovskReg-RedList-UA-FAUNA:045	Leydigia acanthocercoides (Fischer, 1854)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:046	DnipropetrovskReg-RedList-UA-FAUNA:046	Macrothrix laticornis (Jurine, 1820)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Macrothricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:047	DnipropetrovskReg-RedList-UA-FAUNA:047	Monospilus dispar Sars, 1862	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:048	DnipropetrovskReg-RedList-UA-FAUNA:048	Pleuroxus uncinatus (Baird, 1850)	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:049	DnipropetrovskReg-RedList-UA-FAUNA:049	Dunhevedia crassa King, 1853	Animalia	Arthropoda	Branchiopoda	Diplostraca	Chydoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:050	DnipropetrovskReg-RedList-UA-FAUNA:050	Acanthocyclops gigas (Claus, 1857)	Animalia	Arthropoda	Copepoda	Cyclopoida	Cyclopidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:051	DnipropetrovskReg-RedList-UA-FAUNA:051	Cyclops insignis Claus, 1857	Animalia	Arthropoda	Copepoda	Cyclopoida	Cyclopidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:052	DnipropetrovskReg-RedList-UA-FAUNA:052	Macrocyclops fuscus (Jurine, 1820)	Animalia	Arthropoda	Copepoda	Cyclopoida	Cyclopidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:053	DnipropetrovskReg-RedList-UA-FAUNA:053	Paracyclops poppei (Rehberg, 1880)	Animalia	Arthropoda	Copepoda	Cyclopoida	Cyclopidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:054	DnipropetrovskReg-RedList-UA-FAUNA:054	Thermocyclops dybowskii (Lande, 1890)	Animalia	Arthropoda	Copepoda	Cyclopoida	Cyclopidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:055	DnipropetrovskReg-RedList-UA-FAUNA:055	Gammarus kischineffensis Schellenberg, 1937	Animalia	Arthropoda	Malacostraca	Amphipoda	Gammaridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:056	DnipropetrovskReg-RedList-UA-FAUNA:056	Synurella ambulans (F.Muller, 1846)	Animalia	Arthropoda	Malacostraca	Amphipoda	Crangonyctidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:057	DnipropetrovskReg-RedList-UA-FAUNA:057	Jaera sarsi Valkanov, 1936	Animalia	Arthropoda	Malacostraca	Isopoda	Janiridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:058	DnipropetrovskReg-RedList-UA-FAUNA:058	Hemidiaptomus rylovi Charin, 1928	Animalia	Arthropoda	Copepoda	Calanoida	Diaptomidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:059	DnipropetrovskReg-RedList-UA-FAUNA:059	Katamysis warpachowskyi Sars, 1893	Animalia	Arthropoda	Malacostraca	Mysida	Mysidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:060	DnipropetrovskReg-RedList-UA-FAUNA:060	Hemimysis anomala G.O.Sars, 1907	Animalia	Arthropoda	Malacostraca	Mysida	Mysidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:061	DnipropetrovskReg-RedList-UA-FAUNA:061	Scutigera coleoptrata (Linnaeus, 1758)	Animalia	Arthropoda	Chilopoda	Scutigeromorpha	Scutigeridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:062	DnipropetrovskReg-RedList-UA-FAUNA:062	Calopteryx virgo (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Odonata	Calopterygidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:063	DnipropetrovskReg-RedList-UA-FAUNA:063	Anax imperator Leach, 1815	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:064	DnipropetrovskReg-RedList-UA-FAUNA:064	Iris polystictica (Fischer-Waldheim, 1846)	Animalia	Arthropoda	Insecta	Mantodea	Eremiaphilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:065	DnipropetrovskReg-RedList-UA-FAUNA:065	Saga pedo (Pallas, 1771)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:066	DnipropetrovskReg-RedList-UA-FAUNA:066	Omias borysthenicus Korotyaev, 1992	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:067	DnipropetrovskReg-RedList-UA-FAUNA:067	Anthophora erschowi Fedtschenko, 1875	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:068	DnipropetrovskReg-RedList-UA-FAUNA:068	Cephalota elegans (Fischer von Waldheim, 1823)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:069	DnipropetrovskReg-RedList-UA-FAUNA:069	Cylindera arenaria (Fuessli, 1775)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:070	DnipropetrovskReg-RedList-UA-FAUNA:070	Cicindela soluta Dejean, 1822	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:071	DnipropetrovskReg-RedList-UA-FAUNA:071	Leistus terminatus (Panzer, 1793)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:072	DnipropetrovskReg-RedList-UA-FAUNA:072	Carabus besseri Fischer von Waldheim, 1822	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:073	DnipropetrovskReg-RedList-UA-FAUNA:073	Carabus sibiricus Fischer von Waldheim, 1820	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:074	DnipropetrovskReg-RedList-UA-FAUNA:074	Bembidion ephippium (Marsham, 1802)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:075	DnipropetrovskReg-RedList-UA-FAUNA:075	Bembidion aspericolle (Germar, 1829)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:076	DnipropetrovskReg-RedList-UA-FAUNA:076	Patrobus atrorufus (Strom, 1768)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:077	DnipropetrovskReg-RedList-UA-FAUNA:077	Pterostichus melas (Creutzer, 1799)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:078	DnipropetrovskReg-RedList-UA-FAUNA:078	Agonum atratum (Duftschmid, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:079	DnipropetrovskReg-RedList-UA-FAUNA:079	Amara fulva (O.F.Muller, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:080	DnipropetrovskReg-RedList-UA-FAUNA:080	Amara equestris (Duftschmid, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:081	DnipropetrovskReg-RedList-UA-FAUNA:081	Harpalus cephalotes Fairmaire & Laboulbene, 1854	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:082	DnipropetrovskReg-RedList-UA-FAUNA:082	Callistus lunatus (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:083	DnipropetrovskReg-RedList-UA-FAUNA:083	Chlaenius alutaceus Gebler, 1830	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:084	DnipropetrovskReg-RedList-UA-FAUNA:084	Badister dorsiger (Duftschmid, 1812)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:085	DnipropetrovskReg-RedList-UA-FAUNA:085	Masoreus wetterhallii (Gyllenhal, 1813)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:086	DnipropetrovskReg-RedList-UA-FAUNA:086	Brachinus hamatus Fischer von Waldheim, 1828	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:087	DnipropetrovskReg-RedList-UA-FAUNA:087	Mastax thermarum (Steven, 1806)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:088	DnipropetrovskReg-RedList-UA-FAUNA:088	Ocypus ophthalmicus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:089	DnipropetrovskReg-RedList-UA-FAUNA:089	Tasgius pedator (Gravenhorst, 1802)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:090	DnipropetrovskReg-RedList-UA-FAUNA:090	Jurecekia asphaltina (Erichson, 1840)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:091	DnipropetrovskReg-RedList-UA-FAUNA:091	Odonteus armiger (Scopoli, 1772)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:092	DnipropetrovskReg-RedList-UA-FAUNA:092	Scarabaeus typhon (Fischer von Waldheim, 1823)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:093	DnipropetrovskReg-RedList-UA-FAUNA:093	Gymnopleurus geoffroyi (Fuessly, 1775)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:094	DnipropetrovskReg-RedList-UA-FAUNA:094	Bostrychus capucinus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Bostrichidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:095	DnipropetrovskReg-RedList-UA-FAUNA:095	Anatis ocellata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Coccinellidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:096	DnipropetrovskReg-RedList-UA-FAUNA:096	Syrichtus tessellum (H?bner, 1803)	Animalia	Arthropoda	Insecta	Lepidoptera	Hesperiidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:097	DnipropetrovskReg-RedList-UA-FAUNA:097	Melitaea britomartis Assmann, 1847	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:098	DnipropetrovskReg-RedList-UA-FAUNA:098	Teia dubia (Tauscher, 1806)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:099	DnipropetrovskReg-RedList-UA-FAUNA:099	Apaustis rupicola (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:100	DnipropetrovskReg-RedList-UA-FAUNA:100	Cucullia xeranthemi Boisduval, 1840	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:101	DnipropetrovskReg-RedList-UA-FAUNA:101	Cucullia biornata Fischer de Waldheim, 1840	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:102	DnipropetrovskReg-RedList-UA-FAUNA:102	Cucullia chamomillae (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:103	DnipropetrovskReg-RedList-UA-FAUNA:103	Cucullia dracunculi (Hubner, 1813)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:104	DnipropetrovskReg-RedList-UA-FAUNA:104	Cucullia asteris (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:105	DnipropetrovskReg-RedList-UA-FAUNA:105	Pyrocleptria cora (Eversmann, 1837)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:106	DnipropetrovskReg-RedList-UA-FAUNA:106	Schinia cognata (Freyer, 1833)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:107	DnipropetrovskReg-RedList-UA-FAUNA:107	Gortyna cervago Eversmann, 1844	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:108	DnipropetrovskReg-RedList-UA-FAUNA:108	Phragmatiphila nexa Hubner, 1808	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:109	DnipropetrovskReg-RedList-UA-FAUNA:109	Perigrapha i-cinctum (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:110	DnipropetrovskReg-RedList-UA-FAUNA:110	Hadena drenowskii subsp. lapidea Klyuchko & Hacker, 1996	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	subspecies
+DnipropetrovskReg-RedList-UA-FAUNA:111	DnipropetrovskReg-RedList-UA-FAUNA:111	Andrena nigroaenea (Kirby, 1802)	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:112	DnipropetrovskReg-RedList-UA-FAUNA:112	Andrena athenensis Warncke, 1965	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:113	DnipropetrovskReg-RedList-UA-FAUNA:113	Andrena rufomaculata Friese, 1921	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:114	DnipropetrovskReg-RedList-UA-FAUNA:114	Andrena tscheki Morawitz, 1872	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:115	DnipropetrovskReg-RedList-UA-FAUNA:115	Melitta haemorrhoidalis (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Hymenoptera	Melittidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:116	DnipropetrovskReg-RedList-UA-FAUNA:116	Lithurgus cornutus (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:117	DnipropetrovskReg-RedList-UA-FAUNA:117	Anthophora podagra Lepeletier, 1841	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:118	DnipropetrovskReg-RedList-UA-FAUNA:118	Epeolus schummeli Schilling, 1849	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:119	DnipropetrovskReg-RedList-UA-FAUNA:119	Ceratina chalcites Germar, 1839	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:120	DnipropetrovskReg-RedList-UA-FAUNA:120	Dolichoderus quadripunctatus (Linnaeus, 1771)	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:121	DnipropetrovskReg-RedList-UA-FAUNA:121	Polyergus rufescens (Latreille, 1798)	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:122	DnipropetrovskReg-RedList-UA-FAUNA:122	Euconulus fulvus (O.F.Muller, 1774)	Animalia	Mollusca	Gastropoda	Stylommatophora	Euconulidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:123	DnipropetrovskReg-RedList-UA-FAUNA:123	Punctum pygmaeum (Draparnaud, 1801)	Animalia	Mollusca	Gastropoda	Stylommatophora	Punctidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:124	DnipropetrovskReg-RedList-UA-FAUNA:124	Porphyrophora polonica (Linneaeus, 1758)	Animalia	Arthropoda	Insecta	Hemiptera	Margarodidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:125	DnipropetrovskReg-RedList-UA-FAUNA:125	Brachynema germarii (Kolenati, 1846)	Animalia	Arthropoda	Insecta	Hemiptera	Pentatomidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:126	DnipropetrovskReg-RedList-UA-FAUNA:126	Acmaeoderella flavofasciata (Piller & Mitterpacher, 1783)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:127	DnipropetrovskReg-RedList-UA-FAUNA:127	Agonum impressum (Panzer, 1796)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:128	DnipropetrovskReg-RedList-UA-FAUNA:128	Agonum sexpunctatum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:129	DnipropetrovskReg-RedList-UA-FAUNA:129	Agonum viridicupreum (Goeze, 1777)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:130	DnipropetrovskReg-RedList-UA-FAUNA:130	Anisodactylus poeciloides (Stephens, 1828)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:131	DnipropetrovskReg-RedList-UA-FAUNA:131	Blemus discus (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:132	DnipropetrovskReg-RedList-UA-FAUNA:132	Blethisa multipunctata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:133	DnipropetrovskReg-RedList-UA-FAUNA:133	Calosoma investigator (Illiger, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:134	DnipropetrovskReg-RedList-UA-FAUNA:134	Cephalota atrata (Pallas, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:135	DnipropetrovskReg-RedList-UA-FAUNA:135	Cephalota besseri (Dejean, 1826)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:136	DnipropetrovskReg-RedList-UA-FAUNA:136	Calosoma sycophanta (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:137	DnipropetrovskReg-RedList-UA-FAUNA:137	Carabus hungaricus (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:138	DnipropetrovskReg-RedList-UA-FAUNA:138	Carabus estreicheri (Fischer von Waldheim, 1822)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:139	DnipropetrovskReg-RedList-UA-FAUNA:139	Carabus stscheglowi (Mannerheim, 1827)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:140	DnipropetrovskReg-RedList-UA-FAUNA:140	Carabus clatratus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:141	DnipropetrovskReg-RedList-UA-FAUNA:141	Carabus excellens Fabricius, 1798	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:142	DnipropetrovskReg-RedList-UA-FAUNA:142	Dytiscus latissimus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Dytiscidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:143	DnipropetrovskReg-RedList-UA-FAUNA:143	Emus hirtus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Staphylinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:144	DnipropetrovskReg-RedList-UA-FAUNA:144	Ceratophyus polyceros (Pallas, 1771)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:145	DnipropetrovskReg-RedList-UA-FAUNA:145	Bolbelasmus unicornis (Schrank, 1789)	Animalia	Arthropoda	Insecta	Coleoptera	Geotrupidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:146	DnipropetrovskReg-RedList-UA-FAUNA:146	Osmoderma barnabita (Motschulsky, 1845)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:147	DnipropetrovskReg-RedList-UA-FAUNA:147	Lucanus cervus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:148	DnipropetrovskReg-RedList-UA-FAUNA:148	Cerambyx cerdo (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:149	DnipropetrovskReg-RedList-UA-FAUNA:149	Purpuricenus kaehleri (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:150	DnipropetrovskReg-RedList-UA-FAUNA:150	Dorcadion equestre (Laxmann, 1770)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:151	DnipropetrovskReg-RedList-UA-FAUNA:151	Aromia moschata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:152	DnipropetrovskReg-RedList-UA-FAUNA:152	Hololepta plana (Sulzer, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Histeridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:153	DnipropetrovskReg-RedList-UA-FAUNA:153	Chlaenius festivus (Panzer, 1796)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:154	DnipropetrovskReg-RedList-UA-FAUNA:154	Coccinella magnifica Redtenbacher, 1843	Animalia	Arthropoda	Insecta	Coleoptera	Coccinellidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:155	DnipropetrovskReg-RedList-UA-FAUNA:155	Demetrias imperialis (Germar, 1824)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:156	DnipropetrovskReg-RedList-UA-FAUNA:156	Plebejus pylaon (Fischer de Waldheim, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:157	DnipropetrovskReg-RedList-UA-FAUNA:157	Diachromus germanus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:158	DnipropetrovskReg-RedList-UA-FAUNA:158	Harpalus stevenii Dejean, 1829	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:159	DnipropetrovskReg-RedList-UA-FAUNA:159	Laemostenus terricola (Herbst, 1784)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:160	DnipropetrovskReg-RedList-UA-FAUNA:160	Meloe hungarus Schrank, 1776	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:161	DnipropetrovskReg-RedList-UA-FAUNA:161	Microderes brachypus (Steven, 1809)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:162	DnipropetrovskReg-RedList-UA-FAUNA:162	Ophonus diffinis (Dejean, 1829)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:163	DnipropetrovskReg-RedList-UA-FAUNA:163	Dorcadion elegans Kraatz, 1873	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:164	DnipropetrovskReg-RedList-UA-FAUNA:164	Dorcadion pusillum Kuster, 1847	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:165	DnipropetrovskReg-RedList-UA-FAUNA:165	Platycerus caraboides (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:166	DnipropetrovskReg-RedList-UA-FAUNA:166	Platystomos albinus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Anthribidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:167	DnipropetrovskReg-RedList-UA-FAUNA:167	Pogonistes convexicollis (Chaudoir, 1871)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:168	DnipropetrovskReg-RedList-UA-FAUNA:168	Pogonus cumanus Lutshik, 1916	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:169	DnipropetrovskReg-RedList-UA-FAUNA:169	Polistichus connexus (Geoffroy in Fourcroy, 1785)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:170	DnipropetrovskReg-RedList-UA-FAUNA:170	Prionus coriarius (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:171	DnipropetrovskReg-RedList-UA-FAUNA:171	Protaetia aeruginosa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:172	DnipropetrovskReg-RedList-UA-FAUNA:172	Protaetia affinis (Andersch, 1797)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:173	DnipropetrovskReg-RedList-UA-FAUNA:173	Pterostichus macer (Marsham, 1802)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:174	DnipropetrovskReg-RedList-UA-FAUNA:174	Taphoxenus gigas (Fischer von Waldheim, 1823)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:175	DnipropetrovskReg-RedList-UA-FAUNA:175	Acherontia atropos (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:176	DnipropetrovskReg-RedList-UA-FAUNA:176	Aglia tau (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:177	DnipropetrovskReg-RedList-UA-FAUNA:177	Apatura metis Freyer, 1829	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:178	DnipropetrovskReg-RedList-UA-FAUNA:178	Endromis versicolora (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Endromidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:179	DnipropetrovskReg-RedList-UA-FAUNA:179	Eublemma panonica (Freyer, 1840)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:180	DnipropetrovskReg-RedList-UA-FAUNA:180	Euchalcia consona (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:181	DnipropetrovskReg-RedList-UA-FAUNA:181	Gastropacha populifolia (Esper, 1784)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:182	DnipropetrovskReg-RedList-UA-FAUNA:182	Iphiclides podalirius (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:183	DnipropetrovskReg-RedList-UA-FAUNA:183	Lemonia dumi (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Brahmaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:184	DnipropetrovskReg-RedList-UA-FAUNA:184	Lopinga achine (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:185	DnipropetrovskReg-RedList-UA-FAUNA:185	Neolycaena rhymnus (Eversmann, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:186	DnipropetrovskReg-RedList-UA-FAUNA:186	Neptis sappho (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:187	DnipropetrovskReg-RedList-UA-FAUNA:187	Nymphalis vaualbum (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:188	DnipropetrovskReg-RedList-UA-FAUNA:188	Papilio machaon (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:189	DnipropetrovskReg-RedList-UA-FAUNA:189	Phyllodesma ilicifolium (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:190	DnipropetrovskReg-RedList-UA-FAUNA:190	Rhyparia purpurata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:191	DnipropetrovskReg-RedList-UA-FAUNA:191	Schinia cardui (Hubner, 1790)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:192	DnipropetrovskReg-RedList-UA-FAUNA:192	Zygaena carniolica (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Zygaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:193	DnipropetrovskReg-RedList-UA-FAUNA:193	Mantispa styriaca (Poda, 1761)	Animalia	Arthropoda	Insecta	Neuroptera	Mantispidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:194	DnipropetrovskReg-RedList-UA-FAUNA:194	Bittacus italicus (Muller, 1786)	Animalia	Arthropoda	Insecta	Mecoptera	Bittacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:195	DnipropetrovskReg-RedList-UA-FAUNA:195	Zerynthia polyxena (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:196	DnipropetrovskReg-RedList-UA-FAUNA:196	Parnassius mnemosyne (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Papilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:197	DnipropetrovskReg-RedList-UA-FAUNA:197	Gortyna borelii subsp. lunata Freyer, 1837	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	subspecies
+DnipropetrovskReg-RedList-UA-FAUNA:198	DnipropetrovskReg-RedList-UA-FAUNA:198	Colias chrysotheme (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:199	DnipropetrovskReg-RedList-UA-FAUNA:199	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:200	DnipropetrovskReg-RedList-UA-FAUNA:200	Tomares nogelii (Herrich-Schaffer, 1851)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:201	DnipropetrovskReg-RedList-UA-FAUNA:201	Pseudophilotes bavius (Eversmann, 1832)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:202	DnipropetrovskReg-RedList-UA-FAUNA:202	Kirinia climene (Esper, 1783)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:203	DnipropetrovskReg-RedList-UA-FAUNA:203	Hipparchia statilinus (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:204	DnipropetrovskReg-RedList-UA-FAUNA:204	Limenitis populi (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:205	DnipropetrovskReg-RedList-UA-FAUNA:205	Euphydryas maturna (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:206	DnipropetrovskReg-RedList-UA-FAUNA:206	Maculinea teleius (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:207	DnipropetrovskReg-RedList-UA-FAUNA:207	Maculinea arion (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:208	DnipropetrovskReg-RedList-UA-FAUNA:208	Marumba quercus (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:209	DnipropetrovskReg-RedList-UA-FAUNA:209	Hemaris tityus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:210	DnipropetrovskReg-RedList-UA-FAUNA:210	Proserpinus proserpina (Pallas, 1772)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:211	DnipropetrovskReg-RedList-UA-FAUNA:211	Saturnia pyri (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:212	DnipropetrovskReg-RedList-UA-FAUNA:212	Eudia pavonia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:213	DnipropetrovskReg-RedList-UA-FAUNA:213	Eudia spini (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Saturniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:214	DnipropetrovskReg-RedList-UA-FAUNA:214	Lemonia taraxaci (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Brahmaeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:215	DnipropetrovskReg-RedList-UA-FAUNA:215	Catocala fraxini (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:216	DnipropetrovskReg-RedList-UA-FAUNA:216	Catocala pacta (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:217	DnipropetrovskReg-RedList-UA-FAUNA:217	Catocala sponsa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:218	DnipropetrovskReg-RedList-UA-FAUNA:218	Cucullia magnifica (Freyer, 1840)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:219	DnipropetrovskReg-RedList-UA-FAUNA:219	Cucullia splendida (Stoll, 1782)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:220	DnipropetrovskReg-RedList-UA-FAUNA:220	Cucullia argentina (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:221	DnipropetrovskReg-RedList-UA-FAUNA:221	Cucullia argentea (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:222	DnipropetrovskReg-RedList-UA-FAUNA:222	Cucullia lactea (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:223	DnipropetrovskReg-RedList-UA-FAUNA:223	Staurophora celsia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:224	DnipropetrovskReg-RedList-UA-FAUNA:224	Aedophron rhodites (Eversmann, 1851)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:225	DnipropetrovskReg-RedList-UA-FAUNA:225	Heliothis incarnata (Freyer, 1838)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:226	DnipropetrovskReg-RedList-UA-FAUNA:226	Periphanes delphinii (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:227	DnipropetrovskReg-RedList-UA-FAUNA:227	Pericallia matronula (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:228	DnipropetrovskReg-RedList-UA-FAUNA:228	Callimorpha dominula (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:229	DnipropetrovskReg-RedList-UA-FAUNA:229	Callimorpha quadripunctaria (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:230	DnipropetrovskReg-RedList-UA-FAUNA:230	Chelis maculosa (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:231	DnipropetrovskReg-RedList-UA-FAUNA:231	Zygaena laeta (Hubner, 1790)	Animalia	Arthropoda	Insecta	Lepidoptera	Zygaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:232	DnipropetrovskReg-RedList-UA-FAUNA:232	Orussus abietinus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Hymenoptera	Orussusidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:233	DnipropetrovskReg-RedList-UA-FAUNA:233	Dolerus subalatus Kerensky, 1926	Animalia	Arthropoda	Insecta	Hymenoptera	Tenthredinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:234	DnipropetrovskReg-RedList-UA-FAUNA:234	Ibalia rufipes Cresson, 1879	Animalia	Arthropoda	Insecta	Hymenoptera	Ibaliidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:235	DnipropetrovskReg-RedList-UA-FAUNA:235	Polochrum repandum Spinola, 1805	Animalia	Arthropoda	Insecta	Hymenoptera	Masaridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:236	DnipropetrovskReg-RedList-UA-FAUNA:236	Megascolia maculata (Drury, 1773)	Animalia	Arthropoda	Insecta	Hymenoptera	Scoliidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:237	DnipropetrovskReg-RedList-UA-FAUNA:237	Anoplius samariensis (Pallas, 1771)	Animalia	Arthropoda	Insecta	Hymenoptera	Pompilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:238	DnipropetrovskReg-RedList-UA-FAUNA:238	Larra anathema (Rossi, 1790)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:239	DnipropetrovskReg-RedList-UA-FAUNA:239	Melitturga clavicornis (Latreille, 1806)	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:240	DnipropetrovskReg-RedList-UA-FAUNA:240	Dasypoda braccata Eversmann, 1852	Animalia	Arthropoda	Insecta	Hymenoptera	Melittidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:241	DnipropetrovskReg-RedList-UA-FAUNA:241	Trachusa interrupta (Fabricius, 1781)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:242	DnipropetrovskReg-RedList-UA-FAUNA:242	Xylocopa valga Gerstaecker, 1872	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:243	DnipropetrovskReg-RedList-UA-FAUNA:243	Xylocopa violacea (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:244	DnipropetrovskReg-RedList-UA-FAUNA:244	Bombus muscorum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:245	DnipropetrovskReg-RedList-UA-FAUNA:245	Bombus fragrans (Pallas, 1771)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:246	DnipropetrovskReg-RedList-UA-FAUNA:246	Bombus argillaceus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:247	DnipropetrovskReg-RedList-UA-FAUNA:247	Bombus armeniacus Radoszkowski, 1877	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:248	DnipropetrovskReg-RedList-UA-FAUNA:248	Bombus pomorum (Panzer, 1805)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:249	DnipropetrovskReg-RedList-UA-FAUNA:249	Bombus ruderatus (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:250	DnipropetrovskReg-RedList-UA-FAUNA:250	Bombus zonatus Smith, 1854	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:251	DnipropetrovskReg-RedList-UA-FAUNA:251	Formica rufa Linnaeus, 1761	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:252	DnipropetrovskReg-RedList-UA-FAUNA:252	Polyommatus daphnis (Denis & Schiffermuller, 1776)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:253	DnipropetrovskReg-RedList-UA-FAUNA:253	Andrena florea Fabricius, 1793	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:254	DnipropetrovskReg-RedList-UA-FAUNA:254	Hoplitis mocsaryi (Friese, 1895)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:255	DnipropetrovskReg-RedList-UA-FAUNA:255	Nymphalis xanthomelas (Denis & Schiffermuller) 1775	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:256	DnipropetrovskReg-RedList-UA-FAUNA:256	Liometopum microcephalum (Panzer, 1798)	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:257	DnipropetrovskReg-RedList-UA-FAUNA:257	Satanas gigas (Eversmann, 1855)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:258	DnipropetrovskReg-RedList-UA-FAUNA:258	Eudontomyzon mariae Berg, 1931	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:259	DnipropetrovskReg-RedList-UA-FAUNA:259	Acipenser nudiventris Lovetsky, 1828	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:260	DnipropetrovskReg-RedList-UA-FAUNA:260	Acipenser ruthenus Linnaeus, 1758	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:261	DnipropetrovskReg-RedList-UA-FAUNA:261	Acipenser gueldenstaedtii Brandt & Ratzeburg, 1833	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:262	DnipropetrovskReg-RedList-UA-FAUNA:262	Acipenser stellatus Pallas, 1771	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:263	DnipropetrovskReg-RedList-UA-FAUNA:263	Alosa pontica (Eichwald, 1838)	Animalia	Chordata		Clupeiformes	Clupeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:264	DnipropetrovskReg-RedList-UA-FAUNA:264	Huso huso (Linnaeus, 1758)	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:265	DnipropetrovskReg-RedList-UA-FAUNA:265	Anguilla anguilla (Linnaeus, 1758)	Animalia	Chordata		Anguilliformes	Anguillidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:266	DnipropetrovskReg-RedList-UA-FAUNA:266	Leuciscus idus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:267	DnipropetrovskReg-RedList-UA-FAUNA:267	Leuciscus leuciscus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:268	DnipropetrovskReg-RedList-UA-FAUNA:268	Rutilus frisii (Nordmann, 1840)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:269	DnipropetrovskReg-RedList-UA-FAUNA:269	Chondrostoma nasus subsp. borysthenicum Berg, 1914	Animalia	Chordata		Cypriniformes	Cyprinidae	subspecies
+DnipropetrovskReg-RedList-UA-FAUNA:270	DnipropetrovskReg-RedList-UA-FAUNA:270	Alburnoides rossicus Berg, 1924	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:271	DnipropetrovskReg-RedList-UA-FAUNA:271	Alburnus sarmaticus Freyhof & Kottelat, 2007	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:272	DnipropetrovskReg-RedList-UA-FAUNA:272	Ballerus ballerus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:273	DnipropetrovskReg-RedList-UA-FAUNA:273	Ballerus sapa (Pallas, 1814)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:274	DnipropetrovskReg-RedList-UA-FAUNA:274	Barbatula barbatula (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Nemacheilidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:275	DnipropetrovskReg-RedList-UA-FAUNA:275	Eupallasella percnurus (Pallas, 1814)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:276	DnipropetrovskReg-RedList-UA-FAUNA:276	Vimba vimba (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:277	DnipropetrovskReg-RedList-UA-FAUNA:277	Barbus borysthenicus Dybowski, 1862	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:278	DnipropetrovskReg-RedList-UA-FAUNA:278	Petroleuciscus borysthenicus (Kessler, 1859)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:279	DnipropetrovskReg-RedList-UA-FAUNA:279	Carassius carassius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:280	DnipropetrovskReg-RedList-UA-FAUNA:280	Salmo labrax Pallas, 1814	Animalia	Chordata		Salmoniformes	Salmonidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:281	DnipropetrovskReg-RedList-UA-FAUNA:281	Lota lota (Linnaeus, 1758)	Animalia	Chordata		Gadiformes	Lotidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:282	DnipropetrovskReg-RedList-UA-FAUNA:282	Gasterosteus aculeatus Linnaeus, 1758	Animalia	Chordata		Gasterosteiformes	Gasterosteidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:283	DnipropetrovskReg-RedList-UA-FAUNA:283	Stizostedion volgense (Gmelin, 1789)	Animalia	Chordata		Perciformes	Percidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:284	DnipropetrovskReg-RedList-UA-FAUNA:284	Percarina demidoffii Nordmann, 1840	Animalia	Chordata		Perciformes	Percidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:285	DnipropetrovskReg-RedList-UA-FAUNA:285	Gymnocephalus acerinus (Guldenstadt, 1774)	Animalia	Chordata		Perciformes	Percidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:286	DnipropetrovskReg-RedList-UA-FAUNA:286	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:287	DnipropetrovskReg-RedList-UA-FAUNA:287	Gobio gobio (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:288	DnipropetrovskReg-RedList-UA-FAUNA:288	Benthophiloides brauneri Beling & Iljin, 1927	Animalia	Chordata		Perciformes	Gobiidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:289	DnipropetrovskReg-RedList-UA-FAUNA:289	Benthophilus stellatus (Sauvage, 1874)	Animalia	Chordata		Perciformes	Gobiidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:290	DnipropetrovskReg-RedList-UA-FAUNA:290	Podiceps auritus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:291	DnipropetrovskReg-RedList-UA-FAUNA:291	Podiceps grisegena (Boddaert, 1783)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:292	DnipropetrovskReg-RedList-UA-FAUNA:292	Podiceps nigricollis C.L.Brehm, 1831	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:293	DnipropetrovskReg-RedList-UA-FAUNA:293	Podiceps ruficollis (Pallas, 1764)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:294	DnipropetrovskReg-RedList-UA-FAUNA:294	Pelecanus onocrotalus Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Pelecanidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:295	DnipropetrovskReg-RedList-UA-FAUNA:295	Pelecanus crispus Bruch, 1832	Animalia	Chordata	Aves	Pelecaniformes	Pelecanidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:296	DnipropetrovskReg-RedList-UA-FAUNA:296	Phalacrocorax pygmaeus (Pallas, 1773)	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:297	DnipropetrovskReg-RedList-UA-FAUNA:297	Ardeola ralloides (Scopoli, 1769)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:298	DnipropetrovskReg-RedList-UA-FAUNA:298	Platalea leucorodia Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:299	DnipropetrovskReg-RedList-UA-FAUNA:299	Plegadis falcinellus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Threskiornithidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:300	DnipropetrovskReg-RedList-UA-FAUNA:300	Ciconia nigra (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:301	DnipropetrovskReg-RedList-UA-FAUNA:301	Rufibrenta ruficollis (Pallas, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:302	DnipropetrovskReg-RedList-UA-FAUNA:302	Clangula hyemalis (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:303	DnipropetrovskReg-RedList-UA-FAUNA:303	Anser erythropus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:304	DnipropetrovskReg-RedList-UA-FAUNA:304	Cygnus bewickii Yarrell, 1830	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:305	DnipropetrovskReg-RedList-UA-FAUNA:305	Cygnus cygnus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:306	DnipropetrovskReg-RedList-UA-FAUNA:306	Tadorna ferruginea (Pallas, 1764)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:307	DnipropetrovskReg-RedList-UA-FAUNA:307	Tadorna tadorna (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:308	DnipropetrovskReg-RedList-UA-FAUNA:308	Anas strepera Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:309	DnipropetrovskReg-RedList-UA-FAUNA:309	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:310	DnipropetrovskReg-RedList-UA-FAUNA:310	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:311	DnipropetrovskReg-RedList-UA-FAUNA:311	Netta rufina (Pallas, 1773)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:312	DnipropetrovskReg-RedList-UA-FAUNA:312	Aythya nyroca (Guldenstadt, 1770)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:313	DnipropetrovskReg-RedList-UA-FAUNA:313	Bucephala clangula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:314	DnipropetrovskReg-RedList-UA-FAUNA:314	Oxyura leucocephala (Scopoli, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:315	DnipropetrovskReg-RedList-UA-FAUNA:315	Mergus serrator Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:316	DnipropetrovskReg-RedList-UA-FAUNA:316	Mergus albellus Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:317	DnipropetrovskReg-RedList-UA-FAUNA:317	Pandion haliaetus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Pandionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:318	DnipropetrovskReg-RedList-UA-FAUNA:318	Milvus migrans (Boddaert, 1783)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:319	DnipropetrovskReg-RedList-UA-FAUNA:319	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:320	DnipropetrovskReg-RedList-UA-FAUNA:320	Circus cyaneus (Linnaeus, 1766)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:321	DnipropetrovskReg-RedList-UA-FAUNA:321	Circus macrourus (Gmelin, 1771)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:322	DnipropetrovskReg-RedList-UA-FAUNA:322	Circus pygargus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:323	DnipropetrovskReg-RedList-UA-FAUNA:323	Accipiter brevipes (Severtzov, 1850)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:324	DnipropetrovskReg-RedList-UA-FAUNA:324	Buteo rufinus (Cretzschmar, 1827)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:325	DnipropetrovskReg-RedList-UA-FAUNA:325	Circaetus gallicus (Gmelin, 1788)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:326	DnipropetrovskReg-RedList-UA-FAUNA:326	Hieraaetus pennatus (Gmelin, 1788)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:327	DnipropetrovskReg-RedList-UA-FAUNA:327	Aquila rapax (Temminck, 1828)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:328	DnipropetrovskReg-RedList-UA-FAUNA:328	Aquila clanga Pallas, 1811	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:329	DnipropetrovskReg-RedList-UA-FAUNA:329	Aquila pomarina Brehm, 1831	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:330	DnipropetrovskReg-RedList-UA-FAUNA:330	Aquila heliaca Savigny, 1809	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:331	DnipropetrovskReg-RedList-UA-FAUNA:331	Aquila chrysaetos (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:332	DnipropetrovskReg-RedList-UA-FAUNA:332	Haliaeetus allbicilla (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:333	DnipropetrovskReg-RedList-UA-FAUNA:333	Neophron percnopterus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:334	DnipropetrovskReg-RedList-UA-FAUNA:334	Gavia stellata (Pontoppidan, 1763)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:335	DnipropetrovskReg-RedList-UA-FAUNA:335	Gavia arctica (Linnaeus, 1758)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:336	DnipropetrovskReg-RedList-UA-FAUNA:336	Falco cherrug Gray, 1834	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:337	DnipropetrovskReg-RedList-UA-FAUNA:337	Falco peregrinus Tunstall, 1771	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:338	DnipropetrovskReg-RedList-UA-FAUNA:338	Falco naumanni Fleischer, 1818	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:339	DnipropetrovskReg-RedList-UA-FAUNA:339	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:340	DnipropetrovskReg-RedList-UA-FAUNA:340	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:341	DnipropetrovskReg-RedList-UA-FAUNA:341	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:342	DnipropetrovskReg-RedList-UA-FAUNA:342	Grus grus (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Gruidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:343	DnipropetrovskReg-RedList-UA-FAUNA:343	Anthropoides virgo (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Gruidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:344	DnipropetrovskReg-RedList-UA-FAUNA:344	Otis tarda Linnaeus, 1758	Animalia	Chordata	Aves	Otidiformes	Otididae	species
+DnipropetrovskReg-RedList-UA-FAUNA:345	DnipropetrovskReg-RedList-UA-FAUNA:345	Tetrax tetrax (Linnaeus, 1758)	Animalia	Chordata	Aves	Otidiformes	Otididae	species
+DnipropetrovskReg-RedList-UA-FAUNA:346	DnipropetrovskReg-RedList-UA-FAUNA:346	Charadrius hiaticula Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:347	DnipropetrovskReg-RedList-UA-FAUNA:347	Charadrius alexandrinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:348	DnipropetrovskReg-RedList-UA-FAUNA:348	Himantopus himantopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:349	DnipropetrovskReg-RedList-UA-FAUNA:349	Recurvirostra avosetta Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Recurvirostridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:350	DnipropetrovskReg-RedList-UA-FAUNA:350	Haematopus ostralegus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Haematopodidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:351	DnipropetrovskReg-RedList-UA-FAUNA:351	Tringa stagnatilis (Bechstein, 1803)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:352	DnipropetrovskReg-RedList-UA-FAUNA:352	Gallinago media (Latham, 1787)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:353	DnipropetrovskReg-RedList-UA-FAUNA:353	Numenius arquata (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:354	DnipropetrovskReg-RedList-UA-FAUNA:354	Numenius phaeopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:355	DnipropetrovskReg-RedList-UA-FAUNA:355	Limosa limosa (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:356	DnipropetrovskReg-RedList-UA-FAUNA:356	Glareola pratincola (Linnaeus, 1766)	Animalia	Chordata	Aves	Charadriiformes	Glareolidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:357	DnipropetrovskReg-RedList-UA-FAUNA:357	Glareola nordmanni Nordmann, 1842	Animalia	Chordata	Aves	Charadriiformes	Glareolidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:358	DnipropetrovskReg-RedList-UA-FAUNA:358	Larus ichthyaetus Pallas, 1773	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:359	DnipropetrovskReg-RedList-UA-FAUNA:359	Sterna caspia Pallas, 1770	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:360	DnipropetrovskReg-RedList-UA-FAUNA:360	Sterna albifrons Pallas, 1764	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:361	DnipropetrovskReg-RedList-UA-FAUNA:361	Columba oenas Linnaeus, 1758	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:362	DnipropetrovskReg-RedList-UA-FAUNA:362	Athene noctua (Scopoli, 1769)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:363	DnipropetrovskReg-RedList-UA-FAUNA:363	Bubo bubo (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:364	DnipropetrovskReg-RedList-UA-FAUNA:364	Asio flammeus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:365	DnipropetrovskReg-RedList-UA-FAUNA:365	Otus scops (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:366	DnipropetrovskReg-RedList-UA-FAUNA:366	Tyto alba (Scopoli, 1769)	Animalia	Chordata	Aves	Strigiformes	Tytonidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:367	DnipropetrovskReg-RedList-UA-FAUNA:367	Strix aluco Linnaeus, 1758	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:368	DnipropetrovskReg-RedList-UA-FAUNA:368	Coracias garrulus Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Coraciidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:369	DnipropetrovskReg-RedList-UA-FAUNA:369	Picus viridis Linnaeus, 1758	Animalia	Chordata	Aves	Piciformes	Picidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:370	DnipropetrovskReg-RedList-UA-FAUNA:370	Dendrocopos leucotos (Bechstein, 1803)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:371	DnipropetrovskReg-RedList-UA-FAUNA:371	Dendrocopos medius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:372	DnipropetrovskReg-RedList-UA-FAUNA:372	Acrocephalus agricola (Jerdon, 1845)	Animalia	Chordata	Aves	Passeriformes	Acrocephalidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:373	DnipropetrovskReg-RedList-UA-FAUNA:373	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:374	DnipropetrovskReg-RedList-UA-FAUNA:374	Turdus viscivorus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:375	DnipropetrovskReg-RedList-UA-FAUNA:375	Locustella fluviatilis (Wolf, 1810)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:376	DnipropetrovskReg-RedList-UA-FAUNA:376	Ficedula parva (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:377	DnipropetrovskReg-RedList-UA-FAUNA:377	Oenanthe pleschanka (Lepechin, 1770)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:378	DnipropetrovskReg-RedList-UA-FAUNA:378	Oenanthe isabellina (Temminck, 1829)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:379	DnipropetrovskReg-RedList-UA-FAUNA:379	Carpodacus erythrinus (Pallas, 1770)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:380	DnipropetrovskReg-RedList-UA-FAUNA:380	Lanius excubitor Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:381	DnipropetrovskReg-RedList-UA-FAUNA:381	Sturnus roseus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Sturnidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:382	DnipropetrovskReg-RedList-UA-FAUNA:382	Desmana moschata (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Soricomorpha	Talpidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:383	DnipropetrovskReg-RedList-UA-FAUNA:383	Crocidura leucodon (Hermann, 1780)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:384	DnipropetrovskReg-RedList-UA-FAUNA:384	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:385	DnipropetrovskReg-RedList-UA-FAUNA:385	Sorex minutus Linnaeus, 1766	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:386	DnipropetrovskReg-RedList-UA-FAUNA:386	Talpa europaea Linnaeus, 1758	Animalia	Chordata	Mammalia	Soricomorpha	Talpidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:387	DnipropetrovskReg-RedList-UA-FAUNA:387	Neomys fodiens (Pennant, 1771)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:388	DnipropetrovskReg-RedList-UA-FAUNA:388	Myotis dasycneme (Boie, 1825)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:389	DnipropetrovskReg-RedList-UA-FAUNA:389	Myotis mystacinus (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:390	DnipropetrovskReg-RedList-UA-FAUNA:390	Myotis daubentonii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:391	DnipropetrovskReg-RedList-UA-FAUNA:391	Plecotus auritus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:392	DnipropetrovskReg-RedList-UA-FAUNA:392	Nyctalus noctula (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:393	DnipropetrovskReg-RedList-UA-FAUNA:393	Nyctalus leisleri (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:394	DnipropetrovskReg-RedList-UA-FAUNA:394	Nyctalus lasiopterus (Schreber, 1780)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:395	DnipropetrovskReg-RedList-UA-FAUNA:395	Pipistrellus pipistrellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:396	DnipropetrovskReg-RedList-UA-FAUNA:396	Pipistrellus kuhlii (Kuhl, 1817)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:397	DnipropetrovskReg-RedList-UA-FAUNA:397	Pipistrellus nathusii (Keyserling & Blasius, 1839)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:398	DnipropetrovskReg-RedList-UA-FAUNA:398	Vespertilio murinus Linnaeus,1758	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:399	DnipropetrovskReg-RedList-UA-FAUNA:399	Eptesicus serotinus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:400	DnipropetrovskReg-RedList-UA-FAUNA:400	Spermophilus suslicus (Guldenstaedt, 1770)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:401	DnipropetrovskReg-RedList-UA-FAUNA:401	Spermophilus pygmaeus (Pallas, 1779)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:402	DnipropetrovskReg-RedList-UA-FAUNA:402	Micromys minutus (Pallas, 1771)	Animalia	Chordata	Mammalia	Rodentia	Muridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:403	DnipropetrovskReg-RedList-UA-FAUNA:403	Spalax zemni (Erxleben, 1777)	Animalia	Chordata	Mammalia	Rodentia	Spalacidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:404	DnipropetrovskReg-RedList-UA-FAUNA:404	Allactaga major (Kerr, 1792)	Animalia	Chordata	Mammalia	Rodentia	Dipodidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:405	DnipropetrovskReg-RedList-UA-FAUNA:405	Sicista betulina (Pallas, 1779)	Animalia	Chordata	Mammalia	Rodentia	Dipodidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:406	DnipropetrovskReg-RedList-UA-FAUNA:406	Sicista lorigera (Nordman, 1839)	Animalia	Chordata	Mammalia	Rodentia	Dipodidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:407	DnipropetrovskReg-RedList-UA-FAUNA:407	Arvicola terrestris (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:408	DnipropetrovskReg-RedList-UA-FAUNA:408	Capreolus pygargus (Pallas, 1771)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:409	DnipropetrovskReg-RedList-UA-FAUNA:409	Castor fiber Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Castoridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:410	DnipropetrovskReg-RedList-UA-FAUNA:410	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+DnipropetrovskReg-RedList-UA-FAUNA:411	DnipropetrovskReg-RedList-UA-FAUNA:411	Cricetus cricetus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:412	DnipropetrovskReg-RedList-UA-FAUNA:412	Nothocricetulus migratorius (Pallas, 1773)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:413	DnipropetrovskReg-RedList-UA-FAUNA:413	Lagurus lagurus (Pallas, 1773)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:414	DnipropetrovskReg-RedList-UA-FAUNA:414	Ellobius talpinus (Pallas, 1770)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:415	DnipropetrovskReg-RedList-UA-FAUNA:415	Vormela peregusna (Guldenstadt, 1770)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:416	DnipropetrovskReg-RedList-UA-FAUNA:416	Mustela erminea (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:417	DnipropetrovskReg-RedList-UA-FAUNA:417	Mustela lutreola Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:418	DnipropetrovskReg-RedList-UA-FAUNA:418	Mustela eversmanii Lesson, 1827	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:419	DnipropetrovskReg-RedList-UA-FAUNA:419	Mustela putorius Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:420	DnipropetrovskReg-RedList-UA-FAUNA:420	Lutra lutra Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:421	DnipropetrovskReg-RedList-UA-FAUNA:421	Martes martes (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:422	DnipropetrovskReg-RedList-UA-FAUNA:422	Meles meles (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:423	DnipropetrovskReg-RedList-UA-FAUNA:423	Alces alces (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+DnipropetrovskReg-RedList-UA-FAUNA:424	DnipropetrovskReg-RedList-UA-FAUNA:424	Lycopodiella inundata (L.) Holub	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:425	DnipropetrovskReg-RedList-UA-FAUNA:425	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:426	DnipropetrovskReg-RedList-UA-FAUNA:426	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:427	DnipropetrovskReg-RedList-UA-FAUNA:427	Botrychium lunaria (L.) Sw.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:428	DnipropetrovskReg-RedList-UA-FAUNA:428	Athyrium filix-femina (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Athyriaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:429	DnipropetrovskReg-RedList-UA-FAUNA:429	Mariscus hamulosus (M.Bieb.) S.S.Hooper	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:430	DnipropetrovskReg-RedList-UA-FAUNA:430	Allium lineare L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:431	DnipropetrovskReg-RedList-UA-FAUNA:431	Allium regelianum A.Becker ex Iljin	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:432	DnipropetrovskReg-RedList-UA-FAUNA:432	Allium savranicum (Nyman) Oxner	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:433	DnipropetrovskReg-RedList-UA-FAUNA:433	Allium scythicum Zoz	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:434	DnipropetrovskReg-RedList-UA-FAUNA:434	Galanthus nivalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:435	DnipropetrovskReg-RedList-UA-FAUNA:435	Astragalus albidus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:436	DnipropetrovskReg-RedList-UA-FAUNA:436	Carlina biebersteinii Bernh. ex Hornem.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:437	DnipropetrovskReg-RedList-UA-FAUNA:437	Onosma macrochaeta Klokov & Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:438	DnipropetrovskReg-RedList-UA-FAUNA:438	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:439	DnipropetrovskReg-RedList-UA-FAUNA:439	Poterium sanguisorba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:440	DnipropetrovskReg-RedList-UA-FAUNA:440	Carex bohemica Schreb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:441	DnipropetrovskReg-RedList-UA-FAUNA:441	Carex secalina Willd. ex Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:442	DnipropetrovskReg-RedList-UA-FAUNA:442	Hyacinthella pallasiana (Steven) Losinsk.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:443	DnipropetrovskReg-RedList-UA-FAUNA:443	Ornithogalum boucheanum (Kunth) Asch.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:444	DnipropetrovskReg-RedList-UA-FAUNA:444	Crocus reticulatus Steven ex Adams	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:445	DnipropetrovskReg-RedList-UA-FAUNA:445	Gladiolus tenuis M.Bieb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:446	DnipropetrovskReg-RedList-UA-FAUNA:446	Iris pineticola Klokov	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:447	DnipropetrovskReg-RedList-UA-FAUNA:447	Iris pontica Zapa?.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:448	DnipropetrovskReg-RedList-UA-FAUNA:448	Iris sibirica L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:449	DnipropetrovskReg-RedList-UA-FAUNA:449	Fritillaria meleagris L.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:450	DnipropetrovskReg-RedList-UA-FAUNA:450	Fritillaria meleagroides Patrin ex Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:451	DnipropetrovskReg-RedList-UA-FAUNA:451	Fritillaria ruthenica Wikstr.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:452	DnipropetrovskReg-RedList-UA-FAUNA:452	Tulipa hypanica Klokov & Zoz	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:453	DnipropetrovskReg-RedList-UA-FAUNA:453	Tulipa quercetorum Klokov & Zoz	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:454	DnipropetrovskReg-RedList-UA-FAUNA:454	Tulipa schrenkii Regel	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:455	DnipropetrovskReg-RedList-UA-FAUNA:455	Dactylorhiza incarnata (L.) Soу	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:456	DnipropetrovskReg-RedList-UA-FAUNA:456	Epipactis helleborine (L.) Crantz	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:457	DnipropetrovskReg-RedList-UA-FAUNA:457	Epipactis palustris (L.) Crantz	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:458	DnipropetrovskReg-RedList-UA-FAUNA:458	Neottia nidus-avis (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:459	DnipropetrovskReg-RedList-UA-FAUNA:459	Neottia ovata (L.) Bluff & Fingerh.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:460	DnipropetrovskReg-RedList-UA-FAUNA:460	Orchis militaris L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:461	DnipropetrovskReg-RedList-UA-FAUNA:461	Platanthera bifolia (L.) Rich.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:462	DnipropetrovskReg-RedList-UA-FAUNA:462	Platanthera chlorantha (Cust.) Rchb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:463	DnipropetrovskReg-RedList-UA-FAUNA:463	Echium russicum J.F.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:464	DnipropetrovskReg-RedList-UA-FAUNA:464	Stipa asperella Klokov & Ossycznjuk	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:465	DnipropetrovskReg-RedList-UA-FAUNA:465	Stipa borysthenica Klokov ex Prokudin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:466	DnipropetrovskReg-RedList-UA-FAUNA:466	Stipa capillata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:467	DnipropetrovskReg-RedList-UA-FAUNA:467	Stipa dasyphylla (Czern. ex Lindem.) Trautv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:468	DnipropetrovskReg-RedList-UA-FAUNA:468	Stipa lessingiana Trin. & Rupr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:469	DnipropetrovskReg-RedList-UA-FAUNA:469	Stipa pennata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:470	DnipropetrovskReg-RedList-UA-FAUNA:470	Stipa pulcherrima K.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:471	DnipropetrovskReg-RedList-UA-FAUNA:471	Stipa tirsa Steven	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:472	DnipropetrovskReg-RedList-UA-FAUNA:472	Stipa ucrainica P.Smirn.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:473	DnipropetrovskReg-RedList-UA-FAUNA:473	Achillea leptophylla M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:474	DnipropetrovskReg-RedList-UA-FAUNA:474	Polygonatum hirtum (Bosc ex Poir.) Pursh	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:475	DnipropetrovskReg-RedList-UA-FAUNA:475	Linaria macroura (M.Bieb.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:476	DnipropetrovskReg-RedList-UA-FAUNA:476	Rhaponticum serratuloides (Georgi) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:477	DnipropetrovskReg-RedList-UA-FAUNA:477	Briza media L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:478	DnipropetrovskReg-RedList-UA-FAUNA:478	Aconitum rogoviczii Wissjul.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:479	DnipropetrovskReg-RedList-UA-FAUNA:479	Asarum europaeum L.	Plantae	Tracheophyta	Magnoliopsida	Piperales	Aristolochiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:480	DnipropetrovskReg-RedList-UA-FAUNA:480	Caltha palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:481	DnipropetrovskReg-RedList-UA-FAUNA:481	Campanula trachelium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:482	DnipropetrovskReg-RedList-UA-FAUNA:482	Lychnis flos-cuculi L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:483	DnipropetrovskReg-RedList-UA-FAUNA:483	Dianthus pallidiflorus Ser.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:484	DnipropetrovskReg-RedList-UA-FAUNA:484	Dryopteris filix-mas (L.) Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:485	DnipropetrovskReg-RedList-UA-FAUNA:485	Equisetum fluviatile L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:486	DnipropetrovskReg-RedList-UA-FAUNA:486	Eremogone rigida (M.Bieb.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:487	DnipropetrovskReg-RedList-UA-FAUNA:487	Gagea bohemica (Zauschn.) Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:488	DnipropetrovskReg-RedList-UA-FAUNA:488	Gagea maeotica Artemczuk	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:489	DnipropetrovskReg-RedList-UA-FAUNA:489	Genista tanaitica P.A.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:490	DnipropetrovskReg-RedList-UA-FAUNA:490	Frankenia hirsuta L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Frankeniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:491	DnipropetrovskReg-RedList-UA-FAUNA:491	Haplophyllum suaveolens (DC.) G.Don	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:492	DnipropetrovskReg-RedList-UA-FAUNA:492	Juncellus pannonicus (Jacq.) C.B.Clarke	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:493	DnipropetrovskReg-RedList-UA-FAUNA:493	Krascheninnikovia ceratoides (L.) Gueldenst.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:494	DnipropetrovskReg-RedList-UA-FAUNA:494	Melampyrum nemorosum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:495	DnipropetrovskReg-RedList-UA-FAUNA:495	Melampyrum pratense L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:496	DnipropetrovskReg-RedList-UA-FAUNA:496	Molinia caerulea (L.) Moench	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:497	DnipropetrovskReg-RedList-UA-FAUNA:497	Scrophularia umbrosa Dumort.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:498	DnipropetrovskReg-RedList-UA-FAUNA:498	Ranunculus auricomus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:499	DnipropetrovskReg-RedList-UA-FAUNA:499	Ranunculus cassubicus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:500	DnipropetrovskReg-RedList-UA-FAUNA:500	Rosa adenodonta Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:501	DnipropetrovskReg-RedList-UA-FAUNA:501	Scorzonera austriaca Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:502	DnipropetrovskReg-RedList-UA-FAUNA:502	Scutellaria dubia Taliev & Sirj.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:503	DnipropetrovskReg-RedList-UA-FAUNA:503	Veronica officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:504	DnipropetrovskReg-RedList-UA-FAUNA:504	Veronica scutellata L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:505	DnipropetrovskReg-RedList-UA-FAUNA:505	Veronica serpyllifolia L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:506	DnipropetrovskReg-RedList-UA-FAUNA:506	Vincetoxicum intermedium Taliev	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:507	DnipropetrovskReg-RedList-UA-FAUNA:507	Vincetoxicum maeoticum (Kleopow) Barbar.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:508	DnipropetrovskReg-RedList-UA-FAUNA:508	Sphagnum obtusum Warnstorf, 1877	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:509	DnipropetrovskReg-RedList-UA-FAUNA:509	Astrodaucus littoralis (M.Bieb.) Drude	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:510	DnipropetrovskReg-RedList-UA-FAUNA:510	Artemisia armeniaca Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:511	DnipropetrovskReg-RedList-UA-FAUNA:511	Centaurea konkae Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:512	DnipropetrovskReg-RedList-UA-FAUNA:512	Angelica sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:513	DnipropetrovskReg-RedList-UA-FAUNA:513	Gymnospermium odessanum (DC.) Takht.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Berberidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:514	DnipropetrovskReg-RedList-UA-FAUNA:514	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:515	DnipropetrovskReg-RedList-UA-FAUNA:515	Subularia aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:516	DnipropetrovskReg-RedList-UA-FAUNA:516	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:517	DnipropetrovskReg-RedList-UA-FAUNA:517	Dianthus eugeniae Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:518	DnipropetrovskReg-RedList-UA-FAUNA:518	Dianthus squarrosus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:519	DnipropetrovskReg-RedList-UA-FAUNA:519	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:520	DnipropetrovskReg-RedList-UA-FAUNA:520	Drosera intermedia Hayne	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:521	DnipropetrovskReg-RedList-UA-FAUNA:521	Astragalus borysthenicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:522	DnipropetrovskReg-RedList-UA-FAUNA:522	Astragalus dasyanthus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:523	DnipropetrovskReg-RedList-UA-FAUNA:523	Astragalus pallescens M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:524	DnipropetrovskReg-RedList-UA-FAUNA:524	Astragalus dolichophyllus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:525	DnipropetrovskReg-RedList-UA-FAUNA:525	Astragalus pubiflorus DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:526	DnipropetrovskReg-RedList-UA-FAUNA:526	Astragalus henningii (Steven) Boriss.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:527	DnipropetrovskReg-RedList-UA-FAUNA:527	Astragalus odessanus Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:528	DnipropetrovskReg-RedList-UA-FAUNA:528	Astragalus ponticus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:529	DnipropetrovskReg-RedList-UA-FAUNA:529	Astragalus tanaiticus K.Koch	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:530	DnipropetrovskReg-RedList-UA-FAUNA:530	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:531	DnipropetrovskReg-RedList-UA-FAUNA:531	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:532	DnipropetrovskReg-RedList-UA-FAUNA:532	Valeriana tuberosa L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:533	DnipropetrovskReg-RedList-UA-FAUNA:533	Maianthemum bifolium (L.) F.W.Schmidt	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:534	DnipropetrovskReg-RedList-UA-FAUNA:534	Actaea spicata L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:535	DnipropetrovskReg-RedList-UA-FAUNA:535	Delphinium cuneatum Stev. ex DC.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:536	DnipropetrovskReg-RedList-UA-FAUNA:536	Ranunculus lingua L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:537	DnipropetrovskReg-RedList-UA-FAUNA:537	Carpinus betulus L.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:538	DnipropetrovskReg-RedList-UA-FAUNA:538	Silene supina M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:539	DnipropetrovskReg-RedList-UA-FAUNA:539	Limonium donetzicum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:540	DnipropetrovskReg-RedList-UA-FAUNA:540	Hesperis tristis L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:541	DnipropetrovskReg-RedList-UA-FAUNA:541	Crataegus pentagyna Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:542	DnipropetrovskReg-RedList-UA-FAUNA:542	Spiraea litwinowii Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:543	DnipropetrovskReg-RedList-UA-FAUNA:543	Hedysarum grandiflorum Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:544	DnipropetrovskReg-RedList-UA-FAUNA:544	Dictamnus albus L.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:545	DnipropetrovskReg-RedList-UA-FAUNA:545	Linum czernjajevii Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:546	DnipropetrovskReg-RedList-UA-FAUNA:546	Valeriana officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:547	DnipropetrovskReg-RedList-UA-FAUNA:547	Valeriana stolonifera Czern.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:548	DnipropetrovskReg-RedList-UA-FAUNA:548	Valeriana rossica P.A.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:549	DnipropetrovskReg-RedList-UA-FAUNA:549	Vincetoxicum scandens Sommier & Levier	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:550	DnipropetrovskReg-RedList-UA-FAUNA:550	Convolvulus lineatus L.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:551	DnipropetrovskReg-RedList-UA-FAUNA:551	Symphytum tauricum Willd.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:552	DnipropetrovskReg-RedList-UA-FAUNA:552	Cirsium esculentum (Siev.) C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:553	DnipropetrovskReg-RedList-UA-FAUNA:553	Stratiotes aloides L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:554	DnipropetrovskReg-RedList-UA-FAUNA:554	Potamogeton sarmaticus Maemets	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:555	DnipropetrovskReg-RedList-UA-FAUNA:555	Caulinia minor (All.) Coss. & Germ.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:556	DnipropetrovskReg-RedList-UA-FAUNA:556	Allium decipiens Fisch. ex Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:557	DnipropetrovskReg-RedList-UA-FAUNA:557	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:558	DnipropetrovskReg-RedList-UA-FAUNA:558	Centaurea orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:559	DnipropetrovskReg-RedList-UA-FAUNA:559	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:560	DnipropetrovskReg-RedList-UA-FAUNA:560	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:561	DnipropetrovskReg-RedList-UA-FAUNA:561	Ajuga laxmannii (Murray) Benth.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:562	DnipropetrovskReg-RedList-UA-FAUNA:562	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:563	DnipropetrovskReg-RedList-UA-FAUNA:563	Onosma pseudotinctoria Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:564	DnipropetrovskReg-RedList-UA-FAUNA:564	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:565	DnipropetrovskReg-RedList-UA-FAUNA:565	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:566	DnipropetrovskReg-RedList-UA-FAUNA:566	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:567	DnipropetrovskReg-RedList-UA-FAUNA:567	Senecio borysthenicus (DC.) Andrz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:568	DnipropetrovskReg-RedList-UA-FAUNA:568	Berberis vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Berberidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:569	DnipropetrovskReg-RedList-UA-FAUNA:569	Betonica officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:570	DnipropetrovskReg-RedList-UA-FAUNA:570	Goniolimon besserianum (Rchb.) Kuzn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:571	DnipropetrovskReg-RedList-UA-FAUNA:571	Geum rivale L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:572	DnipropetrovskReg-RedList-UA-FAUNA:572	Silene nutans L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:573	DnipropetrovskReg-RedList-UA-FAUNA:573	Batrachium rionii (Lagger) Nyman	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:574	DnipropetrovskReg-RedList-UA-FAUNA:574	Ceratophyllum tanaiticum Sapegin	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:575	DnipropetrovskReg-RedList-UA-FAUNA:575	Crypsis aculeata (L.) Aiton	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:576	DnipropetrovskReg-RedList-UA-FAUNA:576	Cyperus michelianus (L.) Delile	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:577	DnipropetrovskReg-RedList-UA-FAUNA:577	Elatine alsinastrum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:578	DnipropetrovskReg-RedList-UA-FAUNA:578	Hippuris vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:579	DnipropetrovskReg-RedList-UA-FAUNA:579	Hypochaeris maculata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:580	DnipropetrovskReg-RedList-UA-FAUNA:580	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:581	DnipropetrovskReg-RedList-UA-FAUNA:581	Jurinea salicifolia Gruner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:582	DnipropetrovskReg-RedList-UA-FAUNA:582	Peplis alternifolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:583	DnipropetrovskReg-RedList-UA-FAUNA:583	Potentilla palustris (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:584	DnipropetrovskReg-RedList-UA-FAUNA:584	Pycreus flavescens (L.) P.Beauv. ex Rchb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:585	DnipropetrovskReg-RedList-UA-FAUNA:585	Radiola linoides Roth	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:586	DnipropetrovskReg-RedList-UA-FAUNA:586	Scirpus melanospermus C.A.Mey.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:587	DnipropetrovskReg-RedList-UA-FAUNA:587	Tephroseris palustris (L.) Fourr.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:588	DnipropetrovskReg-RedList-UA-FAUNA:588	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:589	DnipropetrovskReg-RedList-UA-FAUNA:589	Naumburgia thyrsiflora (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:590	DnipropetrovskReg-RedList-UA-FAUNA:590	Tragopogon borystenicus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:591	DnipropetrovskReg-RedList-UA-FAUNA:591	Tragopogon ucrainicus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:592	DnipropetrovskReg-RedList-UA-FAUNA:592	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:593	DnipropetrovskReg-RedList-UA-FAUNA:593	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:594	DnipropetrovskReg-RedList-UA-FAUNA:594	Vincetoxicum rossicum (Kleopow) Barbar.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:595	DnipropetrovskReg-RedList-UA-FAUNA:595	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:596	DnipropetrovskReg-RedList-UA-FAUNA:596	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:597	DnipropetrovskReg-RedList-UA-FAUNA:597	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:598	DnipropetrovskReg-RedList-UA-FAUNA:598	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:599	DnipropetrovskReg-RedList-UA-FAUNA:599	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:600	DnipropetrovskReg-RedList-UA-FAUNA:600	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:601	DnipropetrovskReg-RedList-UA-FAUNA:601	Carex buekii Wimm.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:602	DnipropetrovskReg-RedList-UA-FAUNA:602	Carex rhizina Blytt ex Lindblom	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:603	DnipropetrovskReg-RedList-UA-FAUNA:603	Sedum borissovae Balk.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:604	DnipropetrovskReg-RedList-UA-FAUNA:604	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:605	DnipropetrovskReg-RedList-UA-FAUNA:605	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:606	DnipropetrovskReg-RedList-UA-FAUNA:606	Potentilla erecta (L.) Hampe	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:607	DnipropetrovskReg-RedList-UA-FAUNA:607	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:608	DnipropetrovskReg-RedList-UA-FAUNA:608	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:609	DnipropetrovskReg-RedList-UA-FAUNA:609	Monotropa hypopitys L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:610	DnipropetrovskReg-RedList-UA-FAUNA:610	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:611	DnipropetrovskReg-RedList-UA-FAUNA:611	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:612	DnipropetrovskReg-RedList-UA-FAUNA:612	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:613	DnipropetrovskReg-RedList-UA-FAUNA:613	Chroodactylon ramosum (Twaites) Hansgirg	Plantae	Rhodophyta	Stylonematophyceae	Stylonematales	Stylonemataceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:614	DnipropetrovskReg-RedList-UA-FAUNA:614	Sanguisorba officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:615	DnipropetrovskReg-RedList-UA-FAUNA:615	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:616	DnipropetrovskReg-RedList-UA-FAUNA:616	Corydalis cava (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:617	DnipropetrovskReg-RedList-UA-FAUNA:617	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:618	DnipropetrovskReg-RedList-UA-FAUNA:618	Gnaphalium uliginosum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:619	DnipropetrovskReg-RedList-UA-FAUNA:619	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:620	DnipropetrovskReg-RedList-UA-FAUNA:620	Trinia kitaibelii M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:621	DnipropetrovskReg-RedList-UA-FAUNA:621	Chartolepis intermedia Boiss.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:622	DnipropetrovskReg-RedList-UA-FAUNA:622	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:623	DnipropetrovskReg-RedList-UA-FAUNA:623	Salvia austriaca Jacq.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:624	DnipropetrovskReg-RedList-UA-FAUNA:624	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:625	DnipropetrovskReg-RedList-UA-FAUNA:625	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:626	DnipropetrovskReg-RedList-UA-FAUNA:626	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:627	DnipropetrovskReg-RedList-UA-FAUNA:627	Pedicularis dasystachys Schrenk	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:628	DnipropetrovskReg-RedList-UA-FAUNA:628	Rumex ucranicus Fisch.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:629	DnipropetrovskReg-RedList-UA-FAUNA:629	Calophaca wolgarica (L.f.) DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:630	DnipropetrovskReg-RedList-UA-FAUNA:630	Caragana scythica (Kom.) Pojark.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:631	DnipropetrovskReg-RedList-UA-FAUNA:631	Chamaecytisus graniticus (Rehmann) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:632	DnipropetrovskReg-RedList-UA-FAUNA:632	Genista scythica Pacz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:633	DnipropetrovskReg-RedList-UA-FAUNA:633	Glycyrrhiza glabra L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:634	DnipropetrovskReg-RedList-UA-FAUNA:634	Allium guttatum Steven	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:635	DnipropetrovskReg-RedList-UA-FAUNA:635	Hymenolobus procumbens (L.) Nutt. ex Schinz & Thell.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:636	DnipropetrovskReg-RedList-UA-FAUNA:636	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:637	DnipropetrovskReg-RedList-UA-FAUNA:637	Scutellaria verna Besser	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:638	DnipropetrovskReg-RedList-UA-FAUNA:638	Nymphoides peltata (S.G.Gmel.) O.Kuntze	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:639	DnipropetrovskReg-RedList-UA-FAUNA:639	Cymbochasma borysthenica (Pall. ex Schlecht.) Klokov &et Zoz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:640	DnipropetrovskReg-RedList-UA-FAUNA:640	Paeonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Paeoniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:641	DnipropetrovskReg-RedList-UA-FAUNA:641	Hottonia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:642	DnipropetrovskReg-RedList-UA-FAUNA:642	Adonis vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:643	DnipropetrovskReg-RedList-UA-FAUNA:643	Adonis wolgensis Steven	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:644	DnipropetrovskReg-RedList-UA-FAUNA:644	Aconitum nemorosum M.Bieb. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:645	DnipropetrovskReg-RedList-UA-FAUNA:645	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:646	DnipropetrovskReg-RedList-UA-FAUNA:646	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:647	DnipropetrovskReg-RedList-UA-FAUNA:647	Pulsatilla pratensis (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:648	DnipropetrovskReg-RedList-UA-FAUNA:648	Anemone nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:649	DnipropetrovskReg-RedList-UA-FAUNA:649	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:650	DnipropetrovskReg-RedList-UA-FAUNA:650	Salvinia natans (L.) All.	Plantae	Tracheophyta	Polypodiopsida	Salviniales	Salviniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:651	DnipropetrovskReg-RedList-UA-FAUNA:651	Geranium sylvaticum L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:652	DnipropetrovskReg-RedList-UA-FAUNA:652	Geum aleppicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:653	DnipropetrovskReg-RedList-UA-FAUNA:653	Astragalus contortuplicatus L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:654	DnipropetrovskReg-RedList-UA-FAUNA:654	Gagea ucrainica Klokov	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:655	DnipropetrovskReg-RedList-UA-FAUNA:655	Phalacrachena inuloides (Fisch.) Iljin	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:656	DnipropetrovskReg-RedList-UA-FAUNA:656	Rindera tetraspis (Pall.) L'Her. ex DC. & A.DC.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:657	DnipropetrovskReg-RedList-UA-FAUNA:657	Cnidium dubium (Schkuhr) Schmeil & Fitschen	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:658	DnipropetrovskReg-RedList-UA-FAUNA:658	Lactuca quercina subsp. chaixii (Vill.) Celak.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies
+DnipropetrovskReg-RedList-UA-FAUNA:659	DnipropetrovskReg-RedList-UA-FAUNA:659	Padus avium Mill.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:660	DnipropetrovskReg-RedList-UA-FAUNA:660	Peucedanum palustre (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:661	DnipropetrovskReg-RedList-UA-FAUNA:661	Poa remota Forselles	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:662	DnipropetrovskReg-RedList-UA-FAUNA:662	Potamogeton trichoides Cham. & Schltdl.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:663	DnipropetrovskReg-RedList-UA-FAUNA:663	Potamogeton acutifolius Link ex Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:664	DnipropetrovskReg-RedList-UA-FAUNA:664	Ranunculus polyphyllus Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:665	DnipropetrovskReg-RedList-UA-FAUNA:665	Sagina nodosa (L.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:666	DnipropetrovskReg-RedList-UA-FAUNA:666	Schoenoplectus supinus (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:667	DnipropetrovskReg-RedList-UA-FAUNA:667	Seseli pallasii Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:668	DnipropetrovskReg-RedList-UA-FAUNA:668	Stellaria palustris (Murray ex Ehrh.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:669	DnipropetrovskReg-RedList-UA-FAUNA:669	Telekia speciosa (Schreb.) Baumg.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:670	DnipropetrovskReg-RedList-UA-FAUNA:670	Pyrethrum corymbosum (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:671	DnipropetrovskReg-RedList-UA-FAUNA:671	Limosella aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:672	DnipropetrovskReg-RedList-UA-FAUNA:672	Centunculus minimus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:673	DnipropetrovskReg-RedList-UA-FAUNA:673	Inula hirta L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:674	DnipropetrovskReg-RedList-UA-FAUNA:674	Omphalodes scorpioides (Haenke) Schrank	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:675	DnipropetrovskReg-RedList-UA-FAUNA:675	Sedum sexangulare L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:676	DnipropetrovskReg-RedList-UA-FAUNA:676	Potentilla heptaphylla L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:677	DnipropetrovskReg-RedList-UA-FAUNA:677	Potamogeton friesii Rupr.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:678	DnipropetrovskReg-RedList-UA-FAUNA:678	Syrenia cana (Piller & Mitterp.) Neilr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:679	DnipropetrovskReg-RedList-UA-FAUNA:679	Lathyrus niger (L.) Bernh.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:680	DnipropetrovskReg-RedList-UA-FAUNA:680	Anthericum ramosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:681	DnipropetrovskReg-RedList-UA-FAUNA:681	Ornithogalum fimbriatum Willd.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:682	DnipropetrovskReg-RedList-UA-FAUNA:682	Polygonatum odoratum (Mill.) Druce	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:683	DnipropetrovskReg-RedList-UA-FAUNA:683	Bulbocodium versicolor (Ker Gawl.) Spreng.	Plantae	Tracheophyta	Liliopsida	Liliales	Colchicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:684	DnipropetrovskReg-RedList-UA-FAUNA:684	Elytrigia stipifolia (Trautv.) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:685	DnipropetrovskReg-RedList-UA-FAUNA:685	Anemone ranunculoides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:686	DnipropetrovskReg-RedList-UA-FAUNA:686	Rosa bordzilowskii Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:687	DnipropetrovskReg-RedList-UA-FAUNA:687	Rosa spinosissima L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:688	DnipropetrovskReg-RedList-UA-FAUNA:688	Onosma borysthenica Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:689	DnipropetrovskReg-RedList-UA-FAUNA:689	Senecio tataricus Less.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:690	DnipropetrovskReg-RedList-UA-FAUNA:690	Serratula cardunculus (Pall.) Schischk.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:691	DnipropetrovskReg-RedList-UA-FAUNA:691	Jurinea brachycephala Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:692	DnipropetrovskReg-RedList-UA-FAUNA:692	Alnus glutinosa (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:693	DnipropetrovskReg-RedList-UA-FAUNA:693	Campanula glomerata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:694	DnipropetrovskReg-RedList-UA-FAUNA:694	Alyssum savranicum Andrz.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:695	DnipropetrovskReg-RedList-UA-FAUNA:695	Dianthus lanceolatus Steven ex Eichw.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:696	DnipropetrovskReg-RedList-UA-FAUNA:696	Kohlrauschia prolifera (L.) Kunth	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:697	DnipropetrovskReg-RedList-UA-FAUNA:697	Otites artemisetorum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:698	DnipropetrovskReg-RedList-UA-FAUNA:698	Paronychia cephalotes (M.Bieb.) Besser	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:699	DnipropetrovskReg-RedList-UA-FAUNA:699	Eremogone micradenia (P.A.Smirn.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:700	DnipropetrovskReg-RedList-UA-FAUNA:700	Leersia oryzoides (L.) Sw.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:701	DnipropetrovskReg-RedList-UA-FAUNA:701	Lindernia procumbens (Krock.) Philcox	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Linderniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:702	DnipropetrovskReg-RedList-UA-FAUNA:702	Saxifraga tridactylites L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:703	DnipropetrovskReg-RedList-UA-FAUNA:703	Melampyrum cristatum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:704	DnipropetrovskReg-RedList-UA-FAUNA:704	Potentilla thyrsiflora Kern.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:705	DnipropetrovskReg-RedList-UA-FAUNA:705	Galium tinctorium L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:706	DnipropetrovskReg-RedList-UA-FAUNA:706	Thalictrum lucidum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:707	DnipropetrovskReg-RedList-UA-FAUNA:707	Allium rotundum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:708	DnipropetrovskReg-RedList-UA-FAUNA:708	Thymus moldavicus Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:709	DnipropetrovskReg-RedList-UA-FAUNA:709	Lathyrus palustris L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:710	DnipropetrovskReg-RedList-UA-FAUNA:710	Lathyrus pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:711	DnipropetrovskReg-RedList-UA-FAUNA:711	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:712	DnipropetrovskReg-RedList-UA-FAUNA:712	Acorus calamus L.	Plantae	Tracheophyta	Liliopsida	Acorales	Acoraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:713	DnipropetrovskReg-RedList-UA-FAUNA:713	Ornithogalum kochii Parl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:714	DnipropetrovskReg-RedList-UA-FAUNA:714	Carex atherodes Spreng.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:715	DnipropetrovskReg-RedList-UA-FAUNA:715	Dianthus borbasii Vandas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:716	DnipropetrovskReg-RedList-UA-FAUNA:716	Potamogeton natans L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:717	DnipropetrovskReg-RedList-UA-FAUNA:717	Potamogeton nodosus Poir	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:718	DnipropetrovskReg-RedList-UA-FAUNA:718	Aurinia saxatilis (L.) Desv.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:719	DnipropetrovskReg-RedList-UA-FAUNA:719	Astragalus danicus Retz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:720	DnipropetrovskReg-RedList-UA-FAUNA:720	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:721	DnipropetrovskReg-RedList-UA-FAUNA:721	Chamaecytisus lindemannii (Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:722	DnipropetrovskReg-RedList-UA-FAUNA:722	Carex pilosa Scop.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:723	DnipropetrovskReg-RedList-UA-FAUNA:723	Carex paniculata L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:724	DnipropetrovskReg-RedList-UA-FAUNA:724	Scolochloa festucacea (Willd.) Link	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:725	DnipropetrovskReg-RedList-UA-FAUNA:725	Viola persicifolia Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:726	DnipropetrovskReg-RedList-UA-FAUNA:726	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:727	DnipropetrovskReg-RedList-UA-FAUNA:727	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:728	DnipropetrovskReg-RedList-UA-FAUNA:728	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:729	DnipropetrovskReg-RedList-UA-FAUNA:729	Senecio paludosus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:730	DnipropetrovskReg-RedList-UA-FAUNA:730	Rosa jundzillii Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:731	DnipropetrovskReg-RedList-UA-FAUNA:731	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:732	DnipropetrovskReg-RedList-UA-FAUNA:732	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:733	DnipropetrovskReg-RedList-UA-FAUNA:733	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:734	DnipropetrovskReg-RedList-UA-FAUNA:734	Nardus stricta L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:735	DnipropetrovskReg-RedList-UA-FAUNA:735	Vaccinium vitis-idaea L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:736	DnipropetrovskReg-RedList-UA-FAUNA:736	Galega officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:737	DnipropetrovskReg-RedList-UA-FAUNA:737	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:738	DnipropetrovskReg-RedList-UA-FAUNA:738	Linum linearifolium (Lindm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:739	DnipropetrovskReg-RedList-UA-FAUNA:739	Carex lasiocarpa Ehrh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:740	DnipropetrovskReg-RedList-UA-FAUNA:740	Galium volhynicum Pobed.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:741	DnipropetrovskReg-RedList-UA-FAUNA:741	Galium tyraicum Klokov	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:742	DnipropetrovskReg-RedList-UA-FAUNA:742	Asparagus verticillatus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:743	DnipropetrovskReg-RedList-UA-FAUNA:743	Vaccinium myrtillus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:744	DnipropetrovskReg-RedList-UA-FAUNA:744	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:745	DnipropetrovskReg-RedList-UA-FAUNA:745	Aster bessarabicus Bernh. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:746	DnipropetrovskReg-RedList-UA-FAUNA:746	Astragalus asper Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:747	DnipropetrovskReg-RedList-UA-FAUNA:747	Anchusa popovii (Gusul.) Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:748	DnipropetrovskReg-RedList-UA-FAUNA:748	Stellaria nemorum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:749	DnipropetrovskReg-RedList-UA-FAUNA:749	Cotoneaster melanocarpus G.Lodd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:750	DnipropetrovskReg-RedList-UA-FAUNA:750	Zannichellia palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:751	DnipropetrovskReg-RedList-UA-FAUNA:751	Scutellaria altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:752	DnipropetrovskReg-RedList-UA-FAUNA:752	Scrophularia vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:753	DnipropetrovskReg-RedList-UA-FAUNA:753	Petasites hybridus (L.) G.Gaertn., B.Mey. & Scherb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:754	DnipropetrovskReg-RedList-UA-FAUNA:754	Cladonia botryles (Hag.) Willd.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:755	DnipropetrovskReg-RedList-UA-FAUNA:755	Cladonia mitis Sandst.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:756	DnipropetrovskReg-RedList-UA-FAUNA:756	Cladonia rangiformis Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:757	DnipropetrovskReg-RedList-UA-FAUNA:757	Xanthoparmelia convoluta (Kremp.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:758	DnipropetrovskReg-RedList-UA-FAUNA:758	Fontinalis hypnoides C.J.Hartman, 1843	Plantae	Bryophyta	Bryopsida	Hypnales	Fontinalaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:759	DnipropetrovskReg-RedList-UA-FAUNA:759	Marchantia polymorpha L.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Marchantiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:760	DnipropetrovskReg-RedList-UA-FAUNA:760	Polytrichum commune Hedwig, 1801	Plantae	Bryophyta	Polytrichopsida	Polytrichales	Polytrichaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:761	DnipropetrovskReg-RedList-UA-FAUNA:761	Riccia fluitans L.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Ricciaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:762	DnipropetrovskReg-RedList-UA-FAUNA:762	Ricciocarpos natans (L.) Corda	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Ricciaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:763	DnipropetrovskReg-RedList-UA-FAUNA:763	Equisetum palustre L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:764	DnipropetrovskReg-RedList-UA-FAUNA:764	Allium paniculatum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:765	DnipropetrovskReg-RedList-UA-FAUNA:765	Allium praescissum Rchb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:766	DnipropetrovskReg-RedList-UA-FAUNA:766	Eleocharis acicularis (L.) Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:767	DnipropetrovskReg-RedList-UA-FAUNA:767	Juncellus serotinus (Rottb.) C.B.Clarke	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:768	DnipropetrovskReg-RedList-UA-FAUNA:768	Luzula campestris (L.) DC.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:769	DnipropetrovskReg-RedList-UA-FAUNA:769	Luzula multiflora (Ehrh.) Lej.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:770	DnipropetrovskReg-RedList-UA-FAUNA:770	Gagea lutea (L.) Ker Gawl.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:771	DnipropetrovskReg-RedList-UA-FAUNA:771	Orchis coriophora L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:772	DnipropetrovskReg-RedList-UA-FAUNA:772	Orchis morio L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:773	DnipropetrovskReg-RedList-UA-FAUNA:773	Orchis palustris Jacq.	Plantae	Tracheophyta	Liliopsida	Asparagales	Orchidaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:774	DnipropetrovskReg-RedList-UA-FAUNA:774	Aeluropus littoralis (Gouan) Parl.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:775	DnipropetrovskReg-RedList-UA-FAUNA:775	Anthoxanthum odoratum L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:776	DnipropetrovskReg-RedList-UA-FAUNA:776	Deschampsia cespitosa (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:777	DnipropetrovskReg-RedList-UA-FAUNA:777	Elytrigia elongata (Host) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:778	DnipropetrovskReg-RedList-UA-FAUNA:778	Helictotrichon pubescens (Huds.) Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:779	DnipropetrovskReg-RedList-UA-FAUNA:779	Melica nutans L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:780	DnipropetrovskReg-RedList-UA-FAUNA:780	Ruppia maritima L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Ruppiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:781	DnipropetrovskReg-RedList-UA-FAUNA:781	Adoxa moschatellina L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Viburnaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:782	DnipropetrovskReg-RedList-UA-FAUNA:782	Siella erecta (Huds.) Pimenov	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:783	DnipropetrovskReg-RedList-UA-FAUNA:783	Achillea inundata Kondrat.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:784	DnipropetrovskReg-RedList-UA-FAUNA:784	Artemisia pontica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:785	DnipropetrovskReg-RedList-UA-FAUNA:785	Centaurea rhenana Boreau	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:786	DnipropetrovskReg-RedList-UA-FAUNA:786	Centaurea substituta Czerep.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:787	DnipropetrovskReg-RedList-UA-FAUNA:787	Centaurea taliewii Kleopow	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:788	DnipropetrovskReg-RedList-UA-FAUNA:788	Cirsium alatum (S.G.Gmel.) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:789	DnipropetrovskReg-RedList-UA-FAUNA:789	Cirsium canum (L.) All.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:790	DnipropetrovskReg-RedList-UA-FAUNA:790	Cirsium rivulare (Jacq.) All.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:791	DnipropetrovskReg-RedList-UA-FAUNA:791	Inula oculus-christi L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:792	DnipropetrovskReg-RedList-UA-FAUNA:792	Jurinea longifolia DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:793	DnipropetrovskReg-RedList-UA-FAUNA:793	Ptarmica cartilaginea (Ledeb. ex Rchb.) Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:794	DnipropetrovskReg-RedList-UA-FAUNA:794	Pterotheca sancta (L.) K.Koch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:795	DnipropetrovskReg-RedList-UA-FAUNA:795	Saussurea amara (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:796	DnipropetrovskReg-RedList-UA-FAUNA:796	Scorzonera stricta Hornem.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:797	DnipropetrovskReg-RedList-UA-FAUNA:797	Senecio paucifolius S.G.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:798	DnipropetrovskReg-RedList-UA-FAUNA:798	Serratula bracteifolia (Iljin ex Grossh.) Stank.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:799	DnipropetrovskReg-RedList-UA-FAUNA:799	Serratula erucifolia (L.) Boriss.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:800	DnipropetrovskReg-RedList-UA-FAUNA:800	Tragopogon orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:801	DnipropetrovskReg-RedList-UA-FAUNA:801	Tragopogon tesquicola Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:802	DnipropetrovskReg-RedList-UA-FAUNA:802	Impatiens noli-tangere L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Balsaminaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:803	DnipropetrovskReg-RedList-UA-FAUNA:803	Alyssum parviflorum Fisch. ex M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:804	DnipropetrovskReg-RedList-UA-FAUNA:804	Cardamine dentata Schult.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:805	DnipropetrovskReg-RedList-UA-FAUNA:805	Lepidium crassifolium Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:806	DnipropetrovskReg-RedList-UA-FAUNA:806	Callitriche palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:807	DnipropetrovskReg-RedList-UA-FAUNA:807	Viburnum lantana L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Viburnaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:808	DnipropetrovskReg-RedList-UA-FAUNA:808	Dianthus guttatus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:809	DnipropetrovskReg-RedList-UA-FAUNA:809	Eremogone longifolia (M.Bieb.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:810	DnipropetrovskReg-RedList-UA-FAUNA:810	Ceratophyllum pentacanthum Haynald	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:811	DnipropetrovskReg-RedList-UA-FAUNA:811	Camphorosma monspeliaca L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:812	DnipropetrovskReg-RedList-UA-FAUNA:812	Suaeda baccifera Pall.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:813	DnipropetrovskReg-RedList-UA-FAUNA:813	Anthyllis macrocephala Wender.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:814	DnipropetrovskReg-RedList-UA-FAUNA:814	Genista sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:815	DnipropetrovskReg-RedList-UA-FAUNA:815	Glycyrrhiza echinata L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:816	DnipropetrovskReg-RedList-UA-FAUNA:816	Lathyrus incurvus (Roth) Willd.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:817	DnipropetrovskReg-RedList-UA-FAUNA:817	Lathyrus rotundifolius Willd.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:818	DnipropetrovskReg-RedList-UA-FAUNA:818	Lathyrus vernus (L.) Bernh.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:819	DnipropetrovskReg-RedList-UA-FAUNA:819	Geranium palustre L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:820	DnipropetrovskReg-RedList-UA-FAUNA:820	Geranium pratense L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:821	DnipropetrovskReg-RedList-UA-FAUNA:821	Ajuga reptans L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:822	DnipropetrovskReg-RedList-UA-FAUNA:822	Lamium album L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:823	DnipropetrovskReg-RedList-UA-FAUNA:823	Thymus dimorphus Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:824	DnipropetrovskReg-RedList-UA-FAUNA:824	Limonium caspium (Willd.) P.Fourn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:825	DnipropetrovskReg-RedList-UA-FAUNA:825	Lythrum tribracteatum Spreng.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:826	DnipropetrovskReg-RedList-UA-FAUNA:826	Alcea pallida (Willd.) Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:827	DnipropetrovskReg-RedList-UA-FAUNA:827	Alcea rugosa Alef.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:828	DnipropetrovskReg-RedList-UA-FAUNA:828	Chamerion angustifolium (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:829	DnipropetrovskReg-RedList-UA-FAUNA:829	Epilobium montanum L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:830	DnipropetrovskReg-RedList-UA-FAUNA:830	Epilobium palustre L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:831	DnipropetrovskReg-RedList-UA-FAUNA:831	Plantago schwarzenbergiana Schur	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:832	DnipropetrovskReg-RedList-UA-FAUNA:832	Persicaria dubia (J.K.Stein ex A.Braun) Fourr.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:833	DnipropetrovskReg-RedList-UA-FAUNA:833	Ranunculus flammula L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:834	DnipropetrovskReg-RedList-UA-FAUNA:834	Fragaria vesca L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:835	DnipropetrovskReg-RedList-UA-FAUNA:835	Potentilla leucotricha (Borbas) Borbas	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:836	DnipropetrovskReg-RedList-UA-FAUNA:836	Potentilla orientalis Juz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:837	DnipropetrovskReg-RedList-UA-FAUNA:837	Rosa borysthenica Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:838	DnipropetrovskReg-RedList-UA-FAUNA:838	Rosa maeotica Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:839	DnipropetrovskReg-RedList-UA-FAUNA:839	Rosa rubiginosa L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:840	DnipropetrovskReg-RedList-UA-FAUNA:840	Rosa tomentosa Sm.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:841	DnipropetrovskReg-RedList-UA-FAUNA:841	Asperula graveolens M.Bieb. ex Schult. & Schult.f.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:842	DnipropetrovskReg-RedList-UA-FAUNA:842	Galium trifidum L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:843	DnipropetrovskReg-RedList-UA-FAUNA:843	Galium uliginosum L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:844	DnipropetrovskReg-RedList-UA-FAUNA:844	Rubia tatarica (Trevir.) F.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:845	DnipropetrovskReg-RedList-UA-FAUNA:845	Salix aurita L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:846	DnipropetrovskReg-RedList-UA-FAUNA:846	Salix caprea L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:847	DnipropetrovskReg-RedList-UA-FAUNA:847	Salix viminalis L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:848	DnipropetrovskReg-RedList-UA-FAUNA:848	Linaria biebersteinii Besser	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:849	DnipropetrovskReg-RedList-UA-FAUNA:849	Trapa natans L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:850	DnipropetrovskReg-RedList-UA-FAUNA:850	Parietaria serbica Pancic	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:851	DnipropetrovskReg-RedList-UA-FAUNA:851	Valeriana wolgensis Kazak.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:852	DnipropetrovskReg-RedList-UA-FAUNA:852	Viola tanaitica Grosset	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:853	DnipropetrovskReg-RedList-UA-FAUNA:853	Thorea ramosissima Bory	Plantae	Rhodophyta	Florideophyceae	Batrachospermales	Batrachospermaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:854	DnipropetrovskReg-RedList-UA-FAUNA:854	Stigeoclonium fasciculare Kutz.	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:855	DnipropetrovskReg-RedList-UA-FAUNA:855	Chara braunii C.C.Gmel.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+DnipropetrovskReg-RedList-UA-FAUNA:856	DnipropetrovskReg-RedList-UA-FAUNA:856	Nitellopsis obtusa (Desv. in Loisel) J. Groves	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+DnipropetrovskReg-RedList-UA-FAUNA:857	DnipropetrovskReg-RedList-UA-FAUNA:857	Sphagnum palustre L., 1753	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:858	DnipropetrovskReg-RedList-UA-FAUNA:858	Sphagnum squarrosum Crome, 1803	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:859	DnipropetrovskReg-RedList-UA-FAUNA:859	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:860	DnipropetrovskReg-RedList-UA-FAUNA:860	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:861	DnipropetrovskReg-RedList-UA-FAUNA:861	Equisetum sylvaticum L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:862	DnipropetrovskReg-RedList-UA-FAUNA:862	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:863	DnipropetrovskReg-RedList-UA-FAUNA:863	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:864	DnipropetrovskReg-RedList-UA-FAUNA:864	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:865	DnipropetrovskReg-RedList-UA-FAUNA:865	Pteridium aquilinum (L.) Kuhn	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dennstaedtiaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:866	DnipropetrovskReg-RedList-UA-FAUNA:866	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:867	DnipropetrovskReg-RedList-UA-FAUNA:867	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:868	DnipropetrovskReg-RedList-UA-FAUNA:868	Dryopteris carthusiana (Vill.) H.P.Fuchs	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:869	DnipropetrovskReg-RedList-UA-FAUNA:869	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species
+DnipropetrovskReg-RedList-UA-FAUNA:870	DnipropetrovskReg-RedList-UA-FAUNA:870	Fontinalis antipyretica (Renauld & Cardot) Cardot, 1891	Plantae	Bryophyta	Bryopsida	Hypnales	Fontinalaceae	species

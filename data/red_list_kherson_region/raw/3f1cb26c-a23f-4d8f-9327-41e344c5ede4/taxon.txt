@@ -1,0 +1,283 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+KhersonReg-RedList-UA-FAUNA:001	KhersonReg-RedList-UA-FAUNA:001	Podarcis tauricus (Pallas, 1814)	Animalia	Chordata	Squamata		Lacertidae	species
+KhersonReg-RedList-UA-FAUNA:002	KhersonReg-RedList-UA-FAUNA:002	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+KhersonReg-RedList-UA-FAUNA:003	KhersonReg-RedList-UA-FAUNA:003	Dorcadion pusillum Kuster, 1847	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+KhersonReg-RedList-UA-FAUNA:004	KhersonReg-RedList-UA-FAUNA:004	Colias chrysotheme (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+KhersonReg-RedList-UA-FAUNA:005	KhersonReg-RedList-UA-FAUNA:005	Chelis maculosa (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+KhersonReg-RedList-UA-FAUNA:006	KhersonReg-RedList-UA-FAUNA:006	Deilephila porcellus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+KhersonReg-RedList-UA-FAUNA:007	KhersonReg-RedList-UA-FAUNA:007	Empicoris vagabundus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hemiptera	Reduviidae	species
+KhersonReg-RedList-UA-FAUNA:008	KhersonReg-RedList-UA-FAUNA:008	Metacanthus lineatus (Jakovlev, 1875)	Animalia	Arthropoda	Insecta	Hemiptera	Berytidae	species
+KhersonReg-RedList-UA-FAUNA:009	KhersonReg-RedList-UA-FAUNA:009	Dorcadion panticapaeum Plavilstshikov, 1951	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+KhersonReg-RedList-UA-FAUNA:010	KhersonReg-RedList-UA-FAUNA:010	Buprestis antiqua Illiger, 1803	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+KhersonReg-RedList-UA-FAUNA:011	KhersonReg-RedList-UA-FAUNA:011	Chrysobothris affinis (Fabricius, 1794)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+KhersonReg-RedList-UA-FAUNA:012	KhersonReg-RedList-UA-FAUNA:012	Hyponephele lycaon von Rottemburg, 1775	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KhersonReg-RedList-UA-FAUNA:013	KhersonReg-RedList-UA-FAUNA:013	Mimas tiliae Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+KhersonReg-RedList-UA-FAUNA:014	KhersonReg-RedList-UA-FAUNA:014	Sesia apiformis (Clerck, 1759)	Animalia	Arthropoda	Insecta	Lepidoptera	Sesiidae	species
+KhersonReg-RedList-UA-FAUNA:015	KhersonReg-RedList-UA-FAUNA:015	Paranthrene tabaniformis (von Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Sesiidae	species
+KhersonReg-RedList-UA-FAUNA:016	KhersonReg-RedList-UA-FAUNA:016	Scolia quadripunctata Fabricius, 1775	Animalia	Arthropoda	Insecta	Hymenoptera	Vespidae	species
+KhersonReg-RedList-UA-FAUNA:017	KhersonReg-RedList-UA-FAUNA:017	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+KhersonReg-RedList-UA-FAUNA:018	KhersonReg-RedList-UA-FAUNA:018	Podiceps nigricollis C.L.Brehm, 1831	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+KhersonReg-RedList-UA-FAUNA:019	KhersonReg-RedList-UA-FAUNA:019	Podiceps ruficollis (Pallas, 1764)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+KhersonReg-RedList-UA-FAUNA:020	KhersonReg-RedList-UA-FAUNA:020	Botaurus stellaris (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+KhersonReg-RedList-UA-FAUNA:021	KhersonReg-RedList-UA-FAUNA:021	Ciconia ciconia (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species
+KhersonReg-RedList-UA-FAUNA:022	KhersonReg-RedList-UA-FAUNA:022	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+KhersonReg-RedList-UA-FAUNA:023	KhersonReg-RedList-UA-FAUNA:023	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+KhersonReg-RedList-UA-FAUNA:024	KhersonReg-RedList-UA-FAUNA:024	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+KhersonReg-RedList-UA-FAUNA:025	KhersonReg-RedList-UA-FAUNA:025	Buteo buteo (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+KhersonReg-RedList-UA-FAUNA:026	KhersonReg-RedList-UA-FAUNA:026	Buteo lagopus (Pontoppidan, 1763)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+KhersonReg-RedList-UA-FAUNA:027	KhersonReg-RedList-UA-FAUNA:027	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+KhersonReg-RedList-UA-FAUNA:028	KhersonReg-RedList-UA-FAUNA:028	Coturnix coturnix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+KhersonReg-RedList-UA-FAUNA:029	KhersonReg-RedList-UA-FAUNA:029	Porzana parva (Scopoli, 1769)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+KhersonReg-RedList-UA-FAUNA:030	KhersonReg-RedList-UA-FAUNA:030	Actitis hypoleucos (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KhersonReg-RedList-UA-FAUNA:031	KhersonReg-RedList-UA-FAUNA:031	Larus minutus Pallas, 1776	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+KhersonReg-RedList-UA-FAUNA:032	KhersonReg-RedList-UA-FAUNA:032	Chlidonias hybridus (Pallas, 1811)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+KhersonReg-RedList-UA-FAUNA:033	KhersonReg-RedList-UA-FAUNA:033	Asio otus (Linnaeus, 1758)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+KhersonReg-RedList-UA-FAUNA:034	KhersonReg-RedList-UA-FAUNA:034	Aegithalos caudatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Aegithalidae	species
+KhersonReg-RedList-UA-FAUNA:035	KhersonReg-RedList-UA-FAUNA:035	Melanocorypha calandra (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+KhersonReg-RedList-UA-FAUNA:036	KhersonReg-RedList-UA-FAUNA:036	Lullula arborea (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+KhersonReg-RedList-UA-FAUNA:037	KhersonReg-RedList-UA-FAUNA:037	Sylvia nisoria (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species
+KhersonReg-RedList-UA-FAUNA:038	KhersonReg-RedList-UA-FAUNA:038	Turdus merula Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+KhersonReg-RedList-UA-FAUNA:039	KhersonReg-RedList-UA-FAUNA:039	Columba palumbus Linnaeus, 1758	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+KhersonReg-RedList-UA-FAUNA:040	KhersonReg-RedList-UA-FAUNA:040	Turdus philomelos C.L.Brehm, 1831	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+KhersonReg-RedList-UA-FAUNA:041	KhersonReg-RedList-UA-FAUNA:041	Oenanthe isabellina (Temminck, 1829)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+KhersonReg-RedList-UA-FAUNA:042	KhersonReg-RedList-UA-FAUNA:042	Coccothraustes coccothraustes (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+KhersonReg-RedList-UA-FAUNA:043	KhersonReg-RedList-UA-FAUNA:043	Corvus corax Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Corvidae	species
+KhersonReg-RedList-UA-FAUNA:044	KhersonReg-RedList-UA-FAUNA:044	Delichon urbica (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Hirundinidae	species
+KhersonReg-RedList-UA-FAUNA:045	KhersonReg-RedList-UA-FAUNA:045	Remiz pendulinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Remizidae	species
+KhersonReg-RedList-UA-FAUNA:046	KhersonReg-RedList-UA-FAUNA:046	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+KhersonReg-RedList-UA-FAUNA:047	KhersonReg-RedList-UA-FAUNA:047	Emberiza calandra Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+KhersonReg-RedList-UA-FAUNA:048	KhersonReg-RedList-UA-FAUNA:048	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+KhersonReg-RedList-UA-FAUNA:049	KhersonReg-RedList-UA-FAUNA:049	Castor fiber Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Castoridae	species
+KhersonReg-RedList-UA-FAUNA:050	KhersonReg-RedList-UA-FAUNA:050	Mustela putorius Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+KhersonReg-RedList-UA-FAUNA:051	KhersonReg-RedList-UA-FAUNA:051	Mustela nivalis Linnaeus, 1766	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+KhersonReg-RedList-UA-FAUNA:052	KhersonReg-RedList-UA-FAUNA:052	Martes martes (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+KhersonReg-RedList-UA-FAUNA:053	KhersonReg-RedList-UA-FAUNA:053	Athyrium filix-femina (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Athyriaceae	species
+KhersonReg-RedList-UA-FAUNA:054	KhersonReg-RedList-UA-FAUNA:054	Porella platyphylla (L.) Pfeiff.	Plantae	Marchantiophyta	Jungermanniopsida	Porellales	Porellaceae	species
+KhersonReg-RedList-UA-FAUNA:055	KhersonReg-RedList-UA-FAUNA:055	Aulacomnium palustre Schwaegrichen, 1827	Plantae	Bryophyta	Bryopsida	Aulacomniales	Aulacomniaceae	species
+KhersonReg-RedList-UA-FAUNA:056	KhersonReg-RedList-UA-FAUNA:056	Aulacomnium arenopaludosum M.F.Boiko	Plantae	Bryophyta	Bryopsida	Aulacomniales	Aulacomniaceae	species
+KhersonReg-RedList-UA-FAUNA:057	KhersonReg-RedList-UA-FAUNA:057	Frullania dilatata (L.) Dumort.	Plantae	Marchantiophyta	Jungermanniopsida	Porellales	Frullaniaceae	species
+KhersonReg-RedList-UA-FAUNA:058	KhersonReg-RedList-UA-FAUNA:058	Linaria macroura (M.Bieb.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KhersonReg-RedList-UA-FAUNA:059	KhersonReg-RedList-UA-FAUNA:059	Pholiurus pannonicus (Host) Trin.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:060	KhersonReg-RedList-UA-FAUNA:060	Rhaponticum serratuloides (Georgi) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:061	KhersonReg-RedList-UA-FAUNA:061	Agrostis maeotica Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:062	KhersonReg-RedList-UA-FAUNA:062	Elytrigia pseudocaesia (Pacz.) Prokudin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:063	KhersonReg-RedList-UA-FAUNA:063	Elytrigia striatula (Runemark) Holub	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:064	KhersonReg-RedList-UA-FAUNA:064	Agropyron cimmericum Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:065	KhersonReg-RedList-UA-FAUNA:065	Bromopsis heterophylla (Klokov) Holub	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:066	KhersonReg-RedList-UA-FAUNA:066	Dianthus pallidiflorus Ser.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:067	KhersonReg-RedList-UA-FAUNA:067	Dryopteris filix-mas (L.) Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KhersonReg-RedList-UA-FAUNA:068	KhersonReg-RedList-UA-FAUNA:068	Krascheninnikovia ceratoides (L.) Gueldenst.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KhersonReg-RedList-UA-FAUNA:069	KhersonReg-RedList-UA-FAUNA:069	Onosma polychroma Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KhersonReg-RedList-UA-FAUNA:070	KhersonReg-RedList-UA-FAUNA:070	Ornithogalum fischerianum Krasch.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:071	KhersonReg-RedList-UA-FAUNA:071	Ferula caspica M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KhersonReg-RedList-UA-FAUNA:072	KhersonReg-RedList-UA-FAUNA:072	Jurinea paczoskiana Iljin	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:073	KhersonReg-RedList-UA-FAUNA:073	Leucopaxillus paradoxus (Costantin & L.M.Dufour) Boursier	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KhersonReg-RedList-UA-FAUNA:074	KhersonReg-RedList-UA-FAUNA:074	Floccularia luteovirens (Alb. & Schwein.) Pouzar	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:075	KhersonReg-RedList-UA-FAUNA:075	Anaptychia ciliaris (L.) Korb.	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Physciaceae	species
+KhersonReg-RedList-UA-FAUNA:076	KhersonReg-RedList-UA-FAUNA:076	Bacidia bagliettoana (A.Massal. & De Not.) Jatta	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KhersonReg-RedList-UA-FAUNA:077	KhersonReg-RedList-UA-FAUNA:077	Bryoria implexa (Hoffm.) Brodo & D.Hawksw.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:078	KhersonReg-RedList-UA-FAUNA:078	Diploschistes diacapsis (Ach.) Lumbsch	Fungi	Ascomycota	Lecanoromycetes	Ostropales	Graphidaceae	species
+KhersonReg-RedList-UA-FAUNA:079	KhersonReg-RedList-UA-FAUNA:079	Endocarpon pusillum Hedw.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KhersonReg-RedList-UA-FAUNA:080	KhersonReg-RedList-UA-FAUNA:080	Caloplaca borysthenica Khodos. & S.Y.Kondr.	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:081	KhersonReg-RedList-UA-FAUNA:081	Caloplaca syvashica Khodos., Vondrak & Soun	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:082	KhersonReg-RedList-UA-FAUNA:082	Caloplaca tominii Savicz	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:083	KhersonReg-RedList-UA-FAUNA:083	Candelaria concolor (Dicks.) Arnold	Fungi	Ascomycota	Candelariomycetes	Candelariales	Candelariaceae	species
+KhersonReg-RedList-UA-FAUNA:084	KhersonReg-RedList-UA-FAUNA:084	Xanthoparmelia pokornyi (Korb.) O.Blanco, A.Crespo, Elix, D.Hawksw. & Lumbsch	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:085	KhersonReg-RedList-UA-FAUNA:085	Lecania fuscella (Schaer.) A.Massal.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KhersonReg-RedList-UA-FAUNA:086	KhersonReg-RedList-UA-FAUNA:086	Megaspora verrucosa (Ach.) Arcadia & A.Nordin	Fungi	Ascomycota	Lecanoromycetes	Pertusariales	Megasporaceae	species
+KhersonReg-RedList-UA-FAUNA:087	KhersonReg-RedList-UA-FAUNA:087	Parmelina quercina (Willd.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:088	KhersonReg-RedList-UA-FAUNA:088	Parmelina tiliacea (Hoffm.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:089	KhersonReg-RedList-UA-FAUNA:089	Peltigera rufescens (Weiss) Humb.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+KhersonReg-RedList-UA-FAUNA:090	KhersonReg-RedList-UA-FAUNA:090	Rinodina mucronatula H.Magn.	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Physciaceae	species
+KhersonReg-RedList-UA-FAUNA:091	KhersonReg-RedList-UA-FAUNA:091	Rusavskia papillifera (Vain.) S.Y.Kondr. & Karnefelt	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:092	KhersonReg-RedList-UA-FAUNA:092	Staurothele hymenogonia (Nyl.) Th.Fr.	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KhersonReg-RedList-UA-FAUNA:093	KhersonReg-RedList-UA-FAUNA:093	Thelocarpon laureri (Flot.) Nyl.	Fungi	Ascomycota		Thelocarpales	Thelocarpaceae	species
+KhersonReg-RedList-UA-FAUNA:094	KhersonReg-RedList-UA-FAUNA:094	Thrombium epigaeum (Pers.) Wallr.	Fungi	Ascomycota	Arthoniomycetes	Arthoniales	Arthoniaceae	species
+KhersonReg-RedList-UA-FAUNA:095	KhersonReg-RedList-UA-FAUNA:095	Usnea hirta (L.) Weber ex F.H.Wigg.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:096	KhersonReg-RedList-UA-FAUNA:096	Flavoparmelia caperata (L.) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:097	KhersonReg-RedList-UA-FAUNA:097	Fulgensia fulgens (Sw.) Elenkin	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:098	KhersonReg-RedList-UA-FAUNA:098	Chaenotheca trichialis (Ach.) Hellb.	Fungi	Ascomycota	Coniocybomycetes	Coniocybales	Coniocybaceae	species
+KhersonReg-RedList-UA-FAUNA:099	KhersonReg-RedList-UA-FAUNA:099	Steinia geophana (Nyl.) Stein	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Aphanopsidaceae	species
+KhersonReg-RedList-UA-FAUNA:100	KhersonReg-RedList-UA-FAUNA:100	Artemisia armeniaca Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:101	KhersonReg-RedList-UA-FAUNA:101	Ofaiston monandrum (Pall.) Moq.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KhersonReg-RedList-UA-FAUNA:102	KhersonReg-RedList-UA-FAUNA:102	Astragalus pubiflorus DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KhersonReg-RedList-UA-FAUNA:103	KhersonReg-RedList-UA-FAUNA:103	Vinca herbacea Waldst. & Kit	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+KhersonReg-RedList-UA-FAUNA:104	KhersonReg-RedList-UA-FAUNA:104	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:105	KhersonReg-RedList-UA-FAUNA:105	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+KhersonReg-RedList-UA-FAUNA:106	KhersonReg-RedList-UA-FAUNA:106	Silene supina M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:107	KhersonReg-RedList-UA-FAUNA:107	Linum czernjajevii Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KhersonReg-RedList-UA-FAUNA:108	KhersonReg-RedList-UA-FAUNA:108	Valeriana stolonifera Czern.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+KhersonReg-RedList-UA-FAUNA:109	KhersonReg-RedList-UA-FAUNA:109	Potamogeton sarmaticus Maemets	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KhersonReg-RedList-UA-FAUNA:110	KhersonReg-RedList-UA-FAUNA:110	Allium flavescens Besser	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+KhersonReg-RedList-UA-FAUNA:111	KhersonReg-RedList-UA-FAUNA:111	Allium decipiens Fisch. ex Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+KhersonReg-RedList-UA-FAUNA:112	KhersonReg-RedList-UA-FAUNA:112	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:113	KhersonReg-RedList-UA-FAUNA:113	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:114	KhersonReg-RedList-UA-FAUNA:114	Jurinea salicifolia Gruner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:115	KhersonReg-RedList-UA-FAUNA:115	Middendorfia borysthenica (Schrank) Trautv.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+KhersonReg-RedList-UA-FAUNA:116	KhersonReg-RedList-UA-FAUNA:116	Potentilla palustris (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KhersonReg-RedList-UA-FAUNA:117	KhersonReg-RedList-UA-FAUNA:117	Tephroseris palustris (L.) Fourr.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:118	KhersonReg-RedList-UA-FAUNA:118	Limonium platyphyllum Lincz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KhersonReg-RedList-UA-FAUNA:119	KhersonReg-RedList-UA-FAUNA:119	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:120	KhersonReg-RedList-UA-FAUNA:120	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+KhersonReg-RedList-UA-FAUNA:121	KhersonReg-RedList-UA-FAUNA:121	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KhersonReg-RedList-UA-FAUNA:122	KhersonReg-RedList-UA-FAUNA:122	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KhersonReg-RedList-UA-FAUNA:123	KhersonReg-RedList-UA-FAUNA:123	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:124	KhersonReg-RedList-UA-FAUNA:124	Sedum purpureum (L.) Schult.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+KhersonReg-RedList-UA-FAUNA:125	KhersonReg-RedList-UA-FAUNA:125	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KhersonReg-RedList-UA-FAUNA:126	KhersonReg-RedList-UA-FAUNA:126	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:127	KhersonReg-RedList-UA-FAUNA:127	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+KhersonReg-RedList-UA-FAUNA:128	KhersonReg-RedList-UA-FAUNA:128	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+KhersonReg-RedList-UA-FAUNA:129	KhersonReg-RedList-UA-FAUNA:129	Corydalis cava (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+KhersonReg-RedList-UA-FAUNA:130	KhersonReg-RedList-UA-FAUNA:130	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KhersonReg-RedList-UA-FAUNA:131	KhersonReg-RedList-UA-FAUNA:131	Chartolepis intermedia Boiss.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:132	KhersonReg-RedList-UA-FAUNA:132	Poa sterilis M.Bieb.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:133	KhersonReg-RedList-UA-FAUNA:133	Aulacomnium androgynum Schwaegrichen, 1827	Plantae	Bryophyta	Bryopsida	Aulacomniales	Aulacomniaceae	species
+KhersonReg-RedList-UA-FAUNA:134	KhersonReg-RedList-UA-FAUNA:134	Achillea birjuczensis Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:135	KhersonReg-RedList-UA-FAUNA:135	Achillea micranthoides Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:136	KhersonReg-RedList-UA-FAUNA:136	Allium atroviolaceum Boiss.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+KhersonReg-RedList-UA-FAUNA:137	KhersonReg-RedList-UA-FAUNA:137	Ammannia verticillata (Ard.) Lam.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+KhersonReg-RedList-UA-FAUNA:138	KhersonReg-RedList-UA-FAUNA:138	Anemonoides sylvestris (L.) Galasso, Banfi & Soldano	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KhersonReg-RedList-UA-FAUNA:139	KhersonReg-RedList-UA-FAUNA:139	Asparagus pseudoscaber Grecescu	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:140	KhersonReg-RedList-UA-FAUNA:140	Astragalus contortuplicatus L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KhersonReg-RedList-UA-FAUNA:141	KhersonReg-RedList-UA-FAUNA:141	Astragalus guttatus Banks & Sol.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KhersonReg-RedList-UA-FAUNA:142	KhersonReg-RedList-UA-FAUNA:142	Astragalus sulcatus L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KhersonReg-RedList-UA-FAUNA:143	KhersonReg-RedList-UA-FAUNA:143	Caryoxylon laricinum (Pall.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KhersonReg-RedList-UA-FAUNA:144	KhersonReg-RedList-UA-FAUNA:144	Centaurea trichocephala M.Bieb. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:145	KhersonReg-RedList-UA-FAUNA:145	Cleistogenes squarrosa (Trin.) Keng	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:146	KhersonReg-RedList-UA-FAUNA:146	Clypeola jonthlaspi L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+KhersonReg-RedList-UA-FAUNA:147	KhersonReg-RedList-UA-FAUNA:147	Dianthus euponticus Zapal.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:148	KhersonReg-RedList-UA-FAUNA:148	Dictamnus gymnostylis Stev.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+KhersonReg-RedList-UA-FAUNA:149	KhersonReg-RedList-UA-FAUNA:149	Eriosynaphe longifolia (Fisch. ex Spreng.) DC.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KhersonReg-RedList-UA-FAUNA:150	KhersonReg-RedList-UA-FAUNA:150	Fraxinus excelsior L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Oleaceae	species
+KhersonReg-RedList-UA-FAUNA:151	KhersonReg-RedList-UA-FAUNA:151	Gagea dubia A.Terracc.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KhersonReg-RedList-UA-FAUNA:152	KhersonReg-RedList-UA-FAUNA:152	Gagea novoascanica Klokov	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KhersonReg-RedList-UA-FAUNA:153	KhersonReg-RedList-UA-FAUNA:153	Gagea ucrainica Klokov	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KhersonReg-RedList-UA-FAUNA:154	KhersonReg-RedList-UA-FAUNA:154	Gypsophila collina Ser.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:155	KhersonReg-RedList-UA-FAUNA:155	Helichrysum tenderiense Umanets	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:156	KhersonReg-RedList-UA-FAUNA:156	Juncus littoralis C.A.Mey.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+KhersonReg-RedList-UA-FAUNA:157	KhersonReg-RedList-UA-FAUNA:157	Juncus soranthus Schrenk	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+KhersonReg-RedList-UA-FAUNA:158	KhersonReg-RedList-UA-FAUNA:158	Jurinea stoechadifolia (M.Bieb.) DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:159	KhersonReg-RedList-UA-FAUNA:159	Lathyrus nissolia L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KhersonReg-RedList-UA-FAUNA:160	KhersonReg-RedList-UA-FAUNA:160	Lepidium borysthenicum Kleopow	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+KhersonReg-RedList-UA-FAUNA:161	KhersonReg-RedList-UA-FAUNA:161	Limonium suffruticosum (L.) Kuntze	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KhersonReg-RedList-UA-FAUNA:162	KhersonReg-RedList-UA-FAUNA:162	Lythrum microphyllum Kar. & Kir.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+KhersonReg-RedList-UA-FAUNA:163	KhersonReg-RedList-UA-FAUNA:163	Molinia euxina Pobed.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KhersonReg-RedList-UA-FAUNA:164	KhersonReg-RedList-UA-FAUNA:164	Ornithogalum flavescens Lam.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:165	KhersonReg-RedList-UA-FAUNA:165	Peucedanum ruthenicum M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KhersonReg-RedList-UA-FAUNA:166	KhersonReg-RedList-UA-FAUNA:166	Phalacrachena inuloides (Fisch.) Iljin	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:167	KhersonReg-RedList-UA-FAUNA:167	Polygala comosa Schkuhr	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+KhersonReg-RedList-UA-FAUNA:168	KhersonReg-RedList-UA-FAUNA:168	Polygonum euxinum Chrtek	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+KhersonReg-RedList-UA-FAUNA:169	KhersonReg-RedList-UA-FAUNA:169	Polygonum mesembricum Chrtek	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+KhersonReg-RedList-UA-FAUNA:170	KhersonReg-RedList-UA-FAUNA:170	Prangos odontalgica (Pall.) Herrnst. & Heyn	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KhersonReg-RedList-UA-FAUNA:171	KhersonReg-RedList-UA-FAUNA:171	Prospero autumnale (L.) Speta	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:172	KhersonReg-RedList-UA-FAUNA:172	Quercus robur L.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+KhersonReg-RedList-UA-FAUNA:173	KhersonReg-RedList-UA-FAUNA:173	Rindera tetraspis (Pall.) L'Her. ex DC. & A.DC.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KhersonReg-RedList-UA-FAUNA:174	KhersonReg-RedList-UA-FAUNA:174	Rubus nessensis Hall	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KhersonReg-RedList-UA-FAUNA:175	KhersonReg-RedList-UA-FAUNA:175	Samolus valerandi L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KhersonReg-RedList-UA-FAUNA:176	KhersonReg-RedList-UA-FAUNA:176	Saussurea salsa (Pall.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KhersonReg-RedList-UA-FAUNA:177	KhersonReg-RedList-UA-FAUNA:177	Silene thymifolia Sm.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:178	KhersonReg-RedList-UA-FAUNA:178	Stachys officinalis (L.) Trevis.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KhersonReg-RedList-UA-FAUNA:179	KhersonReg-RedList-UA-FAUNA:179	Tamarix tetrandra Pall. ex M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Tamaricaceae	species
+KhersonReg-RedList-UA-FAUNA:180	KhersonReg-RedList-UA-FAUNA:180	Tetradiclis tenella (Ehrenb.) Litv.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Tetradiclidaceae	species
+KhersonReg-RedList-UA-FAUNA:181	KhersonReg-RedList-UA-FAUNA:181	Verbascum pinnatifidum Vahl	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+KhersonReg-RedList-UA-FAUNA:182	KhersonReg-RedList-UA-FAUNA:182	Veronica capsellicarpa Dubovik	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KhersonReg-RedList-UA-FAUNA:183	KhersonReg-RedList-UA-FAUNA:183	Cerastium tauricum Spreng.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:184	KhersonReg-RedList-UA-FAUNA:184	Centunculus minimus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KhersonReg-RedList-UA-FAUNA:185	KhersonReg-RedList-UA-FAUNA:185	Stachys germanica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KhersonReg-RedList-UA-FAUNA:186	KhersonReg-RedList-UA-FAUNA:186	Ornithogalum fimbriatum Willd.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:187	KhersonReg-RedList-UA-FAUNA:187	Polygonatum odoratum (Mill.) Druce	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KhersonReg-RedList-UA-FAUNA:188	KhersonReg-RedList-UA-FAUNA:188	Eryngium maritimum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KhersonReg-RedList-UA-FAUNA:189	KhersonReg-RedList-UA-FAUNA:189	Paronychia cephalotes (M.Bieb.) Besser	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:190	KhersonReg-RedList-UA-FAUNA:190	Salsola mutica C.A.Mey. ex Becker	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KhersonReg-RedList-UA-FAUNA:191	KhersonReg-RedList-UA-FAUNA:191	Corydalis paczoskii N.Busch	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+KhersonReg-RedList-UA-FAUNA:192	KhersonReg-RedList-UA-FAUNA:192	Corydalis solida (L.) Clairv.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+KhersonReg-RedList-UA-FAUNA:193	KhersonReg-RedList-UA-FAUNA:193	Vitis sylvestris Hegetschw.	Plantae	Tracheophyta	Magnoliopsida	Vitales	Vitaceae	species
+KhersonReg-RedList-UA-FAUNA:194	KhersonReg-RedList-UA-FAUNA:194	Riccia sorocarpa Bisch.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Ricciaceae	species
+KhersonReg-RedList-UA-FAUNA:195	KhersonReg-RedList-UA-FAUNA:195	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+KhersonReg-RedList-UA-FAUNA:196	KhersonReg-RedList-UA-FAUNA:196	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KhersonReg-RedList-UA-FAUNA:197	KhersonReg-RedList-UA-FAUNA:197	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KhersonReg-RedList-UA-FAUNA:198	KhersonReg-RedList-UA-FAUNA:198	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KhersonReg-RedList-UA-FAUNA:199	KhersonReg-RedList-UA-FAUNA:199	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+KhersonReg-RedList-UA-FAUNA:200	KhersonReg-RedList-UA-FAUNA:200	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+KhersonReg-RedList-UA-FAUNA:201	KhersonReg-RedList-UA-FAUNA:201	Polygala wolfgangiana Besser ex Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+KhersonReg-RedList-UA-FAUNA:202	KhersonReg-RedList-UA-FAUNA:202	Linum linearifolium (Lindm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KhersonReg-RedList-UA-FAUNA:203	KhersonReg-RedList-UA-FAUNA:203	Carex lasiocarpa Ehrh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KhersonReg-RedList-UA-FAUNA:204	KhersonReg-RedList-UA-FAUNA:204	Anomodon viticulosus W.J.Hooker & Taylor, 1818	Plantae	Bryophyta	Bryopsida	Hypnales	Anomodontaceae	species
+KhersonReg-RedList-UA-FAUNA:205	KhersonReg-RedList-UA-FAUNA:205	Calliergon cordifolium Kindberg, 1894	Plantae	Bryophyta	Bryopsida	Hypnales	Calliergonaceae	species
+KhersonReg-RedList-UA-FAUNA:206	KhersonReg-RedList-UA-FAUNA:206	Tortella inclinata Limpricht, 1888	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+KhersonReg-RedList-UA-FAUNA:207	KhersonReg-RedList-UA-FAUNA:207	Tortula papillosa Wils. ex Spruce	Plantae	Bryophyta	Bryopsida	Pottiales	Pottiaceae	species
+KhersonReg-RedList-UA-FAUNA:208	KhersonReg-RedList-UA-FAUNA:208	Sphagnum squarrosum Crome, 1803	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KhersonReg-RedList-UA-FAUNA:209	KhersonReg-RedList-UA-FAUNA:209	Sphagnum fallax Klinggraff, 1881	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KhersonReg-RedList-UA-FAUNA:210	KhersonReg-RedList-UA-FAUNA:210	Sphagnum fimbriatum Wilson, 1847	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KhersonReg-RedList-UA-FAUNA:211	KhersonReg-RedList-UA-FAUNA:211	Dryopteris carthusiana (Vill.) H.P.Fuchs	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KhersonReg-RedList-UA-FAUNA:212	KhersonReg-RedList-UA-FAUNA:212	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species
+KhersonReg-RedList-UA-FAUNA:213	KhersonReg-RedList-UA-FAUNA:213	Psora decipiens (Hedw.) Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Psoraceae	species
+KhersonReg-RedList-UA-FAUNA:214	KhersonReg-RedList-UA-FAUNA:214	Montagnea radiosa (Pall.) Sebek	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:215	KhersonReg-RedList-UA-FAUNA:215	Agaricus augustus Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:216	KhersonReg-RedList-UA-FAUNA:216	Agaricus comptulus Berk. & Broome	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Hymenogastraceae	species
+KhersonReg-RedList-UA-FAUNA:217	KhersonReg-RedList-UA-FAUNA:217	Agaricus cupreobrunneus (Jul.Schaff. & Steer) Pilat	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:218	KhersonReg-RedList-UA-FAUNA:218	Agaricus litoralis (Wakef. & A.Pearson) Pilat	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:219	KhersonReg-RedList-UA-FAUNA:219	Agaricus porphyrocephalus F.H.Moller	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:220	KhersonReg-RedList-UA-FAUNA:220	Agaricus pseudopratensis (Bohus) Wasser	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:221	KhersonReg-RedList-UA-FAUNA:221	Agrocybe pediades (Fr.) Fayod	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Strophariaceae	species
+KhersonReg-RedList-UA-FAUNA:222	KhersonReg-RedList-UA-FAUNA:222	Amanita excelsa (Fr.) Bertill.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Amanitaceae	species
+KhersonReg-RedList-UA-FAUNA:223	KhersonReg-RedList-UA-FAUNA:223	Bovista pusilla (Batsch) Pers.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Lycoperdaceae	species
+KhersonReg-RedList-UA-FAUNA:224	KhersonReg-RedList-UA-FAUNA:224	Cortinarius balaustinus Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KhersonReg-RedList-UA-FAUNA:225	KhersonReg-RedList-UA-FAUNA:225	Cortinarius caerulescens (Schaeff.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KhersonReg-RedList-UA-FAUNA:226	KhersonReg-RedList-UA-FAUNA:226	Cortinarius infractus (Pers.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KhersonReg-RedList-UA-FAUNA:227	KhersonReg-RedList-UA-FAUNA:227	Cortinarius trivialis J.E.Lange	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KhersonReg-RedList-UA-FAUNA:228	KhersonReg-RedList-UA-FAUNA:228	Cystoderma amianthinum (Scop.) Fayod	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KhersonReg-RedList-UA-FAUNA:229	KhersonReg-RedList-UA-FAUNA:229	Entoloma turbidum (Fr.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae	species
+KhersonReg-RedList-UA-FAUNA:230	KhersonReg-RedList-UA-FAUNA:230	Entoloma lividocyanulum (Kuhner) Noordel.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae	species
+KhersonReg-RedList-UA-FAUNA:231	KhersonReg-RedList-UA-FAUNA:231	Galeropsis plantaginiformis (Lebedeva) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Bolbitiaceae	species
+KhersonReg-RedList-UA-FAUNA:232	KhersonReg-RedList-UA-FAUNA:232	Helvella acetabulum (L.) Quel.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Helvellaceae	species
+KhersonReg-RedList-UA-FAUNA:233	KhersonReg-RedList-UA-FAUNA:233	Inocybe dulcamara (Pers.) P.Kumm.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Inocybaceae	species
+KhersonReg-RedList-UA-FAUNA:234	KhersonReg-RedList-UA-FAUNA:234	Lepiota brunneoincarnata Chodat & C.Martin	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:235	KhersonReg-RedList-UA-FAUNA:235	Lepiota pallida Locq. ex Bon & Candusso	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:236	KhersonReg-RedList-UA-FAUNA:236	Lepiota subalba Kuhner ex P.D.Orton	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:237	KhersonReg-RedList-UA-FAUNA:237	Lepiota subgracilis Kuhner	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:238	KhersonReg-RedList-UA-FAUNA:238	Lepista glaucocana (Bres.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KhersonReg-RedList-UA-FAUNA:239	KhersonReg-RedList-UA-FAUNA:239	Lycoperdon marginatum Vittad.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:240	KhersonReg-RedList-UA-FAUNA:240	Marasmius collinus (Scop.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Marasmiaceae	species
+KhersonReg-RedList-UA-FAUNA:241	KhersonReg-RedList-UA-FAUNA:241	Phallus hadriani Vent.	Fungi	Basidiomycota	Agaricomycetes	Phallales	Phallaceae	species
+KhersonReg-RedList-UA-FAUNA:242	KhersonReg-RedList-UA-FAUNA:242	Pholiota lenta (Pers.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Strophariaceae	species
+KhersonReg-RedList-UA-FAUNA:243	KhersonReg-RedList-UA-FAUNA:243	Pleurotus eryngii (DC.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pleurotaceae	species
+KhersonReg-RedList-UA-FAUNA:244	KhersonReg-RedList-UA-FAUNA:244	Psathyrella leucotephra (Berk. & Broome) P.D.Orton	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	species
+KhersonReg-RedList-UA-FAUNA:245	KhersonReg-RedList-UA-FAUNA:245	Psathyrella spadicea (P.Kumm.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	species
+KhersonReg-RedList-UA-FAUNA:246	KhersonReg-RedList-UA-FAUNA:246	Rhodocybe fallax (Quel.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Entolomataceae	species
+KhersonReg-RedList-UA-FAUNA:247	KhersonReg-RedList-UA-FAUNA:247	Rickenella fibula (Bull.) Raithelh.	Fungi	Basidiomycota	Agaricomycetes	Hymenochaetales	Rickenellaceae	species
+KhersonReg-RedList-UA-FAUNA:248	KhersonReg-RedList-UA-FAUNA:248	Scleroderma cepa Pers.	Fungi	Basidiomycota	Agaricomycetes	Boletales	Sclerodermataceae	species
+KhersonReg-RedList-UA-FAUNA:249	KhersonReg-RedList-UA-FAUNA:249	Stropharia caerulea Kreisel	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Strophariaceae	species
+KhersonReg-RedList-UA-FAUNA:250	KhersonReg-RedList-UA-FAUNA:250	Tricholoma aurantium (Schaeff.) Ricken	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KhersonReg-RedList-UA-FAUNA:251	KhersonReg-RedList-UA-FAUNA:251	Tricholoma vaccinum (Schaeff.) P.Kumm.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KhersonReg-RedList-UA-FAUNA:252	KhersonReg-RedList-UA-FAUNA:252	Tulostoma volvulatum I.G.Borshch.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KhersonReg-RedList-UA-FAUNA:253	KhersonReg-RedList-UA-FAUNA:253	Acrocordia cavata (Ach.) R.C.Harris	Fungi	Ascomycota	Dothideomycetes	Monoblastiales	Monoblastiaceae	species
+KhersonReg-RedList-UA-FAUNA:254	KhersonReg-RedList-UA-FAUNA:254	Acrocordia salweyi (Leight. ex Nyl.) A.L.Sm.	Fungi	Ascomycota	Dothideomycetes	Monoblastiales	Monoblastiaceae	species
+KhersonReg-RedList-UA-FAUNA:255	KhersonReg-RedList-UA-FAUNA:255	Athelium imperceptum Nyl.	Fungi	Ascomycota		Thelocarpales	Thelocarpaceae	species
+KhersonReg-RedList-UA-FAUNA:256	KhersonReg-RedList-UA-FAUNA:256	Anaptychia mereschkowskii (Tomin) Kulakov	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Physciaceae	species
+KhersonReg-RedList-UA-FAUNA:257	KhersonReg-RedList-UA-FAUNA:257	Caloplaca albolutescens (Nyl.) H.Olivier	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:258	KhersonReg-RedList-UA-FAUNA:258	Caloplaca ferrarii (Bagl.) Jatta	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:259	KhersonReg-RedList-UA-FAUNA:259	Caloplaca skii Khodos., Vondrak & Soun	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:260	KhersonReg-RedList-UA-FAUNA:260	Caloplaca sterilis Soun, Khodos. & Vondrak	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:261	KhersonReg-RedList-UA-FAUNA:261	Caloplaca stillicidiorum (Vahl) Lynge	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:262	KhersonReg-RedList-UA-FAUNA:262	Candelariella boikoi Khodos. & S.Y.Kondr.	Fungi	Ascomycota	Candelariomycetes	Candelariales	Candelariaceae	species
+KhersonReg-RedList-UA-FAUNA:263	KhersonReg-RedList-UA-FAUNA:263	Cladonia cariosa (Ach.) Spreng.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+KhersonReg-RedList-UA-FAUNA:264	KhersonReg-RedList-UA-FAUNA:264	Cladonia macilenta Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+KhersonReg-RedList-UA-FAUNA:265	KhersonReg-RedList-UA-FAUNA:265	Collema limosum (Ach.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Collemataceae	species
+KhersonReg-RedList-UA-FAUNA:266	KhersonReg-RedList-UA-FAUNA:266	Collema substellatum H.Magn.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Collemataceae	species
+KhersonReg-RedList-UA-FAUNA:267	KhersonReg-RedList-UA-FAUNA:267	Diploschistes candidissimus (Kremp.) Zahlbr.	Fungi	Ascomycota	Lecanoromycetes	Ostropales	Graphidaceae	species
+KhersonReg-RedList-UA-FAUNA:268	KhersonReg-RedList-UA-FAUNA:268	Fulgensia bracteata (Hoffm.) Rasanen	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:269	KhersonReg-RedList-UA-FAUNA:269	Heteroplacidium phaeocarpoides (Nyl.) Breuss	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KhersonReg-RedList-UA-FAUNA:270	KhersonReg-RedList-UA-FAUNA:270	Lecania ephedrae Elenk.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KhersonReg-RedList-UA-FAUNA:271	KhersonReg-RedList-UA-FAUNA:271	Lecanora elenkinii Mereschk.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Lecanoraceae	species
+KhersonReg-RedList-UA-FAUNA:272	KhersonReg-RedList-UA-FAUNA:272	Leptogium plicatile (Ach.) Leight.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Collemataceae	species
+KhersonReg-RedList-UA-FAUNA:273	KhersonReg-RedList-UA-FAUNA:273	Peltigera didactуla (With.) J.R.Laundon	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+KhersonReg-RedList-UA-FAUNA:274	KhersonReg-RedList-UA-FAUNA:274	Placidiopsis cinerascens (Nyl.) Breuss	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KhersonReg-RedList-UA-FAUNA:275	KhersonReg-RedList-UA-FAUNA:275	Placynthiella oligotropha (J.R.Laundon) Coppins & P.James	Fungi	Ascomycota	Lecanoromycetes	Baeomycetales	Trapeliaceae	species
+KhersonReg-RedList-UA-FAUNA:276	KhersonReg-RedList-UA-FAUNA:276	Staurothele epigea Breuss et Etayo	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KhersonReg-RedList-UA-FAUNA:277	KhersonReg-RedList-UA-FAUNA:277	Toninia massata (Tuck.) Herre	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KhersonReg-RedList-UA-FAUNA:278	KhersonReg-RedList-UA-FAUNA:278	Usnea glabrescens (Nyl. ex Vain.) Vain.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KhersonReg-RedList-UA-FAUNA:279	KhersonReg-RedList-UA-FAUNA:279	Xanthoria aureola (Ach.) Erichsen	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:280	KhersonReg-RedList-UA-FAUNA:280	Xanthoria monofoliosa S.Y.Kondr. & Karnefelt	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KhersonReg-RedList-UA-FAUNA:281	KhersonReg-RedList-UA-FAUNA:281	Ectocarpus confervoides Le Jol.	Chromista	Ochrophyta	Phaeophyceae	Ectocarpales	Ectocarpaceae	species
+KhersonReg-RedList-UA-FAUNA:282	KhersonReg-RedList-UA-FAUNA:282	Hydrodictyon reticulatum (L.) Lagerh.	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Hydrodictyaceae	species

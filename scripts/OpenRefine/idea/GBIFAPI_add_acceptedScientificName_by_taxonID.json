@@ -1,0 +1,41 @@
+[
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "description": "Fetch COL XR taxon only when acceptedScientificName is blank and taxonID is present",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "taxonID",
+    "urlExpression": "grel:if(and(isBlank(cells['acceptedScientificName'].value), isNonBlank(value)), 'https:/' + '/api.gbif.org/v2/taxon/7ddf754f-d193-4cc9-b351-99906754a03b/' + escape(value.trim(), 'url'), null)",
+    "onError": "store-error",
+    "newColumnName": "callAPIgbifTaxon",
+    "columnInsertIndex": 1,
+    "delay": 200,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "Accept",
+        "value": "application/json"
+      }
+    ]
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill acceptedScientificName from the accepted usage or the accepted taxon name",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "acceptedScientificName",
+    "expression": "grel:if(and(isBlank(value), isNonBlank(cells['callAPIgbifTaxon'].value)), with(cells['callAPIgbifTaxon'].value.parseJson(), taxon, if(isNonBlank(taxon.get('acceptedNameUsage')), taxon.get('acceptedNameUsage'), if(isNonBlank(taxon.get('scientificName')), if(isNonBlank(taxon.get('scientificNameAuthorship')), taxon.get('scientificName') + ' ' + taxon.get('scientificNameAuthorship'), taxon.get('scientificName')), null))), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove temporary GBIF taxon response column",
+    "columnName": "callAPIgbifTaxon"
+  }
+]

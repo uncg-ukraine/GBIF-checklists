@@ -1,0 +1,366 @@
+[
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "description": "Fetch COL XR match only when colKey is blank and scientificName is present",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "baseColumnName": "scientificName",
+    "urlExpression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(value)), 'https:/' + '/api.gbif.org/v2/species/match?scientificName=' + escape(value.trim(), 'url') + '&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b', null)",
+    "onError": "store-error",
+    "newColumnName": "callAPIgbif",
+    "columnInsertIndex": 1,
+    "delay": 200,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "Accept",
+        "value": "application/json"
+      }
+    ]
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchType from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchType",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('diagnostics'), part, if(isNonBlank(part), part.get('matchType'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchConfidence from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchConfidence",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('diagnostics'), part, if(isNonBlank(part), part.get('confidence'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchTimeTaken from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchTimeTaken",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('diagnostics'), part, if(isNonBlank(part), part.get('timeTaken'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colUsageKey from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colUsageKey",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('key'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('name'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedCanonicalName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedCanonicalName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('canonicalName'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedAuthorship from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedAuthorship",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('authorship'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedRank from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedRank",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('rank'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedStatus from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedStatus",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('status'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedGenericName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedGenericName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('genericName'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colMatchedSpecificEpithet from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedSpecificEpithet",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('usage'), part, if(isNonBlank(part), part.get('specificEpithet'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedUsageKey from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedUsageKey",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('key'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('name'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedCanonicalName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedCanonicalName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('canonicalName'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedAuthorship from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedAuthorship",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('authorship'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedRank from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedRank",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('rank'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedGenericName from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedGenericName",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('genericName'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colAcceptedSpecificEpithet from COL XR match",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedSpecificEpithet",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('acceptedUsage'), part, if(isNonBlank(part), part.get('specificEpithet'), null)), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colKingdom from COL XR classification",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colKingdom",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('classification'), classes, with(filter(classes, taxon, taxon.get('rank') == 'KINGDOM'), matches, if(length(matches) > 0, matches[0].get('name'), null))), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colPhylum from COL XR classification",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colPhylum",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('classification'), classes, with(filter(classes, taxon, taxon.get('rank') == 'PHYLUM'), matches, if(length(matches) > 0, matches[0].get('name'), null))), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colClass from COL XR classification",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colClass",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('classification'), classes, with(filter(classes, taxon, taxon.get('rank') == 'CLASS'), matches, if(length(matches) > 0, matches[0].get('name'), null))), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colOrder from COL XR classification",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colOrder",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('classification'), classes, with(filter(classes, taxon, taxon.get('rank') == 'ORDER'), matches, if(length(matches) > 0, matches[0].get('name'), null))), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colFamily from COL XR classification",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colFamily",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(cells['callAPIgbif'].value)), with(cells['callAPIgbif'].value.parseJson().get('classification'), classes, with(filter(classes, taxon, taxon.get('rank') == 'FAMILY'), matches, if(length(matches) > 0, matches[0].get('name'), null))), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Convert colMatchedRank to lowercase for unmatched rows",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colMatchedRank",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(value)), toLowercase(value), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Convert colAcceptedRank to lowercase for unmatched rows",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colAcceptedRank",
+    "expression": "grel:if(and(isBlank(cells['colKey'].value), isNonBlank(value)), toLowercase(value), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill blank colKey from accepted COL key, otherwise matched COL key",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colKey",
+    "expression": "grel:if(isBlank(value), if(isNonBlank(cells['colAcceptedUsageKey'].value), cells['colAcceptedUsageKey'].value, cells['colUsageKey'].value), value)",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove temporary COL XR API response column",
+    "columnName": "callAPIgbif"
+  }
+]

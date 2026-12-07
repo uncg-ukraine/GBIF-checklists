@@ -1,0 +1,206 @@
+id	vernacularName	source	language	countryCode
+BERNCONVENTION-UA-APPIII:001	Вуж звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:002	Полоз візерунковий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:003	Гадюка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:004	Веретільниця ламка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:005	Веретільниця колхідська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:006	Ящірка живородна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:007	Ящурка різнобарвна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:008	Ящірка Ліндгольма	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:009	Жаба озерна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:010	Жаба ставкова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:011	Жаба їстівна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:012	Жаба трав'яна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:013	Ропуха сіра	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:014	Райка східна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:015	Часничниця Палласа	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:016	Тритон альпійський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:017	Тритон звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:018	Саламандра вогняна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:019	П’явка медична	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:020	Слимак виноградний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:021	Рак широкопалий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:022	Жук-олень	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:023	Мінога українська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:024	Стерлядь прісноводна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:025	Севрюга звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:026	Оселедець чорноморський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:027	Білуга звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:028	Гірчак європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:029	Верховка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:030	Ялець-андруга європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:031	Вирезуб причорноморський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:032	Підуст звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:033	Бистрянка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:034	Шемая азовська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:035	Шемая чорноморська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:036	Шемая кримська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:037	Синець звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:038	Клепець європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:039	Рибець звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:040	Сом європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:041	Пічкур дунайський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:042	Пічкур білоперий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:043	Білоперий пічкур дністровський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:044	Марена дунайсько-дністровська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:045	Чехоня	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:046	Головатиця	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:047	Харіус європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:048	Багатоголкова колючка південна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:049	Морська голка пухлощока	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:050	Бабець строкатоплавцевий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:051	Судак волзький	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:052	Чоп звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:053	Чоп малий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:054	Білизна звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:055	Йорж дунайський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:056	Йорж смугастий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:057	Горбань світлий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:058	В'юн звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:059	Щипавка золотиста	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:060	Щипавка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:061	Бичок-пісочник	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:062	Бичок-головач	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:063	Бичок-сірман	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:064	Бичок-трав’яник	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:065	Бичок-лисун малий довгастий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:066	Тупоносий бичок-цуцик	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:067	Пірникоза велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:068	Буревісник кочівний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:069	Баклан великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:070	Чапля сіра	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:071	Казарка чорна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:072	Казарка канадська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:073	Казарка білощока	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:074	Гуска біла	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:075	Морянка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:076	Гуска білолоба	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:077	Гуска сіра	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:078	Гуменник	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:079	Гуска гірська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:080	Турпан	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:081	Синьга	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:082	Лебідь-шипун	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:083	Нерозень	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:084	Чирянка велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:085	Крижень	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:086	Свищ	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:087	Чирянка-квоктун	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:088	Чирянка мала	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:089	Широконіска	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:090	Шилохвіст	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:091	Чернь червонодзьоба	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:092	Чернь білоока	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:093	Попелюх	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:094	Чернь чубата	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:095	Чернь морська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:096	Гоголь	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:097	Пухівка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:098	Крех середній	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:099	Крех великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:100	Тетерук	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:101	Орябок	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:102	Кеклик	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:103	Перепілка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:104	Куріпка біла	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:105	Куріпка сіра	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:106	Фазан	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:107	Курочка водяна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:108	Лиска	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:109	Пастушок	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:110	Люрик	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:111	Побережник ісландський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:112	Побережник арктичний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:113	Пісочник каспійський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:114	Чайка степова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:115	Чайка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:116	Чайка білохвоста	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:117	Жовтоволик	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:118	Поморник довгохвостий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:119	Поморник короткохвостий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:120	Поморник середній	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:121	Поморник великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:122	Брижач	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:123	Кулик-сорока	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:124	Мартин трипалий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:125	Слуква	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:126	Коловодник чорний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:127	Коловодник великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:128	Коловодник звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:129	Зозуля	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:130	Зозуля глуха	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:131	Кульон великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:132	Кульон середній	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:133	Грицик великий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:134	Грицик малий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:135	Баранець малий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:136	Сивка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:137	Сивка бурокрила	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:138	Сивка морська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:139	Мартин каспійський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:140	Мартин сивий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:141	Мартин полярний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:142	Мартин звичайний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:143	Лопатень	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:144	Голуб-синяк	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:145	Голуб сизий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:146	Горлиця садова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:147	Горлиця велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:148	Горлиця звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:149	Бджолоїдка зелена	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:150	Серпокрилець чорний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:151	Синиця довгохвоста	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:152	Жайворонок лісовий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:153	Дрізд білобровий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:154	Дрізд чорноволий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:155	Дрізд чорний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:156	Дрізд Наумана	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:157	Чикотень	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:158	Дрізд співочий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:159	Дрізд-омелюх	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:160	Зяблик	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:161	В'юрок	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:162	Жайворонок червоношапочний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:163	Чечевиця сибірська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:164	Чечевиця велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:165	Дрізд Свенсона	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:166	Крук	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:167	Посмітюха	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:168	Горобець чорногрудий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:169	Горобець польовий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:170	Снігур	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:171	Жайворонок польовий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:172	Вівсянка садова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:173	Вівсянка скельна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:174	Просянка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:175	Вівсянка жовтоброва	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:176	Білозубка велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:177	Білозубка мала	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:178	Бурозубка альпійська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:179	Мідиця звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:180	Мідиця середня	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:181	Мідиця мала	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:182	Кутора мала	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:183	Кутора велика	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:184	Нетопир малий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:185	Заєць сірий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:186	Заєць білий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:187	Соня садова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:188	Бобер європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:189	Соня лісова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:190	Вовчок ліщиновий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:191	Полівка економка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:192	Полівка снігова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:193	Вивірка звичайна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:194	Вовчок сірий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:195	Горностай	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:196	Тхір лісовий	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:197	Ласка	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:198	Куниця кам’яна	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:199	Куниця лісова	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:200	Борсук європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:201	Рись	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:202	Зубр	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:203	Лось європейський	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:204	Олень благородний	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA
+BERNCONVENTION-UA-APPIII:205	Сарна європейська	Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats	uk	UA

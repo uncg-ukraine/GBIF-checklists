@@ -1,0 +1,327 @@
+[
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colKey column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colKey",
+    "columnInsertIndex": 0,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchType column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchType",
+    "columnInsertIndex": 1,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchConfidence column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchConfidence",
+    "columnInsertIndex": 2,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchTimeTaken column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchTimeTaken",
+    "columnInsertIndex": 3,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colUsageKey column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colUsageKey",
+    "columnInsertIndex": 4,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedName",
+    "columnInsertIndex": 5,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedCanonicalName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedCanonicalName",
+    "columnInsertIndex": 6,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedAuthorship column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedAuthorship",
+    "columnInsertIndex": 7,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedRank column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedRank",
+    "columnInsertIndex": 8,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedStatus column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedStatus",
+    "columnInsertIndex": 9,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedGenericName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedGenericName",
+    "columnInsertIndex": 10,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colMatchedSpecificEpithet column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colMatchedSpecificEpithet",
+    "columnInsertIndex": 11,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedUsageKey column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedUsageKey",
+    "columnInsertIndex": 12,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedName",
+    "columnInsertIndex": 13,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedCanonicalName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedCanonicalName",
+    "columnInsertIndex": 14,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedAuthorship column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedAuthorship",
+    "columnInsertIndex": 15,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedRank column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedRank",
+    "columnInsertIndex": 16,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedGenericName column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedGenericName",
+    "columnInsertIndex": 17,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colAcceptedSpecificEpithet column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colAcceptedSpecificEpithet",
+    "columnInsertIndex": 18,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colKingdom column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colKingdom",
+    "columnInsertIndex": 19,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colPhylum column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colPhylum",
+    "columnInsertIndex": 20,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colClass column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colClass",
+    "columnInsertIndex": 21,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colOrder column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colOrder",
+    "columnInsertIndex": 22,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Add empty colFamily column",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "newColumnName": "colFamily",
+    "columnInsertIndex": 23,
+    "baseColumnName": "scientificName",
+    "expression": "grel:null",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill colKey from accepted COL key, otherwise matched COL key",
+    "engineConfig": {
+      "mode": "row-based",
+      "facets": []
+    },
+    "columnName": "colKey",
+    "expression": "grel:if(isNonBlank(value), value, if(isNonBlank(cells['colAcceptedUsageKey'].value), cells['colAcceptedUsageKey'].value, cells['colUsageKey'].value))",
+    "onError": "set-to-blank",
+    "repeat": false,
+    "repeatCount": 10
+  }
+]

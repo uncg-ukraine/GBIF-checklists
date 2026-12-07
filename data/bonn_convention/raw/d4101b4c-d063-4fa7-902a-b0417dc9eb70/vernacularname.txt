@@ -1,0 +1,226 @@
+id	vernacularName	source	language	countryCode
+BONN-UA-FAUNA:001	Осетер шип	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:002	Стерлядь прісноводна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:003	Осетер атлантичний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:004	Осетер російський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:005	Севрюга звичайна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:006	Білуга звичайна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:007	Пірникоза червоношия	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:008	Пірникоза сірощока	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:009	Пелікан рожевий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:010	Пелікан кучерявий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:011	Бугай водяний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:012	Бугайчик звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:013	Баклан малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:014	Чепура велика	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:015	Чапля руда	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:016	Косар	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:017	Коровайка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:018	Лелека чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:019	Лелека білий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:020	Фламінго	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:021	Казарка червоновола	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:022	Казарка чорна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:023	Казарка канадська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:024	Казарка білощока	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:025	Гуска біла	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:026	Морянка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:027	Гуска мала	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:028	Гуска білолоба	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:029	Гуска сіра	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:030	Гуменник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:031	Гуска гірська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:032	Каменярка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:033	Турпан	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:034	Синьга	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:035	Лебідь малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:036	Лебідь-кликун	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:037	Лебідь-шипун	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:038	Огар	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:039	Галагаз	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:040	Нерозень	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:041	Чирянка велика	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:042	Крижень	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:043	Свищ	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:044	Чирянка-квоктун	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:045	Чирянка мала	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:046	Широконіска	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:047	Шилохвіст	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:048	Чернь червонодзьоба	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:049	Чернь білоока	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:050	Попелюх	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:051	Чернь чубата	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:052	Чернь морська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:053	Гоголь	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:054	Пухівка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:055	Савка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:056	Крех середній	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:057	Крех малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:058	Крех великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:059	Скопа	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:060	Шуліка рудий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:061	Шуліка чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:062	Осоїд євразійський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:063	Лунь очеретяний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:064	Лунь польовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:065	Лунь степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:066	Лунь лучний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:067	Яструб коротконогий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:068	Яструб великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:069	Яструб малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:070	Канюк степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:071	Канюк звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:072	Зимняк	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:073	Змієїд	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:074	Орел-карлик	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:075	Орел степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:076	Підорлик великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:077	Підорлик малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:078	Могильник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:079	Беркут	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:080	Орлан-білохвіст	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:081	Орлан-довгохвіст	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:082	Стерв’ятник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:083	Гриф чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:084	Сип білоголовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:085	Гагара червоношия	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:086	Гагара чорношия	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:087	Гагара білодзьоба	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:088	Гагара полярна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:089	Балабан	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:090	Сапсан	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:091	Боривітер степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:092	Кібчик червононогий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:093	Підсоколик малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:094	Підсоколик великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:095	Боривітер звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:096	Ягнятник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:097	Перепілка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:098	Погонич звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:099	Погонич малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:100	Погонич-крихітка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:101	Журавель білий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:102	Лиска	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:103	Журавель сірий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:104	Журавель степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:105	Дрохва	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:106	Лежень	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:107	Пісочник великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:108	Пісочник морський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:109	Набережник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:110	Крем’яшник	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:111	Побережник білий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:112	Побережник чорногрудий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:113	Побережник ісландський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:114	Побережник червоногрудий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:115	Побережник морський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:116	Побережник арктичний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:117	Побережник малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:118	Побережник білохвостий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:119	Пісочник каспійський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:120	Пісочник малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:121	Пісочник товстодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:122	Чайка степова	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:123	Чайка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:124	Чайка білохвоста	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:125	Жовтоволик	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:126	Брижач	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:127	Кулик-довгоніг	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:128	Чоботар	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:129	Слуква	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:130	Коловодник ставковий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:131	Коловодник болотяний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:132	Коловодник чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:133	Коловодник великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:134	Коловодник лісовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:135	Коловодник звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:136	Баранець великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:137	Кульон тонкодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:138	Кульон великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:139	Кульон середній	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:140	Грицик великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:141	Грицик малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:142	Баранець малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:143	Сивка звичайна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:144	Сивка бурокрила	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:145	Сивка морська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:146	Мородунка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:147	Плавунець круглодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:148	Плавунець плоскодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:149	Дерихвіст лучний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:150	Дерихвіст степовий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:151	Чайка шпорова	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:152	Мартин каспійський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:153	Мартин середземноморський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:154	Мартин тонкодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:155	Побережник болотяний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:156	Крячок чорнодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:157	Крячок каспійський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:158	Крячок полярний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:159	Крячок рябодзьобий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:160	Крячок малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:161	Крячок річковий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:162	Крячок чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:163	Крячок білокрилий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:164	Хрустан	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:165	Лопатень	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:166	Баранець звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:167	Бджолоїдка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:168	Сиворакша	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:169	Скеляр синій	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:170	Мухоловка сіра	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:171	Синьошийка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:172	Соловейко східний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:173	Соловейко західний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:174	Дрізд білобровий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:175	Дрізд чорноволий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:176	Дрізд чорний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:177	Дрізд Наумана	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:178	Чикотень	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:179	Дрізд співочий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:180	Дрізд гірський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:181	Дрізд-омелюх	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:182	Мухоловка мала	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:183	Мухоловка білошия	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:184	Мухоловка строката	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:185	Кам'янка лиса	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:186	Кам’янка іспанська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:187	Кам’янка попеляста	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:188	Кам’янка білогуза	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:189	Кам’янка звичайна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:190	Горихвістка чорна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:191	Горихвістка звичайна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:192	Вільшанка	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:193	Трав’янка лучна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:194	Скеляр строкатий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:195	Підковоніс малий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:196	Підковоніс великий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:197	Довгокрил європейський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:198	Нічниця гостровуха	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:199	Нічниця велика	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:200	Нічниця довговуха	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:201	Нічниця Наттерера	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:202	Нічниця триколірна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:203	Нічниця ставкова	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:204	Нічниця Брандта	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:205	Нічниця вусата	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:206	Нічниця степова	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:207	Нічниця мала	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:208	Нічниця водяна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:209	Вухань бурий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:210	Вухань сірий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:211	Широковух європейський	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:212	Вечірниця руда	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:213	Вечірниця мала	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:214	Вечірниця велетенська	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:215	Нетопир пігмей	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:216	Нетопир білосмугий	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:217	Нетопир Натузіуса	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:218	Нетопир скельний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:219	Лилик двоколірний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:220	Кажан пізній	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:221	Кажан північний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:222	Афаліна	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:223	Морська свиня	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:224	Дельфін звичайний	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA
+BONN-UA-FAUNA:225	Кінь кулан	The Convention on the Conservation of Migratory Species of Wild Animals	uk	UA

@@ -1,0 +1,408 @@
+{
+  "key": "acb07460-c210-4d18-be16-1e69f26300c7",
+  "installationKey": "d0e2b9a9-8496-4959-8cba-a7fea22537eb",
+  "publishingOrganizationKey": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "doi": "10.15468/8u54s7",
+  "external": false,
+  "numConstituents": 0,
+  "type": "CHECKLIST",
+  "subtype": "INVENTORY_REGIONAL",
+  "title": "Red list of flora and fauna of Vinnytsia region of Ukraine",
+  "description": "The checklist consists of species of animals and plants that are rare or endangered in the territory of the Vinnytsia region of Ukraine. The checklist was implemented by the decision of the Vinnytsia Regional Council #1139 of October 25, 2010.",
+  "language": "eng",
+  "homepage": "https://vinrada.gov.ua/upload/files/Raznoe/Tvarini.doc",
+  "citation": {
+    "text": "Marushchak O, Vasyliuk O, Prylutskyi O (2024). Red list of flora and fauna of Vinnytsia region of Ukraine. Ukrainian Nature Conservation Group (NGO). Checklist dataset https://doi.org/10.15468/8u54s7 accessed via GBIF.org on 2026-12-06.",
+    "citationProvidedBySource": false
+  },
+  "contactsCitation": [
+    {
+      "key": 5164140,
+      "abbreviatedName": "Marushchak O",
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ]
+    },
+    {
+      "key": 5164141,
+      "abbreviatedName": "Vasyliuk O",
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": []
+    },
+    {
+      "key": 5164142,
+      "abbreviatedName": "Prylutskyi O",
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ]
+    }
+  ],
+  "lockedForAutoUpdate": false,
+  "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "modifiedBy": "crawler.gbif.org",
+  "created": "2024-02-25T21:21:39.258+00:00",
+  "modified": "2024-02-25T21:22:40.228+00:00",
+  "contacts": [
+    {
+      "key": 5164140,
+      "type": "ORIGINATOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.192+00:00",
+      "modified": "2024-02-25T21:22:40.192+00:00"
+    },
+    {
+      "key": 5164141,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.195+00:00",
+      "modified": "2024-02-25T21:22:40.195+00:00"
+    },
+    {
+      "key": 5164142,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V. N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.197+00:00",
+      "modified": "2024-02-25T21:22:40.197+00:00"
+    },
+    {
+      "key": 5164143,
+      "type": "METADATA_AUTHOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.198+00:00",
+      "modified": "2024-02-25T21:22:40.198+00:00"
+    },
+    {
+      "key": 5164144,
+      "type": "CUSTODIAN_STEWARD",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.200+00:00",
+      "modified": "2024-02-25T21:22:40.200+00:00"
+    },
+    {
+      "key": 5164145,
+      "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.202+00:00",
+      "modified": "2024-02-25T21:22:40.202+00:00"
+    }
+  ],
+  "endpoints": [
+    {
+      "key": 969337,
+      "type": "DWC_ARCHIVE",
+      "url": "https://ukraine.ipt.gbif.no/archive.do?r=vinnytsiaredlistua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2024-02-25T21:21:39.437+00:00",
+      "modified": "2024-02-25T21:21:39.437+00:00",
+      "machineTags": []
+    },
+    {
+      "key": 969336,
+      "type": "EML",
+      "url": "https://ukraine.ipt.gbif.no/eml.do?r=vinnytsiaredlistua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2024-02-25T21:21:39.381+00:00",
+      "modified": "2024-02-25T21:21:39.381+00:00",
+      "machineTags": []
+    }
+  ],
+  "machineTags": [
+    {
+      "key": 33743155,
+      "namespace": "crawler.gbif.org",
+      "name": "crawl_attempt",
+      "value": "132",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-12-01T08:38:44.675+00:00"
+    }
+  ],
+  "tags": [],
+  "identifiers": [
+    {
+      "key": 386424,
+      "type": "CLB_DATASET_KEY",
+      "identifier": "289238",
+      "createdBy": "clb-bot",
+      "created": "2025-02-21T08:47:13.746+00:00",
+      "primary": false
+    },
+    {
+      "key": 361018,
+      "type": "URL",
+      "identifier": "https://ukraine.ipt.gbif.no/resource?r=vinnytsiaredlistua",
+      "createdBy": "crawler.gbif.org",
+      "created": "2024-02-25T21:22:40.204+00:00",
+      "primary": false
+    }
+  ],
+  "comments": [],
+  "bibliographicCitations": [],
+  "curatorialUnits": [],
+  "taxonomicCoverages": [
+    {
+      "description": "The checklist consists of species of animals and plants.",
+      "coverages": [
+        {
+          "scientificName": "Plantae",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Tracheophyta",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Liliopsida",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Lycopodiopsida",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Magnoliopsida",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Polypodiopsida",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        }
+      ]
+    }
+  ],
+  "geographicCoverages": [
+    {
+      "description": "The checklist covers the territory of Vinnytsia administrative region of Ukraine.",
+      "boundingBox": {
+        "minLatitude": 48.07,
+        "maxLatitude": 49.93,
+        "minLongitude": 27.33,
+        "maxLongitude": 30.02,
+        "globalCoverage": false
+      }
+    }
+  ],
+  "temporalCoverages": [],
+  "keywordCollections": [
+    {
+      "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+      "keywords": [
+        "regional red list",
+        "biodiversity",
+        "plants",
+        "fauna",
+        "Vinnytsia region",
+        "Ukraine",
+        "Checklist",
+        "flora",
+        "animals",
+        "regional conservation"
+      ]
+    },
+    {
+      "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+      "keywords": [
+        "Inventoryregional"
+      ]
+    }
+  ],
+  "samplingDescription": {
+    "studyExtent": "The Checklist covers the entire territory of Vinnytsia administrative region of Ukraine.",
+    "sampling": "Scientific names were manually extracted from the species list indicated on the web sites: https://vinrada.gov.ua/upload/files/Raznoe/Tvarini.doc",
+    "qualityControl": "Scientific names, including authorship, are given using GBIF species matching tool.",
+    "methodSteps": [
+      "Manual data transcribing from the document to the spreadsheet."
+    ]
+  },
+  "countryCoverage": [],
+  "collections": [],
+  "dataDescriptions": [],
+  "dataLanguage": "eng",
+  "pubDate": "2024-02-25T00:00:00.000+00:00",
+  "maintenanceUpdateFrequency": "UNKOWN",
+  "maintenanceDescription": "",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "dwca": {
+    "coreType": "http://rs.tdwg.org/dwc/terms/Taxon",
+    "extensions": [
+      "http://rs.gbif.org/terms/1.0/VernacularName"
+    ],
+    "modified": "2026-03-03T00:26:21.013+00:00"
+  },
+  "approximateCounts": {
+    "occurrenceCount": 0,
+    "nameUsageCount": 200
+  }
+}

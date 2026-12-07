@@ -1,0 +1,66 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+Sevastopol-RedList-UA-FAUNA:001	Sevastopol-RedList-UA-FAUNA:001	Parapholis incurva (L.) C.E.Hubb.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:002	Sevastopol-RedList-UA-FAUNA:002	Agropyron ponticum Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:003	Sevastopol-RedList-UA-FAUNA:003	Alcea taurica Iljin	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+Sevastopol-RedList-UA-FAUNA:004	Sevastopol-RedList-UA-FAUNA:004	Allium cyrilli Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Sevastopol-RedList-UA-FAUNA:005	Sevastopol-RedList-UA-FAUNA:005	Allium inaequale Janka	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Sevastopol-RedList-UA-FAUNA:006	Sevastopol-RedList-UA-FAUNA:006	Anthemis dubia Stev.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:007	Sevastopol-RedList-UA-FAUNA:007	Anthyllis biebersteiniana Popl.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:008	Sevastopol-RedList-UA-FAUNA:008	Anthyllis taurica Juz.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:009	Sevastopol-RedList-UA-FAUNA:009	Asparagus tenuifolius Lam.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Sevastopol-RedList-UA-FAUNA:010	Sevastopol-RedList-UA-FAUNA:010	Asperula supina M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Sevastopol-RedList-UA-FAUNA:011	Sevastopol-RedList-UA-FAUNA:011	Bromopsis calcarea Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:012	Sevastopol-RedList-UA-FAUNA:012	Campanula rapunculoides L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Sevastopol-RedList-UA-FAUNA:013	Sevastopol-RedList-UA-FAUNA:013	Campanula talievii Juz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Sevastopol-RedList-UA-FAUNA:014	Sevastopol-RedList-UA-FAUNA:014	Centaurea sterilis Stev.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:015	Sevastopol-RedList-UA-FAUNA:015	Cerastium stevenii Schischk.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Sevastopol-RedList-UA-FAUNA:016	Sevastopol-RedList-UA-FAUNA:016	Convolvulus scammonia L.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+Sevastopol-RedList-UA-FAUNA:017	Sevastopol-RedList-UA-FAUNA:017	Convolvulus sericocephalus Juz.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+Sevastopol-RedList-UA-FAUNA:018	Sevastopol-RedList-UA-FAUNA:018	Convolvulus tauricus (Bornm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+Sevastopol-RedList-UA-FAUNA:019	Sevastopol-RedList-UA-FAUNA:019	Echium popovii Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Sevastopol-RedList-UA-FAUNA:020	Sevastopol-RedList-UA-FAUNA:020	Eleocharis mitracarpa Steud.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Sevastopol-RedList-UA-FAUNA:021	Sevastopol-RedList-UA-FAUNA:021	Elytrigia nodosa (Steven ex Griseb.) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:022	Sevastopol-RedList-UA-FAUNA:022	Elytrigia scythica (Nevski) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:023	Sevastopol-RedList-UA-FAUNA:023	Elytrigia strigosa (Schult.) Nevski	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:024	Sevastopol-RedList-UA-FAUNA:024	Erysimum leucanthemum (Stephan) B.Fedtsch.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Sevastopol-RedList-UA-FAUNA:025	Sevastopol-RedList-UA-FAUNA:025	Euphorbia goldei Prokh.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Sevastopol-RedList-UA-FAUNA:026	Sevastopol-RedList-UA-FAUNA:026	Geranium tauricum Rupr.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+Sevastopol-RedList-UA-FAUNA:027	Sevastopol-RedList-UA-FAUNA:027	Geropogon hybridus (L.) Sch.Bip.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:028	Sevastopol-RedList-UA-FAUNA:028	Helianthemum lasiocarpum Desf. ex Spach	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+Sevastopol-RedList-UA-FAUNA:029	Sevastopol-RedList-UA-FAUNA:029	Hypericum elongatum Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+Sevastopol-RedList-UA-FAUNA:030	Sevastopol-RedList-UA-FAUNA:030	Jurinea sordida Stev.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:031	Sevastopol-RedList-UA-FAUNA:031	Lathyrus megalanthus Steud.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:032	Sevastopol-RedList-UA-FAUNA:032	Matthiola odoratissima (Pall. ex M.Bieb.) W.T.Aiton	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Sevastopol-RedList-UA-FAUNA:033	Sevastopol-RedList-UA-FAUNA:033	Mentha aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Sevastopol-RedList-UA-FAUNA:034	Sevastopol-RedList-UA-FAUNA:034	Minuartia adenotricha Schischk.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Sevastopol-RedList-UA-FAUNA:035	Sevastopol-RedList-UA-FAUNA:035	Minuartia hirsuta (M.Bieb.) Hand.-Mazz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Sevastopol-RedList-UA-FAUNA:036	Sevastopol-RedList-UA-FAUNA:036	Onobrychis gracilis Besser	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:037	Sevastopol-RedList-UA-FAUNA:037	Papaver argemone L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+Sevastopol-RedList-UA-FAUNA:038	Sevastopol-RedList-UA-FAUNA:038	Pimpinella saxifraga L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Sevastopol-RedList-UA-FAUNA:039	Sevastopol-RedList-UA-FAUNA:039	Plantago coronopus L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Sevastopol-RedList-UA-FAUNA:040	Sevastopol-RedList-UA-FAUNA:040	Poa biebersteinii H.N.Pojark.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Sevastopol-RedList-UA-FAUNA:041	Sevastopol-RedList-UA-FAUNA:041	Rubus tauricus Schltdl. ex Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Sevastopol-RedList-UA-FAUNA:042	Sevastopol-RedList-UA-FAUNA:042	Rubus troitzkyi Juz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Sevastopol-RedList-UA-FAUNA:043	Sevastopol-RedList-UA-FAUNA:043	Ruscus ponticus Woronow	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Sevastopol-RedList-UA-FAUNA:044	Sevastopol-RedList-UA-FAUNA:044	Saxifraga irrigua M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+Sevastopol-RedList-UA-FAUNA:045	Sevastopol-RedList-UA-FAUNA:045	Scrophularia umbrosa Dumort.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+Sevastopol-RedList-UA-FAUNA:046	Sevastopol-RedList-UA-FAUNA:046	Scutellaria taurica Juz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Sevastopol-RedList-UA-FAUNA:047	Sevastopol-RedList-UA-FAUNA:047	Sium sisaroideum DC.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Sevastopol-RedList-UA-FAUNA:048	Sevastopol-RedList-UA-FAUNA:048	Taraxacum hybernum Stev.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:049	Sevastopol-RedList-UA-FAUNA:049	Teucrium jailae Juz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Sevastopol-RedList-UA-FAUNA:050	Sevastopol-RedList-UA-FAUNA:050	Trifolium echinatum M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:051	Sevastopol-RedList-UA-FAUNA:051	Trifolium lappaceum L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:052	Sevastopol-RedList-UA-FAUNA:052	Trigonella fischeriana Ser.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Sevastopol-RedList-UA-FAUNA:053	Sevastopol-RedList-UA-FAUNA:053	Urtica pilulifera L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+Sevastopol-RedList-UA-FAUNA:054	Sevastopol-RedList-UA-FAUNA:054	Trachomitum sarmatiense Woodson	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+Sevastopol-RedList-UA-FAUNA:055	Sevastopol-RedList-UA-FAUNA:055	Crithmum maritimum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Sevastopol-RedList-UA-FAUNA:056	Sevastopol-RedList-UA-FAUNA:056	Centaurea caprina Steven	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:057	Sevastopol-RedList-UA-FAUNA:057	Centaurea comperiana Steven	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:058	Sevastopol-RedList-UA-FAUNA:058	Crambe pinnatifida R. Br.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Sevastopol-RedList-UA-FAUNA:059	Sevastopol-RedList-UA-FAUNA:059	Calystegia soldanella (L.) R.Br.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+Sevastopol-RedList-UA-FAUNA:060	Sevastopol-RedList-UA-FAUNA:060	Euphorbia paralias L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Sevastopol-RedList-UA-FAUNA:061	Sevastopol-RedList-UA-FAUNA:061	Crambe pontica Steven ex Rupr.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Sevastopol-RedList-UA-FAUNA:062	Sevastopol-RedList-UA-FAUNA:062	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Sevastopol-RedList-UA-FAUNA:063	Sevastopol-RedList-UA-FAUNA:063	Lythrum hyssopifolia L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+Sevastopol-RedList-UA-FAUNA:064	Sevastopol-RedList-UA-FAUNA:064	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Sevastopol-RedList-UA-FAUNA:065	Sevastopol-RedList-UA-FAUNA:065	Anthericum ramosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species

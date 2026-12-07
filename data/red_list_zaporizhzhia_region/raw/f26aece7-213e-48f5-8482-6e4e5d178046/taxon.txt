@@ -1,0 +1,146 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+ZaporizhzhiaReg-RedList-UA-FAUNA:001	ZaporizhzhiaReg-RedList-UA-FAUNA:001	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:002	ZaporizhzhiaReg-RedList-UA-FAUNA:002	Rhaponticum serratuloides (Georgi) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:003	ZaporizhzhiaReg-RedList-UA-FAUNA:003	Agrostis maeotica Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:004	ZaporizhzhiaReg-RedList-UA-FAUNA:004	Alcea heldreichii (Boiss.) Boiss.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:005	ZaporizhzhiaReg-RedList-UA-FAUNA:005	Arum elongatum Steven	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:006	ZaporizhzhiaReg-RedList-UA-FAUNA:006	Campanula trachelium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:007	ZaporizhzhiaReg-RedList-UA-FAUNA:007	Cerastium heterotrichum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:008	ZaporizhzhiaReg-RedList-UA-FAUNA:008	Cerastium pseudobulgaricum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:009	ZaporizhzhiaReg-RedList-UA-FAUNA:009	Dianthus pallidiflorus Ser.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:010	ZaporizhzhiaReg-RedList-UA-FAUNA:010	Gagea maeotica Artemczuk	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:011	ZaporizhzhiaReg-RedList-UA-FAUNA:011	Galium verticillatum Danthoine ex Lam.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:012	ZaporizhzhiaReg-RedList-UA-FAUNA:012	Haplophyllum suaveolens (DC.) G.Don	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:013	ZaporizhzhiaReg-RedList-UA-FAUNA:013	Minuartia birjuczensis Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:014	ZaporizhzhiaReg-RedList-UA-FAUNA:014	Allium inaequale Janka	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:015	ZaporizhzhiaReg-RedList-UA-FAUNA:015	Vincetoxicum maeoticum (Kleopow) Barbar.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:016	ZaporizhzhiaReg-RedList-UA-FAUNA:016	Ferula caspica M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:017	ZaporizhzhiaReg-RedList-UA-FAUNA:017	Jurinea paczoskiana Iljin	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:018	ZaporizhzhiaReg-RedList-UA-FAUNA:018	Dianthus squarrosus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:019	ZaporizhzhiaReg-RedList-UA-FAUNA:019	Astragalus pubiflorus DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:020	ZaporizhzhiaReg-RedList-UA-FAUNA:020	Astragalus corniculatus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:021	ZaporizhzhiaReg-RedList-UA-FAUNA:021	Vinca herbacea Waldst. & Kit	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:022	ZaporizhzhiaReg-RedList-UA-FAUNA:022	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:023	ZaporizhzhiaReg-RedList-UA-FAUNA:023	Valeriana tuberosa L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:024	ZaporizhzhiaReg-RedList-UA-FAUNA:024	Silene supina M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:025	ZaporizhzhiaReg-RedList-UA-FAUNA:025	Hesperis tristis L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:026	ZaporizhzhiaReg-RedList-UA-FAUNA:026	Crataegus pentagyna Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:027	ZaporizhzhiaReg-RedList-UA-FAUNA:027	Hedysarum grandiflorum Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:028	ZaporizhzhiaReg-RedList-UA-FAUNA:028	Linum czernjajevii Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:029	ZaporizhzhiaReg-RedList-UA-FAUNA:029	Valeriana stolonifera Czern.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:030	ZaporizhzhiaReg-RedList-UA-FAUNA:030	Centaurium pulchellum (Sw.) Druce	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:031	ZaporizhzhiaReg-RedList-UA-FAUNA:031	Allium flavescens Besser	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:032	ZaporizhzhiaReg-RedList-UA-FAUNA:032	Allium decipiens Fisch. ex Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:033	ZaporizhzhiaReg-RedList-UA-FAUNA:033	Centaurea orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:034	ZaporizhzhiaReg-RedList-UA-FAUNA:034	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:035	ZaporizhzhiaReg-RedList-UA-FAUNA:035	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:036	ZaporizhzhiaReg-RedList-UA-FAUNA:036	Onosma pseudotinctoria Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:037	ZaporizhzhiaReg-RedList-UA-FAUNA:037	Alisma gramineum Lej.	Plantae	Tracheophyta	Liliopsida	Alismatales	Alismataceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:038	ZaporizhzhiaReg-RedList-UA-FAUNA:038	Ceratophyllum tanaiticum Sapegin	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:039	ZaporizhzhiaReg-RedList-UA-FAUNA:039	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:040	ZaporizhzhiaReg-RedList-UA-FAUNA:040	Jurinea salicifolia Gruner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:041	ZaporizhzhiaReg-RedList-UA-FAUNA:041	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:042	ZaporizhzhiaReg-RedList-UA-FAUNA:042	Vincetoxicum rossicum (Kleopow) Barbar.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:043	ZaporizhzhiaReg-RedList-UA-FAUNA:043	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:044	ZaporizhzhiaReg-RedList-UA-FAUNA:044	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:045	ZaporizhzhiaReg-RedList-UA-FAUNA:045	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:046	ZaporizhzhiaReg-RedList-UA-FAUNA:046	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:047	ZaporizhzhiaReg-RedList-UA-FAUNA:047	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:048	ZaporizhzhiaReg-RedList-UA-FAUNA:048	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:049	ZaporizhzhiaReg-RedList-UA-FAUNA:049	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:050	ZaporizhzhiaReg-RedList-UA-FAUNA:050	Sanguisorba officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:051	ZaporizhzhiaReg-RedList-UA-FAUNA:051	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:052	ZaporizhzhiaReg-RedList-UA-FAUNA:052	Echium maculatum L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:053	ZaporizhzhiaReg-RedList-UA-FAUNA:053	Spiraea hypericifolia L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:054	ZaporizhzhiaReg-RedList-UA-FAUNA:054	Chartolepis intermedia Boiss.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:055	ZaporizhzhiaReg-RedList-UA-FAUNA:055	Jurinea thyrsiflora Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:056	ZaporizhzhiaReg-RedList-UA-FAUNA:056	Allium guttatum Steven	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:057	ZaporizhzhiaReg-RedList-UA-FAUNA:057	Arenaria serpyllifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:058	ZaporizhzhiaReg-RedList-UA-FAUNA:058	Arenaria zozii Kleop.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:059	ZaporizhzhiaReg-RedList-UA-FAUNA:059	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:060	ZaporizhzhiaReg-RedList-UA-FAUNA:060	Thalictrum foetidum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:061	ZaporizhzhiaReg-RedList-UA-FAUNA:061	Centaurea marschalliana Spreng.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:062	ZaporizhzhiaReg-RedList-UA-FAUNA:062	Achillea birjuczensis Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:063	ZaporizhzhiaReg-RedList-UA-FAUNA:063	Achillea micranthoides Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:064	ZaporizhzhiaReg-RedList-UA-FAUNA:064	Caryoxylon laricinum (Pall.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:065	ZaporizhzhiaReg-RedList-UA-FAUNA:065	Gagea ucrainica Klokov	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:066	ZaporizhzhiaReg-RedList-UA-FAUNA:066	Lathyrus nissolia L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:067	ZaporizhzhiaReg-RedList-UA-FAUNA:067	Phalacrachena inuloides (Fisch.) Iljin	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:068	ZaporizhzhiaReg-RedList-UA-FAUNA:068	Polygonum euxinum Chrtek	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:069	ZaporizhzhiaReg-RedList-UA-FAUNA:069	Prangos odontalgica (Pall.) Herrnst. & Heyn	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:070	ZaporizhzhiaReg-RedList-UA-FAUNA:070	Rindera tetraspis (Pall.) L'Her. ex DC. & A.DC.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:071	ZaporizhzhiaReg-RedList-UA-FAUNA:071	Verbascum pinnatifidum Vahl	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:072	ZaporizhzhiaReg-RedList-UA-FAUNA:072	Inula hirta L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:073	ZaporizhzhiaReg-RedList-UA-FAUNA:073	Veronica spuria L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:074	ZaporizhzhiaReg-RedList-UA-FAUNA:074	Elytrigia bessarabica (Savul. & Rayss) Holub	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:075	ZaporizhzhiaReg-RedList-UA-FAUNA:075	Melica chrysolepis Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:076	ZaporizhzhiaReg-RedList-UA-FAUNA:076	Anemone ranunculoides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:077	ZaporizhzhiaReg-RedList-UA-FAUNA:077	Clematis orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:078	ZaporizhzhiaReg-RedList-UA-FAUNA:078	Cerastium syvaschicum Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:079	ZaporizhzhiaReg-RedList-UA-FAUNA:079	Otites graniticola Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:080	ZaporizhzhiaReg-RedList-UA-FAUNA:080	Gypsophila paulii Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:081	ZaporizhzhiaReg-RedList-UA-FAUNA:081	Herniaria kotovii Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:082	ZaporizhzhiaReg-RedList-UA-FAUNA:082	Polygonum janatae Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:083	ZaporizhzhiaReg-RedList-UA-FAUNA:083	Goniolimon desertorum (Trautv.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:084	ZaporizhzhiaReg-RedList-UA-FAUNA:084	Crataegus leiomonogyna Klokov	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:085	ZaporizhzhiaReg-RedList-UA-FAUNA:085	Potentilla astracanica Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:086	ZaporizhzhiaReg-RedList-UA-FAUNA:086	Rosa bordzilowskii Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:087	ZaporizhzhiaReg-RedList-UA-FAUNA:087	Rosa lonaczevskii Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:088	ZaporizhzhiaReg-RedList-UA-FAUNA:088	Rosa spinosissima L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:089	ZaporizhzhiaReg-RedList-UA-FAUNA:089	Rosa psammophila Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:090	ZaporizhzhiaReg-RedList-UA-FAUNA:090	Medicago kotovii Wissjul.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:091	ZaporizhzhiaReg-RedList-UA-FAUNA:091	Lotus elisabethae Wissjul.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:092	ZaporizhzhiaReg-RedList-UA-FAUNA:092	Astrodaucus orientalis (L.) Drude	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:093	ZaporizhzhiaReg-RedList-UA-FAUNA:093	Elaeosticta lutea (Hoffm.) Kljuykov, Pimenov & Tikhom.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:094	ZaporizhzhiaReg-RedList-UA-FAUNA:094	Bupleurum marschallianum C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:095	ZaporizhzhiaReg-RedList-UA-FAUNA:095	Seseli tenderiense Kotov	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:096	ZaporizhzhiaReg-RedList-UA-FAUNA:096	Sedum reflexum L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:097	ZaporizhzhiaReg-RedList-UA-FAUNA:097	Buglossoides czernjajevii (Klokov) Czerep.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:098	ZaporizhzhiaReg-RedList-UA-FAUNA:098	Onosma borysthenica Klokov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:099	ZaporizhzhiaReg-RedList-UA-FAUNA:099	Peganum harmala L.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Tetradiclidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:100	ZaporizhzhiaReg-RedList-UA-FAUNA:100	Zygophyllum fabago L.	Plantae	Tracheophyta	Magnoliopsida	Zygophyllales	Zygophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:101	ZaporizhzhiaReg-RedList-UA-FAUNA:101	Odontites salina (Kotov) Kotov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:102	ZaporizhzhiaReg-RedList-UA-FAUNA:102	Acinos eglandulosus Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:103	ZaporizhzhiaReg-RedList-UA-FAUNA:103	Verbascum phlomoides L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:104	ZaporizhzhiaReg-RedList-UA-FAUNA:104	Verbascum ovalifolium Donn.Sm. ex Sims	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:105	ZaporizhzhiaReg-RedList-UA-FAUNA:105	Achillea euxina Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:106	ZaporizhzhiaReg-RedList-UA-FAUNA:106	Centaurea odessana Prodan	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:107	ZaporizhzhiaReg-RedList-UA-FAUNA:107	Centaurea lavrenkoana Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:108	ZaporizhzhiaReg-RedList-UA-FAUNA:108	Senecio tataricus Less.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:109	ZaporizhzhiaReg-RedList-UA-FAUNA:109	Tanacetum odessanum (Klokov) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:110	ZaporizhzhiaReg-RedList-UA-FAUNA:110	Serratula cardunculus (Pall.) Schischk.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:111	ZaporizhzhiaReg-RedList-UA-FAUNA:111	Artemisia arenaria DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:112	ZaporizhzhiaReg-RedList-UA-FAUNA:112	Helichrysum corymbiforme Opperman ex Katina	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:113	ZaporizhzhiaReg-RedList-UA-FAUNA:113	Jurinea brachycephala Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:114	ZaporizhzhiaReg-RedList-UA-FAUNA:114	Butomus umbellatus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Butomaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:115	ZaporizhzhiaReg-RedList-UA-FAUNA:115	Jurinea granitica Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:116	ZaporizhzhiaReg-RedList-UA-FAUNA:116	Asparagus levinae Klokov	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:117	ZaporizhzhiaReg-RedList-UA-FAUNA:117	Gagea artemczukii Krasnova	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:118	ZaporizhzhiaReg-RedList-UA-FAUNA:118	Gagea tesquicola Krasnova	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:119	ZaporizhzhiaReg-RedList-UA-FAUNA:119	Gagea bulbifera (Pall.) Salisb.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:120	ZaporizhzhiaReg-RedList-UA-FAUNA:120	Gagea szovitsii (Lang) Besser ex Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:121	ZaporizhzhiaReg-RedList-UA-FAUNA:121	Allium pseudopulchellum Omelczuk	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:122	ZaporizhzhiaReg-RedList-UA-FAUNA:122	Allium paczoskianum Tuzson	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:123	ZaporizhzhiaReg-RedList-UA-FAUNA:123	Schoenoplectus litoralis (Schrad.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:124	ZaporizhzhiaReg-RedList-UA-FAUNA:124	Agropyron lavrenkoanum Prokudin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:125	ZaporizhzhiaReg-RedList-UA-FAUNA:125	Festuca laeviuscula Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:126	ZaporizhzhiaReg-RedList-UA-FAUNA:126	Typha pontica Klokov f. & Krasnova	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:127	ZaporizhzhiaReg-RedList-UA-FAUNA:127	Campanula glomerata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:128	ZaporizhzhiaReg-RedList-UA-FAUNA:128	Otites artemisetorum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:129	ZaporizhzhiaReg-RedList-UA-FAUNA:129	Paronychia cephalotes (M.Bieb.) Besser	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:130	ZaporizhzhiaReg-RedList-UA-FAUNA:130	Corydalis paczoskii N.Busch	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:131	ZaporizhzhiaReg-RedList-UA-FAUNA:131	Eremogone micradenia (P.A.Smirn.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:132	ZaporizhzhiaReg-RedList-UA-FAUNA:132	Gagea paczoskii (Zapal.) Grossh.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:133	ZaporizhzhiaReg-RedList-UA-FAUNA:133	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:134	ZaporizhzhiaReg-RedList-UA-FAUNA:134	Aurinia saxatilis (L.) Desv.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:135	ZaporizhzhiaReg-RedList-UA-FAUNA:135	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:136	ZaporizhzhiaReg-RedList-UA-FAUNA:136	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:137	ZaporizhzhiaReg-RedList-UA-FAUNA:137	Linum tenuifolium L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:138	ZaporizhzhiaReg-RedList-UA-FAUNA:138	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:139	ZaporizhzhiaReg-RedList-UA-FAUNA:139	Iris pseudacorus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:140	ZaporizhzhiaReg-RedList-UA-FAUNA:140	Asparagus verticillatus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:141	ZaporizhzhiaReg-RedList-UA-FAUNA:141	Anchusa popovii (Gusul.) Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:142	ZaporizhzhiaReg-RedList-UA-FAUNA:142	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:143	ZaporizhzhiaReg-RedList-UA-FAUNA:143	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:144	ZaporizhzhiaReg-RedList-UA-FAUNA:144	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+ZaporizhzhiaReg-RedList-UA-FAUNA:145	ZaporizhzhiaReg-RedList-UA-FAUNA:145	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species

@@ -1,0 +1,206 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+BERNCONVENTION-UA-APPIII:001	BERNCONVENTION-UA-APPIII:001	Natrix natrix (Linnaeus, 1758)	Animalia	Chordata	Squamata		Colubridae	species
+BERNCONVENTION-UA-APPIII:002	BERNCONVENTION-UA-APPIII:002	Elaphe dione (Pallas, 1773)	Animalia	Chordata	Squamata		Colubridae	species
+BERNCONVENTION-UA-APPIII:003	BERNCONVENTION-UA-APPIII:003	Vipera berus (Linnaeus, 1758)	Animalia	Chordata	Squamata		Viperidae	species
+BERNCONVENTION-UA-APPIII:004	BERNCONVENTION-UA-APPIII:004	Anguis fragilis Linnaeus, 1758	Animalia	Chordata	Squamata		Anguidae	species
+BERNCONVENTION-UA-APPIII:005	BERNCONVENTION-UA-APPIII:005	Anguis colchica (Nordmann, 1840)	Animalia	Chordata	Squamata		Anguidae	species
+BERNCONVENTION-UA-APPIII:006	BERNCONVENTION-UA-APPIII:006	Zootoca vivipara (Lichtenstein, 1823)	Animalia	Chordata	Squamata		Lacertidae	species
+BERNCONVENTION-UA-APPIII:007	BERNCONVENTION-UA-APPIII:007	Eremias arguta (Pallas, 1773)	Animalia	Chordata	Squamata		Lacertidae	species
+BERNCONVENTION-UA-APPIII:008	BERNCONVENTION-UA-APPIII:008	Darevskia lindholmi (Szczerbak, 1962)	Animalia	Chordata	Squamata		Lacertidae	species
+BERNCONVENTION-UA-APPIII:009	BERNCONVENTION-UA-APPIII:009	Pelophylax ridibundus (Pallas, 1771)	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+BERNCONVENTION-UA-APPIII:010	BERNCONVENTION-UA-APPIII:010	Pelophylax lessonae (Camerano, 1882)	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+BERNCONVENTION-UA-APPIII:011	BERNCONVENTION-UA-APPIII:011	Pelophylax esculentus (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+BERNCONVENTION-UA-APPIII:012	BERNCONVENTION-UA-APPIII:012	Rana temporaria Linnaeus, 1758	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+BERNCONVENTION-UA-APPIII:013	BERNCONVENTION-UA-APPIII:013	Bufo bufo (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+BERNCONVENTION-UA-APPIII:014	BERNCONVENTION-UA-APPIII:014	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+BERNCONVENTION-UA-APPIII:015	BERNCONVENTION-UA-APPIII:015	Pelobates vespertinus (Pallas, 1771)	Animalia	Chordata	Amphibia	Anura	Pelobatidae	species
+BERNCONVENTION-UA-APPIII:016	BERNCONVENTION-UA-APPIII:016	Mesotriton alpestris (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+BERNCONVENTION-UA-APPIII:017	BERNCONVENTION-UA-APPIII:017	Lissotriton vulgaris (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+BERNCONVENTION-UA-APPIII:018	BERNCONVENTION-UA-APPIII:018	Salamandra salamandra (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+BERNCONVENTION-UA-APPIII:019	BERNCONVENTION-UA-APPIII:019	Hirudo medicinalis Linnaeus, 1758	Animalia	Annelida	Clitellata	Arhynchobdellida	Hirudinidae	species
+BERNCONVENTION-UA-APPIII:020	BERNCONVENTION-UA-APPIII:020	Helix pomatia Linnaeus, 1758	Animalia	Mollusca	Gastropoda	Stylommatophora	Helicidae	species
+BERNCONVENTION-UA-APPIII:021	BERNCONVENTION-UA-APPIII:021	Astacus astacus (Linnaeus, 1758)	Animalia	Arthropoda	Malacostraca	Decapoda	Astacidae	species
+BERNCONVENTION-UA-APPIII:022	BERNCONVENTION-UA-APPIII:022	Lucanus cervus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+BERNCONVENTION-UA-APPIII:023	BERNCONVENTION-UA-APPIII:023	Eudontomyzon mariae Berg, 1931	Animalia	Chordata	Petromyzonti	Petromyzontiformes	Petromyzontidae	species
+BERNCONVENTION-UA-APPIII:024	BERNCONVENTION-UA-APPIII:024	Acipenser ruthenus Linnaeus, 1758	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+BERNCONVENTION-UA-APPIII:025	BERNCONVENTION-UA-APPIII:025	Acipenser stellatus Pallas, 1771	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+BERNCONVENTION-UA-APPIII:026	BERNCONVENTION-UA-APPIII:026	Alosa pontica (Eichwald, 1838)	Animalia	Chordata		Clupeiformes	Clupeidae	species
+BERNCONVENTION-UA-APPIII:027	BERNCONVENTION-UA-APPIII:027	Huso huso (Linnaeus, 1758)	Animalia	Chordata		Acipenseriformes	Acipenseridae	species
+BERNCONVENTION-UA-APPIII:028	BERNCONVENTION-UA-APPIII:028	Rhodeus sericeus subsp. amarus (Bloch, 1782)	Animalia	Chordata		Cypriniformes	Cyprinidae	subspecies
+BERNCONVENTION-UA-APPIII:029	BERNCONVENTION-UA-APPIII:029	Leucaspius delineatus (Heckel, 1843)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:030	BERNCONVENTION-UA-APPIII:030	Telestes souffia Risso, 1827	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:031	BERNCONVENTION-UA-APPIII:031	Rutilus frisii (Nordmann, 1840)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:032	BERNCONVENTION-UA-APPIII:032	Chondrostoma nasus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:033	BERNCONVENTION-UA-APPIII:033	Alburnoides bipunctatus (Bloch, 1782)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:034	BERNCONVENTION-UA-APPIII:034	Alburnus leobergi Freyhof & Kottelat, 2007	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:035	BERNCONVENTION-UA-APPIII:035	Alburnus sarmaticus Freyhof & Kottelat, 2007	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:036	BERNCONVENTION-UA-APPIII:036	Alburnus mentoides (Kessler, 1859)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:037	BERNCONVENTION-UA-APPIII:037	Ballerus ballerus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:038	BERNCONVENTION-UA-APPIII:038	Ballerus sapa (Pallas, 1814)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:039	BERNCONVENTION-UA-APPIII:039	Vimba vimba (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:040	BERNCONVENTION-UA-APPIII:040	Silurus glanis Linnaeus, 1758	Animalia	Chordata		Siluriformes	Siluridae	species
+BERNCONVENTION-UA-APPIII:041	BERNCONVENTION-UA-APPIII:041	Gobio uranoscopus (Agassiz, 1828)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:042	BERNCONVENTION-UA-APPIII:042	Romanogobio albipinnatus (Lukasch, 1933)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:043	BERNCONVENTION-UA-APPIII:043	Romanogobio kesslerii (Dybowski, 1862)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:044	BERNCONVENTION-UA-APPIII:044	Barbus petenyi Heckel, 1852	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:045	BERNCONVENTION-UA-APPIII:045	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:046	BERNCONVENTION-UA-APPIII:046	Hucho hucho Linnaeus, 1758	Animalia	Chordata		Salmoniformes	Salmonidae	species
+BERNCONVENTION-UA-APPIII:047	BERNCONVENTION-UA-APPIII:047	Thymallus thymallus (Linnaeus, 1758)	Animalia	Chordata		Salmoniformes	Salmonidae	species
+BERNCONVENTION-UA-APPIII:048	BERNCONVENTION-UA-APPIII:048	Pungitius platygaster (Kessler, 1859)	Animalia	Chordata		Gasterosteiformes	Gasterosteidae	species
+BERNCONVENTION-UA-APPIII:049	BERNCONVENTION-UA-APPIII:049	Syngnathus abaster Risso, 1827	Animalia	Chordata		Syngnathiformes	Syngnathidae	species
+BERNCONVENTION-UA-APPIII:050	BERNCONVENTION-UA-APPIII:050	Cottus poecilopus Heckel, 1837	Animalia	Chordata		Scorpaeniformes	Cottidae	species
+BERNCONVENTION-UA-APPIII:051	BERNCONVENTION-UA-APPIII:051	Sander volgensis (Gmelin, 1789)	Animalia	Chordata		Perciformes	Percidae	species
+BERNCONVENTION-UA-APPIII:052	BERNCONVENTION-UA-APPIII:052	Zingel zingel (Linnaeus, 1766)	Animalia	Chordata		Perciformes	Percidae	species
+BERNCONVENTION-UA-APPIII:053	BERNCONVENTION-UA-APPIII:053	Zingel streber (Siebold, 1863)	Animalia	Chordata		Perciformes	Percidae	species
+BERNCONVENTION-UA-APPIII:054	BERNCONVENTION-UA-APPIII:054	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+BERNCONVENTION-UA-APPIII:055	BERNCONVENTION-UA-APPIII:055	Gymnocephalus baloni Holcik & Hensel, 1974	Animalia	Chordata		Perciformes	Percidae	species
+BERNCONVENTION-UA-APPIII:056	BERNCONVENTION-UA-APPIII:056	Gymnocephalus schraetzer (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Percidae	species
+BERNCONVENTION-UA-APPIII:057	BERNCONVENTION-UA-APPIII:057	Umbrina cirrosa (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Sciaenidae	species
+BERNCONVENTION-UA-APPIII:058	BERNCONVENTION-UA-APPIII:058	Misgurnus fossilis (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+BERNCONVENTION-UA-APPIII:059	BERNCONVENTION-UA-APPIII:059	Sabanejewia aurata (De Filippi, 1863)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+BERNCONVENTION-UA-APPIII:060	BERNCONVENTION-UA-APPIII:060	Cobitis taenia Linnaeus, 1758	Animalia	Chordata		Cypriniformes	Cobitidae	species
+BERNCONVENTION-UA-APPIII:061	BERNCONVENTION-UA-APPIII:061	Neogobius fluviatilis (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:062	BERNCONVENTION-UA-APPIII:062	Neogobius kessleri (Gunther, 1861)	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:063	BERNCONVENTION-UA-APPIII:063	Neogobius syrman (Nordmann, 1840)	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:064	BERNCONVENTION-UA-APPIII:064	Gobius ophiocephalus Pallas, 1814	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:065	BERNCONVENTION-UA-APPIII:065	Pomatoschistus minutus (Pallas, 1770)	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:066	BERNCONVENTION-UA-APPIII:066	Proterorhinus marmoratus (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+BERNCONVENTION-UA-APPIII:067	BERNCONVENTION-UA-APPIII:067	Podiceps cristatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+BERNCONVENTION-UA-APPIII:068	BERNCONVENTION-UA-APPIII:068	Fulmarus glacialis (Linnaeus, 1761)	Animalia	Chordata	Aves	Procellariiformes	Procellariidae	species
+BERNCONVENTION-UA-APPIII:069	BERNCONVENTION-UA-APPIII:069	Phalacrocorax carbo (Linnaeus, 1758)	Animalia	Chordata	Aves	Suliformes	Phalacrocoracidae	species
+BERNCONVENTION-UA-APPIII:070	BERNCONVENTION-UA-APPIII:070	Ardea cinerea Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+BERNCONVENTION-UA-APPIII:071	BERNCONVENTION-UA-APPIII:071	Branta bernicla (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:072	BERNCONVENTION-UA-APPIII:072	Branta canadensis (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:073	BERNCONVENTION-UA-APPIII:073	Branta leucopsis (Bechstein, 1803)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:074	BERNCONVENTION-UA-APPIII:074	Chen caerulescens (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:075	BERNCONVENTION-UA-APPIII:075	Clangula hyemalis (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:076	BERNCONVENTION-UA-APPIII:076	Anser albifrons (Scopoli, 1769)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:077	BERNCONVENTION-UA-APPIII:077	Anser anser (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:078	BERNCONVENTION-UA-APPIII:078	Anser fabalis (Latham, 1787)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:079	BERNCONVENTION-UA-APPIII:079	Anser indicus (Latham, 1790)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:080	BERNCONVENTION-UA-APPIII:080	Melanitta fusca (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:081	BERNCONVENTION-UA-APPIII:081	Melanitta nigra (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:082	BERNCONVENTION-UA-APPIII:082	Cygnus olor (Gmelin, 1789)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:083	BERNCONVENTION-UA-APPIII:083	Anas strepera Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:084	BERNCONVENTION-UA-APPIII:084	Anas querquedula Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:085	BERNCONVENTION-UA-APPIII:085	Anas platyrhynchos Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:086	BERNCONVENTION-UA-APPIII:086	Anas penelope Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:087	BERNCONVENTION-UA-APPIII:087	Anas formosa Georgi, 1775	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:088	BERNCONVENTION-UA-APPIII:088	Anas crecca Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:089	BERNCONVENTION-UA-APPIII:089	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:090	BERNCONVENTION-UA-APPIII:090	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:091	BERNCONVENTION-UA-APPIII:091	Netta rufina (Pallas, 1773)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:092	BERNCONVENTION-UA-APPIII:092	Aythya nyroca (Guldenstadt, 1770)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:093	BERNCONVENTION-UA-APPIII:093	Aythya ferina (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:094	BERNCONVENTION-UA-APPIII:094	Aythya fuligula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:095	BERNCONVENTION-UA-APPIII:095	Aythya marila (Linnaeus, 1761)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:096	BERNCONVENTION-UA-APPIII:096	Bucephala clangula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:097	BERNCONVENTION-UA-APPIII:097	Somateria mollissima (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:098	BERNCONVENTION-UA-APPIII:098	Mergus serrator Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:099	BERNCONVENTION-UA-APPIII:099	Mergus merganser Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+BERNCONVENTION-UA-APPIII:100	BERNCONVENTION-UA-APPIII:100	Lyrurus tetrix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:101	BERNCONVENTION-UA-APPIII:101	Tetrastes bonasia (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:102	BERNCONVENTION-UA-APPIII:102	Alectoris chukar (J.E.Gray, 1830)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:103	BERNCONVENTION-UA-APPIII:103	Coturnix coturnix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:104	BERNCONVENTION-UA-APPIII:104	Lagopus lagopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:105	BERNCONVENTION-UA-APPIII:105	Perdix perdix (Linnaeus, 1758)	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:106	BERNCONVENTION-UA-APPIII:106	Phasianus colchicus Linnaeus, 1758	Animalia	Chordata	Aves	Galliformes	Phasianidae	species
+BERNCONVENTION-UA-APPIII:107	BERNCONVENTION-UA-APPIII:107	Gallinula chloropus (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+BERNCONVENTION-UA-APPIII:108	BERNCONVENTION-UA-APPIII:108	Fulica atra Linnaeus, 1758	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+BERNCONVENTION-UA-APPIII:109	BERNCONVENTION-UA-APPIII:109	Rallus aquaticus Linnaeus, 1758	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+BERNCONVENTION-UA-APPIII:110	BERNCONVENTION-UA-APPIII:110	Alle alle (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Alcidae	species
+BERNCONVENTION-UA-APPIII:111	BERNCONVENTION-UA-APPIII:111	Calidris canutus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:112	BERNCONVENTION-UA-APPIII:112	Calidris melanotos (Vieillot, 1819)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:113	BERNCONVENTION-UA-APPIII:113	Charadrius asiaticus Pallas, 1773	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:114	BERNCONVENTION-UA-APPIII:114	Vanellus gregarius (Pallas, 1771)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:115	BERNCONVENTION-UA-APPIII:115	Vanellus vanellus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:116	BERNCONVENTION-UA-APPIII:116	Vanellus leucurus (Lichtenstein, 1823)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:117	BERNCONVENTION-UA-APPIII:117	Tryngites subruficollis (Vieillot, 1819)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:118	BERNCONVENTION-UA-APPIII:118	Stercorarius longicaudus Vieillot, 1819	Animalia	Chordata	Aves	Charadriiformes	Stercorariidae	species
+BERNCONVENTION-UA-APPIII:119	BERNCONVENTION-UA-APPIII:119	Stercorarius parasiticus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Stercorariidae	species
+BERNCONVENTION-UA-APPIII:120	BERNCONVENTION-UA-APPIII:120	Stercorarius pomarinus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Stercorariidae	species
+BERNCONVENTION-UA-APPIII:121	BERNCONVENTION-UA-APPIII:121	Stercorarius skua (Brunnich, 1764)	Animalia	Chordata	Aves	Charadriiformes	Stercorariidae	species
+BERNCONVENTION-UA-APPIII:122	BERNCONVENTION-UA-APPIII:122	Philomachus pugnax (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:123	BERNCONVENTION-UA-APPIII:123	Haematopus ostralegus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Haematopodidae	species
+BERNCONVENTION-UA-APPIII:124	BERNCONVENTION-UA-APPIII:124	Rissa tridactyla (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+BERNCONVENTION-UA-APPIII:125	BERNCONVENTION-UA-APPIII:125	Scolopax rusticola Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:126	BERNCONVENTION-UA-APPIII:126	Tringa erythropus (Pallas, 1764)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:127	BERNCONVENTION-UA-APPIII:127	Tringa nebularia (Gunnerus, 1767)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:128	BERNCONVENTION-UA-APPIII:128	Tringa totanus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:129	BERNCONVENTION-UA-APPIII:129	Cuculus canorus Linnaeus, 1758	Animalia	Chordata	Aves	Cuculiformes	Cuculidae	species
+BERNCONVENTION-UA-APPIII:130	BERNCONVENTION-UA-APPIII:130	Cuculus saturatus Blyth, 1843	Animalia	Chordata	Aves	Cuculiformes	Cuculidae	species
+BERNCONVENTION-UA-APPIII:131	BERNCONVENTION-UA-APPIII:131	Numenius arquata (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:132	BERNCONVENTION-UA-APPIII:132	Numenius phaeopus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:133	BERNCONVENTION-UA-APPIII:133	Limosa limosa (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:134	BERNCONVENTION-UA-APPIII:134	Limosa lapponica (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:135	BERNCONVENTION-UA-APPIII:135	Lymnocryptes minimus (Brunnich, 1764)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:136	BERNCONVENTION-UA-APPIII:136	Pluvialis apricaria (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:137	BERNCONVENTION-UA-APPIII:137	Pluvialis fulva (Gmelin, 1789)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:138	BERNCONVENTION-UA-APPIII:138	Pluvialis squatarola (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+BERNCONVENTION-UA-APPIII:139	BERNCONVENTION-UA-APPIII:139	Larus ichthyaetus Pallas, 1773	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+BERNCONVENTION-UA-APPIII:140	BERNCONVENTION-UA-APPIII:140	Larus canus Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+BERNCONVENTION-UA-APPIII:141	BERNCONVENTION-UA-APPIII:141	Larus hyperboreus Gunnerus, 1767	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+BERNCONVENTION-UA-APPIII:142	BERNCONVENTION-UA-APPIII:142	Larus ridibundus Linnaeus, 1766	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+BERNCONVENTION-UA-APPIII:143	BERNCONVENTION-UA-APPIII:143	Eurynorhynchus pygmeus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+BERNCONVENTION-UA-APPIII:144	BERNCONVENTION-UA-APPIII:144	Columba oenas Linnaeus, 1758	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+BERNCONVENTION-UA-APPIII:145	BERNCONVENTION-UA-APPIII:145	Columba livia J.F.Gmelin, 1789	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+BERNCONVENTION-UA-APPIII:146	BERNCONVENTION-UA-APPIII:146	Streptopelia decaocto (Frivaldszky, 1838)	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+BERNCONVENTION-UA-APPIII:147	BERNCONVENTION-UA-APPIII:147	Streptopelia orientalis (Latham, 1790)	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+BERNCONVENTION-UA-APPIII:148	BERNCONVENTION-UA-APPIII:148	Streptopelia turtur (Linnaeus, 1758)	Animalia	Chordata	Aves	Columbiformes	Columbidae	species
+BERNCONVENTION-UA-APPIII:149	BERNCONVENTION-UA-APPIII:149	Merops superciliosus Linnaeus, 1766	Animalia	Chordata	Aves	Coraciiformes	Meropidae	species
+BERNCONVENTION-UA-APPIII:150	BERNCONVENTION-UA-APPIII:150	Apus apus (Linnaeus, 1758)	Animalia	Chordata	Aves	Apodiformes	Apodidae	species
+BERNCONVENTION-UA-APPIII:151	BERNCONVENTION-UA-APPIII:151	Aegithalos caudatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Aegithalidae	species
+BERNCONVENTION-UA-APPIII:152	BERNCONVENTION-UA-APPIII:152	Lullula arborea (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+BERNCONVENTION-UA-APPIII:153	BERNCONVENTION-UA-APPIII:153	Turdus iliacus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:154	BERNCONVENTION-UA-APPIII:154	Turdus atrogularis Jarocki, 1819	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:155	BERNCONVENTION-UA-APPIII:155	Turdus merula Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:156	BERNCONVENTION-UA-APPIII:156	Turdus naumanni Temminck, 1820	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:157	BERNCONVENTION-UA-APPIII:157	Turdus pilaris Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:158	BERNCONVENTION-UA-APPIII:158	Turdus philomelos C.L.Brehm, 1831	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:159	BERNCONVENTION-UA-APPIII:159	Turdus viscivorus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:160	BERNCONVENTION-UA-APPIII:160	Fringilla coelebs Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+BERNCONVENTION-UA-APPIII:161	BERNCONVENTION-UA-APPIII:161	Fringilla montifringilla Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+BERNCONVENTION-UA-APPIII:162	BERNCONVENTION-UA-APPIII:162	Calandrella cinerea (Gmelin, 1789)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+BERNCONVENTION-UA-APPIII:163	BERNCONVENTION-UA-APPIII:163	Carpodacus roseus (Pallas, 1776)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+BERNCONVENTION-UA-APPIII:164	BERNCONVENTION-UA-APPIII:164	Carpodacus rubicilla (Guldenstadt, 1775)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+BERNCONVENTION-UA-APPIII:165	BERNCONVENTION-UA-APPIII:165	Catharus ustulatus (Nuttall, 1840)	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+BERNCONVENTION-UA-APPIII:166	BERNCONVENTION-UA-APPIII:166	Corvus corax Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Corvidae	species
+BERNCONVENTION-UA-APPIII:167	BERNCONVENTION-UA-APPIII:167	Galerida cristata (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+BERNCONVENTION-UA-APPIII:168	BERNCONVENTION-UA-APPIII:168	Passer hispaniolensis (Temminck, 1820)	Animalia	Chordata	Aves	Passeriformes	Passeridae	species
+BERNCONVENTION-UA-APPIII:169	BERNCONVENTION-UA-APPIII:169	Passer montanus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Passeridae	species
+BERNCONVENTION-UA-APPIII:170	BERNCONVENTION-UA-APPIII:170	Pyrrhula pyrrhula (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+BERNCONVENTION-UA-APPIII:171	BERNCONVENTION-UA-APPIII:171	Alauda arvensis Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+BERNCONVENTION-UA-APPIII:172	BERNCONVENTION-UA-APPIII:172	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+BERNCONVENTION-UA-APPIII:173	BERNCONVENTION-UA-APPIII:173	Emberiza buchanani Blyth, 1845	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+BERNCONVENTION-UA-APPIII:174	BERNCONVENTION-UA-APPIII:174	Emberiza calandra Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+BERNCONVENTION-UA-APPIII:175	BERNCONVENTION-UA-APPIII:175	Emberiza chrysophrys Pallas, 1776	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+BERNCONVENTION-UA-APPIII:176	BERNCONVENTION-UA-APPIII:176	Crocidura leucodon (Hermann, 1780)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:177	BERNCONVENTION-UA-APPIII:177	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:178	BERNCONVENTION-UA-APPIII:178	Sorex alpinus (Schinz, 1837)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:179	BERNCONVENTION-UA-APPIII:179	Sorex araneus Linnaeus, 1758	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:180	BERNCONVENTION-UA-APPIII:180	Sorex caecutiens Laxmann, 1788	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:181	BERNCONVENTION-UA-APPIII:181	Sorex minutus Linnaeus, 1766	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:182	BERNCONVENTION-UA-APPIII:182	Neomys anomalus (Cabrera, 1907)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:183	BERNCONVENTION-UA-APPIII:183	Neomys fodiens (Pennant, 1771)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+BERNCONVENTION-UA-APPIII:184	BERNCONVENTION-UA-APPIII:184	Pipistrellus pipistrellus (Schreber, 1774)	Animalia	Chordata	Mammalia	Chiroptera	Vespertilionidae	species
+BERNCONVENTION-UA-APPIII:185	BERNCONVENTION-UA-APPIII:185	Lepus europaeus Pallas, 1778	Animalia	Chordata	Mammalia	Lagomorpha	Leporidae	species
+BERNCONVENTION-UA-APPIII:186	BERNCONVENTION-UA-APPIII:186	Lepus timidus Linnaeus, 1758	Animalia	Chordata	Mammalia	Lagomorpha	Leporidae	species
+BERNCONVENTION-UA-APPIII:187	BERNCONVENTION-UA-APPIII:187	Eliomys quercinus (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+BERNCONVENTION-UA-APPIII:188	BERNCONVENTION-UA-APPIII:188	Castor fiber Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Castoridae	species
+BERNCONVENTION-UA-APPIII:189	BERNCONVENTION-UA-APPIII:189	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+BERNCONVENTION-UA-APPIII:190	BERNCONVENTION-UA-APPIII:190	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+BERNCONVENTION-UA-APPIII:191	BERNCONVENTION-UA-APPIII:191	Microtus oeconomus (Pallas, 1776)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+BERNCONVENTION-UA-APPIII:192	BERNCONVENTION-UA-APPIII:192	Chionomys nivalis (Martins, 1842)	Animalia	Chordata	Mammalia	Rodentia	Cricetidae	species
+BERNCONVENTION-UA-APPIII:193	BERNCONVENTION-UA-APPIII:193	Sciurus vulgaris Linnaeus, 1758	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+BERNCONVENTION-UA-APPIII:194	BERNCONVENTION-UA-APPIII:194	Glis glis (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+BERNCONVENTION-UA-APPIII:195	BERNCONVENTION-UA-APPIII:195	Mustela erminea (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:196	BERNCONVENTION-UA-APPIII:196	Mustela putorius Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:197	BERNCONVENTION-UA-APPIII:197	Mustela nivalis Linnaeus, 1766	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:198	BERNCONVENTION-UA-APPIII:198	Martes foina (Erxleben, 1777)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:199	BERNCONVENTION-UA-APPIII:199	Martes martes (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:200	BERNCONVENTION-UA-APPIII:200	Meles meles (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+BERNCONVENTION-UA-APPIII:201	BERNCONVENTION-UA-APPIII:201	Lynx lynx (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Felidae	species
+BERNCONVENTION-UA-APPIII:202	BERNCONVENTION-UA-APPIII:202	Bison bonasus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Bovidae	species
+BERNCONVENTION-UA-APPIII:203	BERNCONVENTION-UA-APPIII:203	Alces alces (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+BERNCONVENTION-UA-APPIII:204	BERNCONVENTION-UA-APPIII:204	Cervus elaphus Linnaeus, 1758	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+BERNCONVENTION-UA-APPIII:205	BERNCONVENTION-UA-APPIII:205	Capreolus capreolus (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species

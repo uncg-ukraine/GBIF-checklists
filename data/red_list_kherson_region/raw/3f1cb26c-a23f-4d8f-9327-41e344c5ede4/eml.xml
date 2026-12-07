@@ -1,0 +1,341 @@
+    <eml:eml xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+             xmlns:dc="http://purl.org/dc/terms/"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://rs.gbif.org/schema/eml-gbif-profile/1.2/eml.xsd"
+             packageId="3f1cb26c-a23f-4d8f-9327-41e344c5ede4/v1.1" system="http://gbif.org" scope="system"
+    xml:lang="eng">
+
+        <dataset>
+                <alternateIdentifier>3f1cb26c-a23f-4d8f-9327-41e344c5ede4</alternateIdentifier>
+                <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=khersonredlistua</alternateIdentifier>
+                <title xml:lang="eng">Red list of flora and fauna of Kherson region of Ukraine</title>
+                    <creator>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Olexiy</givenName>
+                <surName>Vasyliuk</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+                    </creator>
+                    <creator>
+            <individualName>
+                    <givenName>Oleh</givenName>
+                <surName>Prylutskyi</surName>
+            </individualName>
+            <organizationName>V. N. Karazin Kharkiv National University</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                    <deliveryPoint>Svobody sq. 4</deliveryPoint>
+                    <city>Kharkiv</city>
+                    <postalCode>61022</postalCode>
+                    <country>UA</country>
+            </address>
+            <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+                    </creator>
+                    <metadataProvider>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </metadataProvider>
+                    <associatedParty>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+            <role>custodianSteward</role>
+                    </associatedParty>
+            <pubDate>
+                    2024-12-04
+            </pubDate>
+            <language>eng</language>
+                <abstract>
+                            <para>The checklist consists of species of animals and plants that are rare or endangered in the territory of the Kherson region of Ukraine. The checklist was implemented by the decision of the twenty-sixth session of the Kherson Regional Council of the sixth convocation dated November 13, 2013 #893.</para>
+                </abstract>
+                        <keywordSet>
+                                    <keyword>Checklist</keyword>
+                                    <keyword>regional red list</keyword>
+                                    <keyword>animals</keyword>
+                                    <keyword>plants</keyword>
+                                    <keyword>fauna</keyword>
+                                    <keyword>flora</keyword>
+                                    <keyword>Kherson region</keyword>
+                                    <keyword>Ukraine</keyword>
+                                    <keyword>biodiversity</keyword>
+                                    <keyword>regional conservation</keyword>
+                            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+                        </keywordSet>
+                        <keywordSet>
+                                    <keyword>Inventoryregional</keyword>
+                            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+                        </keywordSet>
+                <intellectualRights>
+                    <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+                </intellectualRights>
+                <distribution scope="document">
+                    <online>
+                        <url function="information">https://www.botany.kiev.ua/doc/of_reg_sp.pdf</url>
+                    </online>
+                </distribution>
+                <coverage>
+                        <geographicCoverage>
+                                <geographicDescription>The checklist covers the territory of Kherson administrative region of Ukraine.</geographicDescription>
+                            <boundingCoordinates>
+                                <westBoundingCoordinate>31.77</westBoundingCoordinate>
+                                <eastBoundingCoordinate>35.15</eastBoundingCoordinate>
+                                <northBoundingCoordinate>47.08</northBoundingCoordinate>
+                                <southBoundingCoordinate>45.97</southBoundingCoordinate>
+                            </boundingCoordinates>
+                        </geographicCoverage>
+                                <taxonomicCoverage>
+                                        <generalTaxonomicCoverage>The checklist consists of species of animals and plants.</generalTaxonomicCoverage>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Animalia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Plantae</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Fungi</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>kingdom</taxonRankName>
+                                            <taxonRankValue>Chromista</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Arthropoda</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Ascomycota</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Bryophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Basidiomycota</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Chordata</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Chlorophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Ochrophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Marchantiophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>phylum</taxonRankName>
+                                            <taxonRankValue>Tracheophyta</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Polypodiopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Magnoliopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Liliopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Gnetopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Jungermanniopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Marchantiopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Phaeophyceae</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Bryopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Sphagnopsida</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Chlorophyceae</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Squamata</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Amphibia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Aves</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Mammalia</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Agaricomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Arthoniomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Coniocybomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Candelariomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Lecanoromycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Eurotiomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Pezizomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Dothideomycetes</taxonRankValue>
+                                        </taxonomicClassification>
+                                        <taxonomicClassification>
+                                                <taxonRankName>class</taxonRankName>
+                                            <taxonRankValue>Insecta</taxonRankValue>
+                                        </taxonomicClassification>
+                                </taxonomicCoverage>
+                </coverage>
+                <maintenance>
+                    <description>
+                        <para></para>
+                    </description>
+                    <maintenanceUpdateFrequency>unkown</maintenanceUpdateFrequency>
+                </maintenance>
+
+                    <contact>
+            <individualName>
+                    <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                    <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                    <city>Kyiv</city>
+                    <postalCode>01030</postalCode>
+                    <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+                    <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+                    </contact>
+                <methods>
+                            <methodStep>
+                                <description>
+                                    <para>Manual data transcribing from the document to the spreadsheet.</para>
+                                </description>
+                            </methodStep>
+                        <sampling>
+                            <studyExtent>
+                                <description>
+                                    <para>The Checklist covers the entire territory of Kherson administrative region of Ukraine.</para>
+                                </description>
+                            </studyExtent>
+                            <samplingDescription>
+                                <para>Scientific names were manually extracted from the species list indicated on the web sites: https://www.botany.kiev.ua/doc/of_reg_sp.pdf</para>
+                            </samplingDescription>
+                        </sampling>
+                        <qualityControl>
+                            <description>
+                                <para>Scientific names, including authorship, are given using GBIF species matching tool.</para>
+                            </description>
+                        </qualityControl>
+                </methods>
+        </dataset>
+            <additionalMetadata>
+                <metadata>
+                    <gbif>
+                            <dateStamp>2024-02-29T11:33:58.647+00:00</dateStamp>
+                            <hierarchyLevel>dataset</hierarchyLevel>
+                                <citation>Marushchak O, Vasyliuk O, Prylutskyi O (2024). Red list of flora and fauna of Kherson region of Ukraine. Version 1.1. Ukrainian Nature Conservation Group (NGO). Checklist dataset. https://ukraine.ipt.gbif.no/resource?r=khersonredlistua&amp;v=1.1</citation>
+                            <dc:replaces>3f1cb26c-a23f-4d8f-9327-41e344c5ede4/v1.1.xml</dc:replaces>
+                    </gbif>
+                </metadata>
+            </additionalMetadata>
+    </eml:eml>

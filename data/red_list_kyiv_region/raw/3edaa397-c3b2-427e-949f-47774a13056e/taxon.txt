@@ -1,0 +1,283 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+KyivReg-RedList-UA-FAUNA:001	KyivReg-RedList-UA-FAUNA:001	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+KyivReg-RedList-UA-FAUNA:002	KyivReg-RedList-UA-FAUNA:002	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KyivReg-RedList-UA-FAUNA:003	KyivReg-RedList-UA-FAUNA:003	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KyivReg-RedList-UA-FAUNA:004	KyivReg-RedList-UA-FAUNA:004	Polystichum lonchitis (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KyivReg-RedList-UA-FAUNA:005	KyivReg-RedList-UA-FAUNA:005	Juniperus communis L.	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae	species
+KyivReg-RedList-UA-FAUNA:006	KyivReg-RedList-UA-FAUNA:006	Blysmus compressus (L.) Panz. ex Link	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:007	KyivReg-RedList-UA-FAUNA:007	Blitum chenopodioides L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KyivReg-RedList-UA-FAUNA:008	KyivReg-RedList-UA-FAUNA:008	Corispermum marschallii Stev.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KyivReg-RedList-UA-FAUNA:009	KyivReg-RedList-UA-FAUNA:009	Batrachium divaricatum (Schrank) Wimm.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:010	KyivReg-RedList-UA-FAUNA:010	Dichostylis micheliana (L.) Nees	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:011	KyivReg-RedList-UA-FAUNA:011	Gagea pusilla (F.W.Schmidt) Sweet	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KyivReg-RedList-UA-FAUNA:012	KyivReg-RedList-UA-FAUNA:012	Schoenoplectus melanospermus (C.A.Mey.) Grossh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:013	KyivReg-RedList-UA-FAUNA:013	Chenopodium acerifolium Andrz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+KyivReg-RedList-UA-FAUNA:014	KyivReg-RedList-UA-FAUNA:014	Mariscus hamulosus (M.Bieb.) S.S.Hooper	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:015	KyivReg-RedList-UA-FAUNA:015	Plantago salsa Pall.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KyivReg-RedList-UA-FAUNA:016	KyivReg-RedList-UA-FAUNA:016	Juncus tenageia Ehrh. ex L.fil.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+KyivReg-RedList-UA-FAUNA:017	KyivReg-RedList-UA-FAUNA:017	Picea abies (L.) H.Karst.	Plantae	Tracheophyta	Pinopsida	Pinales	Pinaceae	species
+KyivReg-RedList-UA-FAUNA:018	KyivReg-RedList-UA-FAUNA:018	Allium savranicum (Nyman) Oxner	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+KyivReg-RedList-UA-FAUNA:019	KyivReg-RedList-UA-FAUNA:019	Hordelymus europaeus (L.) Jess. ex Harz	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KyivReg-RedList-UA-FAUNA:020	KyivReg-RedList-UA-FAUNA:020	Cleistogenes bulgarica (Bornm.) Keng	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KyivReg-RedList-UA-FAUNA:021	KyivReg-RedList-UA-FAUNA:021	Uronema confervicola Lagerh.	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+KyivReg-RedList-UA-FAUNA:022	KyivReg-RedList-UA-FAUNA:022	Neckera complanata Hubener, 1833	Plantae	Bryophyta	Bryopsida	Hypnales	Neckeraceae	species
+KyivReg-RedList-UA-FAUNA:023	KyivReg-RedList-UA-FAUNA:023	Crataegus lipskyi Klokov	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:024	KyivReg-RedList-UA-FAUNA:024	Rosa gorenkensis Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:025	KyivReg-RedList-UA-FAUNA:025	Veronica paczoskiana Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KyivReg-RedList-UA-FAUNA:026	KyivReg-RedList-UA-FAUNA:026	Sphagnum fuscum Klinggraff, 1872	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KyivReg-RedList-UA-FAUNA:027	KyivReg-RedList-UA-FAUNA:027	Thelocarpon laureri (Flot.) Nyl.	Fungi	Ascomycota		Thelocarpales	Thelocarpaceae	species
+KyivReg-RedList-UA-FAUNA:028	KyivReg-RedList-UA-FAUNA:028	Chaenotheca furfuracea (L.) Tibell	Fungi	Ascomycota	Coniocybomycetes	Coniocybales	Coniocybaceae	species
+KyivReg-RedList-UA-FAUNA:029	KyivReg-RedList-UA-FAUNA:029	Plantago cornuti Gouan	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KyivReg-RedList-UA-FAUNA:030	KyivReg-RedList-UA-FAUNA:030	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+KyivReg-RedList-UA-FAUNA:031	KyivReg-RedList-UA-FAUNA:031	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:032	KyivReg-RedList-UA-FAUNA:032	Parnassia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Celastrales	Parnassiaceae	species
+KyivReg-RedList-UA-FAUNA:033	KyivReg-RedList-UA-FAUNA:033	Helianthemum nummularium (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+KyivReg-RedList-UA-FAUNA:034	KyivReg-RedList-UA-FAUNA:034	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:035	KyivReg-RedList-UA-FAUNA:035	Glaux maritima L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KyivReg-RedList-UA-FAUNA:036	KyivReg-RedList-UA-FAUNA:036	Crataegus pentagyna Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:037	KyivReg-RedList-UA-FAUNA:037	Spiraea crenata L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:038	KyivReg-RedList-UA-FAUNA:038	Linum hirsutum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KyivReg-RedList-UA-FAUNA:039	KyivReg-RedList-UA-FAUNA:039	Gentianella lingulata (C.Agardh) N.M.Pritch.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KyivReg-RedList-UA-FAUNA:040	KyivReg-RedList-UA-FAUNA:040	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+KyivReg-RedList-UA-FAUNA:041	KyivReg-RedList-UA-FAUNA:041	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:042	KyivReg-RedList-UA-FAUNA:042	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:043	KyivReg-RedList-UA-FAUNA:043	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KyivReg-RedList-UA-FAUNA:044	KyivReg-RedList-UA-FAUNA:044	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:045	KyivReg-RedList-UA-FAUNA:045	Batrachium rionii (Lagger) Nyman	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:046	KyivReg-RedList-UA-FAUNA:046	Ceratophyllum tanaiticum Sapegin	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+KyivReg-RedList-UA-FAUNA:047	KyivReg-RedList-UA-FAUNA:047	Galatella villosa (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:048	KyivReg-RedList-UA-FAUNA:048	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:049	KyivReg-RedList-UA-FAUNA:049	Middendorfia borysthenica (Schrank) Trautv.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+KyivReg-RedList-UA-FAUNA:050	KyivReg-RedList-UA-FAUNA:050	Peplis alternifolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+KyivReg-RedList-UA-FAUNA:051	KyivReg-RedList-UA-FAUNA:051	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+KyivReg-RedList-UA-FAUNA:052	KyivReg-RedList-UA-FAUNA:052	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:053	KyivReg-RedList-UA-FAUNA:053	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:054	KyivReg-RedList-UA-FAUNA:054	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+KyivReg-RedList-UA-FAUNA:055	KyivReg-RedList-UA-FAUNA:055	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+KyivReg-RedList-UA-FAUNA:056	KyivReg-RedList-UA-FAUNA:056	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:057	KyivReg-RedList-UA-FAUNA:057	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:058	KyivReg-RedList-UA-FAUNA:058	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:059	KyivReg-RedList-UA-FAUNA:059	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KyivReg-RedList-UA-FAUNA:060	KyivReg-RedList-UA-FAUNA:060	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+KyivReg-RedList-UA-FAUNA:061	KyivReg-RedList-UA-FAUNA:061	Moneses uniflora (L.) A.Gray	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:062	KyivReg-RedList-UA-FAUNA:062	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KyivReg-RedList-UA-FAUNA:063	KyivReg-RedList-UA-FAUNA:063	Melica transsilvanica Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KyivReg-RedList-UA-FAUNA:064	KyivReg-RedList-UA-FAUNA:064	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KyivReg-RedList-UA-FAUNA:065	KyivReg-RedList-UA-FAUNA:065	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:066	KyivReg-RedList-UA-FAUNA:066	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:067	KyivReg-RedList-UA-FAUNA:067	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:068	KyivReg-RedList-UA-FAUNA:068	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+KyivReg-RedList-UA-FAUNA:069	KyivReg-RedList-UA-FAUNA:069	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+KyivReg-RedList-UA-FAUNA:070	KyivReg-RedList-UA-FAUNA:070	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+KyivReg-RedList-UA-FAUNA:071	KyivReg-RedList-UA-FAUNA:071	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KyivReg-RedList-UA-FAUNA:072	KyivReg-RedList-UA-FAUNA:072	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KyivReg-RedList-UA-FAUNA:073	KyivReg-RedList-UA-FAUNA:073	Veratrum lobelianum Bernh.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+KyivReg-RedList-UA-FAUNA:074	KyivReg-RedList-UA-FAUNA:074	Salvia betonicaefolia Etl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KyivReg-RedList-UA-FAUNA:075	KyivReg-RedList-UA-FAUNA:075	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:076	KyivReg-RedList-UA-FAUNA:076	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+KyivReg-RedList-UA-FAUNA:077	KyivReg-RedList-UA-FAUNA:077	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+KyivReg-RedList-UA-FAUNA:078	KyivReg-RedList-UA-FAUNA:078	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+KyivReg-RedList-UA-FAUNA:079	KyivReg-RedList-UA-FAUNA:079	Chamaecytisus blockianus (Pawl.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KyivReg-RedList-UA-FAUNA:080	KyivReg-RedList-UA-FAUNA:080	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:081	KyivReg-RedList-UA-FAUNA:081	Aconitum nemorosum M.Bieb. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:082	KyivReg-RedList-UA-FAUNA:082	Aconitum anthora L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:083	KyivReg-RedList-UA-FAUNA:083	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:084	KyivReg-RedList-UA-FAUNA:084	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:085	KyivReg-RedList-UA-FAUNA:085	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KyivReg-RedList-UA-FAUNA:086	KyivReg-RedList-UA-FAUNA:086	Eremogone saxatilis (L.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KyivReg-RedList-UA-FAUNA:087	KyivReg-RedList-UA-FAUNA:087	Urtica kioviensis Rogow.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+KyivReg-RedList-UA-FAUNA:088	KyivReg-RedList-UA-FAUNA:088	Carex brizoides L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:089	KyivReg-RedList-UA-FAUNA:089	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+KyivReg-RedList-UA-FAUNA:090	KyivReg-RedList-UA-FAUNA:090	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+KyivReg-RedList-UA-FAUNA:091	KyivReg-RedList-UA-FAUNA:091	Ornithogalum flavescens Lam.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KyivReg-RedList-UA-FAUNA:092	KyivReg-RedList-UA-FAUNA:092	Carex diandra Schrank	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:093	KyivReg-RedList-UA-FAUNA:093	Triglochin maritimum L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Juncaginaceae	species
+KyivReg-RedList-UA-FAUNA:094	KyivReg-RedList-UA-FAUNA:094	Centunculus minimus L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KyivReg-RedList-UA-FAUNA:095	KyivReg-RedList-UA-FAUNA:095	Carex flacca Schreb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:096	KyivReg-RedList-UA-FAUNA:096	Potamogeton praelongus Wulfen	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KyivReg-RedList-UA-FAUNA:097	KyivReg-RedList-UA-FAUNA:097	Rhododendron luteum Sweet	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:098	KyivReg-RedList-UA-FAUNA:098	Juncus capitatus Weigel	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+KyivReg-RedList-UA-FAUNA:099	KyivReg-RedList-UA-FAUNA:099	Gnaphalium luteoalbum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:100	KyivReg-RedList-UA-FAUNA:100	Circaea alpina L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+KyivReg-RedList-UA-FAUNA:101	KyivReg-RedList-UA-FAUNA:101	Rosa spinosissima L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:102	KyivReg-RedList-UA-FAUNA:102	Quercus petraea (Matt.) Liebl.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+KyivReg-RedList-UA-FAUNA:103	KyivReg-RedList-UA-FAUNA:103	Gagea paczoskii (Zapal.) Grossh.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KyivReg-RedList-UA-FAUNA:104	KyivReg-RedList-UA-FAUNA:104	Calliergon giganteum Kindberg, 1894	Plantae	Bryophyta	Bryopsida	Hypnales	Calliergonaceae	species
+KyivReg-RedList-UA-FAUNA:105	KyivReg-RedList-UA-FAUNA:105	Lindernia procumbens (Krock.) Philcox	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Linderniaceae	species
+KyivReg-RedList-UA-FAUNA:106	KyivReg-RedList-UA-FAUNA:106	Mannia fragrans (Balb.) Frye & L.Clark	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Aytoniaceae	species
+KyivReg-RedList-UA-FAUNA:107	KyivReg-RedList-UA-FAUNA:107	Potamogeton pusillus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KyivReg-RedList-UA-FAUNA:108	KyivReg-RedList-UA-FAUNA:108	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:109	KyivReg-RedList-UA-FAUNA:109	Triglochin palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Juncaginaceae	species
+KyivReg-RedList-UA-FAUNA:110	KyivReg-RedList-UA-FAUNA:110	Trichocolea tomentella (Ehrh.) Dumort.	Plantae	Marchantiophyta	Jungermanniopsida	Jungermanniales	Trichocoleaceae	species
+KyivReg-RedList-UA-FAUNA:111	KyivReg-RedList-UA-FAUNA:111	Viola stagnina Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+KyivReg-RedList-UA-FAUNA:112	KyivReg-RedList-UA-FAUNA:112	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KyivReg-RedList-UA-FAUNA:113	KyivReg-RedList-UA-FAUNA:113	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+KyivReg-RedList-UA-FAUNA:114	KyivReg-RedList-UA-FAUNA:114	Festuca altissima All.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+KyivReg-RedList-UA-FAUNA:115	KyivReg-RedList-UA-FAUNA:115	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KyivReg-RedList-UA-FAUNA:116	KyivReg-RedList-UA-FAUNA:116	Carex atherodes Spreng.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:117	KyivReg-RedList-UA-FAUNA:117	Crepis mollis (Jacq.) Asch.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KyivReg-RedList-UA-FAUNA:118	KyivReg-RedList-UA-FAUNA:118	Juncus squarrosus L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+KyivReg-RedList-UA-FAUNA:119	KyivReg-RedList-UA-FAUNA:119	Gentianella amarella (L.) Borner	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KyivReg-RedList-UA-FAUNA:120	KyivReg-RedList-UA-FAUNA:120	Aurinia saxatilis (L.) Desv.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+KyivReg-RedList-UA-FAUNA:121	KyivReg-RedList-UA-FAUNA:121	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KyivReg-RedList-UA-FAUNA:122	KyivReg-RedList-UA-FAUNA:122	Viscum austriacum Wiesb.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Viscaceae	species
+KyivReg-RedList-UA-FAUNA:123	KyivReg-RedList-UA-FAUNA:123	Carex paniculata L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:124	KyivReg-RedList-UA-FAUNA:124	Viola elatior Fr.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+KyivReg-RedList-UA-FAUNA:125	KyivReg-RedList-UA-FAUNA:125	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:126	KyivReg-RedList-UA-FAUNA:126	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+KyivReg-RedList-UA-FAUNA:127	KyivReg-RedList-UA-FAUNA:127	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+KyivReg-RedList-UA-FAUNA:128	KyivReg-RedList-UA-FAUNA:128	Polygala wolfgangiana Besser ex Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+KyivReg-RedList-UA-FAUNA:129	KyivReg-RedList-UA-FAUNA:129	Primula elatior (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KyivReg-RedList-UA-FAUNA:130	KyivReg-RedList-UA-FAUNA:130	Rosa jundzillii Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KyivReg-RedList-UA-FAUNA:131	KyivReg-RedList-UA-FAUNA:131	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KyivReg-RedList-UA-FAUNA:132	KyivReg-RedList-UA-FAUNA:132	Potamogeton rutilus Wolfg.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KyivReg-RedList-UA-FAUNA:133	KyivReg-RedList-UA-FAUNA:133	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+KyivReg-RedList-UA-FAUNA:134	KyivReg-RedList-UA-FAUNA:134	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+KyivReg-RedList-UA-FAUNA:135	KyivReg-RedList-UA-FAUNA:135	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KyivReg-RedList-UA-FAUNA:136	KyivReg-RedList-UA-FAUNA:136	Hepatica nobilis Schreb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:137	KyivReg-RedList-UA-FAUNA:137	Isopyrum thalictroides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KyivReg-RedList-UA-FAUNA:138	KyivReg-RedList-UA-FAUNA:138	Geranium phaeum L.	Plantae	Tracheophyta	Magnoliopsida	Geraniales	Geraniaceae	species
+KyivReg-RedList-UA-FAUNA:139	KyivReg-RedList-UA-FAUNA:139	Pyrola media Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:140	KyivReg-RedList-UA-FAUNA:140	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+KyivReg-RedList-UA-FAUNA:141	KyivReg-RedList-UA-FAUNA:141	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KyivReg-RedList-UA-FAUNA:142	KyivReg-RedList-UA-FAUNA:142	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KyivReg-RedList-UA-FAUNA:143	KyivReg-RedList-UA-FAUNA:143	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:144	KyivReg-RedList-UA-FAUNA:144	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:145	KyivReg-RedList-UA-FAUNA:145	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KyivReg-RedList-UA-FAUNA:146	KyivReg-RedList-UA-FAUNA:146	Phyteuma spicatum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+KyivReg-RedList-UA-FAUNA:147	KyivReg-RedList-UA-FAUNA:147	Zannichellia palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+KyivReg-RedList-UA-FAUNA:148	KyivReg-RedList-UA-FAUNA:148	Lychnothamnus barbatus (Meyen) Leonhardi	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:149	KyivReg-RedList-UA-FAUNA:149	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+KyivReg-RedList-UA-FAUNA:150	KyivReg-RedList-UA-FAUNA:150	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+KyivReg-RedList-UA-FAUNA:151	KyivReg-RedList-UA-FAUNA:151	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KyivReg-RedList-UA-FAUNA:152	KyivReg-RedList-UA-FAUNA:152	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+KyivReg-RedList-UA-FAUNA:153	KyivReg-RedList-UA-FAUNA:153	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KyivReg-RedList-UA-FAUNA:154	KyivReg-RedList-UA-FAUNA:154	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+KyivReg-RedList-UA-FAUNA:155	KyivReg-RedList-UA-FAUNA:155	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KyivReg-RedList-UA-FAUNA:156	KyivReg-RedList-UA-FAUNA:156	Hypotrachyna revoluta (Florke) Hale	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:157	KyivReg-RedList-UA-FAUNA:157	Hericium erinaceum (Fr.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Russulales	Hericiaceae	species
+KyivReg-RedList-UA-FAUNA:158	KyivReg-RedList-UA-FAUNA:158	Agaricus litoralis (Wakef. & A.Pearson) Pilat	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:159	KyivReg-RedList-UA-FAUNA:159	Agaricus pseudopratensis (Bohus) Wasser	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:160	KyivReg-RedList-UA-FAUNA:160	Cortinarius caerulescens (Schaeff.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KyivReg-RedList-UA-FAUNA:161	KyivReg-RedList-UA-FAUNA:161	Usnea glabrescens (Nyl. ex Vain.) Vain.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:162	KyivReg-RedList-UA-FAUNA:162	Dicranodontium denudatum Britton, 1913	Plantae	Bryophyta	Bryopsida	Dicranales	Leucobryaceae	species
+KyivReg-RedList-UA-FAUNA:163	KyivReg-RedList-UA-FAUNA:163	Drepanocladus sendtneri Warnstorf, 1903	Plantae	Bryophyta	Bryopsida	Hypnales	Amblystegiaceae	species
+KyivReg-RedList-UA-FAUNA:164	KyivReg-RedList-UA-FAUNA:164	Hygrohypnum luridum Jennings, 1913	Plantae	Bryophyta	Bryopsida	Hypnales	Amblystegiaceae	species
+KyivReg-RedList-UA-FAUNA:165	KyivReg-RedList-UA-FAUNA:165	Neckera besseri Juratzka, 1860	Plantae	Bryophyta	Bryopsida	Hypnales	Neckeraceae	species
+KyivReg-RedList-UA-FAUNA:166	KyivReg-RedList-UA-FAUNA:166	Ptilidium ciliare (L.) Hampe	Plantae	Marchantiophyta	Jungermanniopsida	Ptilidiales	Ptilidiaceae	species
+KyivReg-RedList-UA-FAUNA:167	KyivReg-RedList-UA-FAUNA:167	Riccia canaliculata Hoffm.	Plantae	Marchantiophyta	Marchantiopsida	Marchantiales	Ricciaceae	species
+KyivReg-RedList-UA-FAUNA:168	KyivReg-RedList-UA-FAUNA:168	Sphagnum contortum Schultz, 1819	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KyivReg-RedList-UA-FAUNA:169	KyivReg-RedList-UA-FAUNA:169	Sphagnum majus C.E.O.Jensen, 1890	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KyivReg-RedList-UA-FAUNA:170	KyivReg-RedList-UA-FAUNA:170	Sphagnum russowii Warnstorf, 1886	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KyivReg-RedList-UA-FAUNA:171	KyivReg-RedList-UA-FAUNA:171	Sphagnum warnstorfii Russow	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+KyivReg-RedList-UA-FAUNA:172	KyivReg-RedList-UA-FAUNA:172	Tomentypnum nitens Loeske, 1911	Plantae	Bryophyta	Bryopsida	Hypnales	Amblystegiaceae	species
+KyivReg-RedList-UA-FAUNA:173	KyivReg-RedList-UA-FAUNA:173	Fontinalis antipyretica (Renauld & Cardot) Cardot, 1891	Plantae	Bryophyta	Bryopsida	Hypnales	Fontinalaceae	species
+KyivReg-RedList-UA-FAUNA:174	KyivReg-RedList-UA-FAUNA:174	Cynodontium strumiferum Lindberg, 1864	Plantae	Bryophyta	Bryopsida	Dicranales	Rhabdoweisiaceae	species
+KyivReg-RedList-UA-FAUNA:175	KyivReg-RedList-UA-FAUNA:175	Acutodesmus regularis (Svirenko) P.Tsarenko	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Scenedesmaceae	species
+KyivReg-RedList-UA-FAUNA:176	KyivReg-RedList-UA-FAUNA:176	Heteronema acus (Ehrenb.) Stein	Protozoa	Euglenozoa	Peranemea	Anisonemida	Anisonemidae	species
+KyivReg-RedList-UA-FAUNA:177	KyivReg-RedList-UA-FAUNA:177	Gongrosira incrustans (Reinsch) Schmidle, 1901	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+KyivReg-RedList-UA-FAUNA:178	KyivReg-RedList-UA-FAUNA:178	Gonium formosum Pascher	Plantae	Chlorophyta	Chlorophyceae	Volvocales	Goniaceae	species
+KyivReg-RedList-UA-FAUNA:179	KyivReg-RedList-UA-FAUNA:179	Desmodesmus insignis (West & G.S.West) E.Hegewald	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Scenedesmaceae	species
+KyivReg-RedList-UA-FAUNA:180	KyivReg-RedList-UA-FAUNA:180	Oedogonium stictospermum (Skuja) Tiffany	Plantae	Chlorophyta	Chlorophyceae	Oedogoniales	Oedogoniaceae	species
+KyivReg-RedList-UA-FAUNA:181	KyivReg-RedList-UA-FAUNA:181	Oedogonium sodiroanum Lagerh. ex Hirn.	Plantae	Chlorophyta	Chlorophyceae	Oedogoniales	Oedogoniaceae	species
+KyivReg-RedList-UA-FAUNA:182	KyivReg-RedList-UA-FAUNA:182	Endoclonium polymorphum Franke	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+KyivReg-RedList-UA-FAUNA:183	KyivReg-RedList-UA-FAUNA:183	Cosmarium cyaneilacustre Lilitsk.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+KyivReg-RedList-UA-FAUNA:184	KyivReg-RedList-UA-FAUNA:184	Cosmarium reticulatum Lilitsk.	Plantae	Charophyta	Conjugatophyceae	Desmidiales		species
+KyivReg-RedList-UA-FAUNA:185	KyivReg-RedList-UA-FAUNA:185	Nitella flexilis (L.) C.Agardh	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:186	KyivReg-RedList-UA-FAUNA:186	Nitella mucronata (A.Braun) Miq.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:187	KyivReg-RedList-UA-FAUNA:187	Spirogyra borysthenica Kasan. & Smirn.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+KyivReg-RedList-UA-FAUNA:188	KyivReg-RedList-UA-FAUNA:188	Spirogyra borysthenica var. ehinospora Kazan. et Smirn.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+KyivReg-RedList-UA-FAUNA:189	KyivReg-RedList-UA-FAUNA:189	Spirogyra maxima f. woronichinia Poljansk.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+KyivReg-RedList-UA-FAUNA:190	KyivReg-RedList-UA-FAUNA:190	Spirogyra pseudowoodsii V.Poljansk.	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+KyivReg-RedList-UA-FAUNA:191	KyivReg-RedList-UA-FAUNA:191	Spirogyra pseudogranulata Ley	Plantae	Charophyta	Zygnematophyceae	Zygnematales	Zygnemataceae	species
+KyivReg-RedList-UA-FAUNA:192	KyivReg-RedList-UA-FAUNA:192	Schizogonium murale Kuetzing	Plantae	Chlorophyta	Trebouxiophyceae	Prasiolales	Prasiolaceae	species
+KyivReg-RedList-UA-FAUNA:193	KyivReg-RedList-UA-FAUNA:193	Scenedesmus polessicus P.Tsarenko	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Scenedesmaceae	species
+KyivReg-RedList-UA-FAUNA:194	KyivReg-RedList-UA-FAUNA:194	Trachelomonas wislouchii Skvortzov	Protozoa	Euglenozoa	Euglenoidea	Euglenida	Euglenaceae	species
+KyivReg-RedList-UA-FAUNA:195	KyivReg-RedList-UA-FAUNA:195	Uronema confervicolum var. uncinatum Popova	Plantae	Chlorophyta	Chlorophyceae	Chaetophorales	Chaetophoraceae	species
+KyivReg-RedList-UA-FAUNA:196	KyivReg-RedList-UA-FAUNA:196	Chara gymnophylla A.Braun	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:197	KyivReg-RedList-UA-FAUNA:197	Chara aculeolata Kutz.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:198	KyivReg-RedList-UA-FAUNA:198	Chara connivens Salzmann ex A.Braun	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:199	KyivReg-RedList-UA-FAUNA:199	Chara vulgaris L.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:200	KyivReg-RedList-UA-FAUNA:200	Chara fragilis Desv.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:201	KyivReg-RedList-UA-FAUNA:201	Chara contraria Kutz.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:202	KyivReg-RedList-UA-FAUNA:202	Chara uzbekistanica Hollerb.	Plantae	Charophyta	Charophyceae	Charales	Characeae	species
+KyivReg-RedList-UA-FAUNA:203	KyivReg-RedList-UA-FAUNA:203	Chlamydomonas plurivacuolatum Wawrick	Plantae	Chlorophyta	Chlorophyceae	Volvocales	Chlamydomonadaceae	species
+KyivReg-RedList-UA-FAUNA:204	KyivReg-RedList-UA-FAUNA:204	Chlamydomonas ucrainica Demchenko, A. Massalski, Kostikov & L. Hoffm.	Plantae	Chlorophyta	Chlorophyceae	Volvocales	Chlamydomonadaceae	species
+KyivReg-RedList-UA-FAUNA:205	KyivReg-RedList-UA-FAUNA:205	Coelastrum morus West & G.S.West	Plantae	Chlorophyta	Chlorophyceae	Sphaeropleales	Scenedesmaceae	species
+KyivReg-RedList-UA-FAUNA:206	KyivReg-RedList-UA-FAUNA:206	Agonimia allobata (Stizenb.) P.James	Fungi	Ascomycota	Eurotiomycetes	Verrucariales	Verrucariaceae	species
+KyivReg-RedList-UA-FAUNA:207	KyivReg-RedList-UA-FAUNA:207	Bacidina phacodes (Korb.) Vezda	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KyivReg-RedList-UA-FAUNA:208	KyivReg-RedList-UA-FAUNA:208	Bryoria pseudofuscescens (Gyeln.) Brodo & D.Hawksw.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:209	KyivReg-RedList-UA-FAUNA:209	Hypogymnia vittata (Ach.) Parrique	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:210	KyivReg-RedList-UA-FAUNA:210	Hypocenomyce anthracophila (Nyl.) P.James & Gotth.Schneid.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Carbonicolaceae	species
+KyivReg-RedList-UA-FAUNA:211	KyivReg-RedList-UA-FAUNA:211	Hypocenomyce sorophora (Vain.) P.James & Poelt	Fungi	Ascomycota	Candelariomycetes	Candelariales	Pycnoraceae	species
+KyivReg-RedList-UA-FAUNA:212	KyivReg-RedList-UA-FAUNA:212	Dimerella pineti (Ach.) Vezda	Fungi	Ascomycota	Lecanoromycetes	Ostropales	Coenogoniaceae	species
+KyivReg-RedList-UA-FAUNA:213	KyivReg-RedList-UA-FAUNA:213	Icmadophila ericetorum (L.) Zahlbr.	Fungi	Ascomycota	Lecanoromycetes	Pertusariales	Icmadophilaceae	species
+KyivReg-RedList-UA-FAUNA:214	KyivReg-RedList-UA-FAUNA:214	Calicium salicinum Pers.	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Caliciaceae	species
+KyivReg-RedList-UA-FAUNA:215	KyivReg-RedList-UA-FAUNA:215	Caloplaca coronata (Kremp. ex Korb.) J.Steiner	Fungi	Ascomycota	Lecanoromycetes	Teloschistales	Teloschistaceae	species
+KyivReg-RedList-UA-FAUNA:216	KyivReg-RedList-UA-FAUNA:216	Cladonia turgida Ehrh. ex Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Cladoniaceae	species
+KyivReg-RedList-UA-FAUNA:217	KyivReg-RedList-UA-FAUNA:217	Collema crispum Weber ex F.H.Wigg.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Collemataceae	species
+KyivReg-RedList-UA-FAUNA:218	KyivReg-RedList-UA-FAUNA:218	Collemopsidium iocarpum (Nyl.) Nyl.	Fungi	Ascomycota	Dothideomycetes	Collemopsidiales	Xanthopyreniaceae	species
+KyivReg-RedList-UA-FAUNA:219	KyivReg-RedList-UA-FAUNA:219	Lecania alexandrae Tomin	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Ramalinaceae	species
+KyivReg-RedList-UA-FAUNA:220	KyivReg-RedList-UA-FAUNA:220	Melaspilea oxneri Makar.	Fungi	Ascomycota	Dothideomycetes	Eremithallales	Melaspileaceae	species
+KyivReg-RedList-UA-FAUNA:221	KyivReg-RedList-UA-FAUNA:221	Pachyphiale fagicola (Arnold) Zwackh	Fungi	Ascomycota	Lecanoromycetes	Gyalectales	Gyalectaceae	species
+KyivReg-RedList-UA-FAUNA:222	KyivReg-RedList-UA-FAUNA:222	Peltigera horizontalis (Huds.) Baumg.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+KyivReg-RedList-UA-FAUNA:223	KyivReg-RedList-UA-FAUNA:223	Peltigera malacea (Ach.) Funck	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+KyivReg-RedList-UA-FAUNA:224	KyivReg-RedList-UA-FAUNA:224	Pertusaria hemisphaerica (Florke) Erichsen	Fungi	Ascomycota	Lecanoromycetes	Pertusariales	Varicellariaceae	species
+KyivReg-RedList-UA-FAUNA:225	KyivReg-RedList-UA-FAUNA:225	Pertusaria trachythallina Erichsen	Fungi	Ascomycota	Lecanoromycetes	Pertusariales	Pertusariaceae	species
+KyivReg-RedList-UA-FAUNA:226	KyivReg-RedList-UA-FAUNA:226	Placynthium nigrum (Huds.) Gray	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Placynthiaceae	species
+KyivReg-RedList-UA-FAUNA:227	KyivReg-RedList-UA-FAUNA:227	Sclerophora nivea (J.F.Gmel.) Tibell	Fungi	Ascomycota	Coniocybomycetes	Coniocybales	Coniocybaceae	species
+KyivReg-RedList-UA-FAUNA:228	KyivReg-RedList-UA-FAUNA:228	Sphinctrina turbinata Fr.	Fungi	Ascomycota	Eurotiomycetes	Mycocaliciales	Sphinctrinaceae	species
+KyivReg-RedList-UA-FAUNA:229	KyivReg-RedList-UA-FAUNA:229	Tuckermannopsis ciliaris (Ach.) Gyeln.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:230	KyivReg-RedList-UA-FAUNA:230	Usnea lapponica Vain.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:231	KyivReg-RedList-UA-FAUNA:231	Usnea subfloridana Stirt.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:232	KyivReg-RedList-UA-FAUNA:232	Usnea sublaxa Vain.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:233	KyivReg-RedList-UA-FAUNA:233	Chaenotheca phaeocephala (Turner) Th.Fr.	Fungi	Ascomycota	Coniocybomycetes	Coniocybales	Coniocybaceae	species
+KyivReg-RedList-UA-FAUNA:234	KyivReg-RedList-UA-FAUNA:234	Cetraria ericetorum Opiz	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:235	KyivReg-RedList-UA-FAUNA:235	Cetrelia monachorum (Zahlbr.) W.L.Culb. & C.F.Culb.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+KyivReg-RedList-UA-FAUNA:236	KyivReg-RedList-UA-FAUNA:236	Cyphelium notarisii (Tul.) Blomb. & Forssell	Fungi	Ascomycota	Lecanoromycetes	Caliciales	Caliciaceae	species
+KyivReg-RedList-UA-FAUNA:237	KyivReg-RedList-UA-FAUNA:237	Julella fallaciosa (Arnold) R.C.Harris	Fungi	Ascomycota	Dothideomycetes	Trypetheliales	Trypetheliaceae	species
+KyivReg-RedList-UA-FAUNA:238	KyivReg-RedList-UA-FAUNA:238	Albatrellus cristatus (Schaeff.) Kotl. & Pouzar	Fungi	Basidiomycota	Agaricomycetes	Russulales		species
+KyivReg-RedList-UA-FAUNA:239	KyivReg-RedList-UA-FAUNA:239	Leucoagaricus badhamii (Berk. & Broome) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:240	KyivReg-RedList-UA-FAUNA:240	Choiromyces venosus (Fr.) Th.Fr.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Tuberaceae	species
+KyivReg-RedList-UA-FAUNA:241	KyivReg-RedList-UA-FAUNA:241	Verpa bohemica (Krombh.) J.Schrot.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Morchellaceae	species
+KyivReg-RedList-UA-FAUNA:242	KyivReg-RedList-UA-FAUNA:242	Volvariella hypopithys (Fr.) Shaffer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pluteaceae	species
+KyivReg-RedList-UA-FAUNA:243	KyivReg-RedList-UA-FAUNA:243	Volvariella taylorii (Berk. & Broome) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pluteaceae	species
+KyivReg-RedList-UA-FAUNA:244	KyivReg-RedList-UA-FAUNA:244	Helvella atra J.Konig	Fungi	Ascomycota	Pezizomycetes	Pezizales	Helvellaceae	species
+KyivReg-RedList-UA-FAUNA:245	KyivReg-RedList-UA-FAUNA:245	Helvella macropus (Pers.) P.Karst.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Helvellaceae	species
+KyivReg-RedList-UA-FAUNA:246	KyivReg-RedList-UA-FAUNA:246	Hericium cirrhatum (Pers.) Nikol.	Fungi	Basidiomycota	Agaricomycetes	Russulales	Hericiaceae	species
+KyivReg-RedList-UA-FAUNA:247	KyivReg-RedList-UA-FAUNA:247	Hygrocybe coccinea (Schaeff.) P.Kumm.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Hygrophoraceae	species
+KyivReg-RedList-UA-FAUNA:248	KyivReg-RedList-UA-FAUNA:248	Hygrocybe miniata (Fr.) P.Kumm.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Hygrophoraceae	species
+KyivReg-RedList-UA-FAUNA:249	KyivReg-RedList-UA-FAUNA:249	Hygrocybe conica (Schaeff.) P.Kumm.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Hygrophoraceae	species
+KyivReg-RedList-UA-FAUNA:250	KyivReg-RedList-UA-FAUNA:250	Coprinus acuminatus (Romagn.) P.D.Orton	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	species
+KyivReg-RedList-UA-FAUNA:251	KyivReg-RedList-UA-FAUNA:251	Coprinus deminutus Enderle	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	species
+KyivReg-RedList-UA-FAUNA:252	KyivReg-RedList-UA-FAUNA:252	Coprinus flocculosus (DC.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Psathyrellaceae	species
+KyivReg-RedList-UA-FAUNA:253	KyivReg-RedList-UA-FAUNA:253	Discina ancilis (Pers.) Sacc.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Discinaceae	species
+KyivReg-RedList-UA-FAUNA:254	KyivReg-RedList-UA-FAUNA:254	Disciotis venosa (Pers.) Arnould	Fungi	Ascomycota	Pezizomycetes	Pezizales	Morchellaceae	species
+KyivReg-RedList-UA-FAUNA:255	KyivReg-RedList-UA-FAUNA:255	Elaphocordyceps ophioglossoides (J.F.Gmel.) G.H.Sung, J.M.Sung & Spatafora	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Ophiocordycipitaceae	species
+KyivReg-RedList-UA-FAUNA:256	KyivReg-RedList-UA-FAUNA:256	Geastrum floriforme Vittad.	Fungi	Basidiomycota	Agaricomycetes	Geastrales	Geastraceae	species
+KyivReg-RedList-UA-FAUNA:257	KyivReg-RedList-UA-FAUNA:257	Conocybe graminis Hauskn.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Bolbitiaceae	species
+KyivReg-RedList-UA-FAUNA:258	KyivReg-RedList-UA-FAUNA:258	Conocybe lobauensis Singer & Hauskn.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Bolbitiaceae	species
+KyivReg-RedList-UA-FAUNA:259	KyivReg-RedList-UA-FAUNA:259	Cordyceps militaris (L.) Fr.	Fungi	Ascomycota	Sordariomycetes	Hypocreales	Cordycipitaceae	species
+KyivReg-RedList-UA-FAUNA:260	KyivReg-RedList-UA-FAUNA:260	Laccaria tortilis (Bolton) Cooke	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Hydnangiaceae	species
+KyivReg-RedList-UA-FAUNA:261	KyivReg-RedList-UA-FAUNA:261	Mitrophora semilibera (DC.) Lev.	Fungi	Ascomycota	Pezizomycetes	Pezizales	Morchellaceae	species
+KyivReg-RedList-UA-FAUNA:262	KyivReg-RedList-UA-FAUNA:262	Otidea cochleata (L.) Fuckel	Fungi	Ascomycota	Pezizomycetes	Pezizales	Otideaceae	species
+KyivReg-RedList-UA-FAUNA:263	KyivReg-RedList-UA-FAUNA:263	Cortinarius calochrous (Pers.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KyivReg-RedList-UA-FAUNA:264	KyivReg-RedList-UA-FAUNA:264	Cortinarius multiformis Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KyivReg-RedList-UA-FAUNA:265	KyivReg-RedList-UA-FAUNA:265	Cortinarius purpurascens Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+KyivReg-RedList-UA-FAUNA:266	KyivReg-RedList-UA-FAUNA:266	Agaricus benesii (Pilat) Pilat	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:267	KyivReg-RedList-UA-FAUNA:267	Agaricus subperonatus (J.E.Lange) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:268	KyivReg-RedList-UA-FAUNA:268	Agaricus lutosus F.H.Moller	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:269	KyivReg-RedList-UA-FAUNA:269	Pluteus plautus (Weinm.) Gillet	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pluteaceae	species
+KyivReg-RedList-UA-FAUNA:270	KyivReg-RedList-UA-FAUNA:270	Porphyrellus pseudoscaber (Secr.) Singer	Fungi	Basidiomycota	Agaricomycetes	Boletales	Boletaceae	species
+KyivReg-RedList-UA-FAUNA:271	KyivReg-RedList-UA-FAUNA:271	Rhodotus palmatus (Bull.) Maire	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Physalacriaceae	species
+KyivReg-RedList-UA-FAUNA:272	KyivReg-RedList-UA-FAUNA:272	Gyromitra gigas (Krombh.) Cooke	Fungi	Ascomycota	Pezizomycetes	Pezizales	Discinaceae	species
+KyivReg-RedList-UA-FAUNA:273	KyivReg-RedList-UA-FAUNA:273	Thelephora atra Weinm.	Fungi	Basidiomycota	Agaricomycetes	Thelephorales	Thelephoraceae	species
+KyivReg-RedList-UA-FAUNA:274	KyivReg-RedList-UA-FAUNA:274	Tricholomopsis decora (Fr.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Tricholomataceae	species
+KyivReg-RedList-UA-FAUNA:275	KyivReg-RedList-UA-FAUNA:275	Polyporus tuberaster (Jacq. ex Pers.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Polyporales	Polyporaceae	species
+KyivReg-RedList-UA-FAUNA:276	KyivReg-RedList-UA-FAUNA:276	Tulostoma squamosum (J.F.Gmel.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:277	KyivReg-RedList-UA-FAUNA:277	Phellodon tomentosus (L.) Banker	Fungi	Basidiomycota	Agaricomycetes	Thelephorales	Thelephoraceae	species
+KyivReg-RedList-UA-FAUNA:278	KyivReg-RedList-UA-FAUNA:278	Flavoscypha cantharella (Fr.) Harmaja	Fungi	Ascomycota	Pezizomycetes	Pezizales	Otideaceae	species
+KyivReg-RedList-UA-FAUNA:279	KyivReg-RedList-UA-FAUNA:279	Pholiotina cyanopus (G.F.Atk.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Bolbitiaceae	species
+KyivReg-RedList-UA-FAUNA:280	KyivReg-RedList-UA-FAUNA:280	Chlorophyllum agaricoides (Czern.) Vellinga	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+KyivReg-RedList-UA-FAUNA:281	KyivReg-RedList-UA-FAUNA:281	Lactarius uvidus (Fr.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae	species
+KyivReg-RedList-UA-FAUNA:282	KyivReg-RedList-UA-FAUNA:282	Cystodermella cinnabarina (Alb. & Schwein.) Harmaja	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species

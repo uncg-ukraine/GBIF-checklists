@@ -1,0 +1,183 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+LuhanskReg-RedList-UA-FAUNA:001	LuhanskReg-RedList-UA-FAUNA:001	Asplenium heufleri Reichard	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LuhanskReg-RedList-UA-FAUNA:002	LuhanskReg-RedList-UA-FAUNA:002	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LuhanskReg-RedList-UA-FAUNA:003	LuhanskReg-RedList-UA-FAUNA:003	Athyrium filix-femina (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Athyriaceae	species
+LuhanskReg-RedList-UA-FAUNA:004	LuhanskReg-RedList-UA-FAUNA:004	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+LuhanskReg-RedList-UA-FAUNA:005	LuhanskReg-RedList-UA-FAUNA:005	Hyacinthella pallasiana (Steven) Losinsk.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LuhanskReg-RedList-UA-FAUNA:006	LuhanskReg-RedList-UA-FAUNA:006	Iris furcata M.Bieb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+LuhanskReg-RedList-UA-FAUNA:007	LuhanskReg-RedList-UA-FAUNA:007	Echium russicum J.F.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LuhanskReg-RedList-UA-FAUNA:008	LuhanskReg-RedList-UA-FAUNA:008	Linaria macroura (M.Bieb.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LuhanskReg-RedList-UA-FAUNA:009	LuhanskReg-RedList-UA-FAUNA:009	Rhaponticum serratuloides (Georgi) Bobrov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:010	LuhanskReg-RedList-UA-FAUNA:010	Alcea heldreichii (Boiss.) Boiss.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+LuhanskReg-RedList-UA-FAUNA:011	LuhanskReg-RedList-UA-FAUNA:011	Archangelica officinalis Moench ex Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:012	LuhanskReg-RedList-UA-FAUNA:012	Arum elongatum Steven	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LuhanskReg-RedList-UA-FAUNA:013	LuhanskReg-RedList-UA-FAUNA:013	Asarum europaeum L.	Plantae	Tracheophyta	Magnoliopsida	Piperales	Aristolochiaceae	species
+LuhanskReg-RedList-UA-FAUNA:014	LuhanskReg-RedList-UA-FAUNA:014	Astragalus novoascanicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:015	LuhanskReg-RedList-UA-FAUNA:015	Campanula macrostachya Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LuhanskReg-RedList-UA-FAUNA:016	LuhanskReg-RedList-UA-FAUNA:016	Campanula trachelium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LuhanskReg-RedList-UA-FAUNA:017	LuhanskReg-RedList-UA-FAUNA:017	Cerastium kioviense Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:018	LuhanskReg-RedList-UA-FAUNA:018	Cerastium pseudobulgaricum Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:019	LuhanskReg-RedList-UA-FAUNA:019	Chaenorhinum klokovii Kotov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LuhanskReg-RedList-UA-FAUNA:020	LuhanskReg-RedList-UA-FAUNA:020	Circaea lutetiana L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+LuhanskReg-RedList-UA-FAUNA:021	LuhanskReg-RedList-UA-FAUNA:021	Crataegus ambigua C.A.Mey. ex A.K.Becker	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:022	LuhanskReg-RedList-UA-FAUNA:022	Crataegus klokovii Ivaschin	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:023	LuhanskReg-RedList-UA-FAUNA:023	Dryopteris filix-mas (L.) Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+LuhanskReg-RedList-UA-FAUNA:024	LuhanskReg-RedList-UA-FAUNA:024	Equisetum fluviatile L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+LuhanskReg-RedList-UA-FAUNA:025	LuhanskReg-RedList-UA-FAUNA:025	Erysimum cretaceum (Trautv.) Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:026	LuhanskReg-RedList-UA-FAUNA:026	Glechoma hirsuta Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:027	LuhanskReg-RedList-UA-FAUNA:027	Haplophyllum suaveolens (DC.) G.Don	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Rutaceae	species
+LuhanskReg-RedList-UA-FAUNA:028	LuhanskReg-RedList-UA-FAUNA:028	Heliotropium suaveolens M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Heliotropiaceae	species
+LuhanskReg-RedList-UA-FAUNA:029	LuhanskReg-RedList-UA-FAUNA:029	Jasione montana L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LuhanskReg-RedList-UA-FAUNA:030	LuhanskReg-RedList-UA-FAUNA:030	Juncellus pannonicus (Jacq.) C.B.Clarke	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:031	LuhanskReg-RedList-UA-FAUNA:031	Jurinea tanaitica Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:032	LuhanskReg-RedList-UA-FAUNA:032	Krascheninnikovia ceratoides (L.) Gueldenst.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+LuhanskReg-RedList-UA-FAUNA:033	LuhanskReg-RedList-UA-FAUNA:033	Leucanthemum vulgare Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:034	LuhanskReg-RedList-UA-FAUNA:034	Melampyrum nemorosum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LuhanskReg-RedList-UA-FAUNA:035	LuhanskReg-RedList-UA-FAUNA:035	Melampyrum pratense L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LuhanskReg-RedList-UA-FAUNA:036	LuhanskReg-RedList-UA-FAUNA:036	Mercurialis perennis L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LuhanskReg-RedList-UA-FAUNA:037	LuhanskReg-RedList-UA-FAUNA:037	Myosotis pineticola Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LuhanskReg-RedList-UA-FAUNA:038	LuhanskReg-RedList-UA-FAUNA:038	Otites donetzicus (Kleopow) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:039	LuhanskReg-RedList-UA-FAUNA:039	Otites hellmannii (Claus) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:040	LuhanskReg-RedList-UA-FAUNA:040	Otites maeotica Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:041	LuhanskReg-RedList-UA-FAUNA:041	Physalis alkekengi L.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Solanaceae	species
+LuhanskReg-RedList-UA-FAUNA:042	LuhanskReg-RedList-UA-FAUNA:042	Polygala cretacea Kotov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+LuhanskReg-RedList-UA-FAUNA:043	LuhanskReg-RedList-UA-FAUNA:043	Ranunculus auricomus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:044	LuhanskReg-RedList-UA-FAUNA:044	Rosa diplodonta Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:045	LuhanskReg-RedList-UA-FAUNA:045	Rosa gorenkensis Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:046	LuhanskReg-RedList-UA-FAUNA:046	Scutellaria dubia Taliev & Sirj.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:047	LuhanskReg-RedList-UA-FAUNA:047	Seseli peucedanoides (M.Bieb.) Koso-Pol.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:048	LuhanskReg-RedList-UA-FAUNA:048	Syrenia talijevii (Klokov) Klokov	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:049	LuhanskReg-RedList-UA-FAUNA:049	Thymus pseudopannonicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:050	LuhanskReg-RedList-UA-FAUNA:050	Torilis ucranica Spreng.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:051	LuhanskReg-RedList-UA-FAUNA:051	Tragopogon tanaiticus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:052	LuhanskReg-RedList-UA-FAUNA:052	Trifolium caucasicum Tausch	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:053	LuhanskReg-RedList-UA-FAUNA:053	Veronica officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LuhanskReg-RedList-UA-FAUNA:054	LuhanskReg-RedList-UA-FAUNA:054	Vincetoxicum donetzicum Ostapko	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+LuhanskReg-RedList-UA-FAUNA:055	LuhanskReg-RedList-UA-FAUNA:055	Vincetoxicum intermedium Taliev	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+LuhanskReg-RedList-UA-FAUNA:056	LuhanskReg-RedList-UA-FAUNA:056	Viola cretacea Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LuhanskReg-RedList-UA-FAUNA:057	LuhanskReg-RedList-UA-FAUNA:057	Ferula caspica M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:058	LuhanskReg-RedList-UA-FAUNA:058	Jurinea talievii Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:059	LuhanskReg-RedList-UA-FAUNA:059	Astragalus glycyphylloides DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:060	LuhanskReg-RedList-UA-FAUNA:060	Astragalus olgianus Krytzka	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:061	LuhanskReg-RedList-UA-FAUNA:061	Pulicaria uliginosa Hoffmanns. & Link	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:062	LuhanskReg-RedList-UA-FAUNA:062	Rorippa nasturtium-aquaticum (L.) Hayek	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:063	LuhanskReg-RedList-UA-FAUNA:063	Centaurea tanaitica Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:064	LuhanskReg-RedList-UA-FAUNA:064	Dianthus elongatus C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:065	LuhanskReg-RedList-UA-FAUNA:065	Selinum carvifolia (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:066	LuhanskReg-RedList-UA-FAUNA:066	Genista donetzica Kotov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:067	LuhanskReg-RedList-UA-FAUNA:067	Angelica sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:068	LuhanskReg-RedList-UA-FAUNA:068	Clausia aprica (Stephan) Korn.-Trotzky	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:069	LuhanskReg-RedList-UA-FAUNA:069	Leymus racemosus (Lam.) Tzvelev	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LuhanskReg-RedList-UA-FAUNA:070	LuhanskReg-RedList-UA-FAUNA:070	Lotus olgae Klokov	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:071	LuhanskReg-RedList-UA-FAUNA:071	Pulmonaria obscura Dumort.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LuhanskReg-RedList-UA-FAUNA:072	LuhanskReg-RedList-UA-FAUNA:072	Euphorbia tanaitica Pacz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LuhanskReg-RedList-UA-FAUNA:073	LuhanskReg-RedList-UA-FAUNA:073	Euphorbia cretophila Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+LuhanskReg-RedList-UA-FAUNA:074	LuhanskReg-RedList-UA-FAUNA:074	Myosotis popovii Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LuhanskReg-RedList-UA-FAUNA:075	LuhanskReg-RedList-UA-FAUNA:075	Carex caespitosa Nees	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:076	LuhanskReg-RedList-UA-FAUNA:076	Euphrasia stricta D.Wolff ex J.F.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LuhanskReg-RedList-UA-FAUNA:077	LuhanskReg-RedList-UA-FAUNA:077	Melampyrum chlorostachyum Beauverd	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+LuhanskReg-RedList-UA-FAUNA:078	LuhanskReg-RedList-UA-FAUNA:078	Potentilla longipes Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:079	LuhanskReg-RedList-UA-FAUNA:079	Plantago cornuti Gouan	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+LuhanskReg-RedList-UA-FAUNA:080	LuhanskReg-RedList-UA-FAUNA:080	Poa erythropoda Klokov	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+LuhanskReg-RedList-UA-FAUNA:081	LuhanskReg-RedList-UA-FAUNA:081	Rumex tuberosus subsp. turcomanicus Rech.fil.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	subspecies
+LuhanskReg-RedList-UA-FAUNA:082	LuhanskReg-RedList-UA-FAUNA:082	Peplis portula L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+LuhanskReg-RedList-UA-FAUNA:083	LuhanskReg-RedList-UA-FAUNA:083	Acinos rotundifolius Pers.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:084	LuhanskReg-RedList-UA-FAUNA:084	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:085	LuhanskReg-RedList-UA-FAUNA:085	Tragopogon donetzicus Artemcz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:086	LuhanskReg-RedList-UA-FAUNA:086	Crambe aspera M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:087	LuhanskReg-RedList-UA-FAUNA:087	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:088	LuhanskReg-RedList-UA-FAUNA:088	Erysimum krynkense Lavrenko	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:089	LuhanskReg-RedList-UA-FAUNA:089	Erysimum ucranicum J.Gay	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:090	LuhanskReg-RedList-UA-FAUNA:090	Matthiola fragrans Bunge	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:091	LuhanskReg-RedList-UA-FAUNA:091	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LuhanskReg-RedList-UA-FAUNA:092	LuhanskReg-RedList-UA-FAUNA:092	Dianthus eugeniae Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:093	LuhanskReg-RedList-UA-FAUNA:093	Dianthus squarrosus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:094	LuhanskReg-RedList-UA-FAUNA:094	Astragalus pallescens M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:095	LuhanskReg-RedList-UA-FAUNA:095	Astragalus pubiflorus DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:096	LuhanskReg-RedList-UA-FAUNA:096	Astragalus henningii (Steven) Boriss.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:097	LuhanskReg-RedList-UA-FAUNA:097	Astragalus sareptanus A.K.Becker	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:098	LuhanskReg-RedList-UA-FAUNA:098	Astragalus testiculatus Pall.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:099	LuhanskReg-RedList-UA-FAUNA:099	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+LuhanskReg-RedList-UA-FAUNA:100	LuhanskReg-RedList-UA-FAUNA:100	Ranunculus lingua L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:101	LuhanskReg-RedList-UA-FAUNA:101	Alyssum lenense Adams	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:102	LuhanskReg-RedList-UA-FAUNA:102	Erucastrum cretaceum Kotov	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+LuhanskReg-RedList-UA-FAUNA:103	LuhanskReg-RedList-UA-FAUNA:103	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LuhanskReg-RedList-UA-FAUNA:104	LuhanskReg-RedList-UA-FAUNA:104	Spiraea litwinowii Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:105	LuhanskReg-RedList-UA-FAUNA:105	Astragalus albicaulis DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:106	LuhanskReg-RedList-UA-FAUNA:106	Linum czernjajevii Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+LuhanskReg-RedList-UA-FAUNA:107	LuhanskReg-RedList-UA-FAUNA:107	Valeriana officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+LuhanskReg-RedList-UA-FAUNA:108	LuhanskReg-RedList-UA-FAUNA:108	Gentianella lingulata (C.Agardh) N.M.Pritch.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LuhanskReg-RedList-UA-FAUNA:109	LuhanskReg-RedList-UA-FAUNA:109	Thymus calcareus Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:110	LuhanskReg-RedList-UA-FAUNA:110	Centaurea ruthenica Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:111	LuhanskReg-RedList-UA-FAUNA:111	Artemisia nutans Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:112	LuhanskReg-RedList-UA-FAUNA:112	Artemisia salsoloides Willd.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:113	LuhanskReg-RedList-UA-FAUNA:113	Stratiotes aloides L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+LuhanskReg-RedList-UA-FAUNA:114	LuhanskReg-RedList-UA-FAUNA:114	Potamogeton sarmaticus Maemets	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LuhanskReg-RedList-UA-FAUNA:115	LuhanskReg-RedList-UA-FAUNA:115	Paris quadrifolia L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+LuhanskReg-RedList-UA-FAUNA:116	LuhanskReg-RedList-UA-FAUNA:116	Asparagus polyphyllus Steven ex Ledeb.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LuhanskReg-RedList-UA-FAUNA:117	LuhanskReg-RedList-UA-FAUNA:117	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+LuhanskReg-RedList-UA-FAUNA:118	LuhanskReg-RedList-UA-FAUNA:118	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LuhanskReg-RedList-UA-FAUNA:119	LuhanskReg-RedList-UA-FAUNA:119	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LuhanskReg-RedList-UA-FAUNA:120	LuhanskReg-RedList-UA-FAUNA:120	Crataegus ucrainica Pojark.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:121	LuhanskReg-RedList-UA-FAUNA:121	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+LuhanskReg-RedList-UA-FAUNA:122	LuhanskReg-RedList-UA-FAUNA:122	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+LuhanskReg-RedList-UA-FAUNA:123	LuhanskReg-RedList-UA-FAUNA:123	Senecio borysthenicus (DC.) Andrz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:124	LuhanskReg-RedList-UA-FAUNA:124	Chrysosplenium alternifolium L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+LuhanskReg-RedList-UA-FAUNA:125	LuhanskReg-RedList-UA-FAUNA:125	Geum rivale L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:126	LuhanskReg-RedList-UA-FAUNA:126	Cyperus michelianus (L.) Delile	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:127	LuhanskReg-RedList-UA-FAUNA:127	Elatine alsinastrum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+LuhanskReg-RedList-UA-FAUNA:128	LuhanskReg-RedList-UA-FAUNA:128	Middendorfia borysthenica (Schrank) Trautv.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+LuhanskReg-RedList-UA-FAUNA:129	LuhanskReg-RedList-UA-FAUNA:129	Peplis alternifolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Lythraceae	species
+LuhanskReg-RedList-UA-FAUNA:130	LuhanskReg-RedList-UA-FAUNA:130	Potentilla palustris (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:131	LuhanskReg-RedList-UA-FAUNA:131	Pycreus flavescens (L.) P.Beauv. ex Rchb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:132	LuhanskReg-RedList-UA-FAUNA:132	Radiola linoides Roth	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+LuhanskReg-RedList-UA-FAUNA:133	LuhanskReg-RedList-UA-FAUNA:133	Naumburgia thyrsiflora (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LuhanskReg-RedList-UA-FAUNA:134	LuhanskReg-RedList-UA-FAUNA:134	Rubus saxatilis L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:135	LuhanskReg-RedList-UA-FAUNA:135	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:136	LuhanskReg-RedList-UA-FAUNA:136	Vincetoxicum rossicum (Kleopow) Barbar.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+LuhanskReg-RedList-UA-FAUNA:137	LuhanskReg-RedList-UA-FAUNA:137	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+LuhanskReg-RedList-UA-FAUNA:138	LuhanskReg-RedList-UA-FAUNA:138	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+LuhanskReg-RedList-UA-FAUNA:139	LuhanskReg-RedList-UA-FAUNA:139	Orthilia secunda (L.) House	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+LuhanskReg-RedList-UA-FAUNA:140	LuhanskReg-RedList-UA-FAUNA:140	Potentilla erecta (L.) Hampe	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:141	LuhanskReg-RedList-UA-FAUNA:141	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+LuhanskReg-RedList-UA-FAUNA:142	LuhanskReg-RedList-UA-FAUNA:142	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+LuhanskReg-RedList-UA-FAUNA:143	LuhanskReg-RedList-UA-FAUNA:143	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+LuhanskReg-RedList-UA-FAUNA:144	LuhanskReg-RedList-UA-FAUNA:144	Fragaria moschata Duchesne	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+LuhanskReg-RedList-UA-FAUNA:145	LuhanskReg-RedList-UA-FAUNA:145	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:146	LuhanskReg-RedList-UA-FAUNA:146	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LuhanskReg-RedList-UA-FAUNA:147	LuhanskReg-RedList-UA-FAUNA:147	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+LuhanskReg-RedList-UA-FAUNA:148	LuhanskReg-RedList-UA-FAUNA:148	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:149	LuhanskReg-RedList-UA-FAUNA:149	Hottonia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+LuhanskReg-RedList-UA-FAUNA:150	LuhanskReg-RedList-UA-FAUNA:150	Adonis vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:151	LuhanskReg-RedList-UA-FAUNA:151	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:152	LuhanskReg-RedList-UA-FAUNA:152	Pulsatilla pratensis (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:153	LuhanskReg-RedList-UA-FAUNA:153	Anemone nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+LuhanskReg-RedList-UA-FAUNA:154	LuhanskReg-RedList-UA-FAUNA:154	Eriosynaphe longifolia (Fisch. ex Spreng.) DC.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:155	LuhanskReg-RedList-UA-FAUNA:155	Cnidium dubium (Schkuhr) Schmeil & Fitschen	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:156	LuhanskReg-RedList-UA-FAUNA:156	Hypericum tetrapterum Fr.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+LuhanskReg-RedList-UA-FAUNA:157	LuhanskReg-RedList-UA-FAUNA:157	Omphalodes scorpioides (Haenke) Schrank	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+LuhanskReg-RedList-UA-FAUNA:158	LuhanskReg-RedList-UA-FAUNA:158	Teucrium scordium L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+LuhanskReg-RedList-UA-FAUNA:159	LuhanskReg-RedList-UA-FAUNA:159	Anthericum ramosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+LuhanskReg-RedList-UA-FAUNA:160	LuhanskReg-RedList-UA-FAUNA:160	Ferula tatarica Fisch. ex Spreng.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:161	LuhanskReg-RedList-UA-FAUNA:161	Viola lavrenskoana Klok.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LuhanskReg-RedList-UA-FAUNA:162	LuhanskReg-RedList-UA-FAUNA:162	Viola palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+LuhanskReg-RedList-UA-FAUNA:163	LuhanskReg-RedList-UA-FAUNA:163	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LuhanskReg-RedList-UA-FAUNA:164	LuhanskReg-RedList-UA-FAUNA:164	Carex pilosa Scop.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:165	LuhanskReg-RedList-UA-FAUNA:165	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:166	LuhanskReg-RedList-UA-FAUNA:166	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+LuhanskReg-RedList-UA-FAUNA:167	LuhanskReg-RedList-UA-FAUNA:167	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+LuhanskReg-RedList-UA-FAUNA:168	LuhanskReg-RedList-UA-FAUNA:168	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+LuhanskReg-RedList-UA-FAUNA:169	LuhanskReg-RedList-UA-FAUNA:169	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+LuhanskReg-RedList-UA-FAUNA:170	LuhanskReg-RedList-UA-FAUNA:170	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:171	LuhanskReg-RedList-UA-FAUNA:171	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+LuhanskReg-RedList-UA-FAUNA:172	LuhanskReg-RedList-UA-FAUNA:172	Chamaecytisus borysthenicus (Gruner) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+LuhanskReg-RedList-UA-FAUNA:173	LuhanskReg-RedList-UA-FAUNA:173	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+LuhanskReg-RedList-UA-FAUNA:174	LuhanskReg-RedList-UA-FAUNA:174	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+LuhanskReg-RedList-UA-FAUNA:175	LuhanskReg-RedList-UA-FAUNA:175	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+LuhanskReg-RedList-UA-FAUNA:176	LuhanskReg-RedList-UA-FAUNA:176	Equisetum sylvaticum L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+LuhanskReg-RedList-UA-FAUNA:177	LuhanskReg-RedList-UA-FAUNA:177	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+LuhanskReg-RedList-UA-FAUNA:178	LuhanskReg-RedList-UA-FAUNA:178	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+LuhanskReg-RedList-UA-FAUNA:179	LuhanskReg-RedList-UA-FAUNA:179	Ptarmica salicifolia (Besser) Serg.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+LuhanskReg-RedList-UA-FAUNA:180	LuhanskReg-RedList-UA-FAUNA:180	Pteridium aquilinum (L.) Kuhn	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dennstaedtiaceae	species
+LuhanskReg-RedList-UA-FAUNA:181	LuhanskReg-RedList-UA-FAUNA:181	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+LuhanskReg-RedList-UA-FAUNA:182	LuhanskReg-RedList-UA-FAUNA:182	Dryopteris carthusiana (Vill.) H.P.Fuchs	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

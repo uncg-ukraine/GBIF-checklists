@@ -1,0 +1,166 @@
+id	vernacularName	source	language	countryCode
+HABITATDIRECT-UA-ANNEX.IV:001	черепаха болотяна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:002	вуж водяний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:003	полоз сарматський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:004	полоз каспійський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:005	полоз Ескулапів	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:006	полоз леопардовий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:007	мідянка звичайна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:008	гадюка степова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:009	жовтопуз безногий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:010	ящірка прудка	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:011	ящірка зелена	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:012	гекон кримський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:013	жаба ставкова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:014	жаба гостроморда	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:015	жаба прудка	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:016	ропуха зелена	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:017	ропуха очеретяна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:018	кумка червоночерева	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:019	кумка жовточерева	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:020	райка звичайна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:021	часничниця звичайна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:022	тритон гребінчастий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:023	тритон Кареліна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:024	тритон карпатський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:025	котушка загорнута безкільова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:026	перлівниця товста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:027		Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:028	кобилка червононога	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:029	фолідоптера трансильванська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:030	трав'янка євразійська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:031	офіогомфус Цецилія	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:032	левкоринія білолоба	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:033	білоноска болотна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:034	білоноска товтстохвоста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:035	коромисло зелене	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:036	дідок жовтоногий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:037	дибка степова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:038	тіньолюб рудовусий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:039	чорнотілка зморшкувата	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:040	турун угорський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:041	турун нерегулярно-ямковий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:042	турун Завадського	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:043	плавунець широкий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:044	плавунець дволінійний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:045	больбелязм однорогий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:046	вусач великий дубовий західний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:047	вусач альпійський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:048	вусачик чудовий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:049	златка блискуча	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:050	плоскотілка червона	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:051	мінливець Метис	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:052	бражник обліпиховий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:053	осадець-білозір	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:054	сонцевик фау-біле	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:055	синявець балканський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:056	поліксена	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:057	аполлон	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:058	мнемозина	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:059	совка смовдева	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:060	білюшок Морзе	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:061	ксиломоя стрікс	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:062	жовтюх шапранець	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:063	дукачик блакитнуватий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:064	синявець Бавій	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:065	прочанок Геро	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:066	прочанок Едип	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:067	рябець матурна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:068	синявець Телей	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:069	синявець чорнуватий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:070	синявець Аріон	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:071	червінець непарний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:072	бражник Прозерпіна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:073	коконопряд золотистий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:074	аритрура мишаста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:075	червиця трипс	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:076	гліфіптерикс півниковий угорський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:077	осетер атлантичний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:078	гольян озерний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:079	йорж дунайський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:080	підковоніс малий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:081	підковоніс великий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:082	довгокрил європейський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:083	нічниця гостровуха	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:084	нічниця велика	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:085	нічниця довговуха	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:086	нічниця Наттерера	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:087	нічниця триколірна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:088	нічниця ставкова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:089	нічниця Брандта	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:090	нічниця вусата	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:091	нічниця степова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:092	нічниця мала	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:093	нічниця водяна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:094	вухань бурий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:095	вухань сірий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:096	широковух європейський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:097	вечірниця руда	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:098	вечірниця мала	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:099	вечірниця велетенська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:100	нетопир малий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:101	нетопир пігмей	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:102	нетопир білосмугий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:103	нетопир Натузіуса	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:104	нетопир скельний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:105	лилик двоколірний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:106	пергач пізній	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:107	пергач північний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:108	ховрах європейський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:109	ховрах крапчастий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:110	мишівка лісова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:111	мишівка Нордмана	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:112	бобер європейський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:113	вовк	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:114	соня лісова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:115	хом’як звичайний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:116	полівка татранська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:117	вовчок ліщиновий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:118	ведмідь бурий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:119	перегузня	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:120	норка європейська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:121	тхір степовий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:122	видра річкова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:123	кіт лісовий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:124	рись	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:125	тюлень-монах	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:126	афаліна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:127	морська свиня	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:128	дельфін звичайний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:129	зубр	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:130	марсилія чотирилиста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:131	кальдезія білозоролиста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:132	ситняг карніолійський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:133	півники безлисті	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:134	маточник болотяний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:135	зозулині черевички справжні	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:136	стрiчкоязичник козячий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:137	жировик Льозеля	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:138	синяк плямистий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:139	ковила Залеського	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:140	відкасник татарниколистий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:141	юринея волошкоподібна	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:142	язичник сибірський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:143	клязея вовконоголистa	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:144	катран татарський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:145	аденофора лілієлиста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:146	альдрованда пухирчаста	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:147	тоція карпатська	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:148	змієголовник австрійський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:149	бузок угорський	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:150	сон великий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:151	сон розкритий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:152	ломикамінь болотяний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:153	рододендрон жовтий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:154	дзвоники пилчасті	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:155	Полоз чотирисмугий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:156		Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:157	Жук-пустельник	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:158	Лінденія чотирилисткова	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:159	тонконіг вiдмінний	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:160	пiзньоцвіт пiсковий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:161	льонолисник безприквітковий	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:162	парило волосисте	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:163	півники піскові	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:164	меринґiя бокоцвіта	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.IV:165	ліндернія простерта	Council Directive 92/43/EEC of 21 May 1992 on the conservation of natural habitats and of wild fauna and flora	uk	UA

@@ -1,0 +1,129 @@
+id	vernacularName	source	language	countryCode
+BIRDSDIRECT-UA-ANNEX.I:001	Пірникоза червоношия	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:002	Пелікан рожевий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:003	Пелікан кучерявий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:004	Бугай водяний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:005	Бугайчик звичайний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:006	Квак звичайний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:007	Баклан малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:008	Чапля жовта	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:009	Чепура мала	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:010	Чепура велика	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:011	Чапля руда	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:012	Косар	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:013	Коровайка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:014	Лелека чорний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:015	Лелека білий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:016	Казарка червоновола	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:017	Казарка білощока	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:018	Гуска мала	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:019	Лебідь малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:020	Лебідь-кликун	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:021	Огар	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:022	Чернь білоока	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:023	Савка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:024	Крех малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:025	Скопа	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:026	Шуліка рудий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:027	Шуліка чорний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:028	Осоїд євразійський	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:029	Лунь очеретяний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:030	Лунь польовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:031	Лунь степовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:032	Лунь лучний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:033	Яструб коротконогий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:034	Канюк степовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:035	Змієїд	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:036	Орел-карлик	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:037	Підорлик великий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:038	Підорлик малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:039	Могильник	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:040	Беркут	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:041	Орлан-білохвіст	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:042	Стерв’ятник	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:043	Гриф чорний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:044	Сип білоголовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:045	Гагара червоношия	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:046	Гагара чорношия	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:047	Гагара білодзьоба	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:048	Балабан	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:049	Сапсан	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:050	Боривітер степовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:051	Кібчик червононогий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:052	Підсоколик малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:053	Ягнятник	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:054	Тетерук	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:055	Глушець	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:056	Орябок	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:057	Погонич звичайний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:058	Погонич малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:059	Погонич-крихітка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:060	Деркач лучний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:061	Журавель сірий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:062	Дрохва	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:063	Султанка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:064	Хохітва	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:065	Лежень	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:066	Пісочник морський	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:067	Брижач	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:068	Кулик-довгоніг	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:069	Чоботар	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:070	Коловодник болотяний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:071	Баранець великий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:072	Кульон тонкодзьобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:073	Грицик малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:074	Сивка звичайна	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:075	Мородунка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:076	Плавунець круглодзьобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:077	Дерихвіст лучний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:078	Чайка шпорова	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:079	Мартин середземноморський	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:080	Мартин малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:081	Мартин тонкодзьобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:082	Крячок чорнодзьобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:083	Крячок каспійський	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:084	Крячок полярний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:085	Крячок рябодзьобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:086	Крячок малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:087	Крячок річковий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:088	Крячок білощокий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:089	Крячок чорний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:090	Бігунець	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:091	Хрустан	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:092	Пугач	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:093	Сова болотяна	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:094	Сич волохатий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:095	Сичик-горобець	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:096	Сова довгохвоста	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:097	Сова бородата	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:098	Сова біла	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:099	Сова яструбина	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:100	Дрімлюга звичайний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:101	Рибалочка блакитний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:102	Сиворакша	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:103	Берестянка оливкова	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:104	Жовна сива	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:105	Дятел білоспинний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:106	Жовна чорна	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:107	Дятел середній	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:108	Дятел трипалий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:109	Жайворонок степовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:110	Жайворонок малий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:111	Жайворонок лісовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:112	Щеврик польовий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:113	Синьошийка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:114	Кропив'янка рябогруда	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:115	Мухоловка мала	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:116	Мухоловка білошия	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:117	Дятел сирійський	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:118	Кам'янка лиса	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:119	Кам’янка білогуза	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:120	Сорокопуд терновий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:121	Сорокопуд чорнолобий	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:122	Очеретянка прудка	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:123	Очеретянка тонкодзьоба	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:124	Вівсянка садова	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:125	Буревісник східний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:126	Фламінго червоний	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:127	Підсоколик Елеонори	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA
+BIRDSDIRECT-UA-ANNEX.I:128	Кречет	Council Directive 2009/147/EC on the conservation of wild birds	uk	UA

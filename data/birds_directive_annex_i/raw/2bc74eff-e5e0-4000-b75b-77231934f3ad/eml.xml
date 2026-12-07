@@ -1,0 +1,323 @@
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0"
+         xmlns:dc="http://purl.org/dc/terms/"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://rs.gbif.org/schema/eml-gbif-profile/1.3/eml.xsd"
+         packageId="2bc74eff-e5e0-4000-b75b-77231934f3ad/v1.3" system="http://gbif.org" scope="system"
+         xml:lang="eng">
+    <dataset>
+        <alternateIdentifier>2bc74eff-e5e0-4000-b75b-77231934f3ad</alternateIdentifier>
+        <alternateIdentifier>https://ukraine.ipt.gbif.no/resource?r=birdsdirectiveannexiua</alternateIdentifier>
+        <shortName>Birds Directive Annex I Ukraine</shortName>
+        <title xml:lang="eng">List of representatives of avian species protected according to the Annex I of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive)</title>
+        <creator>
+            <individualName>
+                <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Olexiy</givenName>
+                <surName>Vasyliuk</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UA</country>
+            </address>
+            <electronicMailAddress>vasyliuk@gmail.com</electronicMailAddress>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Oleh</givenName>
+                <surName>Prylutskyi</surName>
+            </individualName>
+            <organizationName>V.N. Karazin Kharkiv National University</organizationName>
+            <positionName>Associate Professor</positionName>
+            <address>
+                <deliveryPoint>Svobody sq. 4</deliveryPoint>
+                <city>Kharkiv</city>
+                <postalCode>61022</postalCode>
+                <country>UA</country>
+            </address>
+            <electronicMailAddress>oleh.prylutskyi@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-5730-517X</userId>
+        </creator>
+        <creator>
+            <individualName>
+                <givenName>Mykhailo</givenName>
+                <surName>Drebet</surName>
+            </individualName>
+            <organizationName>Podilski Tovtry National Nature Park</organizationName>
+            <address>
+                <city>Kamianets-Podilskyi</city>
+                <country>UA</country>
+            </address>
+            <phone>+380979218346</phone>
+            <electronicMailAddress>mikedrebet@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0002-7639-8815</userId>
+        </creator>
+        <metadataProvider>
+            <individualName>
+                <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+        </metadataProvider>
+        <associatedParty>
+            <individualName>
+                <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+            <role>custodianSteward</role>
+        </associatedParty>
+        <pubDate>
+            2026-05-15
+        </pubDate>
+        <language>eng</language>
+        <abstract>
+            <para>The checklist consists of avian species protected according to the Annex I of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive). The vast majority of these species can be registered in Ukraine - one of the countries that have ratified the Directive.</para>
+        </abstract>
+        <keywordSet>
+            <keyword>Checklist</keyword>
+            <keyword>Annex I</keyword>
+            <keyword>Birds Directive</keyword>
+            <keyword>European Union</keyword>
+            <keyword>Protected bird species</keyword>
+            <keyword>animals</keyword>
+            <keyword>conservation</keyword>
+            <keyword>protected species</keyword>
+            <keyword>Ukraine</keyword>
+            <keyword>avifauna</keyword>
+            <keyword>ornithofauna</keyword>
+            <keywordThesaurus>GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml</keywordThesaurus>
+        </keywordSet>
+        <keywordSet>
+            <keyword>Inventorythematic</keyword>
+            <keywordThesaurus>GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml</keywordThesaurus>
+        </keywordSet>
+        <intellectualRights>
+            <para>To the extent possible under law, the publisher has waived all rights to these data and has dedicated them to the <ulink url="http://creativecommons.org/publicdomain/zero/1.0/legalcode"><citetitle>Public Domain (CC0 1.0)</citetitle></ulink>. Users may copy, modify, distribute and use the work, including for commercial purposes, without restriction.</para>
+        </intellectualRights>
+        <licensed>
+            <licenseName>Creative Commons Zero v1.0 Universal</licenseName>
+            <url>https://spdx.org/licenses/CC0-1.0.html</url>
+            <identifier>CC0-1.0</identifier>
+        </licensed>
+        <distribution scope="document">
+            <online>
+                <url function="information">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0147</url>
+            </online>
+        </distribution>
+        <coverage>
+            <geographicCoverage>
+                <geographicDescription>The Checklist covers the territory European Union and territory of the parties that ratified the Directive (including Ukraine).</geographicDescription>
+                <boundingCoordinates>
+                    <westBoundingCoordinate>22.061</westBoundingCoordinate>
+                    <eastBoundingCoordinate>40.342</eastBoundingCoordinate>
+                    <northBoundingCoordinate>52.483</northBoundingCoordinate>
+                    <southBoundingCoordinate>43.835</southBoundingCoordinate>
+                </boundingCoordinates>
+            </geographicCoverage>
+            <taxonomicCoverage>
+                <generalTaxonomicCoverage>The Checklist consists of avian species only.</generalTaxonomicCoverage>
+                <taxonomicClassification>
+                    <taxonRankName>kingdom</taxonRankName>
+                    <taxonRankValue>Animalia</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>phylum</taxonRankName>
+                    <taxonRankValue>Chordata</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>class</taxonRankName>
+                    <taxonRankValue>Aves</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Accipitriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Anseriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Apodiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Caprimulgiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Charadriiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Ciconiiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Columbiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Coraciiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Falconiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Galliformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Gaviiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Gruiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Otidiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Passeriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Pelecaniformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Phoenicopteriformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Piciformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Podicipediformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Procellariiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Pteroclidiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Strigiformes</taxonRankValue>
+                </taxonomicClassification>
+                <taxonomicClassification>
+                    <taxonRankName>order</taxonRankName>
+                    <taxonRankValue>Suliformes</taxonRankValue>
+                </taxonomicClassification>
+            </taxonomicCoverage>
+        </coverage>
+        <maintenance>
+            <description>
+                <para></para>
+            </description>
+            <maintenanceUpdateFrequency>daily</maintenanceUpdateFrequency>
+        </maintenance>
+        <contact>
+            <individualName>
+                <givenName>Oleksii</givenName>
+                <surName>Marushchak</surName>
+            </individualName>
+            <organizationName>I. I. Schmalhausen Institute of Zoology NAS of Ukraine</organizationName>
+            <positionName>junior researcher</positionName>
+            <address>
+                <deliveryPoint>Vul. B. Khmelnytskogo, 15</deliveryPoint>
+                <city>Kyiv</city>
+                <postalCode>01030</postalCode>
+                <country>UA</country>
+            </address>
+            <phone>+380964882670</phone>
+            <electronicMailAddress>ecopelobates@gmail.com</electronicMailAddress>
+            <userId directory="https://orcid.org/">0000-0001-9380-5593</userId>
+        </contact>
+        <methods>
+            <methodStep>
+                <description>
+                    <para>Manual data transcribing from the document to the spreadsheet.</para>
+                </description>
+            </methodStep>
+            <sampling>
+                <studyExtent>
+                    <description>
+                        <para>The Checklist covers the entire territory of Ukraine.
+Hydrobates pelagicus (Linnaeus, 1758) Качурка морська, рідкісний залітний (1911р). Виключити зі списку. 
+Для виду Emberiza aureola Дубровник (Вівсянка), відсутні знахідки/реєстрації впродовж останніх 10 років в Україні. 
+Інший вид Saxicola torquata (Linnaeus, 1766) у широкому розумінні, нині розглядають як надвид, а в Україні зустрічаються трав&apos;янка європейська (Saxicola rubicola) та трав&apos;янка білошия (Saxicola maurus), які раніше вважали підвидом. 
+Соловейко рудохвостий Cercotrichas galactotes (Temminck, 1820) в Україні рідкісний залітний вид, спостерігався на заході країни. 
+Дрізд-короткодзьоб Свенсона Catharus ustulatus (Nuttall, 1840) в Україні – відсутній. Існує всього 1 давня реєстрація в Україні (1893 рік). 
+Sylvia ruppeli Кропив&apos;янка Рюпеля. Відсутні відомості про вид за останні 35 років. Відоме одне спостереження з Придунав’я. Однак у книзі Любченка про бьордвотчінг вказано реєстрацію виду в Криму та на острові Зміїний.</para>
+                    </description>
+                </studyExtent>
+                <samplingDescription>
+                    <para>Scientific names were manually extracted from the species list indicated on the web site: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0147</para>
+                </samplingDescription>
+            </sampling>
+            <qualityControl>
+                <description>
+                    <para>Scientific names, including authorship, are given using GBIF species matching tool.</para>
+                </description>
+            </qualityControl>
+        </methods>
+    </dataset>
+    <additionalMetadata>
+        <metadata>
+            <gbif>
+                <dateStamp>2024-02-15T20:09:52.343+00:00</dateStamp>
+                <hierarchyLevel>dataset</hierarchyLevel>
+                <citation>Marushchak O, Vasyliuk O, Prylutskyi O, Drebet M (2026). List of representatives of avian species protected according to the Annex I of the Council Directive 2009/147/EC on the conservation of wild birds (Birds Directive). Version 1.3. Ukrainian Nature Conservation Group (NGO). Checklist dataset. https://ukraine.ipt.gbif.no/resource?r=birdsdirectiveannexiua&amp;v=1.3</citation>
+                <dc:replaces>2bc74eff-e5e0-4000-b75b-77231934f3ad/v1.3.xml</dc:replaces>
+            </gbif>
+        </metadata>
+    </additionalMetadata>
+</eml:eml>

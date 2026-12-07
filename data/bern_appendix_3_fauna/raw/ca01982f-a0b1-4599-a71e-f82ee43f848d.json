@@ -1,0 +1,511 @@
+{
+  "key": "ca01982f-a0b1-4599-a71e-f82ee43f848d",
+  "installationKey": "d0e2b9a9-8496-4959-8cba-a7fea22537eb",
+  "publishingOrganizationKey": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "doi": "10.15468/k3g27x",
+  "version": "1.1",
+  "external": false,
+  "numConstituents": 0,
+  "type": "CHECKLIST",
+  "subtype": "INVENTORY_THEMATIC",
+  "shortName": "Bern Convention Appendix III Ukraine",
+  "title": "List of representatives of fauna of Ukraine protected according to the Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats (Bern Convention)",
+  "description": "<p>The checklist consists of species of fauna of Ukraine protected according to the Appendix II of the Bern Convention on the Conservation of European Wildlife and Natural Habitats (Bern Convention), 1979. In Ukraine this convention was signed on August 17th, 1998, ratified on January 5th, 1999 with subsequent entry into force on May 1st, 1999.</p>",
+  "language": "eng",
+  "homepage": "https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=104",
+  "citation": {
+    "text": "Marushchak O, Vasyliuk O, Prylutskyi O, Drebet M (2026). List of representatives of fauna of Ukraine protected according to the Appendix III of the Bern Convention on the Conservation of European Wildlife and Natural Habitats (Bern Convention). Version 1.1. Ukrainian Nature Conservation Group (NGO). Checklist dataset https://doi.org/10.15468/k3g27x accessed via GBIF.org on 2026-12-06.",
+    "citationProvidedBySource": false
+  },
+  "contactsCitation": [
+    {
+      "key": 7016088,
+      "abbreviatedName": "Marushchak O",
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ]
+    },
+    {
+      "key": 7016089,
+      "abbreviatedName": "Vasyliuk O",
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": []
+    },
+    {
+      "key": 7016090,
+      "abbreviatedName": "Prylutskyi O",
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ]
+    },
+    {
+      "key": 7016091,
+      "abbreviatedName": "Drebet M",
+      "firstName": "Mykhailo",
+      "lastName": "Drebet",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0002-7639-8815"
+      ]
+    }
+  ],
+  "lockedForAutoUpdate": false,
+  "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "modifiedBy": "crawler.gbif.org",
+  "created": "2024-02-14T10:48:13.637+00:00",
+  "modified": "2026-05-15T22:13:03.000+00:00",
+  "contacts": [
+    {
+      "key": 7016088,
+      "type": "ORIGINATOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.962+00:00",
+      "modified": "2026-05-15T22:13:02.962+00:00"
+    },
+    {
+      "key": 7016089,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.965+00:00",
+      "modified": "2026-05-15T22:13:02.965+00:00"
+    },
+    {
+      "key": 7016090,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.966+00:00",
+      "modified": "2026-05-15T22:13:02.966+00:00"
+    },
+    {
+      "key": 7016091,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0002-7639-8815"
+      ],
+      "firstName": "Mykhailo",
+      "lastName": "Drebet",
+      "position": [],
+      "email": [
+        "mikedrebet@gmail.com"
+      ],
+      "phone": [
+        "+380979218346"
+      ],
+      "homepage": [],
+      "organization": "Podilski Tovtry National Nature Park",
+      "address": [],
+      "city": "Kamianets-Podilskyi",
+      "country": "UA",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.968+00:00",
+      "modified": "2026-05-15T22:13:02.968+00:00"
+    },
+    {
+      "key": 7016092,
+      "type": "METADATA_AUTHOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.969+00:00",
+      "modified": "2026-05-15T22:13:02.969+00:00"
+    },
+    {
+      "key": 7016093,
+      "type": "CUSTODIAN_STEWARD",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.971+00:00",
+      "modified": "2026-05-15T22:13:02.971+00:00"
+    },
+    {
+      "key": 7016094,
+      "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.972+00:00",
+      "modified": "2026-05-15T22:13:02.972+00:00"
+    }
+  ],
+  "endpoints": [
+    {
+      "key": 1288994,
+      "type": "DWC_ARCHIVE",
+      "url": "https://ukraine.ipt.gbif.no/archive.do?r=appendixiiibernconventionua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2026-05-15T22:12:00.836+00:00",
+      "modified": "2026-05-15T22:12:00.836+00:00",
+      "machineTags": []
+    },
+    {
+      "key": 1288993,
+      "type": "EML",
+      "url": "https://ukraine.ipt.gbif.no/eml.do?r=appendixiiibernconventionua",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2026-05-15T22:12:00.762+00:00",
+      "modified": "2026-05-15T22:12:00.762+00:00",
+      "machineTags": []
+    }
+  ],
+  "machineTags": [
+    {
+      "key": 33743242,
+      "namespace": "crawler.gbif.org",
+      "name": "crawl_attempt",
+      "value": "135",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-12-01T08:39:05.810+00:00"
+    }
+  ],
+  "tags": [],
+  "identifiers": [
+    {
+      "key": 468138,
+      "type": "UUID",
+      "identifier": "ca01982f-a0b1-4599-a71e-f82ee43f848d",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-05-15T22:13:02.974+00:00",
+      "primary": false
+    },
+    {
+      "key": 386530,
+      "type": "CLB_DATASET_KEY",
+      "identifier": "288163",
+      "createdBy": "clb-bot",
+      "created": "2025-02-21T08:47:36.458+00:00",
+      "primary": false
+    },
+    {
+      "key": 360723,
+      "type": "URL",
+      "identifier": "https://ukraine.ipt.gbif.no/resource?r=appendixiiibernconventionua",
+      "createdBy": "crawler.gbif.org",
+      "created": "2024-02-14T10:49:25.246+00:00",
+      "primary": false
+    }
+  ],
+  "comments": [],
+  "bibliographicCitations": [],
+  "curatorialUnits": [],
+  "taxonomicCoverages": [
+    {
+      "description": "The dataset consists of the list of animal species only.",
+      "coverages": [
+        {
+          "scientificName": "Animalia",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Chordata",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Arthropoda",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Mollusca",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Annelida",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Squamata",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Aves",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Clitellata",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Gastropoda",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Malacostraca",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Insecta",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Amphibia",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Petromyzonti",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Mammalia",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        }
+      ]
+    }
+  ],
+  "geographicCoverages": [
+    {
+      "description": "The Checklist covers the entire territory of Ukraine.",
+      "boundingBox": {
+        "minLatitude": 43.835,
+        "maxLatitude": 52.483,
+        "minLongitude": 22.061,
+        "maxLongitude": 40.342,
+        "globalCoverage": false
+      }
+    }
+  ],
+  "temporalCoverages": [],
+  "keywordCollections": [
+    {
+      "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+      "keywords": [
+        "Appendix III",
+        "conservation",
+        "Protected fauna species",
+        "Ukraine",
+        "Checklist",
+        "flora",
+        "Bern Convention",
+        "animals",
+        "protected species"
+      ]
+    },
+    {
+      "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+      "keywords": [
+        "Inventorythematic"
+      ]
+    }
+  ],
+  "samplingDescription": {
+    "studyExtent": "The Checklist covers the entire territory of Ukraine.\nAlosa fallax (Lacepede, 1803) та Alosa maeotica (Grimm, 1901). Alosa fallax  Пузанок середземноморський (Фінта). Створено територія Смарагдової мережі в Україні: SITECODE: UA0000017. Потребує оцінки / Виключити зі Списку видів для України (відсутній у складі фауни України з 1924 р.).",
+    "sampling": "Scientific names were manually extracted from the species list indicated on the web site of the Bern Convention: https://www.coe.int/en/web/conventions/full-list?module=treaty-detail&treatynum=104",
+    "qualityControl": "Scientific names, including authorship, are given using GBIF species matching tool.",
+    "methodSteps": [
+      "Manual data transcribing from the document to the spreadsheet."
+    ]
+  },
+  "countryCoverage": [],
+  "collections": [],
+  "dataDescriptions": [],
+  "dataLanguage": "eng",
+  "pubDate": "2026-05-15T00:00:00.000+00:00",
+  "maintenanceUpdateFrequency": "DAILY",
+  "maintenanceDescription": "",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "dwca": {
+    "coreType": "http://rs.tdwg.org/dwc/terms/Taxon",
+    "extensions": [
+      "http://rs.gbif.org/terms/1.0/VernacularName"
+    ],
+    "modified": "2026-05-15T22:13:02.894+00:00"
+  },
+  "approximateCounts": {
+    "occurrenceCount": 0,
+    "nameUsageCount": 315
+  }
+}

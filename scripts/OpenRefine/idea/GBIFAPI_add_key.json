@@ -1,0 +1,41 @@
+[
+  {
+    "op": "core/column-addition-by-fetching-urls",
+    "description": "Match scientificName in GBIF only when taxonKey is blank",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "baseColumnName": "scientificName",
+    "urlExpression": "grel:if(and(isBlank(cells['taxonKey'].value), isNonBlank(value)), 'https:/' + '/api.gbif.org/v2/species/match?scientificName=' + escape(value.trim(), 'url') + '&checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b', null)",
+    "onError": "store-error",
+    "newColumnName": "callAPIgbifCOL",
+    "columnInsertIndex": 1,
+    "delay": 200,
+    "cacheResponses": true,
+    "httpHeadersJson": [
+      {
+        "name": "Accept",
+        "value": "application/json"
+      }
+    ]
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Fill blank taxonKey from accepted usage key, otherwise matched usage key",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "taxonKey",
+    "expression": "grel:if(and(isBlank(value), isNonBlank(cells['callAPIgbifCOL'].value)), with(cells['callAPIgbifCOL'].value.parseJson(), match, with(match.get('acceptedUsage'), accepted, if(isNonBlank(accepted), if(isNonBlank(accepted.get('key')), accepted.get('key'), match.get('usage').get('key')), match.get('usage').get('key')))), value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-removal",
+    "description": "Remove temporary GBIF response column",
+    "columnName": "callAPIgbifCOL"
+  }
+]

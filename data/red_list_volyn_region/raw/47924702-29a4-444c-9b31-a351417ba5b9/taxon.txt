@@ -1,0 +1,237 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+VolynReg-RedList-UA-FAUNA:001	VolynReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+VolynReg-RedList-UA-FAUNA:002	VolynReg-RedList-UA-FAUNA:002	Bufotes viridis (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Bufonidae	species
+VolynReg-RedList-UA-FAUNA:003	VolynReg-RedList-UA-FAUNA:003	Lissotriton vulgaris (Linnaeus, 1758)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+VolynReg-RedList-UA-FAUNA:004	VolynReg-RedList-UA-FAUNA:004	Scolitantides orion (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:005	VolynReg-RedList-UA-FAUNA:005	Glaucopsyche alexis (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:006	VolynReg-RedList-UA-FAUNA:006	Plebejus optilete (Knoch, 1781)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:007	VolynReg-RedList-UA-FAUNA:007	Coenonympha tullia Muller, 1764	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:008	VolynReg-RedList-UA-FAUNA:008	Ruthenica filograna (Rossmassler, 1836)	Animalia	Mollusca	Gastropoda	Stylommatophora	Clausiliidae	species
+VolynReg-RedList-UA-FAUNA:009	VolynReg-RedList-UA-FAUNA:009	Macrogastra plicatula (Draparnaud, 1801)	Animalia	Mollusca	Gastropoda	Stylommatophora	Clausiliidae	species
+VolynReg-RedList-UA-FAUNA:010	VolynReg-RedList-UA-FAUNA:010	Vitrea diaphana (S.Studer, 1820)	Animalia	Mollusca	Gastropoda	Stylommatophora	Pristilomatidae	species
+VolynReg-RedList-UA-FAUNA:011	VolynReg-RedList-UA-FAUNA:011	Discus rotundatus (O.F.Muller, 1774)	Animalia	Mollusca	Gastropoda	Stylommatophora	Discidae	species
+VolynReg-RedList-UA-FAUNA:012	VolynReg-RedList-UA-FAUNA:012	Unio crassus Philipsson, 1788	Animalia	Mollusca	Bivalvia	Unionida	Unionidae	species
+VolynReg-RedList-UA-FAUNA:013	VolynReg-RedList-UA-FAUNA:013	Nehalennia speciosa Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+VolynReg-RedList-UA-FAUNA:014	VolynReg-RedList-UA-FAUNA:014	Coenagrion armatum Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+VolynReg-RedList-UA-FAUNA:015	VolynReg-RedList-UA-FAUNA:015	Leucorrhinia pectoralis Charpentier, 1825	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+VolynReg-RedList-UA-FAUNA:016	VolynReg-RedList-UA-FAUNA:016	Leucorrhinia caudalis Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+VolynReg-RedList-UA-FAUNA:017	VolynReg-RedList-UA-FAUNA:017	Aeshna viridis Eversmann, 1836	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+VolynReg-RedList-UA-FAUNA:018	VolynReg-RedList-UA-FAUNA:018	Gomphus flavipes Selys, 1837	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+VolynReg-RedList-UA-FAUNA:019	VolynReg-RedList-UA-FAUNA:019	Libellula fulva Muller, 1764	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+VolynReg-RedList-UA-FAUNA:020	VolynReg-RedList-UA-FAUNA:020	Protaetia lugubris (Herbst, 1786)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+VolynReg-RedList-UA-FAUNA:021	VolynReg-RedList-UA-FAUNA:021	Carabus nitens Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+VolynReg-RedList-UA-FAUNA:022	VolynReg-RedList-UA-FAUNA:022	Carabus clatratus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+VolynReg-RedList-UA-FAUNA:023	VolynReg-RedList-UA-FAUNA:023	Miscodera arctica (Paykull, 1798)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+VolynReg-RedList-UA-FAUNA:024	VolynReg-RedList-UA-FAUNA:024	Eurythyrea quercus (Herbst, 1780)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+VolynReg-RedList-UA-FAUNA:025	VolynReg-RedList-UA-FAUNA:025	Ergates faber (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+VolynReg-RedList-UA-FAUNA:026	VolynReg-RedList-UA-FAUNA:026	Protaetia aeruginosa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+VolynReg-RedList-UA-FAUNA:027	VolynReg-RedList-UA-FAUNA:027	Arctia festiva (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+VolynReg-RedList-UA-FAUNA:028	VolynReg-RedList-UA-FAUNA:028	Hyphoraia aulica (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+VolynReg-RedList-UA-FAUNA:029	VolynReg-RedList-UA-FAUNA:029	Lopinga achine (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:030	VolynReg-RedList-UA-FAUNA:030	Melitaea phoebe (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:031	VolynReg-RedList-UA-FAUNA:031	Phyllodesma ilicifolium (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+VolynReg-RedList-UA-FAUNA:032	VolynReg-RedList-UA-FAUNA:032	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+VolynReg-RedList-UA-FAUNA:033	VolynReg-RedList-UA-FAUNA:033	Lycaena helle (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:034	VolynReg-RedList-UA-FAUNA:034	Phengaris alcon (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:035	VolynReg-RedList-UA-FAUNA:035	Coenonympha oedippus Fabricius, 1787	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:036	VolynReg-RedList-UA-FAUNA:036	Euphydryas aurinia (Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:037	VolynReg-RedList-UA-FAUNA:037	Euphydryas maturna (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:038	VolynReg-RedList-UA-FAUNA:038	Maculinea teleius (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:039	VolynReg-RedList-UA-FAUNA:039	Maculinea nausithous (Bergstrasser, 1779)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:040	VolynReg-RedList-UA-FAUNA:040	Maculinea arion (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+VolynReg-RedList-UA-FAUNA:041	VolynReg-RedList-UA-FAUNA:041	Boloria aquilonaris (Stichel, 1908)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:042	VolynReg-RedList-UA-FAUNA:042	Boloria eunomia (Esper, 1800)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:043	VolynReg-RedList-UA-FAUNA:043	Diachrysia zosimi (Hubner, 1822)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+VolynReg-RedList-UA-FAUNA:044	VolynReg-RedList-UA-FAUNA:044	Rhyparioides metelkana (Lederer, 1861)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+VolynReg-RedList-UA-FAUNA:045	VolynReg-RedList-UA-FAUNA:045	Bombus confusus Schenck, 1859	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+VolynReg-RedList-UA-FAUNA:046	VolynReg-RedList-UA-FAUNA:046	Scolia hirta (Schrank, 1781)	Animalia	Arthropoda	Insecta	Hymenoptera	Scoliidae	species
+VolynReg-RedList-UA-FAUNA:047	VolynReg-RedList-UA-FAUNA:047	Aeshna affinis Vander Linden, 1820	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+VolynReg-RedList-UA-FAUNA:048	VolynReg-RedList-UA-FAUNA:048	Aeshna juncea Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+VolynReg-RedList-UA-FAUNA:049	VolynReg-RedList-UA-FAUNA:049	Sympecma paedisca Brauer, 1877	Animalia	Arthropoda	Insecta	Odonata	Lestidae	species
+VolynReg-RedList-UA-FAUNA:050	VolynReg-RedList-UA-FAUNA:050	Coenagrion lunulatum Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+VolynReg-RedList-UA-FAUNA:051	VolynReg-RedList-UA-FAUNA:051	Dorcadion scopolii (Herbst, 1784)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+VolynReg-RedList-UA-FAUNA:052	VolynReg-RedList-UA-FAUNA:052	Liparus coronatus (J.A.E.Goeze, 1777)	Animalia	Arthropoda	Insecta	Coleoptera	Curculionidae	species
+VolynReg-RedList-UA-FAUNA:053	VolynReg-RedList-UA-FAUNA:053	Syngrapha microgamma (Hubner, 1823)	Animalia	Arthropoda	Insecta	Lepidoptera	Noctuidae	species
+VolynReg-RedList-UA-FAUNA:054	VolynReg-RedList-UA-FAUNA:054	Hipparchia alcyone (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+VolynReg-RedList-UA-FAUNA:055	VolynReg-RedList-UA-FAUNA:055	Leuciscus idus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+VolynReg-RedList-UA-FAUNA:056	VolynReg-RedList-UA-FAUNA:056	Chondrostoma nasus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+VolynReg-RedList-UA-FAUNA:057	VolynReg-RedList-UA-FAUNA:057	Romanogobio belingi (Slastenenko, 1934)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+VolynReg-RedList-UA-FAUNA:058	VolynReg-RedList-UA-FAUNA:058	Squalius cephalus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+VolynReg-RedList-UA-FAUNA:059	VolynReg-RedList-UA-FAUNA:059	Podiceps grisegena (Boddaert, 1783)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+VolynReg-RedList-UA-FAUNA:060	VolynReg-RedList-UA-FAUNA:060	Ardea purpurea Linnaeus, 1766	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+VolynReg-RedList-UA-FAUNA:061	VolynReg-RedList-UA-FAUNA:061	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+VolynReg-RedList-UA-FAUNA:062	VolynReg-RedList-UA-FAUNA:062	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+VolynReg-RedList-UA-FAUNA:063	VolynReg-RedList-UA-FAUNA:063	Falco columbarius Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+VolynReg-RedList-UA-FAUNA:064	VolynReg-RedList-UA-FAUNA:064	Merops apiaster Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Meropidae	species
+VolynReg-RedList-UA-FAUNA:065	VolynReg-RedList-UA-FAUNA:065	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+VolynReg-RedList-UA-FAUNA:066	VolynReg-RedList-UA-FAUNA:066	Turdus iliacus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+VolynReg-RedList-UA-FAUNA:067	VolynReg-RedList-UA-FAUNA:067	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+VolynReg-RedList-UA-FAUNA:068	VolynReg-RedList-UA-FAUNA:068	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+VolynReg-RedList-UA-FAUNA:069	VolynReg-RedList-UA-FAUNA:069	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+VolynReg-RedList-UA-FAUNA:070	VolynReg-RedList-UA-FAUNA:070	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+VolynReg-RedList-UA-FAUNA:071	VolynReg-RedList-UA-FAUNA:071	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+VolynReg-RedList-UA-FAUNA:072	VolynReg-RedList-UA-FAUNA:072	Dryopteris austriaca Schinz & Thell.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+VolynReg-RedList-UA-FAUNA:073	VolynReg-RedList-UA-FAUNA:073	Trichophorum alpinum (L.) Pers.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:074	VolynReg-RedList-UA-FAUNA:074	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:075	VolynReg-RedList-UA-FAUNA:075	Vinca minor L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+VolynReg-RedList-UA-FAUNA:076	VolynReg-RedList-UA-FAUNA:076	Actaea spicata L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:077	VolynReg-RedList-UA-FAUNA:077	Clematis recta L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:078	VolynReg-RedList-UA-FAUNA:078	Centaurium pulchellum (Sw.) Druce	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VolynReg-RedList-UA-FAUNA:079	VolynReg-RedList-UA-FAUNA:079	Inula ensifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:080	VolynReg-RedList-UA-FAUNA:080	Potamogeton obtusifolius Mert. & W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+VolynReg-RedList-UA-FAUNA:081	VolynReg-RedList-UA-FAUNA:081	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+VolynReg-RedList-UA-FAUNA:082	VolynReg-RedList-UA-FAUNA:082	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+VolynReg-RedList-UA-FAUNA:083	VolynReg-RedList-UA-FAUNA:083	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:084	VolynReg-RedList-UA-FAUNA:084	Hypericum montanum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+VolynReg-RedList-UA-FAUNA:085	VolynReg-RedList-UA-FAUNA:085	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VolynReg-RedList-UA-FAUNA:086	VolynReg-RedList-UA-FAUNA:086	Dentaria bulbifera L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VolynReg-RedList-UA-FAUNA:087	VolynReg-RedList-UA-FAUNA:087	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+VolynReg-RedList-UA-FAUNA:088	VolynReg-RedList-UA-FAUNA:088	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:089	VolynReg-RedList-UA-FAUNA:089	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:090	VolynReg-RedList-UA-FAUNA:090	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+VolynReg-RedList-UA-FAUNA:091	VolynReg-RedList-UA-FAUNA:091	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+VolynReg-RedList-UA-FAUNA:092	VolynReg-RedList-UA-FAUNA:092	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:093	VolynReg-RedList-UA-FAUNA:093	Linum perenne L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+VolynReg-RedList-UA-FAUNA:094	VolynReg-RedList-UA-FAUNA:094	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+VolynReg-RedList-UA-FAUNA:095	VolynReg-RedList-UA-FAUNA:095	Moneses uniflora (L.) A.Gray	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VolynReg-RedList-UA-FAUNA:096	VolynReg-RedList-UA-FAUNA:096	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:097	VolynReg-RedList-UA-FAUNA:097	Orthilia secunda (L.) House	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VolynReg-RedList-UA-FAUNA:098	VolynReg-RedList-UA-FAUNA:098	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:099	VolynReg-RedList-UA-FAUNA:099	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VolynReg-RedList-UA-FAUNA:100	VolynReg-RedList-UA-FAUNA:100	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:101	VolynReg-RedList-UA-FAUNA:101	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+VolynReg-RedList-UA-FAUNA:102	VolynReg-RedList-UA-FAUNA:102	Corydalis cava (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+VolynReg-RedList-UA-FAUNA:103	VolynReg-RedList-UA-FAUNA:103	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+VolynReg-RedList-UA-FAUNA:104	VolynReg-RedList-UA-FAUNA:104	Laserpitium latifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:105	VolynReg-RedList-UA-FAUNA:105	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VolynReg-RedList-UA-FAUNA:106	VolynReg-RedList-UA-FAUNA:106	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VolynReg-RedList-UA-FAUNA:107	VolynReg-RedList-UA-FAUNA:107	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+VolynReg-RedList-UA-FAUNA:108	VolynReg-RedList-UA-FAUNA:108	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+VolynReg-RedList-UA-FAUNA:109	VolynReg-RedList-UA-FAUNA:109	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:110	VolynReg-RedList-UA-FAUNA:110	Festuca filiformis Pourr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:111	VolynReg-RedList-UA-FAUNA:111	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+VolynReg-RedList-UA-FAUNA:112	VolynReg-RedList-UA-FAUNA:112	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:113	VolynReg-RedList-UA-FAUNA:113	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:114	VolynReg-RedList-UA-FAUNA:114	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:115	VolynReg-RedList-UA-FAUNA:115	Thesium linophyllon L.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+VolynReg-RedList-UA-FAUNA:116	VolynReg-RedList-UA-FAUNA:116	Peucedanum cervaria (L.) Lapeyr.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:117	VolynReg-RedList-UA-FAUNA:117	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+VolynReg-RedList-UA-FAUNA:118	VolynReg-RedList-UA-FAUNA:118	Aconitum variegatum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:119	VolynReg-RedList-UA-FAUNA:119	Astragalus onobrychis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:120	VolynReg-RedList-UA-FAUNA:120	Astrantia major L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:121	VolynReg-RedList-UA-FAUNA:121	Achyrophorus maculatus (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:122	VolynReg-RedList-UA-FAUNA:122	Carlina vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:123	VolynReg-RedList-UA-FAUNA:123	Centaurea phrygia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:124	VolynReg-RedList-UA-FAUNA:124	Alchemilla baltica Sam. ex Juz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:125	VolynReg-RedList-UA-FAUNA:125	Asparagus officinalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+VolynReg-RedList-UA-FAUNA:126	VolynReg-RedList-UA-FAUNA:126	Cnidium dubium (Schkuhr) Schmeil & Fitschen	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:127	VolynReg-RedList-UA-FAUNA:127	Seseli libanotis (L.) W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:128	VolynReg-RedList-UA-FAUNA:128	Lonicera xylosteum L.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+VolynReg-RedList-UA-FAUNA:129	VolynReg-RedList-UA-FAUNA:129	Ranunculus bulbosus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:130	VolynReg-RedList-UA-FAUNA:130	Ranunculus reptans L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:131	VolynReg-RedList-UA-FAUNA:131	Hypericum tetrapterum Fr.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+VolynReg-RedList-UA-FAUNA:132	VolynReg-RedList-UA-FAUNA:132	Polygala amarella Crantz	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+VolynReg-RedList-UA-FAUNA:133	VolynReg-RedList-UA-FAUNA:133	Trifolium alpestre L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:134	VolynReg-RedList-UA-FAUNA:134	Trifolium montanum L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:135	VolynReg-RedList-UA-FAUNA:135	Festuca polesica Zapal.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:136	VolynReg-RedList-UA-FAUNA:136	Ceratophyllum submersum L.	Plantae	Tracheophyta	Magnoliopsida	Ceratophyllales	Ceratophyllaceae	species
+VolynReg-RedList-UA-FAUNA:137	VolynReg-RedList-UA-FAUNA:137	Bupleurum falcatum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:138	VolynReg-RedList-UA-FAUNA:138	Gypsophila paniculata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VolynReg-RedList-UA-FAUNA:139	VolynReg-RedList-UA-FAUNA:139	Pyrethrum corymbosum (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:140	VolynReg-RedList-UA-FAUNA:140	Euphorbia angulata Jacq.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+VolynReg-RedList-UA-FAUNA:141	VolynReg-RedList-UA-FAUNA:141	Luzula sylvatica (Huds.) Gaudin	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+VolynReg-RedList-UA-FAUNA:142	VolynReg-RedList-UA-FAUNA:142	Rubus hirtus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:143	VolynReg-RedList-UA-FAUNA:143	Carex flacca Schreb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:144	VolynReg-RedList-UA-FAUNA:144	Potamogeton praelongus Wulfen	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+VolynReg-RedList-UA-FAUNA:145	VolynReg-RedList-UA-FAUNA:145	Anthemis subtinctoria Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:146	VolynReg-RedList-UA-FAUNA:146	Thalictrum aquilegiifolium L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:147	VolynReg-RedList-UA-FAUNA:147	Juncus capitatus Weigel	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+VolynReg-RedList-UA-FAUNA:148	VolynReg-RedList-UA-FAUNA:148	Crepis paludosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:149	VolynReg-RedList-UA-FAUNA:149	Aruncus dioicus (Walter) Fernald	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:150	VolynReg-RedList-UA-FAUNA:150	Teesdalia nudicaulis (L.) W.T.Aiton	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VolynReg-RedList-UA-FAUNA:151	VolynReg-RedList-UA-FAUNA:151	Phleum phleoides (L.) H.Karst.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:152	VolynReg-RedList-UA-FAUNA:152	Allium montanum F.W.Schmidt	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+VolynReg-RedList-UA-FAUNA:153	VolynReg-RedList-UA-FAUNA:153	Spergula morisonii Boreau	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VolynReg-RedList-UA-FAUNA:154	VolynReg-RedList-UA-FAUNA:154	Orobanche lutea Baumg.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+VolynReg-RedList-UA-FAUNA:155	VolynReg-RedList-UA-FAUNA:155	Batrachium aquatile (L.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:156	VolynReg-RedList-UA-FAUNA:156	Quercus petraea (Matt.) Liebl.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+VolynReg-RedList-UA-FAUNA:157	VolynReg-RedList-UA-FAUNA:157	Koeleria grandis S.Watson	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:158	VolynReg-RedList-UA-FAUNA:158	Gypsophila fastigiata L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VolynReg-RedList-UA-FAUNA:159	VolynReg-RedList-UA-FAUNA:159	Saxifraga tridactylites L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+VolynReg-RedList-UA-FAUNA:160	VolynReg-RedList-UA-FAUNA:160	Eryngium campestre L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:161	VolynReg-RedList-UA-FAUNA:161	Cirsium pannonicum (L.fil.) Link	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:162	VolynReg-RedList-UA-FAUNA:162	Potamogeton pusillus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+VolynReg-RedList-UA-FAUNA:163	VolynReg-RedList-UA-FAUNA:163	Juncus atratus Krock.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+VolynReg-RedList-UA-FAUNA:164	VolynReg-RedList-UA-FAUNA:164	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:165	VolynReg-RedList-UA-FAUNA:165	Viola stagnina Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+VolynReg-RedList-UA-FAUNA:166	VolynReg-RedList-UA-FAUNA:166	Stachys recta L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VolynReg-RedList-UA-FAUNA:167	VolynReg-RedList-UA-FAUNA:167	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+VolynReg-RedList-UA-FAUNA:168	VolynReg-RedList-UA-FAUNA:168	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+VolynReg-RedList-UA-FAUNA:169	VolynReg-RedList-UA-FAUNA:169	Armeria vulgaris Willd.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+VolynReg-RedList-UA-FAUNA:170	VolynReg-RedList-UA-FAUNA:170	Crepis mollis (Jacq.) Asch.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:171	VolynReg-RedList-UA-FAUNA:171	Festuca psammophila (Hack. ex Celak.) Fritsch	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:172	VolynReg-RedList-UA-FAUNA:172	Lerchenfeldia flexuosa (L.) Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:173	VolynReg-RedList-UA-FAUNA:173	Najas major All.	Plantae	Tracheophyta	Liliopsida	Alismatales	Hydrocharitaceae	species
+VolynReg-RedList-UA-FAUNA:174	VolynReg-RedList-UA-FAUNA:174	Aposeris foetida (L.) Less.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:175	VolynReg-RedList-UA-FAUNA:175	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+VolynReg-RedList-UA-FAUNA:176	VolynReg-RedList-UA-FAUNA:176	Hypericum humifusum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+VolynReg-RedList-UA-FAUNA:177	VolynReg-RedList-UA-FAUNA:177	Chamaecytisus ratisbonensis (Schaeff.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:178	VolynReg-RedList-UA-FAUNA:178	Viscum austriacum Wiesb.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Viscaceae	species
+VolynReg-RedList-UA-FAUNA:179	VolynReg-RedList-UA-FAUNA:179	Carex paniculata L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:180	VolynReg-RedList-UA-FAUNA:180	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:181	VolynReg-RedList-UA-FAUNA:181	Eleocharis quinqueflora (Hartmann) O.Schwarz	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:182	VolynReg-RedList-UA-FAUNA:182	Phyteuma orbiculare L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:183	VolynReg-RedList-UA-FAUNA:183	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+VolynReg-RedList-UA-FAUNA:184	VolynReg-RedList-UA-FAUNA:184	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+VolynReg-RedList-UA-FAUNA:185	VolynReg-RedList-UA-FAUNA:185	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+VolynReg-RedList-UA-FAUNA:186	VolynReg-RedList-UA-FAUNA:186	Campanula sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:187	VolynReg-RedList-UA-FAUNA:187	Verbascum phoeniceum L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+VolynReg-RedList-UA-FAUNA:188	VolynReg-RedList-UA-FAUNA:188	Senecio paludosus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:189	VolynReg-RedList-UA-FAUNA:189	Primula elatior (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+VolynReg-RedList-UA-FAUNA:190	VolynReg-RedList-UA-FAUNA:190	Hedera helix L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae	species
+VolynReg-RedList-UA-FAUNA:191	VolynReg-RedList-UA-FAUNA:191	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+VolynReg-RedList-UA-FAUNA:192	VolynReg-RedList-UA-FAUNA:192	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+VolynReg-RedList-UA-FAUNA:193	VolynReg-RedList-UA-FAUNA:193	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+VolynReg-RedList-UA-FAUNA:194	VolynReg-RedList-UA-FAUNA:194	Dianthus carthusianorum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VolynReg-RedList-UA-FAUNA:195	VolynReg-RedList-UA-FAUNA:195	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+VolynReg-RedList-UA-FAUNA:196	VolynReg-RedList-UA-FAUNA:196	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:197	VolynReg-RedList-UA-FAUNA:197	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:198	VolynReg-RedList-UA-FAUNA:198	Hepatica nobilis Schreb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:199	VolynReg-RedList-UA-FAUNA:199	Isopyrum thalictroides L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+VolynReg-RedList-UA-FAUNA:200	VolynReg-RedList-UA-FAUNA:200	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:201	VolynReg-RedList-UA-FAUNA:201	Dentaria glandulosa Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+VolynReg-RedList-UA-FAUNA:202	VolynReg-RedList-UA-FAUNA:202	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+VolynReg-RedList-UA-FAUNA:203	VolynReg-RedList-UA-FAUNA:203	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+VolynReg-RedList-UA-FAUNA:204	VolynReg-RedList-UA-FAUNA:204	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:205	VolynReg-RedList-UA-FAUNA:205	Carex pilulifera L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:206	VolynReg-RedList-UA-FAUNA:206	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:207	VolynReg-RedList-UA-FAUNA:207	Juncus filiformis L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+VolynReg-RedList-UA-FAUNA:208	VolynReg-RedList-UA-FAUNA:208	Helianthemum ovatum (Viv.) Dunal	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+VolynReg-RedList-UA-FAUNA:209	VolynReg-RedList-UA-FAUNA:209	Phyteuma spicatum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+VolynReg-RedList-UA-FAUNA:210	VolynReg-RedList-UA-FAUNA:210	Zannichellia palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+VolynReg-RedList-UA-FAUNA:211	VolynReg-RedList-UA-FAUNA:211	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VolynReg-RedList-UA-FAUNA:212	VolynReg-RedList-UA-FAUNA:212	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VolynReg-RedList-UA-FAUNA:213	VolynReg-RedList-UA-FAUNA:213	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VolynReg-RedList-UA-FAUNA:214	VolynReg-RedList-UA-FAUNA:214	Equisetum pratense Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+VolynReg-RedList-UA-FAUNA:215	VolynReg-RedList-UA-FAUNA:215	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+VolynReg-RedList-UA-FAUNA:216	VolynReg-RedList-UA-FAUNA:216	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+VolynReg-RedList-UA-FAUNA:217	VolynReg-RedList-UA-FAUNA:217	Arnoseris minima (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:218	VolynReg-RedList-UA-FAUNA:218	Astragalus cicer L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:219	VolynReg-RedList-UA-FAUNA:219	Ulmus suberosa Moench	Plantae	Tracheophyta	Magnoliopsida	Rosales	Ulmaceae	species
+VolynReg-RedList-UA-FAUNA:220	VolynReg-RedList-UA-FAUNA:220	Lithospermum officinale L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+VolynReg-RedList-UA-FAUNA:221	VolynReg-RedList-UA-FAUNA:221	Vicia tenuifolia Roth	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+VolynReg-RedList-UA-FAUNA:222	VolynReg-RedList-UA-FAUNA:222	Senecio arcticus Rupr.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:223	VolynReg-RedList-UA-FAUNA:223	Acer pseudoplatanus L.	Plantae	Tracheophyta	Magnoliopsida	Sapindales	Sapindaceae	species
+VolynReg-RedList-UA-FAUNA:224	VolynReg-RedList-UA-FAUNA:224	Schoenoplectus pungens (Vahl) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:225	VolynReg-RedList-UA-FAUNA:225	Schoenoplectus setaceus (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:226	VolynReg-RedList-UA-FAUNA:226	Eryngium planum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:227	VolynReg-RedList-UA-FAUNA:227	Carex colchica J.Gay	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+VolynReg-RedList-UA-FAUNA:228	VolynReg-RedList-UA-FAUNA:228	Melampyrum arvense L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+VolynReg-RedList-UA-FAUNA:229	VolynReg-RedList-UA-FAUNA:229	Falcaria vulgaris Bernh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+VolynReg-RedList-UA-FAUNA:230	VolynReg-RedList-UA-FAUNA:230	Fragaria viridis Duchesne	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:231	VolynReg-RedList-UA-FAUNA:231	Allium vineale L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+VolynReg-RedList-UA-FAUNA:232	VolynReg-RedList-UA-FAUNA:232	Circaea intermedia Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+VolynReg-RedList-UA-FAUNA:233	VolynReg-RedList-UA-FAUNA:233	Hierochloe repens (Host) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+VolynReg-RedList-UA-FAUNA:234	VolynReg-RedList-UA-FAUNA:234	Ptarmica salicifolia (Besser) Serg.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+VolynReg-RedList-UA-FAUNA:235	VolynReg-RedList-UA-FAUNA:235	Rosa mollis Christ	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+VolynReg-RedList-UA-FAUNA:236	VolynReg-RedList-UA-FAUNA:236	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

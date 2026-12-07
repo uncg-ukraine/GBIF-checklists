@@ -1,0 +1,103 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+ChernihivReg-RedList-UA-FAUNA:001	ChernihivReg-RedList-UA-FAUNA:001	Juniperus communis L.	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae	species
+ChernihivReg-RedList-UA-FAUNA:002	ChernihivReg-RedList-UA-FAUNA:002	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+ChernihivReg-RedList-UA-FAUNA:003	ChernihivReg-RedList-UA-FAUNA:003	Angelica palustris (Besser) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ChernihivReg-RedList-UA-FAUNA:004	ChernihivReg-RedList-UA-FAUNA:004	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:005	ChernihivReg-RedList-UA-FAUNA:005	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernihivReg-RedList-UA-FAUNA:006	ChernihivReg-RedList-UA-FAUNA:006	Vinca minor L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Apocynaceae	species
+ChernihivReg-RedList-UA-FAUNA:007	ChernihivReg-RedList-UA-FAUNA:007	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+ChernihivReg-RedList-UA-FAUNA:008	ChernihivReg-RedList-UA-FAUNA:008	Valeriana exaltata J.C.Mikan	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+ChernihivReg-RedList-UA-FAUNA:009	ChernihivReg-RedList-UA-FAUNA:009	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:010	ChernihivReg-RedList-UA-FAUNA:010	Centaurium pulchellum (Sw.) Druce	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernihivReg-RedList-UA-FAUNA:011	ChernihivReg-RedList-UA-FAUNA:011	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ChernihivReg-RedList-UA-FAUNA:012	ChernihivReg-RedList-UA-FAUNA:012	Psephellus sumensis (Kalen.) Greuter	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:013	ChernihivReg-RedList-UA-FAUNA:013	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ChernihivReg-RedList-UA-FAUNA:014	ChernihivReg-RedList-UA-FAUNA:014	Pyrola minor L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:015	ChernihivReg-RedList-UA-FAUNA:015	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernihivReg-RedList-UA-FAUNA:016	ChernihivReg-RedList-UA-FAUNA:016	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:017	ChernihivReg-RedList-UA-FAUNA:017	Hypericum montanum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Hypericaceae	species
+ChernihivReg-RedList-UA-FAUNA:018	ChernihivReg-RedList-UA-FAUNA:018	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:019	ChernihivReg-RedList-UA-FAUNA:019	Dentaria bulbifera L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ChernihivReg-RedList-UA-FAUNA:020	ChernihivReg-RedList-UA-FAUNA:020	Dentaria quinquefolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ChernihivReg-RedList-UA-FAUNA:021	ChernihivReg-RedList-UA-FAUNA:021	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+ChernihivReg-RedList-UA-FAUNA:022	ChernihivReg-RedList-UA-FAUNA:022	Tragopogon ucrainicus Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:023	ChernihivReg-RedList-UA-FAUNA:023	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernihivReg-RedList-UA-FAUNA:024	ChernihivReg-RedList-UA-FAUNA:024	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ChernihivReg-RedList-UA-FAUNA:025	ChernihivReg-RedList-UA-FAUNA:025	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ChernihivReg-RedList-UA-FAUNA:026	ChernihivReg-RedList-UA-FAUNA:026	Pulmonaria mollis Wulfen ex Hornem.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ChernihivReg-RedList-UA-FAUNA:027	ChernihivReg-RedList-UA-FAUNA:027	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ChernihivReg-RedList-UA-FAUNA:028	ChernihivReg-RedList-UA-FAUNA:028	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ChernihivReg-RedList-UA-FAUNA:029	ChernihivReg-RedList-UA-FAUNA:029	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:030	ChernihivReg-RedList-UA-FAUNA:030	Sedum purpureum (L.) Schult.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ChernihivReg-RedList-UA-FAUNA:031	ChernihivReg-RedList-UA-FAUNA:031	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+ChernihivReg-RedList-UA-FAUNA:032	ChernihivReg-RedList-UA-FAUNA:032	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernihivReg-RedList-UA-FAUNA:033	ChernihivReg-RedList-UA-FAUNA:033	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernihivReg-RedList-UA-FAUNA:034	ChernihivReg-RedList-UA-FAUNA:034	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ChernihivReg-RedList-UA-FAUNA:035	ChernihivReg-RedList-UA-FAUNA:035	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+ChernihivReg-RedList-UA-FAUNA:036	ChernihivReg-RedList-UA-FAUNA:036	Eriophorum vaginatum L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:037	ChernihivReg-RedList-UA-FAUNA:037	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+ChernihivReg-RedList-UA-FAUNA:038	ChernihivReg-RedList-UA-FAUNA:038	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+ChernihivReg-RedList-UA-FAUNA:039	ChernihivReg-RedList-UA-FAUNA:039	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+ChernihivReg-RedList-UA-FAUNA:040	ChernihivReg-RedList-UA-FAUNA:040	Fragaria moschata Duchesne	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernihivReg-RedList-UA-FAUNA:041	ChernihivReg-RedList-UA-FAUNA:041	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ChernihivReg-RedList-UA-FAUNA:042	ChernihivReg-RedList-UA-FAUNA:042	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernihivReg-RedList-UA-FAUNA:043	ChernihivReg-RedList-UA-FAUNA:043	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernihivReg-RedList-UA-FAUNA:044	ChernihivReg-RedList-UA-FAUNA:044	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+ChernihivReg-RedList-UA-FAUNA:045	ChernihivReg-RedList-UA-FAUNA:045	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:046	ChernihivReg-RedList-UA-FAUNA:046	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ChernihivReg-RedList-UA-FAUNA:047	ChernihivReg-RedList-UA-FAUNA:047	Rumex ucranicus Fisch.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+ChernihivReg-RedList-UA-FAUNA:048	ChernihivReg-RedList-UA-FAUNA:048	Aconitum lasiostomum Rchb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernihivReg-RedList-UA-FAUNA:049	ChernihivReg-RedList-UA-FAUNA:049	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernihivReg-RedList-UA-FAUNA:050	ChernihivReg-RedList-UA-FAUNA:050	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:051	ChernihivReg-RedList-UA-FAUNA:051	Anemone nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernihivReg-RedList-UA-FAUNA:052	ChernihivReg-RedList-UA-FAUNA:052	Ledum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:053	ChernihivReg-RedList-UA-FAUNA:053	Salix vinogradovii A.K.Skvortsov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+ChernihivReg-RedList-UA-FAUNA:054	ChernihivReg-RedList-UA-FAUNA:054	Hippuris lanceolata Retz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ChernihivReg-RedList-UA-FAUNA:055	ChernihivReg-RedList-UA-FAUNA:055	Dianthus fischeri Spreng.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ChernihivReg-RedList-UA-FAUNA:056	ChernihivReg-RedList-UA-FAUNA:056	Campanula latifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernihivReg-RedList-UA-FAUNA:057	ChernihivReg-RedList-UA-FAUNA:057	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ChernihivReg-RedList-UA-FAUNA:058	ChernihivReg-RedList-UA-FAUNA:058	Centaurium erythraea Rafn	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ChernihivReg-RedList-UA-FAUNA:059	ChernihivReg-RedList-UA-FAUNA:059	Eremogone saxatilis (L.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ChernihivReg-RedList-UA-FAUNA:060	ChernihivReg-RedList-UA-FAUNA:060	Urtica kioviensis Rogow.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+ChernihivReg-RedList-UA-FAUNA:061	ChernihivReg-RedList-UA-FAUNA:061	Thesium linophyllon L.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+ChernihivReg-RedList-UA-FAUNA:062	ChernihivReg-RedList-UA-FAUNA:062	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ChernihivReg-RedList-UA-FAUNA:063	ChernihivReg-RedList-UA-FAUNA:063	Carex montana L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:064	ChernihivReg-RedList-UA-FAUNA:064	Carex juncella (Fr.) Th.Fr.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:065	ChernihivReg-RedList-UA-FAUNA:065	Carex brizoides L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:066	ChernihivReg-RedList-UA-FAUNA:066	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ChernihivReg-RedList-UA-FAUNA:067	ChernihivReg-RedList-UA-FAUNA:067	Corydalis intermedia (L.) Merat	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+ChernihivReg-RedList-UA-FAUNA:068	ChernihivReg-RedList-UA-FAUNA:068	Prunus spinosa L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernihivReg-RedList-UA-FAUNA:069	ChernihivReg-RedList-UA-FAUNA:069	Peucedanum cervaria (L.) Lapeyr.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ChernihivReg-RedList-UA-FAUNA:070	ChernihivReg-RedList-UA-FAUNA:070	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ChernihivReg-RedList-UA-FAUNA:071	ChernihivReg-RedList-UA-FAUNA:071	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+ChernihivReg-RedList-UA-FAUNA:072	ChernihivReg-RedList-UA-FAUNA:072	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ChernihivReg-RedList-UA-FAUNA:073	ChernihivReg-RedList-UA-FAUNA:073	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:074	ChernihivReg-RedList-UA-FAUNA:074	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+ChernihivReg-RedList-UA-FAUNA:075	ChernihivReg-RedList-UA-FAUNA:075	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:076	ChernihivReg-RedList-UA-FAUNA:076	Scolochloa festucacea (Willd.) Link	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ChernihivReg-RedList-UA-FAUNA:077	ChernihivReg-RedList-UA-FAUNA:077	Viola persicifolia Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ChernihivReg-RedList-UA-FAUNA:078	ChernihivReg-RedList-UA-FAUNA:078	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ChernihivReg-RedList-UA-FAUNA:079	ChernihivReg-RedList-UA-FAUNA:079	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+ChernihivReg-RedList-UA-FAUNA:080	ChernihivReg-RedList-UA-FAUNA:080	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:081	ChernihivReg-RedList-UA-FAUNA:081	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:082	ChernihivReg-RedList-UA-FAUNA:082	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ChernihivReg-RedList-UA-FAUNA:083	ChernihivReg-RedList-UA-FAUNA:083	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:084	ChernihivReg-RedList-UA-FAUNA:084	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+ChernihivReg-RedList-UA-FAUNA:085	ChernihivReg-RedList-UA-FAUNA:085	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ChernihivReg-RedList-UA-FAUNA:086	ChernihivReg-RedList-UA-FAUNA:086	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ChernihivReg-RedList-UA-FAUNA:087	ChernihivReg-RedList-UA-FAUNA:087	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ChernihivReg-RedList-UA-FAUNA:088	ChernihivReg-RedList-UA-FAUNA:088	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:089	ChernihivReg-RedList-UA-FAUNA:089	Hepatica nobilis Schreb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ChernihivReg-RedList-UA-FAUNA:090	ChernihivReg-RedList-UA-FAUNA:090	Campanula bononiensis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernihivReg-RedList-UA-FAUNA:091	ChernihivReg-RedList-UA-FAUNA:091	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ChernihivReg-RedList-UA-FAUNA:092	ChernihivReg-RedList-UA-FAUNA:092	Phlomoides tuberosa (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ChernihivReg-RedList-UA-FAUNA:093	ChernihivReg-RedList-UA-FAUNA:093	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ChernihivReg-RedList-UA-FAUNA:094	ChernihivReg-RedList-UA-FAUNA:094	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ChernihivReg-RedList-UA-FAUNA:095	ChernihivReg-RedList-UA-FAUNA:095	Helianthemum ovatum (Viv.) Dunal	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+ChernihivReg-RedList-UA-FAUNA:096	ChernihivReg-RedList-UA-FAUNA:096	Dryopteris dilatata (Hoffm.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:097	ChernihivReg-RedList-UA-FAUNA:097	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+ChernihivReg-RedList-UA-FAUNA:098	ChernihivReg-RedList-UA-FAUNA:098	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+ChernihivReg-RedList-UA-FAUNA:099	ChernihivReg-RedList-UA-FAUNA:099	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ChernihivReg-RedList-UA-FAUNA:100	ChernihivReg-RedList-UA-FAUNA:100	Pteridium aquilinum (L.) Kuhn	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dennstaedtiaceae	species
+ChernihivReg-RedList-UA-FAUNA:101	ChernihivReg-RedList-UA-FAUNA:101	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+ChernihivReg-RedList-UA-FAUNA:102	ChernihivReg-RedList-UA-FAUNA:102	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

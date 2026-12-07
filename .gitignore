@@ -1,0 +1,25 @@
+# OS and editor metadata and temporary files
+.DS_Store
+.vscode/
+.idea/
+
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+*.Rcheck/
+*.Rout
+*~

@@ -1,0 +1,858 @@
+id	taxonID	scientificName	kingdom	phylum	class	genus	taxonRank
+RDB-UA-Algae-Plants-Fungi:001	RDB-UA-Algae-Plants-Fungi:001	Cladostephus hirsutus (L.) C.-F. Boudouresque & M.Perret-Boudouresque	Chromista	Ochrophyta	Phaeophyceae	Cladostephus	species
+RDB-UA-Algae-Plants-Fungi:002	RDB-UA-Algae-Plants-Fungi:002	Dictyota dichotoma (Huds.) J.V. Lamour.	Chromista	Ochrophyta	Phaeophyceae	Dictyota	species
+RDB-UA-Algae-Plants-Fungi:003	RDB-UA-Algae-Plants-Fungi:003	Ectocarpus siliculosus (Dillw.) Lyngb. var. hiemalis (P.Crouan & H.Crouan ex Kjellman) Gallardo  (Crouan ex Kjellm.) Gallardo	Chromista	Ochrophyta	Phaeophyceae	Ectocarpus	varietas
+RDB-UA-Algae-Plants-Fungi:004	RDB-UA-Algae-Plants-Fungi:004	Halopteris scoparia (L.) Sauv	Chromista	Ochrophyta	Phaeophyceae	Halopteris	species
+RDB-UA-Algae-Plants-Fungi:005	RDB-UA-Algae-Plants-Fungi:005	Planosiphon zosterifolius (Reinke) McDevit & G.W.Saunders	Chromista	Ochrophyta	Phaeophyceae	Planosiphon	species
+RDB-UA-Algae-Plants-Fungi:006	RDB-UA-Algae-Plants-Fungi:006	Punctaria latifolia Grev.	Chromista	Ochrophyta	Phaeophyceae	Punctaria	species
+RDB-UA-Algae-Plants-Fungi:007	RDB-UA-Algae-Plants-Fungi:007	Punctaria tenuissima (C. Agardh) Grev.	Chromista	Ochrophyta	Phaeophyceae	Punctaria	species
+RDB-UA-Algae-Plants-Fungi:008	RDB-UA-Algae-Plants-Fungi:008	Pylaiella littoralis (L.) Kjellm.	Chromista	Ochrophyta	Phaeophyceae	Pylaiella	species
+RDB-UA-Algae-Plants-Fungi:009	RDB-UA-Algae-Plants-Fungi:009	Spermatochnus paradoxus (Roth) Kutz.	Chromista	Ochrophyta	Phaeophyceae	Spermatochnus	species
+RDB-UA-Algae-Plants-Fungi:010	RDB-UA-Algae-Plants-Fungi:010	Sphacelaria nana Nageli ex Kutz.	Chromista	Ochrophyta	Phaeophyceae	Sphacelaria	species
+RDB-UA-Algae-Plants-Fungi:011	RDB-UA-Algae-Plants-Fungi:011	Stilophora tenella (Esper) P.C. Silva	Chromista	Ochrophyta	Phaeophyceae	Stilophora	species
+RDB-UA-Algae-Plants-Fungi:012	RDB-UA-Algae-Plants-Fungi:012	Vaucheria litorea Hoffm.-Bang. & C. Agardh	Chromista	Ochrophyta	Xanthophyceae	Vaucheria	species
+RDB-UA-Algae-Plants-Fungi:013	RDB-UA-Algae-Plants-Fungi:013	Roccella phycopsis (Ach.) Ach.	Fungi	Ascomycota	Arthoniomycetes	Roccella	species
+RDB-UA-Algae-Plants-Fungi:014	RDB-UA-Algae-Plants-Fungi:014	Psoroglaena biatorella (Arnold) Lucking & Serus.	Fungi	Ascomycota	Eurotiomycetes	Psoroglaena	species
+RDB-UA-Algae-Plants-Fungi:015	RDB-UA-Algae-Plants-Fungi:015	Agrestia hispida (Mereschk.) Hale & W. Culb.	Fungi	Ascomycota	Lecanoromycetes	Agrestia	species
+RDB-UA-Algae-Plants-Fungi:016	RDB-UA-Algae-Plants-Fungi:016	Agrestia zerovii S. Y. Kondr., A. B. Gromakova & Khodos.	Fungi	Ascomycota	Lecanoromycetes	Agrestia	species
+RDB-UA-Algae-Plants-Fungi:017	RDB-UA-Algae-Plants-Fungi:017	Alectoria sarmentosa (Ach.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Alectoria	species
+RDB-UA-Algae-Plants-Fungi:018	RDB-UA-Algae-Plants-Fungi:018	Allocetraria madreporiformis (Ach.) Karnefelt & A. Thell	Fungi	Ascomycota	Lecanoromycetes	Allocetraria	species
+RDB-UA-Algae-Plants-Fungi:019	RDB-UA-Algae-Plants-Fungi:019	Allocetraria oakesiana (Tuck.) Randlane & Thell	Fungi	Ascomycota	Lecanoromycetes	Allocetraria	species
+RDB-UA-Algae-Plants-Fungi:020	RDB-UA-Algae-Plants-Fungi:020	Aspicilia fruticulosa (Eversm.) Flagey	Fungi	Ascomycota	Lecanoromycetes	Aspicilia	species
+RDB-UA-Algae-Plants-Fungi:021	RDB-UA-Algae-Plants-Fungi:021	Circinaria fruticulosa (Eversm.) Sohrabi	Fungi	Ascomycota	Lecanoromycetes	Circinaria	species
+RDB-UA-Algae-Plants-Fungi:022	RDB-UA-Algae-Plants-Fungi:022	Circinaria gyrosa Sohrabi, Sipman, V. John & V.J. Rico	Fungi	Ascomycota	Lecanoromycetes	Circinaria	species
+RDB-UA-Algae-Plants-Fungi:023	RDB-UA-Algae-Plants-Fungi:023	Cladonia stellaris (Opiz.) Pouzar & Vezda	Fungi	Ascomycota	Lecanoromycetes	Cladonia	species
+RDB-UA-Algae-Plants-Fungi:024	RDB-UA-Algae-Plants-Fungi:024	Dolichousnea longissima (Ach.) Articus	Fungi	Ascomycota	Lecanoromycetes	Dolichousnea	species
+RDB-UA-Algae-Plants-Fungi:025	RDB-UA-Algae-Plants-Fungi:025	Fulgensia desertorum (Tomin) Poelt	Fungi	Ascomycota	Lecanoromycetes	Fulgensia	species
+RDB-UA-Algae-Plants-Fungi:026	RDB-UA-Algae-Plants-Fungi:026	Gyalecta herculina (Rehm) Baloch, Lumbsch & Wedin	Fungi	Ascomycota	Lecanoromycetes	Gyalecta	species
+RDB-UA-Algae-Plants-Fungi:027	RDB-UA-Algae-Plants-Fungi:027	Gyalecta truncigena (Ach.) Hepp	Fungi	Ascomycota	Lecanoromycetes	Gyalecta	species
+RDB-UA-Algae-Plants-Fungi:028	RDB-UA-Algae-Plants-Fungi:028	Gyalecta ulmi (Sw.) Zahlnr. in Engler.	Fungi	Ascomycota	Lecanoromycetes	Gyalecta	species
+RDB-UA-Algae-Plants-Fungi:029	RDB-UA-Algae-Plants-Fungi:029	Heterodermia speciosa (Wulf.) Trev.	Fungi	Ascomycota	Lecanoromycetes	Heterodermia	species
+RDB-UA-Algae-Plants-Fungi:030	RDB-UA-Algae-Plants-Fungi:030	Hypotrachina revoluta (Florke)	Fungi	Ascomycota	Lecanoromycetes	Hypotrachina	species
+RDB-UA-Algae-Plants-Fungi:031	RDB-UA-Algae-Plants-Fungi:031	Lasallia pustulata (L.) Merat	Fungi	Ascomycota	Lecanoromycetes	Lasallia	species
+RDB-UA-Algae-Plants-Fungi:032	RDB-UA-Algae-Plants-Fungi:032	Lasallia rossica Dombr.	Fungi	Ascomycota	Lecanoromycetes	Lasallia	species
+RDB-UA-Algae-Plants-Fungi:033	RDB-UA-Algae-Plants-Fungi:033	Leptogium saturninum (Dicks.) Nyl.	Fungi	Ascomycota	Lecanoromycetes	Leptogium	species
+RDB-UA-Algae-Plants-Fungi:034	RDB-UA-Algae-Plants-Fungi:034	Lethariella intricata (Moris) Krog	Fungi	Ascomycota	Lecanoromycetes	Lethariella	species
+RDB-UA-Algae-Plants-Fungi:035	RDB-UA-Algae-Plants-Fungi:035	Lobaria pulmonaria (L.) Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Lobaria	species
+RDB-UA-Algae-Plants-Fungi:036	RDB-UA-Algae-Plants-Fungi:036	Melanohalea elegantula (Zahlbr.) O. Blanco & Al.	Fungi	Ascomycota	Lecanoromycetes	Melanohalea	species
+RDB-UA-Algae-Plants-Fungi:037	RDB-UA-Algae-Plants-Fungi:037	Nephroma parile Ach.	Fungi	Ascomycota	Lecanoromycetes	Nephroma	species
+RDB-UA-Algae-Plants-Fungi:038	RDB-UA-Algae-Plants-Fungi:038	Nephroma resupinatum (L.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Nephroma	species
+RDB-UA-Algae-Plants-Fungi:039	RDB-UA-Algae-Plants-Fungi:039	Pannaria conoplea (Pers.) Bory	Fungi	Ascomycota	Lecanoromycetes	Pannaria	species
+RDB-UA-Algae-Plants-Fungi:040	RDB-UA-Algae-Plants-Fungi:040	Parmeliella triptophylla (Ach.) Mull. Arg.	Fungi	Ascomycota	Lecanoromycetes	Parmeliella	species
+RDB-UA-Algae-Plants-Fungi:041	RDB-UA-Algae-Plants-Fungi:041	Parmotrema perlatum (Huds.) M. Choisy	Fungi	Ascomycota	Lecanoromycetes	Parmotrema	species
+RDB-UA-Algae-Plants-Fungi:042	RDB-UA-Algae-Plants-Fungi:042	Polyzosia reuteri (Schaer.) S.Y. Kondr., L. Lokos & Farkas	Fungi	Ascomycota	Lecanoromycetes	Polyzosia	species
+RDB-UA-Algae-Plants-Fungi:043	RDB-UA-Algae-Plants-Fungi:043	Psora decipiens (Hedw.) Hoffm.	Fungi	Ascomycota	Lecanoromycetes	Psora	species
+RDB-UA-Algae-Plants-Fungi:044	RDB-UA-Algae-Plants-Fungi:044	Ramalina canariensis J. Steiner	Fungi	Ascomycota	Lecanoromycetes	Ramalina	species
+RDB-UA-Algae-Plants-Fungi:045	RDB-UA-Algae-Plants-Fungi:045	Ramalina lacera (With.) J.R. Laundon	Fungi	Ascomycota	Lecanoromycetes	Ramalina	species
+RDB-UA-Algae-Plants-Fungi:046	RDB-UA-Algae-Plants-Fungi:046	Ramalina pontica Vezda	Fungi	Ascomycota	Lecanoromycetes	Ramalina	species
+RDB-UA-Algae-Plants-Fungi:047	RDB-UA-Algae-Plants-Fungi:047	Ricasolia amplissima (Scop.) De Not.	Fungi	Ascomycota	Lecanoromycetes	Ricasolia	species
+RDB-UA-Algae-Plants-Fungi:048	RDB-UA-Algae-Plants-Fungi:048	Rusavskia digitata (S. Kondr.) S. Kondr. & Karnef.	Fungi	Ascomycota	Lecanoromycetes	Rusavskia	species
+RDB-UA-Algae-Plants-Fungi:049	RDB-UA-Algae-Plants-Fungi:049	Scytinium imbricatum (P.M.Jorg.) Otalora, P.M.Jorg. & Wedin	Fungi	Ascomycota	Lecanoromycetes	Scytinium	species
+RDB-UA-Algae-Plants-Fungi:050	RDB-UA-Algae-Plants-Fungi:050	Scytinium schraderi (Ach.) Otalora, P.M.Jorg. & Wedin	Fungi	Ascomycota	Lecanoromycetes	Scytinium	species
+RDB-UA-Algae-Plants-Fungi:051	RDB-UA-Algae-Plants-Fungi:051	Seirophora contortuplicata (Ach.) Froden	Fungi	Ascomycota	Lecanoromycetes	Seirophora	species
+RDB-UA-Algae-Plants-Fungi:052	RDB-UA-Algae-Plants-Fungi:052	Seirophora lacunosa (Rupr) Froden	Fungi	Ascomycota	Lecanoromycetes	Seirophora	species
+RDB-UA-Algae-Plants-Fungi:053	RDB-UA-Algae-Plants-Fungi:053	Solorina bispora (L.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Solorina	species
+RDB-UA-Algae-Plants-Fungi:054	RDB-UA-Algae-Plants-Fungi:054	Solorina saccata (L.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Solorina	species
+RDB-UA-Algae-Plants-Fungi:055	RDB-UA-Algae-Plants-Fungi:055	Squamarina cartilaginea (With.) P. James	Fungi	Ascomycota	Lecanoromycetes	Squamarina	species
+RDB-UA-Algae-Plants-Fungi:056	RDB-UA-Algae-Plants-Fungi:056	Squamarina lentigera (G. H. Weber) Poelt	Fungi	Ascomycota	Lecanoromycetes	Squamarina	species
+RDB-UA-Algae-Plants-Fungi:057	RDB-UA-Algae-Plants-Fungi:057	Squamarina periculosa (Duf.) Poelt	Fungi	Ascomycota	Lecanoromycetes	Squamarina	species
+RDB-UA-Algae-Plants-Fungi:058	RDB-UA-Algae-Plants-Fungi:058	Sticta fuliginosa (Dics.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Sticta	species
+RDB-UA-Algae-Plants-Fungi:059	RDB-UA-Algae-Plants-Fungi:059	Sticta sylvatica (Huds.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Sticta	species
+RDB-UA-Algae-Plants-Fungi:060	RDB-UA-Algae-Plants-Fungi:060	Thamnolia vermicularis (Sw.) Axh. ex Schaerer	Fungi	Ascomycota	Lecanoromycetes	Thamnolia	species
+RDB-UA-Algae-Plants-Fungi:061	RDB-UA-Algae-Plants-Fungi:061	Tornabea scutellifera (With.) Laund.	Fungi	Ascomycota	Lecanoromycetes	Tornabea	species
+RDB-UA-Algae-Plants-Fungi:062	RDB-UA-Algae-Plants-Fungi:062	Tuckneraria laureri (Krempelh.) Randlane & Thell	Fungi	Ascomycota	Lecanoromycetes	Tuckneraria	species
+RDB-UA-Algae-Plants-Fungi:063	RDB-UA-Algae-Plants-Fungi:063	Umbilicaria subpolyphylla Oxner	Fungi	Ascomycota	Lecanoromycetes	Umbilicaria	species
+RDB-UA-Algae-Plants-Fungi:064	RDB-UA-Algae-Plants-Fungi:064	Usnea florida (L.) Web.	Fungi	Ascomycota	Lecanoromycetes	Usnea	species
+RDB-UA-Algae-Plants-Fungi:065	RDB-UA-Algae-Plants-Fungi:065	Xanthoparmelia camtschadalis (Ach.) Hale	Fungi	Ascomycota	Lecanoromycetes	Xanthoparmelia	species
+RDB-UA-Algae-Plants-Fungi:066	RDB-UA-Algae-Plants-Fungi:066	Xanthoparmelia ryssolea (Ach.) O. Blanco & Al.	Fungi	Ascomycota	Lecanoromycetes	Xanthoparmelia	species
+RDB-UA-Algae-Plants-Fungi:067	RDB-UA-Algae-Plants-Fungi:067	Xanthoria juniperina S.Y. Kondr.	Fungi	Ascomycota	Lecanoromycetes	Xanthoria	species
+RDB-UA-Algae-Plants-Fungi:068	RDB-UA-Algae-Plants-Fungi:068	Helvella monachella (Scop.) Fr.	Fungi	Ascomycota	Pezizomycetes	Helvella	species
+RDB-UA-Algae-Plants-Fungi:069	RDB-UA-Algae-Plants-Fungi:069	Morchella crassipes (Vent.) Pers.	Fungi	Ascomycota	Pezizomycetes	Morchella	species
+RDB-UA-Algae-Plants-Fungi:070	RDB-UA-Algae-Plants-Fungi:070	Plectania melastoma (Sowerby) Fuckel	Fungi	Ascomycota	Pezizomycetes	Plectania	species
+RDB-UA-Algae-Plants-Fungi:071	RDB-UA-Algae-Plants-Fungi:071	Sarcosoma globosum (Schmidel) Rehm	Fungi	Ascomycota	Pezizomycetes	Sarcosoma	species
+RDB-UA-Algae-Plants-Fungi:072	RDB-UA-Algae-Plants-Fungi:072	Tuber aestivum Vitt.	Fungi	Ascomycota	Pezizomycetes	Tuber	species
+RDB-UA-Algae-Plants-Fungi:073	RDB-UA-Algae-Plants-Fungi:073	Poronia punctata (L.) Fr.	Fungi	Ascomycota	Sordariomycetes	Poronia	species
+RDB-UA-Algae-Plants-Fungi:074	RDB-UA-Algae-Plants-Fungi:074	Agaricus amanitaeformis Wasser	Fungi	Basidiomycota	Agaricomycetes	Agaricus	species
+RDB-UA-Algae-Plants-Fungi:075	RDB-UA-Algae-Plants-Fungi:075	Agaricus romagnesii Wasser	Fungi	Basidiomycota	Agaricomycetes	Agaricus	species
+RDB-UA-Algae-Plants-Fungi:076	RDB-UA-Algae-Plants-Fungi:076	Agaricus tabularis Peck	Fungi	Basidiomycota	Agaricomycetes	Agaricus	species
+RDB-UA-Algae-Plants-Fungi:077	RDB-UA-Algae-Plants-Fungi:077	Amanita caesarea (Scop.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Amanita	species
+RDB-UA-Algae-Plants-Fungi:078	RDB-UA-Algae-Plants-Fungi:078	Amanita solitaria (Bull.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Amanita	species
+RDB-UA-Algae-Plants-Fungi:079	RDB-UA-Algae-Plants-Fungi:079	Amylocystis lapponica (Romell) Bondartsev & Singer	Fungi	Basidiomycota	Agaricomycetes	Amylocystis	species
+RDB-UA-Algae-Plants-Fungi:080	RDB-UA-Algae-Plants-Fungi:080	Battarrea phalloides (Dicks.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Battarrea	species
+RDB-UA-Algae-Plants-Fungi:081	RDB-UA-Algae-Plants-Fungi:081	Boletus aereus Bull.	Fungi	Basidiomycota	Agaricomycetes	Boletus	species
+RDB-UA-Algae-Plants-Fungi:082	RDB-UA-Algae-Plants-Fungi:082	Bovista paludosa Lev.	Fungi	Basidiomycota	Agaricomycetes	Bovista	species
+RDB-UA-Algae-Plants-Fungi:083	RDB-UA-Algae-Plants-Fungi:083	Butyriboletus appendiculatus (Schaeff.) D. Arora & J.L. Frank	Fungi	Basidiomycota	Agaricomycetes	Butyriboletus	species
+RDB-UA-Algae-Plants-Fungi:084	RDB-UA-Algae-Plants-Fungi:084	Butyriboletus fechtneri (Velen.) Arora & J.L. Frank	Fungi	Basidiomycota	Agaricomycetes	Butyriboletus	species
+RDB-UA-Algae-Plants-Fungi:085	RDB-UA-Algae-Plants-Fungi:085	Butyriboletus fuscoroseus (Smotl.) Vizzini & Gelardi	Fungi	Basidiomycota	Agaricomycetes	Butyriboletus	species
+RDB-UA-Algae-Plants-Fungi:086	RDB-UA-Algae-Plants-Fungi:086	Butyriboletus regius (Krombh.) D. Arora & J.L. Frank	Fungi	Basidiomycota	Agaricomycetes	Butyriboletus	species
+RDB-UA-Algae-Plants-Fungi:087	RDB-UA-Algae-Plants-Fungi:087	Butyriboletus subappendiculatus (Dermek, Lazebn. & J.Veselsky) D.Arora & J.L.Frank	Fungi	Basidiomycota	Agaricomycetes	Butyriboletus	species
+RDB-UA-Algae-Plants-Fungi:088	RDB-UA-Algae-Plants-Fungi:088	Catathelasma imperiale (Fr.) Sing.	Fungi	Basidiomycota	Agaricomycetes	Catathelasma	species
+RDB-UA-Algae-Plants-Fungi:089	RDB-UA-Algae-Plants-Fungi:089	Clavariadelphus pistillaris (Fr.) Donk	Fungi	Basidiomycota	Agaricomycetes	Clavariadelphus	species
+RDB-UA-Algae-Plants-Fungi:090	RDB-UA-Algae-Plants-Fungi:090	Crepidotus macedonicus Pilat	Fungi	Basidiomycota	Agaricomycetes	Crepidotus	species
+RDB-UA-Algae-Plants-Fungi:091	RDB-UA-Algae-Plants-Fungi:091	Floccularia rickenii (Bohus) Wasser	Fungi	Basidiomycota	Agaricomycetes	Floccularia	species
+RDB-UA-Algae-Plants-Fungi:092	RDB-UA-Algae-Plants-Fungi:092	Gomphus clavatus (Pers.) Gray	Fungi	Basidiomycota	Agaricomycetes	Gomphus	species
+RDB-UA-Algae-Plants-Fungi:093	RDB-UA-Algae-Plants-Fungi:093	Grifola frondosa (Dicks.) Gray	Fungi	Basidiomycota	Agaricomycetes	Grifola	species
+RDB-UA-Algae-Plants-Fungi:094	RDB-UA-Algae-Plants-Fungi:094	Hemileccinum depilatum (Redeuilh) Sutara	Fungi	Basidiomycota	Agaricomycetes	Hemileccinum	species
+RDB-UA-Algae-Plants-Fungi:095	RDB-UA-Algae-Plants-Fungi:095	Hericium coralloides (Fr.) Gray	Fungi	Basidiomycota	Agaricomycetes	Hericium	species
+RDB-UA-Algae-Plants-Fungi:096	RDB-UA-Algae-Plants-Fungi:096	Hericium erinaceum (Fr.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Hericium	species
+RDB-UA-Algae-Plants-Fungi:097	RDB-UA-Algae-Plants-Fungi:097	Kavinia alboviridis (Morgan) Gilb. & Budington	Fungi	Basidiomycota	Agaricomycetes	Kavinia	species
+RDB-UA-Algae-Plants-Fungi:098	RDB-UA-Algae-Plants-Fungi:098	Lactarius chrysorrheus Fr.	Fungi	Basidiomycota	Agaricomycetes	Lactarius	species
+RDB-UA-Algae-Plants-Fungi:099	RDB-UA-Algae-Plants-Fungi:099	Lactarius lignyotus Fr.	Fungi	Basidiomycota	Agaricomycetes	Lactarius	species
+RDB-UA-Algae-Plants-Fungi:100	RDB-UA-Algae-Plants-Fungi:100	Lactarius sanguifluus (Paulet) Fr.	Fungi	Basidiomycota	Agaricomycetes	Lactarius	species
+RDB-UA-Algae-Plants-Fungi:101	RDB-UA-Algae-Plants-Fungi:101	Leucoagaricus macrorhizus Locq. ex Horak	Fungi	Basidiomycota	Agaricomycetes	Leucoagaricus	species
+RDB-UA-Algae-Plants-Fungi:102	RDB-UA-Algae-Plants-Fungi:102	Leucoagaricus moseri (Wasser) Wasser	Fungi	Basidiomycota	Agaricomycetes	Leucoagaricus	species
+RDB-UA-Algae-Plants-Fungi:103	RDB-UA-Algae-Plants-Fungi:103	Leucoagaricus nympharum (Kalchbr.) Bon	Fungi	Basidiomycota	Agaricomycetes	Leucoagaricus	species
+RDB-UA-Algae-Plants-Fungi:104	RDB-UA-Algae-Plants-Fungi:104	Leucocoprinus bohusii Wasser	Fungi	Basidiomycota	Agaricomycetes	Leucocoprinus	species
+RDB-UA-Algae-Plants-Fungi:105	RDB-UA-Algae-Plants-Fungi:105	Leucocortinarius bulbiger (Alb. & Schwein.) Singer	Fungi	Basidiomycota	Agaricomycetes	Leucocortinarius	species
+RDB-UA-Algae-Plants-Fungi:106	RDB-UA-Algae-Plants-Fungi:106	Lichenomphalia hudsoniana (H.S. Jenn) Redhead, Lutzoni, Moncalvo & Vilgalys	Fungi	Basidiomycota	Agaricomycetes	Lichenomphalia	species
+RDB-UA-Algae-Plants-Fungi:107	RDB-UA-Algae-Plants-Fungi:107	Limacella steppicola Zerova & S. Wasser	Fungi	Basidiomycota	Agaricomycetes	Limacella	species
+RDB-UA-Algae-Plants-Fungi:108	RDB-UA-Algae-Plants-Fungi:108	Lycoperdon mammaeforme Pers.	Fungi	Basidiomycota	Agaricomycetes	Lycoperdon	species
+RDB-UA-Algae-Plants-Fungi:109	RDB-UA-Algae-Plants-Fungi:109	Lyophyllum favrei R. Haller Aar. & R. Haller Suhr	Fungi	Basidiomycota	Agaricomycetes	Lyophyllum	species
+RDB-UA-Algae-Plants-Fungi:110	RDB-UA-Algae-Plants-Fungi:110	Montagnea radiosa (Pall.) Sebek	Fungi	Basidiomycota	Agaricomycetes	Montagnea	species
+RDB-UA-Algae-Plants-Fungi:111	RDB-UA-Algae-Plants-Fungi:111	Mutinus caninus (Huds.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Mutinus	species
+RDB-UA-Algae-Plants-Fungi:112	RDB-UA-Algae-Plants-Fungi:112	Myriostoma coliforme (Dicks.) Corda	Fungi	Basidiomycota	Agaricomycetes	Myriostoma	species
+RDB-UA-Algae-Plants-Fungi:113	RDB-UA-Algae-Plants-Fungi:113	Mythicomyces corneipes (Fr.) Redhead & A.H. Sm.	Fungi	Basidiomycota	Agaricomycetes	Mythicomyces	species
+RDB-UA-Algae-Plants-Fungi:114	RDB-UA-Algae-Plants-Fungi:114	Panaeolus desertorum (Velen. & Dvorak) E.F. Malysheva, G. Moreno, Svetash. & M. Villarreal	Fungi	Basidiomycota	Agaricomycetes	Panaeolus	species
+RDB-UA-Algae-Plants-Fungi:115	RDB-UA-Algae-Plants-Fungi:115	Paxillus zerovae Wasser	Fungi	Basidiomycota	Agaricomycetes	Paxillus	species
+RDB-UA-Algae-Plants-Fungi:116	RDB-UA-Algae-Plants-Fungi:116	Phaeolepiota aurea (Matt.) Maire	Fungi	Basidiomycota	Agaricomycetes	Phaeolepiota	species
+RDB-UA-Algae-Plants-Fungi:117	RDB-UA-Algae-Plants-Fungi:117	Phellinidium ferrugineofuscum (P.Karst.) Fiasson & Niemela	Fungi	Basidiomycota	Agaricomycetes	Phellinidium	species
+RDB-UA-Algae-Plants-Fungi:118	RDB-UA-Algae-Plants-Fungi:118	Phellorinia herculeana (Pers.) Kreisel	Fungi	Basidiomycota	Agaricomycetes	Phellorinia	species
+RDB-UA-Algae-Plants-Fungi:119	RDB-UA-Algae-Plants-Fungi:119	Phylloporus pelletieri (Lev.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Phylloporus	species
+RDB-UA-Algae-Plants-Fungi:120	RDB-UA-Algae-Plants-Fungi:120	Picipes rhizophilus (Pat.) J.L. Zhou & B.K. Cui	Fungi	Basidiomycota	Agaricomycetes	Picipes	species
+RDB-UA-Algae-Plants-Fungi:121	RDB-UA-Algae-Plants-Fungi:121	Pisolithus arhizus (Scop.) Rauschert	Fungi	Basidiomycota	Agaricomycetes	Pisolithus	species
+RDB-UA-Algae-Plants-Fungi:122	RDB-UA-Algae-Plants-Fungi:122	Polyporus umbellatus (Pers.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Polyporus	species
+RDB-UA-Algae-Plants-Fungi:123	RDB-UA-Algae-Plants-Fungi:123	Porpolomopsis calyptriformis (Berk.) Bresinsky	Fungi	Basidiomycota	Agaricomycetes	Porpolomopsis	species
+RDB-UA-Algae-Plants-Fungi:124	RDB-UA-Algae-Plants-Fungi:124	Pseudoboletus parasiticus (Bull.) Sutara	Fungi	Basidiomycota	Agaricomycetes	Pseudoboletus	species
+RDB-UA-Algae-Plants-Fungi:125	RDB-UA-Algae-Plants-Fungi:125	Rubinoboletus rubinus (W.G.Sm.) Pilat & Dermek	Fungi	Basidiomycota	Agaricomycetes	Rubinoboletus	species
+RDB-UA-Algae-Plants-Fungi:126	RDB-UA-Algae-Plants-Fungi:126	Rubroboletus lupinus (Fr.) Costanzo, Gelardi, Simonini & Vizzini	Fungi	Basidiomycota	Agaricomycetes	Rubroboletus	species
+RDB-UA-Algae-Plants-Fungi:127	RDB-UA-Algae-Plants-Fungi:127	Rubroboletus satanas (Lenz) Kuan Zhao & Zhu L. Yang	Fungi	Basidiomycota	Agaricomycetes	Rubroboletus	species
+RDB-UA-Algae-Plants-Fungi:128	RDB-UA-Algae-Plants-Fungi:128	Russula turci Bres.	Fungi	Basidiomycota	Agaricomycetes	Russula	species
+RDB-UA-Algae-Plants-Fungi:129	RDB-UA-Algae-Plants-Fungi:129	Scleroderma polyrhizum (J.F. Gmel.) Pers.	Fungi	Basidiomycota	Agaricomycetes	Scleroderma	species
+RDB-UA-Algae-Plants-Fungi:130	RDB-UA-Algae-Plants-Fungi:130	Sparassis crispa (Wulfen) Fr.	Fungi	Basidiomycota	Agaricomycetes	Sparassis	species
+RDB-UA-Algae-Plants-Fungi:131	RDB-UA-Algae-Plants-Fungi:131	Strobilomyces strobilaceus (Scop.) Berk.	Fungi	Basidiomycota	Agaricomycetes	Strobilomyces	species
+RDB-UA-Algae-Plants-Fungi:132	RDB-UA-Algae-Plants-Fungi:132	Suillellus rhodoxanthus (Krombh.) Blanco-Dios	Fungi	Basidiomycota	Agaricomycetes	Suillellus	species
+RDB-UA-Algae-Plants-Fungi:133	RDB-UA-Algae-Plants-Fungi:133	Suillellus rubrosanguineus (Cheype) Blanco-Dios	Fungi	Basidiomycota	Agaricomycetes	Suillellus	species
+RDB-UA-Algae-Plants-Fungi:134	RDB-UA-Algae-Plants-Fungi:134	Suillus plorans (Rolland) Kuntze	Fungi	Basidiomycota	Agaricomycetes	Suillus	species
+RDB-UA-Algae-Plants-Fungi:135	RDB-UA-Algae-Plants-Fungi:135	Tricholoma colossus (Fr.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Tricholoma	species
+RDB-UA-Algae-Plants-Fungi:136	RDB-UA-Algae-Plants-Fungi:136	Tricholoma focale (Fr.) Ricken	Fungi	Basidiomycota	Agaricomycetes	Tricholoma	species
+RDB-UA-Algae-Plants-Fungi:137	RDB-UA-Algae-Plants-Fungi:137	Anacamptodon splachnoides (Froel. ex Brid.) Brid.	Plantae	Bryophyta	Bryopsida	Anacamptodon	species
+RDB-UA-Algae-Plants-Fungi:138	RDB-UA-Algae-Plants-Fungi:138	Anoectangium handelii Schiffn.	Plantae	Bryophyta	Bryopsida	Anoectangium	species
+RDB-UA-Algae-Plants-Fungi:139	RDB-UA-Algae-Plants-Fungi:139	Campylostelium saxicola (F.Weber & D.Mohr) Bruch & Schimp.	Plantae	Bryophyta	Bryopsida	Campylostelium	species
+RDB-UA-Algae-Plants-Fungi:140	RDB-UA-Algae-Plants-Fungi:140	Cinclidotus aquaticus (Hedw.) Bruch & Schimp.	Plantae	Bryophyta	Bryopsida	Cinclidotus	species
+RDB-UA-Algae-Plants-Fungi:141	RDB-UA-Algae-Plants-Fungi:141	Conardia compacta (Drumm. Ex Mull.Hal.) H.Rob.	Plantae	Bryophyta	Bryopsida	Conardia	species
+RDB-UA-Algae-Plants-Fungi:142	RDB-UA-Algae-Plants-Fungi:142	Dicranodontium asperulum (Mitt.) Broth.	Plantae	Bryophyta	Bryopsida	Dicranodontium	species
+RDB-UA-Algae-Plants-Fungi:143	RDB-UA-Algae-Plants-Fungi:143	Fissidens fontanus (Bach.Pyl.) Steud.	Plantae	Bryophyta	Bryopsida	Fissidens	species
+RDB-UA-Algae-Plants-Fungi:144	RDB-UA-Algae-Plants-Fungi:144	Fissidens rivularis (Spruce) Schimp.	Plantae	Bryophyta	Bryopsida	Fissidens	species
+RDB-UA-Algae-Plants-Fungi:145	RDB-UA-Algae-Plants-Fungi:145	Fissidens rufulus Bruch & Schimp.	Plantae	Bryophyta	Bryopsida	Fissidens	species
+RDB-UA-Algae-Plants-Fungi:146	RDB-UA-Algae-Plants-Fungi:146	Helodium blandowii (F.Weber & D.Mohr) Warnst.	Plantae	Bryophyta	Bryopsida	Helodium	species
+RDB-UA-Algae-Plants-Fungi:147	RDB-UA-Algae-Plants-Fungi:147	Hennediella heimii (Hedw.) R.H.Zander	Plantae	Bryophyta	Bryopsida	Hennediella	species
+RDB-UA-Algae-Plants-Fungi:148	RDB-UA-Algae-Plants-Fungi:148	Heterophyllium affine (Hook.) M.Fleisch.	Plantae	Bryophyta	Bryopsida	Heterophyllium	species
+RDB-UA-Algae-Plants-Fungi:149	RDB-UA-Algae-Plants-Fungi:149	Hookeria lucens (Hedw.) Sm.	Plantae	Bryophyta	Bryopsida	Hookeria	species
+RDB-UA-Algae-Plants-Fungi:150	RDB-UA-Algae-Plants-Fungi:150	Lazarenkia kozlovii (Laz.) Boiko	Plantae	Bryophyta	Bryopsida	Lazarenkia	species
+RDB-UA-Algae-Plants-Fungi:151	RDB-UA-Algae-Plants-Fungi:151	Lescuraea plicata (Schleich. ex F.Weber & D.Mohr)	Plantae	Bryophyta	Bryopsida	Lescuraea	species
+RDB-UA-Algae-Plants-Fungi:152	RDB-UA-Algae-Plants-Fungi:152	Meesia longiseta Hedw.	Plantae	Bryophyta	Bryopsida	Meesia	species
+RDB-UA-Algae-Plants-Fungi:153	RDB-UA-Algae-Plants-Fungi:153	Meesia triquetra (L. ex Jolycl.) Angstr.	Plantae	Bryophyta	Bryopsida	Meesia	species
+RDB-UA-Algae-Plants-Fungi:154	RDB-UA-Algae-Plants-Fungi:154	Meesia uliginosa Hedw.	Plantae	Bryophyta	Bryopsida	Meesia	species
+RDB-UA-Algae-Plants-Fungi:155	RDB-UA-Algae-Plants-Fungi:155	Neckera menziesii Drumm.	Plantae	Bryophyta	Bryopsida	Neckera	species
+RDB-UA-Algae-Plants-Fungi:156	RDB-UA-Algae-Plants-Fungi:156	Nogopterium gracile (Hedw.) Crosby & W.R. Buck	Plantae	Bryophyta	Bryopsida	Nogopterium	species
+RDB-UA-Algae-Plants-Fungi:157	RDB-UA-Algae-Plants-Fungi:157	Orthothecium rufescens (Dicks. ex Brid.) Schimp.	Plantae	Bryophyta	Bryopsida	Orthothecium	species
+RDB-UA-Algae-Plants-Fungi:158	RDB-UA-Algae-Plants-Fungi:158	Palamocladium euchloron (H. Mull.) Wijk & Marg.	Plantae	Bryophyta	Bryopsida	Palamocladium	species
+RDB-UA-Algae-Plants-Fungi:159	RDB-UA-Algae-Plants-Fungi:159	Paludella squarrosa (Hedw.) Brid.	Plantae	Bryophyta	Bryopsida	Paludella	species
+RDB-UA-Algae-Plants-Fungi:160	RDB-UA-Algae-Plants-Fungi:160	Physcomitrium arenicola Lazar.	Plantae	Bryophyta	Bryopsida	Physcomitrium	species
+RDB-UA-Algae-Plants-Fungi:161	RDB-UA-Algae-Plants-Fungi:161	Plagiothecium neckeroideum Schimp.	Plantae	Bryophyta	Bryopsida	Plagiothecium	species
+RDB-UA-Algae-Plants-Fungi:162	RDB-UA-Algae-Plants-Fungi:162	Pseudobryum cinclidioides (Huebener)T.J.Kop.	Plantae	Bryophyta	Bryopsida	Pseudobryum	species
+RDB-UA-Algae-Plants-Fungi:163	RDB-UA-Algae-Plants-Fungi:163	Pseudocalliergon lycopodioides (Brid.) Hedenas	Plantae	Bryophyta	Bryopsida	Pseudocalliergon	species
+RDB-UA-Algae-Plants-Fungi:164	RDB-UA-Algae-Plants-Fungi:164	Pseudocalliergon trifarium (F.Weber & D.Mohr) Loeske	Plantae	Bryophyta	Bryopsida	Pseudocalliergon	species
+RDB-UA-Algae-Plants-Fungi:165	RDB-UA-Algae-Plants-Fungi:165	Saelania glaucescens (Hedw.) Broth.	Plantae	Bryophyta	Bryopsida	Saelania	species
+RDB-UA-Algae-Plants-Fungi:166	RDB-UA-Algae-Plants-Fungi:166	Scorpidium scorpioides (Hedw.) Limpr.	Plantae	Bryophyta	Bryopsida	Scorpidium	species
+RDB-UA-Algae-Plants-Fungi:167	RDB-UA-Algae-Plants-Fungi:167	Tayloria lingulata (Dicks.) Lindb.	Plantae	Bryophyta	Bryopsida	Tayloria	species
+RDB-UA-Algae-Plants-Fungi:168	RDB-UA-Algae-Plants-Fungi:168	Timmia megapolitana Hedw.	Plantae	Bryophyta	Bryopsida	Timmia	species
+RDB-UA-Algae-Plants-Fungi:169	RDB-UA-Algae-Plants-Fungi:169	Tortella fragilis (Hook. & Wilson) Limpr.	Plantae	Bryophyta	Bryopsida	Tortella	species
+RDB-UA-Algae-Plants-Fungi:170	RDB-UA-Algae-Plants-Fungi:170	Tortula randii (Kenn.) R.H.Zander	Plantae	Bryophyta	Bryopsida	Tortula	species
+RDB-UA-Algae-Plants-Fungi:171	RDB-UA-Algae-Plants-Fungi:171	Sphagnum balticum (Russow) C.E.O.Jensen	Plantae	Bryophyta	Sphagnopsida	Sphagnum	species
+RDB-UA-Algae-Plants-Fungi:172	RDB-UA-Algae-Plants-Fungi:172	Sphagnum molle Sull.	Plantae	Bryophyta	Sphagnopsida	Sphagnum	species
+RDB-UA-Algae-Plants-Fungi:173	RDB-UA-Algae-Plants-Fungi:173	Sphagnum subnitens Russow & Warnst.	Plantae	Bryophyta	Sphagnopsida	Sphagnum	species
+RDB-UA-Algae-Plants-Fungi:174	RDB-UA-Algae-Plants-Fungi:174	Sphagnum tenellum (Brid.) Pers. ex Brid.	Plantae	Bryophyta	Sphagnopsida	Sphagnum	species
+RDB-UA-Algae-Plants-Fungi:175	RDB-UA-Algae-Plants-Fungi:175	Sphagnum wulfianum Girg.	Plantae	Bryophyta	Sphagnopsida	Sphagnum	species
+RDB-UA-Algae-Plants-Fungi:176	RDB-UA-Algae-Plants-Fungi:176	Lamprothamnium papullosum (Wallroth) J. Groves	Plantae	Charophyta	Charophyceae	Lamprothamnium	species
+RDB-UA-Algae-Plants-Fungi:177	RDB-UA-Algae-Plants-Fungi:177	Lychnothamnus barbatus (Meyen) Leonhardi	Plantae	Charophyta	Charophyceae	Lychnothamnus	species
+RDB-UA-Algae-Plants-Fungi:178	RDB-UA-Algae-Plants-Fungi:178	Nitella gracilis (J.E. Sm.) C. Agardh	Plantae	Charophyta	Charophyceae	Nitella	species
+RDB-UA-Algae-Plants-Fungi:179	RDB-UA-Algae-Plants-Fungi:179	Nitella tenuissima (Desv.) Kutz.	Plantae	Charophyta	Charophyceae	Nitella	species
+RDB-UA-Algae-Plants-Fungi:180	RDB-UA-Algae-Plants-Fungi:180	Nitellopsis obtusa (Desv. in Loisel) J. Groves	Plantae	Charophyta	Charophyceae	Nitellopsis	species
+RDB-UA-Algae-Plants-Fungi:181	RDB-UA-Algae-Plants-Fungi:181	Tolypella prolifera (Ziz. ex A. Braun) Leonh.	Plantae	Charophyta	Charophyceae	Tolypella	species
+RDB-UA-Algae-Plants-Fungi:182	RDB-UA-Algae-Plants-Fungi:182	Сhara braunii C.C. Gmellin	Plantae	Charophyta	Charophyceae	Сhara	species
+RDB-UA-Algae-Plants-Fungi:183	RDB-UA-Algae-Plants-Fungi:183	Сhara canescens Desv. & Loisel in Loisel	Plantae	Charophyta	Charophyceae	Сhara	species
+RDB-UA-Algae-Plants-Fungi:184	RDB-UA-Algae-Plants-Fungi:184	Сhara muscosa J. Groves & Bull.-Webst.	Plantae	Charophyta	Charophyceae	Сhara	species
+RDB-UA-Algae-Plants-Fungi:185	RDB-UA-Algae-Plants-Fungi:185	Сhara virgata Kutz.	Plantae	Charophyta	Charophyceae	Сhara	species
+RDB-UA-Algae-Plants-Fungi:186	RDB-UA-Algae-Plants-Fungi:186	Bambusina brebissonii Kutz. ex Kutz.	Plantae	Charophyta	Zygnematophyceae	Bambusina	species
+RDB-UA-Algae-Plants-Fungi:187	RDB-UA-Algae-Plants-Fungi:187	Desmidium baileyi (Ralfs) Nordst.	Plantae	Charophyta	Zygnematophyceae	Desmidium	species
+RDB-UA-Algae-Plants-Fungi:188	RDB-UA-Algae-Plants-Fungi:188	Genicularia spirotaenia (de Bary) de Bary	Plantae	Charophyta	Zygnematophyceae	Genicularia	species
+RDB-UA-Algae-Plants-Fungi:189	RDB-UA-Algae-Plants-Fungi:189	Gonatozygon pilosum Wolle	Plantae	Charophyta	Zygnematophyceae	Gonatozygon	species
+RDB-UA-Algae-Plants-Fungi:190	RDB-UA-Algae-Plants-Fungi:190	Oocardium stratum Nдgeli	Plantae	Charophyta	Zygnematophyceae	Oocardium	species
+RDB-UA-Algae-Plants-Fungi:191	RDB-UA-Algae-Plants-Fungi:191	Penium borgeanum Skuja	Plantae	Charophyta	Zygnematophyceae	Penium	species
+RDB-UA-Algae-Plants-Fungi:192	RDB-UA-Algae-Plants-Fungi:192	Roya anglica G.S. West in Hodgetts	Plantae	Charophyta	Zygnematophyceae	Roya	species
+RDB-UA-Algae-Plants-Fungi:193	RDB-UA-Algae-Plants-Fungi:193	Spirogyra reinhardii Chmielevsky	Plantae	Charophyta	Zygnematophyceae	Spirogyra	species
+RDB-UA-Algae-Plants-Fungi:194	RDB-UA-Algae-Plants-Fungi:194	Bulbochaete subquadrata Mrozinska	Plantae	Chlorophyta	Chlorophyceae	Bulbochaete	species
+RDB-UA-Algae-Plants-Fungi:195	RDB-UA-Algae-Plants-Fungi:195	Euastropsis richterii (Schmidle) Lagerh.	Plantae	Chlorophyta	Chlorophyceae	Euastropsis	species
+RDB-UA-Algae-Plants-Fungi:196	RDB-UA-Algae-Plants-Fungi:196	Oedogonium plagiostomum Wittr. ex Hirn var. tanaiticum Y.V. Roll	Plantae	Chlorophyta	Chlorophyceae	Oedogonium	species
+RDB-UA-Algae-Plants-Fungi:197	RDB-UA-Algae-Plants-Fungi:197	Pseudopediastrum kawraiskyi (Schmidle) E.Hegewald	Plantae	Chlorophyta	Chlorophyceae	Pseudopediastrum	species
+RDB-UA-Algae-Plants-Fungi:198	RDB-UA-Algae-Plants-Fungi:198	Stigeoclonium fasciculare Kutz.	Plantae	Chlorophyta	Chlorophyceae	Stigeoclonium	species
+RDB-UA-Algae-Plants-Fungi:199	RDB-UA-Algae-Plants-Fungi:199	Aegagropila linnaei Kutz.	Plantae	Chlorophyta	Ulvophyceae	Aegagropila	species
+RDB-UA-Algae-Plants-Fungi:200	RDB-UA-Algae-Plants-Fungi:200	Bryopsis adriatica (J. Agardh) Frauenfeld	Plantae	Chlorophyta	Ulvophyceae	Bryopsis	species
+RDB-UA-Algae-Plants-Fungi:201	RDB-UA-Algae-Plants-Fungi:201	Chaetomorpha zernovii Wononich	Plantae	Chlorophyta	Ulvophyceae	Chaetomorpha	species
+RDB-UA-Algae-Plants-Fungi:202	RDB-UA-Algae-Plants-Fungi:202	Cladophora dalmatica Kutzing	Plantae	Chlorophyta	Ulvophyceae	Cladophora	species
+RDB-UA-Algae-Plants-Fungi:203	RDB-UA-Algae-Plants-Fungi:203	Cladophoropsis membranacea (Bang ex C.Agardh) Borgesen	Plantae	Chlorophyta	Ulvophyceae	Cladophoropsis	species
+RDB-UA-Algae-Plants-Fungi:204	RDB-UA-Algae-Plants-Fungi:204	Codium vermilara (Olivi) Delle Chiaje	Plantae	Chlorophyta	Ulvophyceae	Codium	species
+RDB-UA-Algae-Plants-Fungi:205	RDB-UA-Algae-Plants-Fungi:205	Siphonocladus pusillus (C.Agardh ex Kutz.) Hauck	Plantae	Chlorophyta	Ulvophyceae	Siphonocladus	species
+RDB-UA-Algae-Plants-Fungi:206	RDB-UA-Algae-Plants-Fungi:206	Ulva maeotica (Proshk.-Lavr.) P.Tsarenko in Burova & Al.	Plantae	Chlorophyta	Ulvophyceae	Ulva	species
+RDB-UA-Algae-Plants-Fungi:207	RDB-UA-Algae-Plants-Fungi:207	Haplomitrium hookeri (Sm.) Nees	Plantae	Marchantiophyta	Haplomitriopsida	Haplomitrium	species
+RDB-UA-Algae-Plants-Fungi:208	RDB-UA-Algae-Plants-Fungi:208	Cololejeunea rossettiana (C.Massal.) Schiffn.	Plantae	Marchantiophyta	Jungermanniopsida	Cololejeunea	species
+RDB-UA-Algae-Plants-Fungi:209	RDB-UA-Algae-Plants-Fungi:209	Frullania jackii Gottsche	Plantae	Marchantiophyta	Jungermanniopsida	Frullania	species
+RDB-UA-Algae-Plants-Fungi:210	RDB-UA-Algae-Plants-Fungi:210	Fuscocephaloziopsis albescens (Hook.) Vana & L.Soderstr.	Plantae	Marchantiophyta	Jungermanniopsida	Fuscocephaloziopsis	species
+RDB-UA-Algae-Plants-Fungi:211	RDB-UA-Algae-Plants-Fungi:211	Scapania compacta (A.Roth) Dumort.	Plantae	Marchantiophyta	Jungermanniopsida	Scapania	species
+RDB-UA-Algae-Plants-Fungi:212	RDB-UA-Algae-Plants-Fungi:212	Scapania helvetica Gottsche	Plantae	Marchantiophyta	Jungermanniopsida	Scapania	species
+RDB-UA-Algae-Plants-Fungi:213	RDB-UA-Algae-Plants-Fungi:213	Clevea spathysii (Lindenb.) Mull.Frib.	Plantae	Marchantiophyta	Marchantiopsida	Clevea	species
+RDB-UA-Algae-Plants-Fungi:214	RDB-UA-Algae-Plants-Fungi:214	Targionia hypophylla L.	Plantae	Marchantiophyta	Marchantiopsida	Targionia	species
+RDB-UA-Algae-Plants-Fungi:215	RDB-UA-Algae-Plants-Fungi:215	Batrachospermum ectocarpum Sirodot	Plantae	Rhodophyta	Florideophyceae	Batrachospermum	species
+RDB-UA-Algae-Plants-Fungi:216	RDB-UA-Algae-Plants-Fungi:216	Batrachospermum keratophytum Bory emend. R.G. Sheath & Al.	Plantae	Rhodophyta	Florideophyceae	Batrachospermum	species
+RDB-UA-Algae-Plants-Fungi:217	RDB-UA-Algae-Plants-Fungi:217	Callithamnion granulatum (Ducl.) Agardh	Plantae	Rhodophyta	Florideophyceae	Callithamnion	species
+RDB-UA-Algae-Plants-Fungi:218	RDB-UA-Algae-Plants-Fungi:218	Dasya apiculata (C. Agardh) J. Agardh	Plantae	Rhodophyta	Florideophyceae	Dasya	species
+RDB-UA-Algae-Plants-Fungi:219	RDB-UA-Algae-Plants-Fungi:219	Helminthora divaricata (C. Agardh) J. Agardh	Plantae	Rhodophyta	Florideophyceae	Helminthora	species
+RDB-UA-Algae-Plants-Fungi:220	RDB-UA-Algae-Plants-Fungi:220	Laurencia coronopus J. Agardh	Plantae	Rhodophyta	Florideophyceae	Laurencia	species
+RDB-UA-Algae-Plants-Fungi:221	RDB-UA-Algae-Plants-Fungi:221	Leptosiphonia fibrillosa (Agardh) Savoie & G.W.Saunders	Plantae	Rhodophyta	Florideophyceae	Leptosiphonia	species
+RDB-UA-Algae-Plants-Fungi:222	RDB-UA-Algae-Plants-Fungi:222	Lophosiphonia reptabunda (Suhr.) Kylin	Plantae	Rhodophyta	Florideophyceae	Lophosiphonia	species
+RDB-UA-Algae-Plants-Fungi:223	RDB-UA-Algae-Plants-Fungi:223	Nemalion helminthoides (Velley) Batters	Plantae	Rhodophyta	Florideophyceae	Nemalion	species
+RDB-UA-Algae-Plants-Fungi:224	RDB-UA-Algae-Plants-Fungi:224	Osmundea hybrida (DC.) K.W. Nam	Plantae	Rhodophyta	Florideophyceae	Osmundea	species
+RDB-UA-Algae-Plants-Fungi:225	RDB-UA-Algae-Plants-Fungi:225	Osmundea truncata (Kutz.) K.W. Nam & Maggs	Plantae	Rhodophyta	Florideophyceae	Osmundea	species
+RDB-UA-Algae-Plants-Fungi:226	RDB-UA-Algae-Plants-Fungi:226	Phyllophora pseudoceranoides (S.G. Gmel.) Newroth & R. Taylor ex P.S. Dixon & L.M. Irvine	Plantae	Rhodophyta	Florideophyceae	Phyllophora	species
+RDB-UA-Algae-Plants-Fungi:227	RDB-UA-Algae-Plants-Fungi:227	Rhodochorton purpureum (Lighth.) Rosenv.	Plantae	Rhodophyta	Florideophyceae	Rhodochorton	species
+RDB-UA-Algae-Plants-Fungi:228	RDB-UA-Algae-Plants-Fungi:228	Thorea ramosissima Bory	Plantae	Rhodophyta	Florideophyceae	Thorea	species
+RDB-UA-Algae-Plants-Fungi:229	RDB-UA-Algae-Plants-Fungi:229	Xiphosiphonia pennata (C.Agardh) Savoie & G.W.Saunders	Plantae	Rhodophyta	Florideophyceae	Xiphosiphonia	species
+RDB-UA-Algae-Plants-Fungi:230	RDB-UA-Algae-Plants-Fungi:230	Chroodactylon ornatum (C. Agardh) Basson	Plantae	Rhodophyta	Stylonematophyceae	Chroodactylon	species
+RDB-UA-Algae-Plants-Fungi:231	RDB-UA-Algae-Plants-Fungi:231	Chroodactylon wolleanum Hansg.	Plantae	Rhodophyta	Stylonematophyceae	Chroodactylon	species
+RDB-UA-Algae-Plants-Fungi:232	RDB-UA-Algae-Plants-Fungi:232	Stylonema alsidii (Zanardini) K.M. Drew	Plantae	Rhodophyta	Stylonematophyceae	Stylonema	species
+RDB-UA-Algae-Plants-Fungi:233	RDB-UA-Algae-Plants-Fungi:233	Anacamptis laxiflora (Lam.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:234	RDB-UA-Algae-Plants-Fungi:234	Anacamptis morio (L.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:235	RDB-UA-Algae-Plants-Fungi:235	Anacamptis palustris (Jacq.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Liliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:236	RDB-UA-Algae-Plants-Fungi:236	Iris brandzae Prodan	Plantae	Tracheophyta	Liliopsida	Iris	species
+RDB-UA-Algae-Plants-Fungi:237	RDB-UA-Algae-Plants-Fungi:237	Iris furcata M.Bieb.	Plantae	Tracheophyta	Liliopsida	Iris	species
+RDB-UA-Algae-Plants-Fungi:238	RDB-UA-Algae-Plants-Fungi:238	Iris pineticola Klokov	Plantae	Tracheophyta	Liliopsida	Iris	species
+RDB-UA-Algae-Plants-Fungi:239	RDB-UA-Algae-Plants-Fungi:239	Iris pontica Zapał.	Plantae	Tracheophyta	Liliopsida	Iris	species
+RDB-UA-Algae-Plants-Fungi:240	RDB-UA-Algae-Plants-Fungi:240	Iris pseudocyperus Schur	Plantae	Tracheophyta	Liliopsida	Iris	species
+RDB-UA-Algae-Plants-Fungi:241	RDB-UA-Algae-Plants-Fungi:241	Іris sibirica L.	Plantae	Tracheophyta	Liliopsida	Іris	species
+RDB-UA-Algae-Plants-Fungi:242	RDB-UA-Algae-Plants-Fungi:242	Diphasiastrum alpinum (L.) Holub	Plantae	Tracheophyta	Lycopodiopsida	Diphasiastrum	species
+RDB-UA-Algae-Plants-Fungi:243	RDB-UA-Algae-Plants-Fungi:243	Diphasiastrum complanatum (L.) Holub	Plantae	Tracheophyta	Lycopodiopsida	Diphasiastrum	species
+RDB-UA-Algae-Plants-Fungi:244	RDB-UA-Algae-Plants-Fungi:244	Diphasiastrum issleri (Rouy) Holub	Plantae	Tracheophyta	Lycopodiopsida	Diphasiastrum	species
+RDB-UA-Algae-Plants-Fungi:245	RDB-UA-Algae-Plants-Fungi:245	Diphasiastrum tristachyum (Pursh) Holub	Plantae	Tracheophyta	Lycopodiopsida	Diphasiastrum	species
+RDB-UA-Algae-Plants-Fungi:246	RDB-UA-Algae-Plants-Fungi:246	Diphasiastrum zeilleri (Rouy) Holub	Plantae	Tracheophyta	Lycopodiopsida	Diphasiastrum	species
+RDB-UA-Algae-Plants-Fungi:247	RDB-UA-Algae-Plants-Fungi:247	Huperzia selago (L.) Bernh. ex Schrank & Mart.	Plantae	Tracheophyta	Lycopodiopsida	Huperzia	species
+RDB-UA-Algae-Plants-Fungi:248	RDB-UA-Algae-Plants-Fungi:248	Isoëtes lacustris L.	Plantae	Tracheophyta	Lycopodiopsida	Isoëtes	species
+RDB-UA-Algae-Plants-Fungi:249	RDB-UA-Algae-Plants-Fungi:249	Lycopodiella inundata (L.) Holub	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiella	species
+RDB-UA-Algae-Plants-Fungi:250	RDB-UA-Algae-Plants-Fungi:250	Lycopodium annotinum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodium	species
+RDB-UA-Algae-Plants-Fungi:251	RDB-UA-Algae-Plants-Fungi:251	Selaginella helvetica (L.) Spring	Plantae	Tracheophyta	Lycopodiopsida	Selaginella	species
+RDB-UA-Algae-Plants-Fungi:252	RDB-UA-Algae-Plants-Fungi:252	Selaginella selaginoides (L.) C.Mart.	Plantae	Tracheophyta	Lycopodiopsida	Selaginella	species
+RDB-UA-Algae-Plants-Fungi:253	RDB-UA-Algae-Plants-Fungi:253	Achillea glaberrima Klokov	Plantae	Tracheophyta	Magnoliopsida	Achillea	species
+RDB-UA-Algae-Plants-Fungi:254	RDB-UA-Algae-Plants-Fungi:254	Achillea lingulata Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Achillea	species
+RDB-UA-Algae-Plants-Fungi:255	RDB-UA-Algae-Plants-Fungi:255	Achillea schurii Sch.Bip.	Plantae	Tracheophyta	Magnoliopsida	Achillea	species
+RDB-UA-Algae-Plants-Fungi:256	RDB-UA-Algae-Plants-Fungi:256	Aconitum besserianum Andrz. ex Trautv.	Plantae	Tracheophyta	Magnoliopsida	Aconitum	species
+RDB-UA-Algae-Plants-Fungi:257	RDB-UA-Algae-Plants-Fungi:257	Aconitum jacquinii Rchb.	Plantae	Tracheophyta	Magnoliopsida	Aconitum	species
+RDB-UA-Algae-Plants-Fungi:258	RDB-UA-Algae-Plants-Fungi:258	Aconitum lasiocarpum (Rchb.) Gayer	Plantae	Tracheophyta	Magnoliopsida	Aconitum	species
+RDB-UA-Algae-Plants-Fungi:259	RDB-UA-Algae-Plants-Fungi:259	Aconitum pseudanthora Blocki ex Pacz.	Plantae	Tracheophyta	Magnoliopsida	Aconitum	species
+RDB-UA-Algae-Plants-Fungi:260	RDB-UA-Algae-Plants-Fungi:260	Adenophora taurica (Sukacz.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Adenophora	species
+RDB-UA-Algae-Plants-Fungi:261	RDB-UA-Algae-Plants-Fungi:261	Adonis vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Adonis	species
+RDB-UA-Algae-Plants-Fungi:262	RDB-UA-Algae-Plants-Fungi:262	Adonis wolgensis Steven	Plantae	Tracheophyta	Magnoliopsida	Adonis	species
+RDB-UA-Algae-Plants-Fungi:263	RDB-UA-Algae-Plants-Fungi:263	Agrostis alpina Scop.	Plantae	Tracheophyta	Magnoliopsida	Agrostis	species
+RDB-UA-Algae-Plants-Fungi:264	RDB-UA-Algae-Plants-Fungi:264	Agrostis rupestris All.	Plantae	Tracheophyta	Magnoliopsida	Agrostis	species
+RDB-UA-Algae-Plants-Fungi:265	RDB-UA-Algae-Plants-Fungi:265	Aldrovanda vesiculosa L.	Plantae	Tracheophyta	Magnoliopsida	Aldrovanda	species
+RDB-UA-Algae-Plants-Fungi:266	RDB-UA-Algae-Plants-Fungi:266	Allium albidum Fisch. ex M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:267	RDB-UA-Algae-Plants-Fungi:267	Allium lineare L.	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:268	RDB-UA-Algae-Plants-Fungi:268	Allium obliquum L.	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:269	RDB-UA-Algae-Plants-Fungi:269	Allium pervestitum Klokov	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:270	RDB-UA-Algae-Plants-Fungi:270	Allium regelianum A.Becker ex Iljin	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:271	RDB-UA-Algae-Plants-Fungi:271	Allium savranicum (Nyman) Oxner	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:272	RDB-UA-Algae-Plants-Fungi:272	Allium scythicum Zoz	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:273	RDB-UA-Algae-Plants-Fungi:273	Allium siculum subsp. dioscoridis (Sm.) K.Richt.	Plantae	Tracheophyta	Magnoliopsida	Allium	subspecies
+RDB-UA-Algae-Plants-Fungi:274	RDB-UA-Algae-Plants-Fungi:274	Allium sphaeropodum Klokov	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:275	RDB-UA-Algae-Plants-Fungi:275	Allium strictum Schrad.	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:276	RDB-UA-Algae-Plants-Fungi:276	Allium ursinum L.	Plantae	Tracheophyta	Magnoliopsida	Allium	species
+RDB-UA-Algae-Plants-Fungi:277	RDB-UA-Algae-Plants-Fungi:277	Anacamptis coriophora (L.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Magnoliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:278	RDB-UA-Algae-Plants-Fungi:278	Anacamptis fragrans (Pollini) R.M. Bateman	Plantae	Tracheophyta	Magnoliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:279	RDB-UA-Algae-Plants-Fungi:279	Anacamptis picta (Loisel.) R.M. Bateman	Plantae	Tracheophyta	Magnoliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:280	RDB-UA-Algae-Plants-Fungi:280	Anacamptis pyramidalis (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Anacamptis	species
+RDB-UA-Algae-Plants-Fungi:281	RDB-UA-Algae-Plants-Fungi:281	Androsace koso-poljanskii Ovcz.	Plantae	Tracheophyta	Magnoliopsida	Androsace	species
+RDB-UA-Algae-Plants-Fungi:282	RDB-UA-Algae-Plants-Fungi:282	Anemonastrum narcissiflorum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Anemonastrum	species
+RDB-UA-Algae-Plants-Fungi:283	RDB-UA-Algae-Plants-Fungi:283	Antennaria carpatica (Wahlenb.) Bluff & Fingerh.	Plantae	Tracheophyta	Magnoliopsida	Antennaria	species
+RDB-UA-Algae-Plants-Fungi:284	RDB-UA-Algae-Plants-Fungi:284	Anthemis carpatica Willd.	Plantae	Tracheophyta	Magnoliopsida	Anthemis	species
+RDB-UA-Algae-Plants-Fungi:285	RDB-UA-Algae-Plants-Fungi:285	Aquilegia nigricans Baumg.	Plantae	Tracheophyta	Magnoliopsida	Aquilegia	species
+RDB-UA-Algae-Plants-Fungi:286	RDB-UA-Algae-Plants-Fungi:286	Arbutus andrachne L.	Plantae	Tracheophyta	Magnoliopsida	Arbutus	species
+RDB-UA-Algae-Plants-Fungi:287	RDB-UA-Algae-Plants-Fungi:287	Armeria pocutica Pawl.	Plantae	Tracheophyta	Magnoliopsida	Armeria	species
+RDB-UA-Algae-Plants-Fungi:288	RDB-UA-Algae-Plants-Fungi:288	Armoracia macrocarpa (Waldst. & Kit.) Baumg.	Plantae	Tracheophyta	Magnoliopsida	Armoracia	species
+RDB-UA-Algae-Plants-Fungi:289	RDB-UA-Algae-Plants-Fungi:289	Artemisia armeniaca Lam.	Plantae	Tracheophyta	Magnoliopsida	Artemisia	species
+RDB-UA-Algae-Plants-Fungi:290	RDB-UA-Algae-Plants-Fungi:290	Artemisia dzevanovskii Leonova	Plantae	Tracheophyta	Magnoliopsida	Artemisia	species
+RDB-UA-Algae-Plants-Fungi:291	RDB-UA-Algae-Plants-Fungi:291	Artemisia hololeuca M.Bieb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Artemisia	species
+RDB-UA-Algae-Plants-Fungi:292	RDB-UA-Algae-Plants-Fungi:292	Arum albispathum Steven ex Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Arum	species
+RDB-UA-Algae-Plants-Fungi:293	RDB-UA-Algae-Plants-Fungi:293	Arum orientale M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Arum	species
+RDB-UA-Algae-Plants-Fungi:294	RDB-UA-Algae-Plants-Fungi:294	Asparagus pallasii Miscz.	Plantae	Tracheophyta	Magnoliopsida	Asparagus	species
+RDB-UA-Algae-Plants-Fungi:295	RDB-UA-Algae-Plants-Fungi:295	Asphodeline lutea (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asphodeline	species
+RDB-UA-Algae-Plants-Fungi:296	RDB-UA-Algae-Plants-Fungi:296	Aster alpinus L.	Plantae	Tracheophyta	Magnoliopsida	Aster	species
+RDB-UA-Algae-Plants-Fungi:297	RDB-UA-Algae-Plants-Fungi:297	Astragalus arenarius L.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:298	RDB-UA-Algae-Plants-Fungi:298	Astragalus arnacantha M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:299	RDB-UA-Algae-Plants-Fungi:299	Astragalus borysthenicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:300	RDB-UA-Algae-Plants-Fungi:300	Astragalus calycinus M. Bieb	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:301	RDB-UA-Algae-Plants-Fungi:301	Astragalus cretophilus Klokov	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:302	RDB-UA-Algae-Plants-Fungi:302	Astragalus dasyanthus Pall.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:303	RDB-UA-Algae-Plants-Fungi:303	Astragalus excapus L.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:304	RDB-UA-Algae-Plants-Fungi:304	Astragalus glaucus L.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:305	RDB-UA-Algae-Plants-Fungi:305	Astragalus henningii (Steven) Boriss.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:306	RDB-UA-Algae-Plants-Fungi:306	Astragalus krajinae Domin	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:307	RDB-UA-Algae-Plants-Fungi:307	Astragalus monspessulanus L.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:308	RDB-UA-Algae-Plants-Fungi:308	Astragalus odessanus Besser	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:309	RDB-UA-Algae-Plants-Fungi:309	Astragalus ponticus Pall.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:310	RDB-UA-Algae-Plants-Fungi:310	Astragalus reduncus Pall.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:311	RDB-UA-Algae-Plants-Fungi:311	Astragalus sareptanus A.Beck.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:312	RDB-UA-Algae-Plants-Fungi:312	Astragalus setosulus Gontsch.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:313	RDB-UA-Algae-Plants-Fungi:313	Astragalus similis Boriss.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:314	RDB-UA-Algae-Plants-Fungi:314	Astragalus tanaiticus K.Koch	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:315	RDB-UA-Algae-Plants-Fungi:315	Astragalus testiculatus Pall.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:316	RDB-UA-Algae-Plants-Fungi:316	Astragalus zingeri Korsh.	Plantae	Tracheophyta	Magnoliopsida	Astragalus	species
+RDB-UA-Algae-Plants-Fungi:317	RDB-UA-Algae-Plants-Fungi:317	Astrodaucus littoralis (M.Bieb.) Drude	Plantae	Tracheophyta	Magnoliopsida	Astrodaucus	species
+RDB-UA-Algae-Plants-Fungi:318	RDB-UA-Algae-Plants-Fungi:318	Atocion hypanicum (Klokov) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Atocion	species
+RDB-UA-Algae-Plants-Fungi:319	RDB-UA-Algae-Plants-Fungi:319	Atraphaxis frutescens (L.) K. Koch	Plantae	Tracheophyta	Magnoliopsida	Atraphaxis	species
+RDB-UA-Algae-Plants-Fungi:320	RDB-UA-Algae-Plants-Fungi:320	Atraphaxis replicata Lam.	Plantae	Tracheophyta	Magnoliopsida	Atraphaxis	species
+RDB-UA-Algae-Plants-Fungi:321	RDB-UA-Algae-Plants-Fungi:321	Atropa belladonna L.	Plantae	Tracheophyta	Magnoliopsida	Atropa	species
+RDB-UA-Algae-Plants-Fungi:322	RDB-UA-Algae-Plants-Fungi:322	Batrachium fluitans (Lam.) Wimm.	Plantae	Tracheophyta	Magnoliopsida	Batrachium	species
+RDB-UA-Algae-Plants-Fungi:323	RDB-UA-Algae-Plants-Fungi:323	Bellardiochloa violacea (Bell.) Chiov.	Plantae	Tracheophyta	Magnoliopsida	Bellardiochloa	species
+RDB-UA-Algae-Plants-Fungi:324	RDB-UA-Algae-Plants-Fungi:324	Betula borysthenica Klokov	Plantae	Tracheophyta	Magnoliopsida	Betula	species
+RDB-UA-Algae-Plants-Fungi:325	RDB-UA-Algae-Plants-Fungi:325	Betula humilis Schrank	Plantae	Tracheophyta	Magnoliopsida	Betula	species
+RDB-UA-Algae-Plants-Fungi:326	RDB-UA-Algae-Plants-Fungi:326	Betula klokovii Zaverucha	Plantae	Tracheophyta	Magnoliopsida	Betula	species
+RDB-UA-Algae-Plants-Fungi:327	RDB-UA-Algae-Plants-Fungi:327	Biscutella laevigata L.	Plantae	Tracheophyta	Magnoliopsida	Biscutella	species
+RDB-UA-Algae-Plants-Fungi:328	RDB-UA-Algae-Plants-Fungi:328	Blackstonia рerfoliata (L.) Huds	Plantae	Tracheophyta	Magnoliopsida	Blackstonia	species
+RDB-UA-Algae-Plants-Fungi:329	RDB-UA-Algae-Plants-Fungi:329	Brassica taurica (Tzvelev) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Brassica	species
+RDB-UA-Algae-Plants-Fungi:330	RDB-UA-Algae-Plants-Fungi:330	Bupleurum ranunculoides L.	Plantae	Tracheophyta	Magnoliopsida	Bupleurum	species
+RDB-UA-Algae-Plants-Fungi:331	RDB-UA-Algae-Plants-Fungi:331	Bupleurum tenuissimum L.	Plantae	Tracheophyta	Magnoliopsida	Bupleurum	species
+RDB-UA-Algae-Plants-Fungi:332	RDB-UA-Algae-Plants-Fungi:332	Caldesia parnassifolia (L.) Parl.	Plantae	Tracheophyta	Magnoliopsida	Caldesia	species
+RDB-UA-Algae-Plants-Fungi:333	RDB-UA-Algae-Plants-Fungi:333	Callianthemum coriandrifolium Rchb.	Plantae	Tracheophyta	Magnoliopsida	Callianthemum	species
+RDB-UA-Algae-Plants-Fungi:334	RDB-UA-Algae-Plants-Fungi:334	Calophaca wolgarica (L.f.) DC.	Plantae	Tracheophyta	Magnoliopsida	Calophaca	species
+RDB-UA-Algae-Plants-Fungi:335	RDB-UA-Algae-Plants-Fungi:335	Calystegia soldanella (L.) R.Br.	Plantae	Tracheophyta	Magnoliopsida	Calystegia	species
+RDB-UA-Algae-Plants-Fungi:336	RDB-UA-Algae-Plants-Fungi:336	Campanula carpatica Jacq.	Plantae	Tracheophyta	Magnoliopsida	Campanula	species
+RDB-UA-Algae-Plants-Fungi:337	RDB-UA-Algae-Plants-Fungi:337	Campanula kladniana (Schur) Vitasek	Plantae	Tracheophyta	Magnoliopsida	Campanula	species
+RDB-UA-Algae-Plants-Fungi:338	RDB-UA-Algae-Plants-Fungi:338	Caragana scythica (Kom.) Pojark.	Plantae	Tracheophyta	Magnoliopsida	Caragana	species
+RDB-UA-Algae-Plants-Fungi:339	RDB-UA-Algae-Plants-Fungi:339	Cardamine graeca L.	Plantae	Tracheophyta	Magnoliopsida	Cardamine	species
+RDB-UA-Algae-Plants-Fungi:340	RDB-UA-Algae-Plants-Fungi:340	Cardamine tenera S.G. Gmel. ex C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Cardamine	species
+RDB-UA-Algae-Plants-Fungi:341	RDB-UA-Algae-Plants-Fungi:341	Carduus collinus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Carduus	species
+RDB-UA-Algae-Plants-Fungi:342	RDB-UA-Algae-Plants-Fungi:342	Carduus glaucinus Holub	Plantae	Tracheophyta	Magnoliopsida	Carduus	species
+RDB-UA-Algae-Plants-Fungi:343	RDB-UA-Algae-Plants-Fungi:343	Carex alba Scop.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:344	RDB-UA-Algae-Plants-Fungi:344	Carex bicolor All.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:345	RDB-UA-Algae-Plants-Fungi:345	Carex bohemica Schreb.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:346	RDB-UA-Algae-Plants-Fungi:346	Carex brunnescens (Pers.) Poiret	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:347	RDB-UA-Algae-Plants-Fungi:347	Carex buxbaumii Wahlenb.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:348	RDB-UA-Algae-Plants-Fungi:348	Carex chordorhiza Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:349	RDB-UA-Algae-Plants-Fungi:349	Carex davalliana Smith	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:350	RDB-UA-Algae-Plants-Fungi:350	Carex depauperata Curt. ex With.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:351	RDB-UA-Algae-Plants-Fungi:351	Carex dioica L.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:352	RDB-UA-Algae-Plants-Fungi:352	Carex fuliginosa Schkuhr	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:353	RDB-UA-Algae-Plants-Fungi:353	Carex globularis L.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:354	RDB-UA-Algae-Plants-Fungi:354	Carex heleonastes Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:355	RDB-UA-Algae-Plants-Fungi:355	Carex hostiana DC.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:356	RDB-UA-Algae-Plants-Fungi:356	Carex lachenalii Schkuhr	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:357	RDB-UA-Algae-Plants-Fungi:357	Carex liparocarpos Gaud.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:358	RDB-UA-Algae-Plants-Fungi:358	Carex loliacea L.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:359	RDB-UA-Algae-Plants-Fungi:359	Carex obtusata Liljebl.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:360	RDB-UA-Algae-Plants-Fungi:360	Carex pauciflora Lightf.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:361	RDB-UA-Algae-Plants-Fungi:361	Carex pediformis C.A. Mey.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:362	RDB-UA-Algae-Plants-Fungi:362	Carex rupestris All.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:363	RDB-UA-Algae-Plants-Fungi:363	Carex secalina Willd. ex Wahlenb.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:364	RDB-UA-Algae-Plants-Fungi:364	Carex strigosa Huds.	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:365	RDB-UA-Algae-Plants-Fungi:365	Carex vaginata Tausch	Plantae	Tracheophyta	Magnoliopsida	Carex	species
+RDB-UA-Algae-Plants-Fungi:366	RDB-UA-Algae-Plants-Fungi:366	Carlina cirsioides Klokov	Plantae	Tracheophyta	Magnoliopsida	Carlina	species
+RDB-UA-Algae-Plants-Fungi:367	RDB-UA-Algae-Plants-Fungi:367	Carlina onopordifolia Besser ex Szafer, Kulcz. & Pawł.	Plantae	Tracheophyta	Magnoliopsida	Carlina	species
+RDB-UA-Algae-Plants-Fungi:368	RDB-UA-Algae-Plants-Fungi:368	Centaurea appendicata Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:369	RDB-UA-Algae-Plants-Fungi:369	Centaurea breviceps Iljin	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:370	RDB-UA-Algae-Plants-Fungi:370	Centaurea caprina Steven	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:371	RDB-UA-Algae-Plants-Fungi:371	Centaurea comperiana Steven	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:372	RDB-UA-Algae-Plants-Fungi:372	Centaurea donetzica Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:373	RDB-UA-Algae-Plants-Fungi:373	Centaurea konkae Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:374	RDB-UA-Algae-Plants-Fungi:374	Centaurea margarita-alba Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:375	RDB-UA-Algae-Plants-Fungi:375	Centaurea margaritacea Ten.	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:376	RDB-UA-Algae-Plants-Fungi:376	Centaurea paczoskii Kotov ex Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:377	RDB-UA-Algae-Plants-Fungi:377	Centaurea protogerberi Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:378	RDB-UA-Algae-Plants-Fungi:378	Centaurea protomargaritacea Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:379	RDB-UA-Algae-Plants-Fungi:379	Centaurea pseudoleucolepis Kleopow	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:380	RDB-UA-Algae-Plants-Fungi:380	Centaurea salicifolia M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:381	RDB-UA-Algae-Plants-Fungi:381	Centaurea sarandinakiae Illar.	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:382	RDB-UA-Algae-Plants-Fungi:382	Centaurea semijusta Juz.	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:383	RDB-UA-Algae-Plants-Fungi:383	Centaurea steveniana Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:384	RDB-UA-Algae-Plants-Fungi:384	Centaurea vankovii Klokov	Plantae	Tracheophyta	Magnoliopsida	Centaurea	species
+RDB-UA-Algae-Plants-Fungi:385	RDB-UA-Algae-Plants-Fungi:385	Centranthus calcitrapa (L.) Dufr.	Plantae	Tracheophyta	Magnoliopsida	Centranthus	species
+RDB-UA-Algae-Plants-Fungi:386	RDB-UA-Algae-Plants-Fungi:386	Cephalanthera damasonium (Mill.) Druce	Plantae	Tracheophyta	Magnoliopsida	Cephalanthera	species
+RDB-UA-Algae-Plants-Fungi:387	RDB-UA-Algae-Plants-Fungi:387	Cephalanthera longifolia (L.) Fritsch.	Plantae	Tracheophyta	Magnoliopsida	Cephalanthera	species
+RDB-UA-Algae-Plants-Fungi:388	RDB-UA-Algae-Plants-Fungi:388	Cephalanthera rubra (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Cephalanthera	species
+RDB-UA-Algae-Plants-Fungi:389	RDB-UA-Algae-Plants-Fungi:389	Cephalaria demetrii Bobrov	Plantae	Tracheophyta	Magnoliopsida	Cephalaria	species
+RDB-UA-Algae-Plants-Fungi:390	RDB-UA-Algae-Plants-Fungi:390	Cephalaria litvinovii Bobrov	Plantae	Tracheophyta	Magnoliopsida	Cephalaria	species
+RDB-UA-Algae-Plants-Fungi:391	RDB-UA-Algae-Plants-Fungi:391	Cerastium biebersteinii DC.	Plantae	Tracheophyta	Magnoliopsida	Cerastium	species
+RDB-UA-Algae-Plants-Fungi:392	RDB-UA-Algae-Plants-Fungi:392	Cerasus klokovii Sobko	Plantae	Tracheophyta	Magnoliopsida	Cerasus	species
+RDB-UA-Algae-Plants-Fungi:393	RDB-UA-Algae-Plants-Fungi:393	Chamaecytisus albus (Hacq.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:394	RDB-UA-Algae-Plants-Fungi:394	Chamaecytisus blockianus (Pawl.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:395	RDB-UA-Algae-Plants-Fungi:395	Chamaecytisus graniticus (Rehmann) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:396	RDB-UA-Algae-Plants-Fungi:396	Chamaecytisus paczoskii (V.Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:397	RDB-UA-Algae-Plants-Fungi:397	Chamaecytisus podolicus (Błocki) Klask.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:398	RDB-UA-Algae-Plants-Fungi:398	Chamaecytisus rochelii (Wierzb.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:399	RDB-UA-Algae-Plants-Fungi:399	Chamaecytisus wulffii (V.Krecz.) Klask.	Plantae	Tracheophyta	Magnoliopsida	Chamaecytisus	species
+RDB-UA-Algae-Plants-Fungi:400	RDB-UA-Algae-Plants-Fungi:400	Chamaedaphne calyculata (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Chamaedaphne	species
+RDB-UA-Algae-Plants-Fungi:401	RDB-UA-Algae-Plants-Fungi:401	Chrysopogon gryllus (L.) Trin.	Plantae	Tracheophyta	Magnoliopsida	Chrysopogon	species
+RDB-UA-Algae-Plants-Fungi:402	RDB-UA-Algae-Plants-Fungi:402	Cirsium heterophylum (L.) Hill.	Plantae	Tracheophyta	Magnoliopsida	Cirsium	species
+RDB-UA-Algae-Plants-Fungi:403	RDB-UA-Algae-Plants-Fungi:403	Cistus tauricus J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Cistus	species
+RDB-UA-Algae-Plants-Fungi:404	RDB-UA-Algae-Plants-Fungi:404	Cladium mariscus (L.) Pohl	Plantae	Tracheophyta	Magnoliopsida	Cladium	species
+RDB-UA-Algae-Plants-Fungi:405	RDB-UA-Algae-Plants-Fungi:405	Cleome ornithopodioides L.	Plantae	Tracheophyta	Magnoliopsida	Cleome	species
+RDB-UA-Algae-Plants-Fungi:406	RDB-UA-Algae-Plants-Fungi:406	Clinopodium serpyllifolium (M. Bieb.) Kuntze	Plantae	Tracheophyta	Magnoliopsida	Clinopodium	species
+RDB-UA-Algae-Plants-Fungi:407	RDB-UA-Algae-Plants-Fungi:407	Cochlearia pyrenaica DC.	Plantae	Tracheophyta	Magnoliopsida	Cochlearia	species
+RDB-UA-Algae-Plants-Fungi:408	RDB-UA-Algae-Plants-Fungi:408	Coeloglossum viride (L.) C.Hartm.	Plantae	Tracheophyta	Magnoliopsida	Coeloglossum	species
+RDB-UA-Algae-Plants-Fungi:409	RDB-UA-Algae-Plants-Fungi:409	Colchicum autumnale L.	Plantae	Tracheophyta	Magnoliopsida	Colchicum	species
+RDB-UA-Algae-Plants-Fungi:410	RDB-UA-Algae-Plants-Fungi:410	Colchicum fominii Bordz.	Plantae	Tracheophyta	Magnoliopsida	Colchicum	species
+RDB-UA-Algae-Plants-Fungi:411	RDB-UA-Algae-Plants-Fungi:411	Colchicum triphyllum Kunze	Plantae	Tracheophyta	Magnoliopsida	Colchicum	species
+RDB-UA-Algae-Plants-Fungi:412	RDB-UA-Algae-Plants-Fungi:412	Colchicum umbrosum (Ker Gawl.) Steven	Plantae	Tracheophyta	Magnoliopsida	Colchicum	species
+RDB-UA-Algae-Plants-Fungi:413	RDB-UA-Algae-Plants-Fungi:413	Colchicum versicolor Ker Gawl.	Plantae	Tracheophyta	Magnoliopsida	Colchicum	species
+RDB-UA-Algae-Plants-Fungi:414	RDB-UA-Algae-Plants-Fungi:414	Comperia comperiana (Steven) Asch. & Graebn.	Plantae	Tracheophyta	Magnoliopsida	Comperia	species
+RDB-UA-Algae-Plants-Fungi:415	RDB-UA-Algae-Plants-Fungi:415	Conioselinum tataricum Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Conioselinum	species
+RDB-UA-Algae-Plants-Fungi:416	RDB-UA-Algae-Plants-Fungi:416	Corallorhiza trifida Chatel.	Plantae	Tracheophyta	Magnoliopsida	Corallorhiza	species
+RDB-UA-Algae-Plants-Fungi:417	RDB-UA-Algae-Plants-Fungi:417	Cortusa matthioli subsp. pubens (Schott) Simonk.	Plantae	Tracheophyta	Magnoliopsida	Cortusa	species
+RDB-UA-Algae-Plants-Fungi:418	RDB-UA-Algae-Plants-Fungi:418	Crambe aspera M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:419	RDB-UA-Algae-Plants-Fungi:419	Crambe grandiflora DC.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:420	RDB-UA-Algae-Plants-Fungi:420	Crambe koktebelica (Junge) N.Busch	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:421	RDB-UA-Algae-Plants-Fungi:421	Crambe maritima L.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:422	RDB-UA-Algae-Plants-Fungi:422	Crambe mitridatis Juz.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:423	RDB-UA-Algae-Plants-Fungi:423	Crambe pinnatifida R. Br.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:424	RDB-UA-Algae-Plants-Fungi:424	Crambe steveniana Rupr.	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:425	RDB-UA-Algae-Plants-Fungi:425	Crambe tataria Sebeok	Plantae	Tracheophyta	Magnoliopsida	Crambe	species
+RDB-UA-Algae-Plants-Fungi:426	RDB-UA-Algae-Plants-Fungi:426	Crataegus pojarkovae Kossych	Plantae	Tracheophyta	Magnoliopsida	Crataegus	species
+RDB-UA-Algae-Plants-Fungi:427	RDB-UA-Algae-Plants-Fungi:427	Crataegus tournefortii Griseb.	Plantae	Tracheophyta	Magnoliopsida	Crataegus	species
+RDB-UA-Algae-Plants-Fungi:428	RDB-UA-Algae-Plants-Fungi:428	Crepis jacquinii Tausch	Plantae	Tracheophyta	Magnoliopsida	Crepis	species
+RDB-UA-Algae-Plants-Fungi:429	RDB-UA-Algae-Plants-Fungi:429	Crepis purpurea (Willd.) M. Bieb.	Plantae	Tracheophyta	Magnoliopsida	Crepis	species
+RDB-UA-Algae-Plants-Fungi:430	RDB-UA-Algae-Plants-Fungi:430	Crithmum maritimum L.	Plantae	Tracheophyta	Magnoliopsida	Crithmum	species
+RDB-UA-Algae-Plants-Fungi:431	RDB-UA-Algae-Plants-Fungi:431	Crocus angustifolius Weston	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:432	RDB-UA-Algae-Plants-Fungi:432	Crocus banaticus J.Gay	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:433	RDB-UA-Algae-Plants-Fungi:433	Crocus heuffelianus Herb.	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:434	RDB-UA-Algae-Plants-Fungi:434	Crocus pallasii Goldb.	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:435	RDB-UA-Algae-Plants-Fungi:435	Crocus reticulatus Steven ex Adams	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:436	RDB-UA-Algae-Plants-Fungi:436	Crocus speciosus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:437	RDB-UA-Algae-Plants-Fungi:437	Crocus tauricus (Trautv.) Puring	Plantae	Tracheophyta	Magnoliopsida	Crocus	species
+RDB-UA-Algae-Plants-Fungi:438	RDB-UA-Algae-Plants-Fungi:438	Cyclamen coum Mill.	Plantae	Tracheophyta	Magnoliopsida	Cyclamen	species
+RDB-UA-Algae-Plants-Fungi:439	RDB-UA-Algae-Plants-Fungi:439	Cymbochasma borysthenica (Pall. ex Schlecht.) Klokov &et Zoz	Plantae	Tracheophyta	Magnoliopsida	Cymbochasma	species
+RDB-UA-Algae-Plants-Fungi:440	RDB-UA-Algae-Plants-Fungi:440	Cypripedium calceolus L.	Plantae	Tracheophyta	Magnoliopsida	Cypripedium	species
+RDB-UA-Algae-Plants-Fungi:441	RDB-UA-Algae-Plants-Fungi:441	Dactylorhiza cordigera (Fries) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:442	RDB-UA-Algae-Plants-Fungi:442	Dactylorhiza fuchsii (Druce) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:443	RDB-UA-Algae-Plants-Fungi:443	Dactylorhiza iberica (M.Bieb. ex Willd.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:444	RDB-UA-Algae-Plants-Fungi:444	Dactylorhiza incarnata (L.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:445	RDB-UA-Algae-Plants-Fungi:445	Dactylorhiza maculata (L.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:446	RDB-UA-Algae-Plants-Fungi:446	Dactylorhiza majalis (Rchb.) P.F.Hunt & Summerhayes	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:447	RDB-UA-Algae-Plants-Fungi:447	Dactylorhiza romana (Seb.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:448	RDB-UA-Algae-Plants-Fungi:448	Dactylorhiza sambucina (L.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:449	RDB-UA-Algae-Plants-Fungi:449	Dactylorhiza transsilvanica (Schur) Aver.	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:450	RDB-UA-Algae-Plants-Fungi:450	Dactylorhiza traunsteineri (Saut. ex Rchb.) Soу	Plantae	Tracheophyta	Magnoliopsida	Dactylorhiza	species
+RDB-UA-Algae-Plants-Fungi:451	RDB-UA-Algae-Plants-Fungi:451	Damasonium alisma Mill.	Plantae	Tracheophyta	Magnoliopsida	Damasonium	species
+RDB-UA-Algae-Plants-Fungi:452	RDB-UA-Algae-Plants-Fungi:452	Daphne cneorum L.	Plantae	Tracheophyta	Magnoliopsida	Daphne	species
+RDB-UA-Algae-Plants-Fungi:453	RDB-UA-Algae-Plants-Fungi:453	Daphne sophia Kalen.	Plantae	Tracheophyta	Magnoliopsida	Daphne	species
+RDB-UA-Algae-Plants-Fungi:454	RDB-UA-Algae-Plants-Fungi:454	Daphne taurica Kotov	Plantae	Tracheophyta	Magnoliopsida	Daphne	species
+RDB-UA-Algae-Plants-Fungi:455	RDB-UA-Algae-Plants-Fungi:455	Delphinium elatum L.	Plantae	Tracheophyta	Magnoliopsida	Delphinium	species
+RDB-UA-Algae-Plants-Fungi:456	RDB-UA-Algae-Plants-Fungi:456	Delphinium pallasii Nevski	Plantae	Tracheophyta	Magnoliopsida	Delphinium	species
+RDB-UA-Algae-Plants-Fungi:457	RDB-UA-Algae-Plants-Fungi:457	Delphinium puniceum Pall.	Plantae	Tracheophyta	Magnoliopsida	Delphinium	species
+RDB-UA-Algae-Plants-Fungi:458	RDB-UA-Algae-Plants-Fungi:458	Delphinium rossicum Litv.	Plantae	Tracheophyta	Magnoliopsida	Delphinium	species
+RDB-UA-Algae-Plants-Fungi:459	RDB-UA-Algae-Plants-Fungi:459	Delphinium sergii Wissjul.	Plantae	Tracheophyta	Magnoliopsida	Delphinium	species
+RDB-UA-Algae-Plants-Fungi:460	RDB-UA-Algae-Plants-Fungi:460	Dianthus bessarabicus Klokov	Plantae	Tracheophyta	Magnoliopsida	Dianthus	species
+RDB-UA-Algae-Plants-Fungi:461	RDB-UA-Algae-Plants-Fungi:461	Dianthus gratiаnopolitanus Vill.	Plantae	Tracheophyta	Magnoliopsida	Dianthus	species
+RDB-UA-Algae-Plants-Fungi:462	RDB-UA-Algae-Plants-Fungi:462	Dianthus hypanicus Andrz.	Plantae	Tracheophyta	Magnoliopsida	Dianthus	species
+RDB-UA-Algae-Plants-Fungi:463	RDB-UA-Algae-Plants-Fungi:463	Dianthus pseudoserotinus Błocki	Plantae	Tracheophyta	Magnoliopsida	Dianthus	species
+RDB-UA-Algae-Plants-Fungi:464	RDB-UA-Algae-Plants-Fungi:464	Dianthus speciosus Rchb.	Plantae	Tracheophyta	Magnoliopsida	Dianthus	species
+RDB-UA-Algae-Plants-Fungi:465	RDB-UA-Algae-Plants-Fungi:465	Dichodon cerastoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Dichodon	species
+RDB-UA-Algae-Plants-Fungi:466	RDB-UA-Algae-Plants-Fungi:466	Dictamnus albus L.	Plantae	Tracheophyta	Magnoliopsida	Dictamnus	species
+RDB-UA-Algae-Plants-Fungi:467	RDB-UA-Algae-Plants-Fungi:467	Diplotaxis cretacea Kotov	Plantae	Tracheophyta	Magnoliopsida	Diplotaxis	species
+RDB-UA-Algae-Plants-Fungi:468	RDB-UA-Algae-Plants-Fungi:468	Doronicum hungaricum Rchb.f.	Plantae	Tracheophyta	Magnoliopsida	Doronicum	species
+RDB-UA-Algae-Plants-Fungi:469	RDB-UA-Algae-Plants-Fungi:469	Doronicum stiriacum (Vill.) Dalla Torre	Plantae	Tracheophyta	Magnoliopsida	Doronicum	species
+RDB-UA-Algae-Plants-Fungi:470	RDB-UA-Algae-Plants-Fungi:470	Draba aizoides L.	Plantae	Tracheophyta	Magnoliopsida	Draba	species
+RDB-UA-Algae-Plants-Fungi:471	RDB-UA-Algae-Plants-Fungi:471	Draba podolica (Besser) Rupr.	Plantae	Tracheophyta	Magnoliopsida	Draba	species
+RDB-UA-Algae-Plants-Fungi:472	RDB-UA-Algae-Plants-Fungi:472	Dracocephalum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Dracocephalum	species
+RDB-UA-Algae-Plants-Fungi:473	RDB-UA-Algae-Plants-Fungi:473	Dracocephalum ruyschiana L.	Plantae	Tracheophyta	Magnoliopsida	Dracocephalum	species
+RDB-UA-Algae-Plants-Fungi:474	RDB-UA-Algae-Plants-Fungi:474	Drosera intermedia Hayne	Plantae	Tracheophyta	Magnoliopsida	Drosera	species
+RDB-UA-Algae-Plants-Fungi:475	RDB-UA-Algae-Plants-Fungi:475	Drosera longifolia L.	Plantae	Tracheophyta	Magnoliopsida	Drosera	species
+RDB-UA-Algae-Plants-Fungi:476	RDB-UA-Algae-Plants-Fungi:476	Dryas octopetala L.	Plantae	Tracheophyta	Magnoliopsida	Dryas	species
+RDB-UA-Algae-Plants-Fungi:477	RDB-UA-Algae-Plants-Fungi:477	Echinophora sibthorpiana Guss.	Plantae	Tracheophyta	Magnoliopsida	Echinophora	species
+RDB-UA-Algae-Plants-Fungi:478	RDB-UA-Algae-Plants-Fungi:478	Echinops exaltatus Schrad.	Plantae	Tracheophyta	Magnoliopsida	Echinops	species
+RDB-UA-Algae-Plants-Fungi:479	RDB-UA-Algae-Plants-Fungi:479	Elatine hungarica Moesz	Plantae	Tracheophyta	Magnoliopsida	Elatine	species
+RDB-UA-Algae-Plants-Fungi:480	RDB-UA-Algae-Plants-Fungi:480	Eleocharis carniolica W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Eleocharis	species
+RDB-UA-Algae-Plants-Fungi:481	RDB-UA-Algae-Plants-Fungi:481	Eleocharis mamillata Lindb. f.	Plantae	Tracheophyta	Magnoliopsida	Eleocharis	species
+RDB-UA-Algae-Plants-Fungi:482	RDB-UA-Algae-Plants-Fungi:482	Eleocharis multicaulis (Smith) Desv.	Plantae	Tracheophyta	Magnoliopsida	Eleocharis	species
+RDB-UA-Algae-Plants-Fungi:483	RDB-UA-Algae-Plants-Fungi:483	Eleocharis oxylepis (Meinsh.) B. Fedtsch.	Plantae	Tracheophyta	Magnoliopsida	Eleocharis	species
+RDB-UA-Algae-Plants-Fungi:484	RDB-UA-Algae-Plants-Fungi:484	Elymus panormitanus (Parl.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Elymus	species
+RDB-UA-Algae-Plants-Fungi:485	RDB-UA-Algae-Plants-Fungi:485	Epipactis albensis H.Novakova & Rydlo	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:486	RDB-UA-Algae-Plants-Fungi:486	Epipactis atrorubens (Hoffm. ex Bernh.) Besser	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:487	RDB-UA-Algae-Plants-Fungi:487	Epipactis helleborine (L.) Crantz	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:488	RDB-UA-Algae-Plants-Fungi:488	Epipactis microphylla (Ehrh.) Sw.	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:489	RDB-UA-Algae-Plants-Fungi:489	Epipactis palustris (L.) Crantz	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:490	RDB-UA-Algae-Plants-Fungi:490	Epipactis purpurata Smith	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:491	RDB-UA-Algae-Plants-Fungi:491	Epipactis tallosii A. Molnar & Robatsch	Plantae	Tracheophyta	Magnoliopsida	Epipactis	species
+RDB-UA-Algae-Plants-Fungi:492	RDB-UA-Algae-Plants-Fungi:492	Epipogium aphyllum Sw.	Plantae	Tracheophyta	Magnoliopsida	Epipogium	species
+RDB-UA-Algae-Plants-Fungi:493	RDB-UA-Algae-Plants-Fungi:493	Eremogone cephalotes (M.Bieb.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Eremogone	species
+RDB-UA-Algae-Plants-Fungi:494	RDB-UA-Algae-Plants-Fungi:494	Eremurus spectabilis M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Eremurus	species
+RDB-UA-Algae-Plants-Fungi:495	RDB-UA-Algae-Plants-Fungi:495	Eremurus tauricus Steven	Plantae	Tracheophyta	Magnoliopsida	Eremurus	species
+RDB-UA-Algae-Plants-Fungi:496	RDB-UA-Algae-Plants-Fungi:496	Erigeron alpinus L.	Plantae	Tracheophyta	Magnoliopsida	Erigeron	species
+RDB-UA-Algae-Plants-Fungi:497	RDB-UA-Algae-Plants-Fungi:497	Erigeron atticus Vill.	Plantae	Tracheophyta	Magnoliopsida	Erigeron	species
+RDB-UA-Algae-Plants-Fungi:498	RDB-UA-Algae-Plants-Fungi:498	Erodium beketowii Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Erodium	species
+RDB-UA-Algae-Plants-Fungi:499	RDB-UA-Algae-Plants-Fungi:499	Erysimum krynkense Lavrenko	Plantae	Tracheophyta	Magnoliopsida	Erysimum	species
+RDB-UA-Algae-Plants-Fungi:500	RDB-UA-Algae-Plants-Fungi:500	Erysimum talievii (Klokov) Mosyakin	Plantae	Tracheophyta	Magnoliopsida	Erysimum	species
+RDB-UA-Algae-Plants-Fungi:501	RDB-UA-Algae-Plants-Fungi:501	Erysimum transsilvanicum Schur	Plantae	Tracheophyta	Magnoliopsida	Erysimum	species
+RDB-UA-Algae-Plants-Fungi:502	RDB-UA-Algae-Plants-Fungi:502	Erysimum ucranicum J.Gay	Plantae	Tracheophyta	Magnoliopsida	Erysimum	species
+RDB-UA-Algae-Plants-Fungi:503	RDB-UA-Algae-Plants-Fungi:503	Erythronium dens-canis L.	Plantae	Tracheophyta	Magnoliopsida	Erythronium	species
+RDB-UA-Algae-Plants-Fungi:504	RDB-UA-Algae-Plants-Fungi:504	Euonymus nanus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Euonymus	species
+RDB-UA-Algae-Plants-Fungi:505	RDB-UA-Algae-Plants-Fungi:505	Euphorbia paralias L.	Plantae	Tracheophyta	Magnoliopsida	Euphorbia	species
+RDB-UA-Algae-Plants-Fungi:506	RDB-UA-Algae-Plants-Fungi:506	Euphorbia valdevillosocarpa Arvat & Nyar.	Plantae	Tracheophyta	Magnoliopsida	Euphorbia	species
+RDB-UA-Algae-Plants-Fungi:507	RDB-UA-Algae-Plants-Fungi:507	Euphorbia volhynica Besser ex Racib.	Plantae	Tracheophyta	Magnoliopsida	Euphorbia	species
+RDB-UA-Algae-Plants-Fungi:508	RDB-UA-Algae-Plants-Fungi:508	Festuca cretacea T.Pop. & Proskor.	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:509	RDB-UA-Algae-Plants-Fungi:509	Festuca drymeja Mert. & Koch	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:510	RDB-UA-Algae-Plants-Fungi:510	Festuca heterophylla Lam.	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:511	RDB-UA-Algae-Plants-Fungi:511	Festuca pallens Host	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:512	RDB-UA-Algae-Plants-Fungi:512	Festuca porcii Hack.	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:513	RDB-UA-Algae-Plants-Fungi:513	Festuca saxatilis Schur	Plantae	Tracheophyta	Magnoliopsida	Festuca	species
+RDB-UA-Algae-Plants-Fungi:514	RDB-UA-Algae-Plants-Fungi:514	Fimbristylis bisumbellata (Forsk.) Bub.	Plantae	Tracheophyta	Magnoliopsida	Fimbristylis	species
+RDB-UA-Algae-Plants-Fungi:515	RDB-UA-Algae-Plants-Fungi:515	Frankenia pulverulenta L.	Plantae	Tracheophyta	Magnoliopsida	Frankenia	species
+RDB-UA-Algae-Plants-Fungi:516	RDB-UA-Algae-Plants-Fungi:516	Fraxinus ornus L.	Plantae	Tracheophyta	Magnoliopsida	Fraxinus	species
+RDB-UA-Algae-Plants-Fungi:517	RDB-UA-Algae-Plants-Fungi:517	Fritillaria meleagris L.	Plantae	Tracheophyta	Magnoliopsida	Fritillaria	species
+RDB-UA-Algae-Plants-Fungi:518	RDB-UA-Algae-Plants-Fungi:518	Fritillaria meleagroides Patrin ex Schult. & Schult.f.	Plantae	Tracheophyta	Magnoliopsida	Fritillaria	species
+RDB-UA-Algae-Plants-Fungi:519	RDB-UA-Algae-Plants-Fungi:519	Fritillaria montana Hoppe	Plantae	Tracheophyta	Magnoliopsida	Fritillaria	species
+RDB-UA-Algae-Plants-Fungi:520	RDB-UA-Algae-Plants-Fungi:520	Fritillaria ruthenica Wikstr.	Plantae	Tracheophyta	Magnoliopsida	Fritillaria	species
+RDB-UA-Algae-Plants-Fungi:521	RDB-UA-Algae-Plants-Fungi:521	Fumanopsis laevis (Cav.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Fumanopsis	species
+RDB-UA-Algae-Plants-Fungi:522	RDB-UA-Algae-Plants-Fungi:522	Gagea serotina (L.) Ker Gawl.	Plantae	Tracheophyta	Magnoliopsida	Gagea	species
+RDB-UA-Algae-Plants-Fungi:523	RDB-UA-Algae-Plants-Fungi:523	Gagea spathacea (Hayne) Salisb.	Plantae	Tracheophyta	Magnoliopsida	Gagea	species
+RDB-UA-Algae-Plants-Fungi:524	RDB-UA-Algae-Plants-Fungi:524	Galanthus elwesii Hook.f.	Plantae	Tracheophyta	Magnoliopsida	Galanthus	species
+RDB-UA-Algae-Plants-Fungi:525	RDB-UA-Algae-Plants-Fungi:525	Galanthus nivalis L.	Plantae	Tracheophyta	Magnoliopsida	Galanthus	species
+RDB-UA-Algae-Plants-Fungi:526	RDB-UA-Algae-Plants-Fungi:526	Galanthus plicatus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Galanthus	species
+RDB-UA-Algae-Plants-Fungi:527	RDB-UA-Algae-Plants-Fungi:527	Galatella punctata (Waldst. & Kit.) Nees	Plantae	Tracheophyta	Magnoliopsida	Galatella	species
+RDB-UA-Algae-Plants-Fungi:528	RDB-UA-Algae-Plants-Fungi:528	Genista oligosperma (Andre) Simk	Plantae	Tracheophyta	Magnoliopsida	Genista	species
+RDB-UA-Algae-Plants-Fungi:529	RDB-UA-Algae-Plants-Fungi:529	Genista scythica Pacz.	Plantae	Tracheophyta	Magnoliopsida	Genista	species
+RDB-UA-Algae-Plants-Fungi:530	RDB-UA-Algae-Plants-Fungi:530	Genista tetragona Besser	Plantae	Tracheophyta	Magnoliopsida	Genista	species
+RDB-UA-Algae-Plants-Fungi:531	RDB-UA-Algae-Plants-Fungi:531	Genistella sagittalis (L.) Gams	Plantae	Tracheophyta	Magnoliopsida	Genistella	species
+RDB-UA-Algae-Plants-Fungi:532	RDB-UA-Algae-Plants-Fungi:532	Gentiana acaulis L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:533	RDB-UA-Algae-Plants-Fungi:533	Gentiana laciniata Kit. ex Kanitz	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:534	RDB-UA-Algae-Plants-Fungi:534	Gentiana lutea L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:535	RDB-UA-Algae-Plants-Fungi:535	Gentiana nivalis L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:536	RDB-UA-Algae-Plants-Fungi:536	Gentiana punctata L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:537	RDB-UA-Algae-Plants-Fungi:537	Gentiana utriculosa L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:538	RDB-UA-Algae-Plants-Fungi:538	Gentiana verna L.	Plantae	Tracheophyta	Magnoliopsida	Gentiana	species
+RDB-UA-Algae-Plants-Fungi:539	RDB-UA-Algae-Plants-Fungi:539	Gladiolus imbricatus L.	Plantae	Tracheophyta	Magnoliopsida	Gladiolus	species
+RDB-UA-Algae-Plants-Fungi:540	RDB-UA-Algae-Plants-Fungi:540	Gladiolus italicus Mill.	Plantae	Tracheophyta	Magnoliopsida	Gladiolus	species
+RDB-UA-Algae-Plants-Fungi:541	RDB-UA-Algae-Plants-Fungi:541	Gladiolus palustris Gaudin	Plantae	Tracheophyta	Magnoliopsida	Gladiolus	species
+RDB-UA-Algae-Plants-Fungi:542	RDB-UA-Algae-Plants-Fungi:542	Gladiolus tenuis M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Gladiolus	species
+RDB-UA-Algae-Plants-Fungi:543	RDB-UA-Algae-Plants-Fungi:543	Glaucium flavum Crantz	Plantae	Tracheophyta	Magnoliopsida	Glaucium	species
+RDB-UA-Algae-Plants-Fungi:544	RDB-UA-Algae-Plants-Fungi:544	Globularia trichosantha Fisch. & C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Globularia	species
+RDB-UA-Algae-Plants-Fungi:545	RDB-UA-Algae-Plants-Fungi:545	Glycyrrhiza glabra L.	Plantae	Tracheophyta	Magnoliopsida	Glycyrrhiza	species
+RDB-UA-Algae-Plants-Fungi:546	RDB-UA-Algae-Plants-Fungi:546	Goniolimon graminifolium (Aiton) Boiss.	Plantae	Tracheophyta	Magnoliopsida	Goniolimon	species
+RDB-UA-Algae-Plants-Fungi:547	RDB-UA-Algae-Plants-Fungi:547	Goniolimon rubellum (S.G.Gmel.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Goniolimon	species
+RDB-UA-Algae-Plants-Fungi:548	RDB-UA-Algae-Plants-Fungi:548	Goodyera repens (L.) R.Br.	Plantae	Tracheophyta	Magnoliopsida	Goodyera	species
+RDB-UA-Algae-Plants-Fungi:549	RDB-UA-Algae-Plants-Fungi:549	Gymnadenia conopsea (L.) R.Br.	Plantae	Tracheophyta	Magnoliopsida	Gymnadenia	species
+RDB-UA-Algae-Plants-Fungi:550	RDB-UA-Algae-Plants-Fungi:550	Gymnadenia densiflora (Wahlenb.) A.Dietr.	Plantae	Tracheophyta	Magnoliopsida	Gymnadenia	species
+RDB-UA-Algae-Plants-Fungi:551	RDB-UA-Algae-Plants-Fungi:551	Gymnadenia odoratissima (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Gymnadenia	species
+RDB-UA-Algae-Plants-Fungi:552	RDB-UA-Algae-Plants-Fungi:552	Gymnospermium odessanum (DC.) Takht.	Plantae	Tracheophyta	Magnoliopsida	Gymnospermium	species
+RDB-UA-Algae-Plants-Fungi:553	RDB-UA-Algae-Plants-Fungi:553	Gypsophila glomerata Pall. ex Adams	Plantae	Tracheophyta	Magnoliopsida	Gypsophila	species
+RDB-UA-Algae-Plants-Fungi:554	RDB-UA-Algae-Plants-Fungi:554	Gypsophila thyraica Krasnova	Plantae	Tracheophyta	Magnoliopsida	Gypsophila	species
+RDB-UA-Algae-Plants-Fungi:555	RDB-UA-Algae-Plants-Fungi:555	Hammarbya paludosa (L.) O.Kuntze	Plantae	Tracheophyta	Magnoliopsida	Hammarbya	species
+RDB-UA-Algae-Plants-Fungi:556	RDB-UA-Algae-Plants-Fungi:556	Hedysarum cretaceum Fisch.	Plantae	Tracheophyta	Magnoliopsida	Hedysarum	species
+RDB-UA-Algae-Plants-Fungi:557	RDB-UA-Algae-Plants-Fungi:557	Hedysarum hedysaroides (L.) Schinz & Thell.	Plantae	Tracheophyta	Magnoliopsida	Hedysarum	species
+RDB-UA-Algae-Plants-Fungi:558	RDB-UA-Algae-Plants-Fungi:558	Hedysarum ucrainicum Kaschm.	Plantae	Tracheophyta	Magnoliopsida	Hedysarum	species
+RDB-UA-Algae-Plants-Fungi:559	RDB-UA-Algae-Plants-Fungi:559	Helianthemum canum (L.) Hornem.	Plantae	Tracheophyta	Magnoliopsida	Helianthemum	species
+RDB-UA-Algae-Plants-Fungi:560	RDB-UA-Algae-Plants-Fungi:560	Heracleum ligusticifolium M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Heracleum	species
+RDB-UA-Algae-Plants-Fungi:561	RDB-UA-Algae-Plants-Fungi:561	Heracleum pubescens (Hoffm.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Heracleum	species
+RDB-UA-Algae-Plants-Fungi:562	RDB-UA-Algae-Plants-Fungi:562	Herminium monorchis (L.) R.Br.	Plantae	Tracheophyta	Magnoliopsida	Herminium	species
+RDB-UA-Algae-Plants-Fungi:563	RDB-UA-Algae-Plants-Fungi:563	Himantoglossum caprinum (M.Bieb.) K.Koch	Plantae	Tracheophyta	Magnoliopsida	Himantoglossum	species
+RDB-UA-Algae-Plants-Fungi:564	RDB-UA-Algae-Plants-Fungi:564	Hippocrepis comosa L.	Plantae	Tracheophyta	Magnoliopsida	Hippocrepis	species
+RDB-UA-Algae-Plants-Fungi:565	RDB-UA-Algae-Plants-Fungi:565	Hyacinthella pallasiana (Steven) Losinsk.	Plantae	Tracheophyta	Magnoliopsida	Hyacinthella	species
+RDB-UA-Algae-Plants-Fungi:566	RDB-UA-Algae-Plants-Fungi:566	Hydrocotyle vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Hydrocotyle	species
+RDB-UA-Algae-Plants-Fungi:567	RDB-UA-Algae-Plants-Fungi:567	Hyssopus cretaceus Dubjan.	Plantae	Tracheophyta	Magnoliopsida	Hyssopus	species
+RDB-UA-Algae-Plants-Fungi:568	RDB-UA-Algae-Plants-Fungi:568	Isatis littoralis Steven ex DC.	Plantae	Tracheophyta	Magnoliopsida	Isatis	species
+RDB-UA-Algae-Plants-Fungi:569	RDB-UA-Algae-Plants-Fungi:569	Jacobaea taurica (Koneczn.) Mosyakin & Yena	Plantae	Tracheophyta	Magnoliopsida	Jacobaea	species
+RDB-UA-Algae-Plants-Fungi:570	RDB-UA-Algae-Plants-Fungi:570	Jovibarba hirta (L.) Opiz.	Plantae	Tracheophyta	Magnoliopsida	Jovibarba	species
+RDB-UA-Algae-Plants-Fungi:571	RDB-UA-Algae-Plants-Fungi:571	Jovibarba sobolifera (Sims) Opiz	Plantae	Tracheophyta	Magnoliopsida	Jovibarba	species
+RDB-UA-Algae-Plants-Fungi:572	RDB-UA-Algae-Plants-Fungi:572	Juncus bulbosus L.	Plantae	Tracheophyta	Magnoliopsida	Juncus	species
+RDB-UA-Algae-Plants-Fungi:573	RDB-UA-Algae-Plants-Fungi:573	Juncus sphaerocarpus Nees	Plantae	Tracheophyta	Magnoliopsida	Juncus	species
+RDB-UA-Algae-Plants-Fungi:574	RDB-UA-Algae-Plants-Fungi:574	Juncus subnodulosus Schrank	Plantae	Tracheophyta	Magnoliopsida	Juncus	species
+RDB-UA-Algae-Plants-Fungi:575	RDB-UA-Algae-Plants-Fungi:575	Jurinea talievii Klokov	Plantae	Tracheophyta	Magnoliopsida	Jurinea	species
+RDB-UA-Algae-Plants-Fungi:576	RDB-UA-Algae-Plants-Fungi:576	Kalmia procumbens (L.) Gift, Kron & P.F.Stevens ex Galasso, Banfi & F.Conti	Plantae	Tracheophyta	Magnoliopsida	Kalmia	species
+RDB-UA-Algae-Plants-Fungi:577	RDB-UA-Algae-Plants-Fungi:577	Klasea bulgarica (Acht. & Stoj.) Holub	Plantae	Tracheophyta	Magnoliopsida	Klasea	species
+RDB-UA-Algae-Plants-Fungi:578	RDB-UA-Algae-Plants-Fungi:578	Klasea donetzica (Dubovik) J.Holub	Plantae	Tracheophyta	Magnoliopsida	Klasea	species
+RDB-UA-Algae-Plants-Fungi:579	RDB-UA-Algae-Plants-Fungi:579	Klasea tanaitica (P.Smirn.) J.Holub	Plantae	Tracheophyta	Magnoliopsida	Klasea	species
+RDB-UA-Algae-Plants-Fungi:580	RDB-UA-Algae-Plants-Fungi:580	Koeleria talievii Lavrenko	Plantae	Tracheophyta	Magnoliopsida	Koeleria	species
+RDB-UA-Algae-Plants-Fungi:581	RDB-UA-Algae-Plants-Fungi:581	Lamium glaberrimum (K.Koch) Taliev	Plantae	Tracheophyta	Magnoliopsida	Lamium	species
+RDB-UA-Algae-Plants-Fungi:582	RDB-UA-Algae-Plants-Fungi:582	Lathyrus laevigatus (Waldst. & Kit.) Fritsch	Plantae	Tracheophyta	Magnoliopsida	Lathyrus	species
+RDB-UA-Algae-Plants-Fungi:583	RDB-UA-Algae-Plants-Fungi:583	Lathyrus transsilvanicus (Spreng.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Lathyrus	species
+RDB-UA-Algae-Plants-Fungi:584	RDB-UA-Algae-Plants-Fungi:584	Lathyrus venetus (Mill.) Wohlf.	Plantae	Tracheophyta	Magnoliopsida	Lathyrus	species
+RDB-UA-Algae-Plants-Fungi:585	RDB-UA-Algae-Plants-Fungi:585	Lens orientalis (Boiss.) Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Lens	species
+RDB-UA-Algae-Plants-Fungi:586	RDB-UA-Algae-Plants-Fungi:586	Leontopodium alpinum Cass.	Plantae	Tracheophyta	Magnoliopsida	Leontopodium	species
+RDB-UA-Algae-Plants-Fungi:587	RDB-UA-Algae-Plants-Fungi:587	Lepidium syvaschicum Kleopow	Plantae	Tracheophyta	Magnoliopsida	Lepidium	species
+RDB-UA-Algae-Plants-Fungi:588	RDB-UA-Algae-Plants-Fungi:588	Lepidium turczaninowii Lipsky	Plantae	Tracheophyta	Magnoliopsida	Lepidium	species
+RDB-UA-Algae-Plants-Fungi:589	RDB-UA-Algae-Plants-Fungi:589	Leucanthemella serotina (L.) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Leucanthemella	species
+RDB-UA-Algae-Plants-Fungi:590	RDB-UA-Algae-Plants-Fungi:590	Leucojum aestivum L.	Plantae	Tracheophyta	Magnoliopsida	Leucojum	species
+RDB-UA-Algae-Plants-Fungi:591	RDB-UA-Algae-Plants-Fungi:591	Leucojum vernum L.	Plantae	Tracheophyta	Magnoliopsida	Leucojum	species
+RDB-UA-Algae-Plants-Fungi:592	RDB-UA-Algae-Plants-Fungi:592	Ligularia glauca (L.) J.Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Ligularia	species
+RDB-UA-Algae-Plants-Fungi:593	RDB-UA-Algae-Plants-Fungi:593	Ligularia sibirica Cass.	Plantae	Tracheophyta	Magnoliopsida	Ligularia	species
+RDB-UA-Algae-Plants-Fungi:594	RDB-UA-Algae-Plants-Fungi:594	Lilium bulbiferum L.	Plantae	Tracheophyta	Magnoliopsida	Lilium	species
+RDB-UA-Algae-Plants-Fungi:595	RDB-UA-Algae-Plants-Fungi:595	Lilium martagon L.	Plantae	Tracheophyta	Magnoliopsida	Lilium	species
+RDB-UA-Algae-Plants-Fungi:596	RDB-UA-Algae-Plants-Fungi:596	Limodorum abortivum (L.) Sw.	Plantae	Tracheophyta	Magnoliopsida	Limodorum	species
+RDB-UA-Algae-Plants-Fungi:597	RDB-UA-Algae-Plants-Fungi:597	Limonium tschurjukiense (Klokov) Lawrenko ex Klokov	Plantae	Tracheophyta	Magnoliopsida	Limonium	species
+RDB-UA-Algae-Plants-Fungi:598	RDB-UA-Algae-Plants-Fungi:598	Linaria bessarabica Kotov	Plantae	Tracheophyta	Magnoliopsida	Linaria	species
+RDB-UA-Algae-Plants-Fungi:599	RDB-UA-Algae-Plants-Fungi:599	Linaria cretacea Fisch. ex Spreng.	Plantae	Tracheophyta	Magnoliopsida	Linaria	species
+RDB-UA-Algae-Plants-Fungi:600	RDB-UA-Algae-Plants-Fungi:600	Linnaea borealis L.	Plantae	Tracheophyta	Magnoliopsida	Linnaea	species
+RDB-UA-Algae-Plants-Fungi:601	RDB-UA-Algae-Plants-Fungi:601	Linum basarabicum (Savul. & Rayss) Klokov ex Juz.	Plantae	Tracheophyta	Magnoliopsida	Linum	species
+RDB-UA-Algae-Plants-Fungi:602	RDB-UA-Algae-Plants-Fungi:602	Linum pallasianum Schult.	Plantae	Tracheophyta	Magnoliopsida	Linum	species
+RDB-UA-Algae-Plants-Fungi:603	RDB-UA-Algae-Plants-Fungi:603	Liparis loeselii (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Liparis	species
+RDB-UA-Algae-Plants-Fungi:604	RDB-UA-Algae-Plants-Fungi:604	Lonicera caerulea L.	Plantae	Tracheophyta	Magnoliopsida	Lonicera	species
+RDB-UA-Algae-Plants-Fungi:605	RDB-UA-Algae-Plants-Fungi:605	Ludwigia palustris (L.) Elliott	Plantae	Tracheophyta	Magnoliopsida	Ludwigia	species
+RDB-UA-Algae-Plants-Fungi:606	RDB-UA-Algae-Plants-Fungi:606	Lunaria rediviva L.	Plantae	Tracheophyta	Magnoliopsida	Lunaria	species
+RDB-UA-Algae-Plants-Fungi:607	RDB-UA-Algae-Plants-Fungi:607	Luzula luzulina (Vill.) Racib.	Plantae	Tracheophyta	Magnoliopsida	Luzula	species
+RDB-UA-Algae-Plants-Fungi:608	RDB-UA-Algae-Plants-Fungi:608	Luzula spicata (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Luzula	species
+RDB-UA-Algae-Plants-Fungi:609	RDB-UA-Algae-Plants-Fungi:609	Lythrum thymifolia L.	Plantae	Tracheophyta	Magnoliopsida	Lythrum	species
+RDB-UA-Algae-Plants-Fungi:610	RDB-UA-Algae-Plants-Fungi:610	Malaxis monophyllos (L.) Sw.	Plantae	Tracheophyta	Magnoliopsida	Malaxis	species
+RDB-UA-Algae-Plants-Fungi:611	RDB-UA-Algae-Plants-Fungi:611	Matthiola fragrans Bunge	Plantae	Tracheophyta	Magnoliopsida	Matthiola	species
+RDB-UA-Algae-Plants-Fungi:612	RDB-UA-Algae-Plants-Fungi:612	Medicago marina L.	Plantae	Tracheophyta	Magnoliopsida	Medicago	species
+RDB-UA-Algae-Plants-Fungi:613	RDB-UA-Algae-Plants-Fungi:613	Medicago saxatilis M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Medicago	species
+RDB-UA-Algae-Plants-Fungi:614	RDB-UA-Algae-Plants-Fungi:614	Moehringia hypanica Grynj & Klokov	Plantae	Tracheophyta	Magnoliopsida	Moehringia	species
+RDB-UA-Algae-Plants-Fungi:615	RDB-UA-Algae-Plants-Fungi:615	Muscari botryoides (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Muscari	species
+RDB-UA-Algae-Plants-Fungi:616	RDB-UA-Algae-Plants-Fungi:616	Narcissus angustifolius Curtis	Plantae	Tracheophyta	Magnoliopsida	Narcissus	species
+RDB-UA-Algae-Plants-Fungi:617	RDB-UA-Algae-Plants-Fungi:617	Neotinea tridentata (Scop.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Magnoliopsida	Neotinea	species
+RDB-UA-Algae-Plants-Fungi:618	RDB-UA-Algae-Plants-Fungi:618	Neotinea ustulata (L.) R.M. Bateman, Pridgeon & M.W. Chase	Plantae	Tracheophyta	Magnoliopsida	Neotinea	species
+RDB-UA-Algae-Plants-Fungi:619	RDB-UA-Algae-Plants-Fungi:619	Neottia cordata (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Neottia	species
+RDB-UA-Algae-Plants-Fungi:620	RDB-UA-Algae-Plants-Fungi:620	Neottia nidus-avis (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Neottia	species
+RDB-UA-Algae-Plants-Fungi:621	RDB-UA-Algae-Plants-Fungi:621	Neottia ovata (L.) Bluff & Fingerh.	Plantae	Tracheophyta	Magnoliopsida	Neottia	species
+RDB-UA-Algae-Plants-Fungi:622	RDB-UA-Algae-Plants-Fungi:622	Nigritella carpatica (Zapal.) Teppner, Klein & Zagulski	Plantae	Tracheophyta	Magnoliopsida	Nigritella	species
+RDB-UA-Algae-Plants-Fungi:623	RDB-UA-Algae-Plants-Fungi:623	Nitraria schoberi L.	Plantae	Tracheophyta	Magnoliopsida	Nitraria	species
+RDB-UA-Algae-Plants-Fungi:624	RDB-UA-Algae-Plants-Fungi:624	Nymphoides peltata (S.G.Gmel.) O.Kuntze	Plantae	Tracheophyta	Magnoliopsida	Nymphoides	species
+RDB-UA-Algae-Plants-Fungi:625	RDB-UA-Algae-Plants-Fungi:625	Odontarrhena borzaeana (Nyar.) D.A. German	Plantae	Tracheophyta	Magnoliopsida	Odontarrhena	species
+RDB-UA-Algae-Plants-Fungi:626	RDB-UA-Algae-Plants-Fungi:626	Odontarrhena gymnopoda (P.A. Smirn.) D.A. German	Plantae	Tracheophyta	Magnoliopsida	Odontarrhena	species
+RDB-UA-Algae-Plants-Fungi:627	RDB-UA-Algae-Plants-Fungi:627	Odontarrhena savranica (Andrz. ex Besser) D.A. German	Plantae	Tracheophyta	Magnoliopsida	Odontarrhena	species
+RDB-UA-Algae-Plants-Fungi:628	RDB-UA-Algae-Plants-Fungi:628	Ofaiston monandrum (Pall.) Moq.	Plantae	Tracheophyta	Magnoliopsida	Ofaiston	species
+RDB-UA-Algae-Plants-Fungi:629	RDB-UA-Algae-Plants-Fungi:629	Onobrychis pallasii (Willd.) M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Onobrychis	species
+RDB-UA-Algae-Plants-Fungi:630	RDB-UA-Algae-Plants-Fungi:630	Onobrychis vassilczenkoi Grossh.	Plantae	Tracheophyta	Magnoliopsida	Onobrychis	species
+RDB-UA-Algae-Plants-Fungi:631	RDB-UA-Algae-Plants-Fungi:631	Onosma graniticola Klokov	Plantae	Tracheophyta	Magnoliopsida	Onosma	species
+RDB-UA-Algae-Plants-Fungi:632	RDB-UA-Algae-Plants-Fungi:632	Onosma polyphylla Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Onosma	species
+RDB-UA-Algae-Plants-Fungi:633	RDB-UA-Algae-Plants-Fungi:633	Onosma tanaitica Klokov	Plantae	Tracheophyta	Magnoliopsida	Onosma	species
+RDB-UA-Algae-Plants-Fungi:634	RDB-UA-Algae-Plants-Fungi:634	Ophrys apifera Huds.	Plantae	Tracheophyta	Magnoliopsida	Ophrys	species
+RDB-UA-Algae-Plants-Fungi:635	RDB-UA-Algae-Plants-Fungi:635	Ophrys insectifera L.	Plantae	Tracheophyta	Magnoliopsida	Ophrys	species
+RDB-UA-Algae-Plants-Fungi:636	RDB-UA-Algae-Plants-Fungi:636	Ophrys oestrifera M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Ophrys	species
+RDB-UA-Algae-Plants-Fungi:637	RDB-UA-Algae-Plants-Fungi:637	Ophrys taurica (Aggeenko) Nevski	Plantae	Tracheophyta	Magnoliopsida	Ophrys	species
+RDB-UA-Algae-Plants-Fungi:638	RDB-UA-Algae-Plants-Fungi:638	Orchis mascula (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:639	RDB-UA-Algae-Plants-Fungi:639	Orchis militaris L.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:640	RDB-UA-Algae-Plants-Fungi:640	Orchis pallens L.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:641	RDB-UA-Algae-Plants-Fungi:641	Orchis provincialis Balb.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:642	RDB-UA-Algae-Plants-Fungi:642	Orchis punctulata Steven ex Lindl.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:643	RDB-UA-Algae-Plants-Fungi:643	Orchis purpurea Huds.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:644	RDB-UA-Algae-Plants-Fungi:644	Orchis signifera Vest	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:645	RDB-UA-Algae-Plants-Fungi:645	Orchis simia Lam.	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:646	RDB-UA-Algae-Plants-Fungi:646	Orchis wanjkowii E.Wulff	Plantae	Tracheophyta	Magnoliopsida	Orchis	species
+RDB-UA-Algae-Plants-Fungi:647	RDB-UA-Algae-Plants-Fungi:647	Oreochloa disticha (Wulfen) Link	Plantae	Tracheophyta	Magnoliopsida	Oreochloa	species
+RDB-UA-Algae-Plants-Fungi:648	RDB-UA-Algae-Plants-Fungi:648	Ornithogalum amphibolum Zahar.	Plantae	Tracheophyta	Magnoliopsida	Ornithogalum	species
+RDB-UA-Algae-Plants-Fungi:649	RDB-UA-Algae-Plants-Fungi:649	Ornithogalum boucheanum (Kunth) Asch.	Plantae	Tracheophyta	Magnoliopsida	Ornithogalum	species
+RDB-UA-Algae-Plants-Fungi:650	RDB-UA-Algae-Plants-Fungi:650	Ornithogalum oreoides Zahar.	Plantae	Tracheophyta	Magnoliopsida	Ornithogalum	species
+RDB-UA-Algae-Plants-Fungi:651	RDB-UA-Algae-Plants-Fungi:651	Ornithogalum refractum Schlecht.	Plantae	Tracheophyta	Magnoliopsida	Ornithogalum	species
+RDB-UA-Algae-Plants-Fungi:652	RDB-UA-Algae-Plants-Fungi:652	Ornithopus perpusillus L.	Plantae	Tracheophyta	Magnoliopsida	Ornithopus	species
+RDB-UA-Algae-Plants-Fungi:653	RDB-UA-Algae-Plants-Fungi:653	Oxyria digina (L.) Hill.	Plantae	Tracheophyta	Magnoliopsida	Oxyria	species
+RDB-UA-Algae-Plants-Fungi:654	RDB-UA-Algae-Plants-Fungi:654	Paeonia daurica Andrews	Plantae	Tracheophyta	Magnoliopsida	Paeonia	species
+RDB-UA-Algae-Plants-Fungi:655	RDB-UA-Algae-Plants-Fungi:655	Paeonia tenuifolia L.	Plantae	Tracheophyta	Magnoliopsida	Paeonia	species
+RDB-UA-Algae-Plants-Fungi:656	RDB-UA-Algae-Plants-Fungi:656	Palimbia salsa (L. f.) Besser	Plantae	Tracheophyta	Magnoliopsida	Palimbia	species
+RDB-UA-Algae-Plants-Fungi:657	RDB-UA-Algae-Plants-Fungi:657	Palimbia turgaica Lipsky ex Woronow	Plantae	Tracheophyta	Magnoliopsida	Palimbia	species
+RDB-UA-Algae-Plants-Fungi:658	RDB-UA-Algae-Plants-Fungi:658	Parapholis incurva (L.) C.E.Hubb.	Plantae	Tracheophyta	Magnoliopsida	Parapholis	species
+RDB-UA-Algae-Plants-Fungi:659	RDB-UA-Algae-Plants-Fungi:659	Pedicularis exaltata Besser	Plantae	Tracheophyta	Magnoliopsida	Pedicularis	species
+RDB-UA-Algae-Plants-Fungi:660	RDB-UA-Algae-Plants-Fungi:660	Pedicularis oederi Vahl	Plantae	Tracheophyta	Magnoliopsida	Pedicularis	species
+RDB-UA-Algae-Plants-Fungi:661	RDB-UA-Algae-Plants-Fungi:661	Pedicularis sceptrum-carolinum L.	Plantae	Tracheophyta	Magnoliopsida	Pedicularis	species
+RDB-UA-Algae-Plants-Fungi:662	RDB-UA-Algae-Plants-Fungi:662	Pedicularis sylvatica L.	Plantae	Tracheophyta	Magnoliopsida	Pedicularis	species
+RDB-UA-Algae-Plants-Fungi:663	RDB-UA-Algae-Plants-Fungi:663	Phelypaea coccinea (M.Bieb.) Poir.	Plantae	Tracheophyta	Magnoliopsida	Phelypaea	species
+RDB-UA-Algae-Plants-Fungi:664	RDB-UA-Algae-Plants-Fungi:664	Phlomoides scythica (Klokov & Des.-Shost.) Czer.	Plantae	Tracheophyta	Magnoliopsida	Phlomoides	species
+RDB-UA-Algae-Plants-Fungi:665	RDB-UA-Algae-Plants-Fungi:665	Pinguicula alpina L.	Plantae	Tracheophyta	Magnoliopsida	Pinguicula	species
+RDB-UA-Algae-Plants-Fungi:666	RDB-UA-Algae-Plants-Fungi:666	Pinguicula bicolor Wol.	Plantae	Tracheophyta	Magnoliopsida	Pinguicula	species
+RDB-UA-Algae-Plants-Fungi:667	RDB-UA-Algae-Plants-Fungi:667	Pinguicula vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Pinguicula	species
+RDB-UA-Algae-Plants-Fungi:668	RDB-UA-Algae-Plants-Fungi:668	Pistacia mutica Fisch. & C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Pistacia	species
+RDB-UA-Algae-Plants-Fungi:669	RDB-UA-Algae-Plants-Fungi:669	Pisum elatius M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Pisum	species
+RDB-UA-Algae-Plants-Fungi:670	RDB-UA-Algae-Plants-Fungi:670	Platanthera bifolia (L.) Rich.	Plantae	Tracheophyta	Magnoliopsida	Platanthera	species
+RDB-UA-Algae-Plants-Fungi:671	RDB-UA-Algae-Plants-Fungi:671	Platanthera chlorantha (Cust.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Platanthera	species
+RDB-UA-Algae-Plants-Fungi:672	RDB-UA-Algae-Plants-Fungi:672	Poa rehmannii (Asch. & Graebn.) Wol.	Plantae	Tracheophyta	Magnoliopsida	Poa	species
+RDB-UA-Algae-Plants-Fungi:673	RDB-UA-Algae-Plants-Fungi:673	Ponerorchis cucullata (L.) X.H. Jin, Schuit. & W.T. Jin	Plantae	Tracheophyta	Magnoliopsida	Ponerorchis	species
+RDB-UA-Algae-Plants-Fungi:674	RDB-UA-Algae-Plants-Fungi:674	Prangos trifida (Mill.) Herrnst. & Heyn	Plantae	Tracheophyta	Magnoliopsida	Prangos	species
+RDB-UA-Algae-Plants-Fungi:675	RDB-UA-Algae-Plants-Fungi:675	Primula farinosa L.	Plantae	Tracheophyta	Magnoliopsida	Primula	species
+RDB-UA-Algae-Plants-Fungi:676	RDB-UA-Algae-Plants-Fungi:676	Primula halleri J.F. Gmel.	Plantae	Tracheophyta	Magnoliopsida	Primula	species
+RDB-UA-Algae-Plants-Fungi:677	RDB-UA-Algae-Plants-Fungi:677	Primula minima L.	Plantae	Tracheophyta	Magnoliopsida	Primula	species
+RDB-UA-Algae-Plants-Fungi:678	RDB-UA-Algae-Plants-Fungi:678	Psathyrostachys juncea (Fisch.) Nevski	Plantae	Tracheophyta	Magnoliopsida	Psathyrostachys	species
+RDB-UA-Algae-Plants-Fungi:679	RDB-UA-Algae-Plants-Fungi:679	Pseudorchis albida (L.) A.Love & D.Love	Plantae	Tracheophyta	Magnoliopsida	Pseudorchis	species
+RDB-UA-Algae-Plants-Fungi:680	RDB-UA-Algae-Plants-Fungi:680	Pseudoroegneria stipifolia (Trautv.) A.Love	Plantae	Tracheophyta	Magnoliopsida	Pseudoroegneria	species
+RDB-UA-Algae-Plants-Fungi:681	RDB-UA-Algae-Plants-Fungi:681	Pulsatilla grandis Wender.	Plantae	Tracheophyta	Magnoliopsida	Pulsatilla	species
+RDB-UA-Algae-Plants-Fungi:682	RDB-UA-Algae-Plants-Fungi:682	Pulsatilla patens (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Pulsatilla	species
+RDB-UA-Algae-Plants-Fungi:683	RDB-UA-Algae-Plants-Fungi:683	Pulsatilla pratensis (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Pulsatilla	species
+RDB-UA-Algae-Plants-Fungi:684	RDB-UA-Algae-Plants-Fungi:684	Pulsatilla scherfelii (Ullep) Skalicky	Plantae	Tracheophyta	Magnoliopsida	Pulsatilla	species
+RDB-UA-Algae-Plants-Fungi:685	RDB-UA-Algae-Plants-Fungi:685	Pulsatilla taurica Juz.	Plantae	Tracheophyta	Magnoliopsida	Pulsatilla	species
+RDB-UA-Algae-Plants-Fungi:686	RDB-UA-Algae-Plants-Fungi:686	Quercus cerris L.	Plantae	Tracheophyta	Magnoliopsida	Quercus	species
+RDB-UA-Algae-Plants-Fungi:687	RDB-UA-Algae-Plants-Fungi:687	Ranunculus thora L. (R. tatrae Borbбs)	Plantae	Tracheophyta	Magnoliopsida	Ranunculus	species
+RDB-UA-Algae-Plants-Fungi:688	RDB-UA-Algae-Plants-Fungi:688	Raphanus maritimus Smith	Plantae	Tracheophyta	Magnoliopsida	Raphanus	species
+RDB-UA-Algae-Plants-Fungi:689	RDB-UA-Algae-Plants-Fungi:689	Rhamnus tinctoria Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Rhamnus	species
+RDB-UA-Algae-Plants-Fungi:690	RDB-UA-Algae-Plants-Fungi:690	Rhaponticoides taliewii (Kleopow) M.V.Agab. & Greuter	Plantae	Tracheophyta	Magnoliopsida	Rhaponticoides	species
+RDB-UA-Algae-Plants-Fungi:691	RDB-UA-Algae-Plants-Fungi:691	Rhinanthus cretaceus Vassilcz.	Plantae	Tracheophyta	Magnoliopsida	Rhinanthus	species
+RDB-UA-Algae-Plants-Fungi:692	RDB-UA-Algae-Plants-Fungi:692	Rhodiola rosea L.	Plantae	Tracheophyta	Magnoliopsida	Rhodiola	species
+RDB-UA-Algae-Plants-Fungi:693	RDB-UA-Algae-Plants-Fungi:693	Rhododendron kotschyi Simonk.	Plantae	Tracheophyta	Magnoliopsida	Rhododendron	species
+RDB-UA-Algae-Plants-Fungi:694	RDB-UA-Algae-Plants-Fungi:694	Rosa czackiana Besser	Plantae	Tracheophyta	Magnoliopsida	Rosa	species
+RDB-UA-Algae-Plants-Fungi:695	RDB-UA-Algae-Plants-Fungi:695	Rosa donetzica Dubovik	Plantae	Tracheophyta	Magnoliopsida	Rosa	species
+RDB-UA-Algae-Plants-Fungi:696	RDB-UA-Algae-Plants-Fungi:696	Rumia crithmifolia (Willd.) Koso-Pol.	Plantae	Tracheophyta	Magnoliopsida	Rumia	species
+RDB-UA-Algae-Plants-Fungi:697	RDB-UA-Algae-Plants-Fungi:697	Ruscus hypoglossum L.	Plantae	Tracheophyta	Magnoliopsida	Ruscus	species
+RDB-UA-Algae-Plants-Fungi:698	RDB-UA-Algae-Plants-Fungi:698	Sabulina oxypetala (Woł..) Mosyakin & Fedor.	Plantae	Tracheophyta	Magnoliopsida	Sabulina oxypetala (Woł..)	species
+RDB-UA-Algae-Plants-Fungi:699	RDB-UA-Algae-Plants-Fungi:699	Sabulina verna (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Sabulina	species
+RDB-UA-Algae-Plants-Fungi:700	RDB-UA-Algae-Plants-Fungi:700	Salix alpina Scop.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:701	RDB-UA-Algae-Plants-Fungi:701	Salix herbacea L.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:702	RDB-UA-Algae-Plants-Fungi:702	Salix lapponum L.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:703	RDB-UA-Algae-Plants-Fungi:703	Salix myrtilloides L.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:704	RDB-UA-Algae-Plants-Fungi:704	Salix retusa L.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:705	RDB-UA-Algae-Plants-Fungi:705	Salix starkeana Willd.	Plantae	Tracheophyta	Magnoliopsida	Salix	species
+RDB-UA-Algae-Plants-Fungi:706	RDB-UA-Algae-Plants-Fungi:706	Salvia cremenecensis Besser	Plantae	Tracheophyta	Magnoliopsida	Salvia	species
+RDB-UA-Algae-Plants-Fungi:707	RDB-UA-Algae-Plants-Fungi:707	Salvia scabiosifolia Lam.	Plantae	Tracheophyta	Magnoliopsida	Salvia	species
+RDB-UA-Algae-Plants-Fungi:708	RDB-UA-Algae-Plants-Fungi:708	Saussurea alpina (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Saussurea	species
+RDB-UA-Algae-Plants-Fungi:709	RDB-UA-Algae-Plants-Fungi:709	Saussurea discolor (Willd.) DC.	Plantae	Tracheophyta	Magnoliopsida	Saussurea	species
+RDB-UA-Algae-Plants-Fungi:710	RDB-UA-Algae-Plants-Fungi:710	Saussurea porcii Degen	Plantae	Tracheophyta	Magnoliopsida	Saussurea	species
+RDB-UA-Algae-Plants-Fungi:711	RDB-UA-Algae-Plants-Fungi:711	Saxifraga aizoides L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:712	RDB-UA-Algae-Plants-Fungi:712	Saxifraga androsacea L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:713	RDB-UA-Algae-Plants-Fungi:713	Saxifraga bryoides L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:714	RDB-UA-Algae-Plants-Fungi:714	Saxifraga bulbifera L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:715	RDB-UA-Algae-Plants-Fungi:715	Saxifraga carpatica Rchb.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:716	RDB-UA-Algae-Plants-Fungi:716	Saxifraga granulata L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:717	RDB-UA-Algae-Plants-Fungi:717	Saxifraga hirculus L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:718	RDB-UA-Algae-Plants-Fungi:718	Saxifraga luteoviridis Schott & Kotschy	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:719	RDB-UA-Algae-Plants-Fungi:719	Saxifraga oppositifolia L.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	species
+RDB-UA-Algae-Plants-Fungi:720	RDB-UA-Algae-Plants-Fungi:720	Saxifraga pedemontana subsp. cymosa (Waldst. & Kit.) Engl.	Plantae	Tracheophyta	Magnoliopsida	Saxifraga	subspecies
+RDB-UA-Algae-Plants-Fungi:721	RDB-UA-Algae-Plants-Fungi:721	Schenkia spicata (L.) Mans.	Plantae	Tracheophyta	Magnoliopsida	Schenkia	species
+RDB-UA-Algae-Plants-Fungi:722	RDB-UA-Algae-Plants-Fungi:722	Scheuchzeria palustris L.	Plantae	Tracheophyta	Magnoliopsida	Scheuchzeria	species
+RDB-UA-Algae-Plants-Fungi:723	RDB-UA-Algae-Plants-Fungi:723	Schoenoplectiella mucronata (L.) J.Jung & H.K.Choi	Plantae	Tracheophyta	Magnoliopsida	Schoenoplectiella	species
+RDB-UA-Algae-Plants-Fungi:724	RDB-UA-Algae-Plants-Fungi:724	Schoenus ferrugineus L.	Plantae	Tracheophyta	Magnoliopsida	Schoenus	species
+RDB-UA-Algae-Plants-Fungi:725	RDB-UA-Algae-Plants-Fungi:725	Scopolia carniolica Jacq.	Plantae	Tracheophyta	Magnoliopsida	Scopolia	species
+RDB-UA-Algae-Plants-Fungi:726	RDB-UA-Algae-Plants-Fungi:726	Scrophularia cretacea Fisch. ex Spreng.	Plantae	Tracheophyta	Magnoliopsida	Scrophularia	species
+RDB-UA-Algae-Plants-Fungi:727	RDB-UA-Algae-Plants-Fungi:727	Scrophularia donetzica Kotov	Plantae	Tracheophyta	Magnoliopsida	Scrophularia	species
+RDB-UA-Algae-Plants-Fungi:728	RDB-UA-Algae-Plants-Fungi:728	Scrophularia granitica Klokov & A.Krasnova	Plantae	Tracheophyta	Magnoliopsida	Scrophularia	species
+RDB-UA-Algae-Plants-Fungi:729	RDB-UA-Algae-Plants-Fungi:729	Scrophularia vernalis L.	Plantae	Tracheophyta	Magnoliopsida	Scrophularia	species
+RDB-UA-Algae-Plants-Fungi:730	RDB-UA-Algae-Plants-Fungi:730	Scutellaria creticola Juz.	Plantae	Tracheophyta	Magnoliopsida	Scutellaria	species
+RDB-UA-Algae-Plants-Fungi:731	RDB-UA-Algae-Plants-Fungi:731	Scutellaria verna Besser	Plantae	Tracheophyta	Magnoliopsida	Scutellaria	species
+RDB-UA-Algae-Plants-Fungi:732	RDB-UA-Algae-Plants-Fungi:732	Securigera elegans (Pancic) Lassen	Plantae	Tracheophyta	Magnoliopsida	Securigera	species
+RDB-UA-Algae-Plants-Fungi:733	RDB-UA-Algae-Plants-Fungi:733	Sedum hispanicum L.	Plantae	Tracheophyta	Magnoliopsida	Sedum	species
+RDB-UA-Algae-Plants-Fungi:734	RDB-UA-Algae-Plants-Fungi:734	Sempervivum marmoreum Griseb.	Plantae	Tracheophyta	Magnoliopsida	Sempervivum	species
+RDB-UA-Algae-Plants-Fungi:735	RDB-UA-Algae-Plants-Fungi:735	Sempervivum montanum L.	Plantae	Tracheophyta	Magnoliopsida	Sempervivum	species
+RDB-UA-Algae-Plants-Fungi:736	RDB-UA-Algae-Plants-Fungi:736	Senecio besserianus Minder.	Plantae	Tracheophyta	Magnoliopsida	Senecio	species
+RDB-UA-Algae-Plants-Fungi:737	RDB-UA-Algae-Plants-Fungi:737	Senecio capraticus Herbich	Plantae	Tracheophyta	Magnoliopsida	Senecio	species
+RDB-UA-Algae-Plants-Fungi:738	RDB-UA-Algae-Plants-Fungi:738	Serratula lycopifolia (Vill.) A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Serratula	species
+RDB-UA-Algae-Plants-Fungi:739	RDB-UA-Algae-Plants-Fungi:739	Seseli lehmannii Degen	Plantae	Tracheophyta	Magnoliopsida	Seseli	species
+RDB-UA-Algae-Plants-Fungi:740	RDB-UA-Algae-Plants-Fungi:740	Sesleria caerulea (L.) Ard.	Plantae	Tracheophyta	Magnoliopsida	Sesleria	species
+RDB-UA-Algae-Plants-Fungi:741	RDB-UA-Algae-Plants-Fungi:741	Silenanthe zawadzkii (Herbich) Griseb. & Schenk	Plantae	Tracheophyta	Magnoliopsida	Silenanthe	species
+RDB-UA-Algae-Plants-Fungi:742	RDB-UA-Algae-Plants-Fungi:742	Silene cretacea Fisch. ex Spreng.	Plantae	Tracheophyta	Magnoliopsida	Silene	species
+RDB-UA-Algae-Plants-Fungi:743	RDB-UA-Algae-Plants-Fungi:743	Silene jailensis N.I.Rubtzov	Plantae	Tracheophyta	Magnoliopsida	Silene	species
+RDB-UA-Algae-Plants-Fungi:744	RDB-UA-Algae-Plants-Fungi:744	Silene sytnikii Krytzka, Novosad & Protopopova	Plantae	Tracheophyta	Magnoliopsida	Silene	species
+RDB-UA-Algae-Plants-Fungi:745	RDB-UA-Algae-Plants-Fungi:745	Silene viridiflora L.	Plantae	Tracheophyta	Magnoliopsida	Silene	species
+RDB-UA-Algae-Plants-Fungi:746	RDB-UA-Algae-Plants-Fungi:746	Sobolewskia sibirica (Willd.) P.W.Ball	Plantae	Tracheophyta	Magnoliopsida	Sobolewskia	species
+RDB-UA-Algae-Plants-Fungi:747	RDB-UA-Algae-Plants-Fungi:747	Soda acutifolia (Bunge) Mosyakin, Freitag & Rilke	Plantae	Tracheophyta	Magnoliopsida	Soda	species
+RDB-UA-Algae-Plants-Fungi:748	RDB-UA-Algae-Plants-Fungi:748	Solenanthus dubius Fisch. & C.A.Mey.	Plantae	Tracheophyta	Magnoliopsida	Solenanthus	species
+RDB-UA-Algae-Plants-Fungi:749	RDB-UA-Algae-Plants-Fungi:749	Sophora alopecuroides L.	Plantae	Tracheophyta	Magnoliopsida	Sophora	species
+RDB-UA-Algae-Plants-Fungi:750	RDB-UA-Algae-Plants-Fungi:750	Sparganium angustifolium Michx.	Plantae	Tracheophyta	Magnoliopsida	Sparganium	species
+RDB-UA-Algae-Plants-Fungi:751	RDB-UA-Algae-Plants-Fungi:751	Spiraea pikoviensis Besser	Plantae	Tracheophyta	Magnoliopsida	Spiraea	species
+RDB-UA-Algae-Plants-Fungi:752	RDB-UA-Algae-Plants-Fungi:752	Spiraea polоnica Błocki	Plantae	Tracheophyta	Magnoliopsida	Spiraea	species
+RDB-UA-Algae-Plants-Fungi:753	RDB-UA-Algae-Plants-Fungi:753	Spiranthes amoena (M.Bieb.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Spiranthes	species
+RDB-UA-Algae-Plants-Fungi:754	RDB-UA-Algae-Plants-Fungi:754	Spiranthes spiralis (L.) Chevall.	Plantae	Tracheophyta	Magnoliopsida	Spiranthes	species
+RDB-UA-Algae-Plants-Fungi:755	RDB-UA-Algae-Plants-Fungi:755	Stachys angustifolia М.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Stachys	species
+RDB-UA-Algae-Plants-Fungi:756	RDB-UA-Algae-Plants-Fungi:756	Staphylea pinnata L.	Plantae	Tracheophyta	Magnoliopsida	Staphylea	species
+RDB-UA-Algae-Plants-Fungi:757	RDB-UA-Algae-Plants-Fungi:757	Sternbergia colchiciflora Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Sternbergia	species
+RDB-UA-Algae-Plants-Fungi:758	RDB-UA-Algae-Plants-Fungi:758	Steveniella satyrioides (Spreng.) Schltr.	Plantae	Tracheophyta	Magnoliopsida	Steveniella	species
+RDB-UA-Algae-Plants-Fungi:759	RDB-UA-Algae-Plants-Fungi:759	Stipa adoxa Klokov & Ossycznjuk	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:760	RDB-UA-Algae-Plants-Fungi:760	Stipa anomala P.Smirn. ex Roshev.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:761	RDB-UA-Algae-Plants-Fungi:761	Stipa asperella Klokov & Ossycznjuk	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:762	RDB-UA-Algae-Plants-Fungi:762	Stipa borysthenica Klokov ex Prokudin	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:763	RDB-UA-Algae-Plants-Fungi:763	Stipa brachyptera Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:764	RDB-UA-Algae-Plants-Fungi:764	Stipa brauneri (Pacz.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:765	RDB-UA-Algae-Plants-Fungi:765	Stipa capillata L.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:766	RDB-UA-Algae-Plants-Fungi:766	Stipa dasyphylla (Czern. ex Lindem.) Trautv.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:767	RDB-UA-Algae-Plants-Fungi:767	Stipa disjuncta Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:768	RDB-UA-Algae-Plants-Fungi:768	Stipa donetzica Czupryna	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:769	RDB-UA-Algae-Plants-Fungi:769	Stipa fallacina Klokov & Ossycznjuk	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:770	RDB-UA-Algae-Plants-Fungi:770	Stipa graniticola Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:771	RDB-UA-Algae-Plants-Fungi:771	Stipa heterophylla Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:772	RDB-UA-Algae-Plants-Fungi:772	Stipa lessingiana Trin. & Rupr.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:773	RDB-UA-Algae-Plants-Fungi:773	Stipa lithophila P.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:774	RDB-UA-Algae-Plants-Fungi:774	Stipa maeotica Klokov & Ossycznjuk	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:775	RDB-UA-Algae-Plants-Fungi:775	Stipa majalis Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:776	RDB-UA-Algae-Plants-Fungi:776	Stipa martinovskyi Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:777	RDB-UA-Algae-Plants-Fungi:777	Stipa oreades Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:778	RDB-UA-Algae-Plants-Fungi:778	Stipa pennata L.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:779	RDB-UA-Algae-Plants-Fungi:779	Stipa poetica Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:780	RDB-UA-Algae-Plants-Fungi:780	Stipa pulcherrima K.Koch	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:781	RDB-UA-Algae-Plants-Fungi:781	Stipa syreistschikowii P.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:782	RDB-UA-Algae-Plants-Fungi:782	Stipa tirsa Steven	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:783	RDB-UA-Algae-Plants-Fungi:783	Stipa transcarpatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:784	RDB-UA-Algae-Plants-Fungi:784	Stipa ucrainica P.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:785	RDB-UA-Algae-Plants-Fungi:785	Stipa zalesskii Wilensky	Plantae	Tracheophyta	Magnoliopsida	Stipa	species
+RDB-UA-Algae-Plants-Fungi:786	RDB-UA-Algae-Plants-Fungi:786	Subularia aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Subularia	species
+RDB-UA-Algae-Plants-Fungi:787	RDB-UA-Algae-Plants-Fungi:787	Succisella inflexa (Kluk) G. Beck	Plantae	Tracheophyta	Magnoliopsida	Succisella	species
+RDB-UA-Algae-Plants-Fungi:788	RDB-UA-Algae-Plants-Fungi:788	Swertia perennis L.	Plantae	Tracheophyta	Magnoliopsida	Swertia	species
+RDB-UA-Algae-Plants-Fungi:789	RDB-UA-Algae-Plants-Fungi:789	Swertia punctata Baumg.	Plantae	Tracheophyta	Magnoliopsida	Swertia	species
+RDB-UA-Algae-Plants-Fungi:790	RDB-UA-Algae-Plants-Fungi:790	Syringa josikaea J.Jacq. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Syringa	species
+RDB-UA-Algae-Plants-Fungi:791	RDB-UA-Algae-Plants-Fungi:791	Takhtajaniantha austriaca (Willd.) Zaika, Sukhor. & N.Kilian	Plantae	Tracheophyta	Magnoliopsida	Takhtajaniantha	species
+RDB-UA-Algae-Plants-Fungi:792	RDB-UA-Algae-Plants-Fungi:792	Tamarix gracilis Willd.	Plantae	Tracheophyta	Magnoliopsida	Tamarix	species
+RDB-UA-Algae-Plants-Fungi:793	RDB-UA-Algae-Plants-Fungi:793	Thalictrum foetidum L.	Plantae	Tracheophyta	Magnoliopsida	Thalictrum	species
+RDB-UA-Algae-Plants-Fungi:794	RDB-UA-Algae-Plants-Fungi:794	Thalictrum uncinnatum Rehmann	Plantae	Tracheophyta	Magnoliopsida	Thalictrum	species
+RDB-UA-Algae-Plants-Fungi:795	RDB-UA-Algae-Plants-Fungi:795	Thymus kaljmijussicus Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Thymus	species
+RDB-UA-Algae-Plants-Fungi:796	RDB-UA-Algae-Plants-Fungi:796	Thymus littoralis Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Thymus	species
+RDB-UA-Algae-Plants-Fungi:797	RDB-UA-Algae-Plants-Fungi:797	Tilia dasystyla Steven	Plantae	Tracheophyta	Magnoliopsida	Tilia	species
+RDB-UA-Algae-Plants-Fungi:798	RDB-UA-Algae-Plants-Fungi:798	Tofieldia calyculata (L.) Wahlenb.	Plantae	Tracheophyta	Magnoliopsida	Tofieldia	species
+RDB-UA-Algae-Plants-Fungi:799	RDB-UA-Algae-Plants-Fungi:799	Torminalis glaberrima (Gand.) Sennikov & Kurtto	Plantae	Tracheophyta	Magnoliopsida	Torminalis	species
+RDB-UA-Algae-Plants-Fungi:800	RDB-UA-Algae-Plants-Fungi:800	Trachomitum venetum (L.) Woodson	Plantae	Tracheophyta	Magnoliopsida	Trachomitum	species
+RDB-UA-Algae-Plants-Fungi:801	RDB-UA-Algae-Plants-Fungi:801	Tragopogon donetzicus Artemcz.	Plantae	Tracheophyta	Magnoliopsida	Tragopogon	species
+RDB-UA-Algae-Plants-Fungi:802	RDB-UA-Algae-Plants-Fungi:802	Traunsteinera globosa (L.) Rcnb.	Plantae	Tracheophyta	Magnoliopsida	Traunsteinera	species
+RDB-UA-Algae-Plants-Fungi:803	RDB-UA-Algae-Plants-Fungi:803	Trichophorum alpinum (L.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Trichophorum	species
+RDB-UA-Algae-Plants-Fungi:804	RDB-UA-Algae-Plants-Fungi:804	Trifolium badium Schreb.	Plantae	Tracheophyta	Magnoliopsida	Trifolium	species
+RDB-UA-Algae-Plants-Fungi:805	RDB-UA-Algae-Plants-Fungi:805	Trifolium lupinaster L.	Plantae	Tracheophyta	Magnoliopsida	Trifolium	species
+RDB-UA-Algae-Plants-Fungi:806	RDB-UA-Algae-Plants-Fungi:806	Trifolium rubens L.	Plantae	Tracheophyta	Magnoliopsida	Trifolium	species
+RDB-UA-Algae-Plants-Fungi:807	RDB-UA-Algae-Plants-Fungi:807	Trinia biebersteinii Fedoronczuk	Plantae	Tracheophyta	Magnoliopsida	Trinia	species
+RDB-UA-Algae-Plants-Fungi:808	RDB-UA-Algae-Plants-Fungi:808	Triticum boeoticum Boiss.	Plantae	Tracheophyta	Magnoliopsida	Triticum	species
+RDB-UA-Algae-Plants-Fungi:809	RDB-UA-Algae-Plants-Fungi:809	Tulipa biflora Pall.	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:810	RDB-UA-Algae-Plants-Fungi:810	Tulipa graniticola (Klokov & Zoz) Klokov	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:811	RDB-UA-Algae-Plants-Fungi:811	Tulipa hypanica Klokov & Zoz	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:812	RDB-UA-Algae-Plants-Fungi:812	Tulipa ophiophylla Klokov & Zoz	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:813	RDB-UA-Algae-Plants-Fungi:813	Tulipa quercetorum Klokov & Zoz	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:814	RDB-UA-Algae-Plants-Fungi:814	Tulipa schrenkii Regel	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:815	RDB-UA-Algae-Plants-Fungi:815	Tulipa scythica Klokov & Zoz	Plantae	Tracheophyta	Magnoliopsida	Tulipa	species
+RDB-UA-Algae-Plants-Fungi:816	RDB-UA-Algae-Plants-Fungi:816	Typha minima Funk.	Plantae	Tracheophyta	Magnoliopsida	Typha	species
+RDB-UA-Algae-Plants-Fungi:817	RDB-UA-Algae-Plants-Fungi:817	Vaccinium microcarpum (Turcz. ex Rupr.) Schmalh.	Plantae	Tracheophyta	Magnoliopsida	Vaccinium	species
+RDB-UA-Algae-Plants-Fungi:818	RDB-UA-Algae-Plants-Fungi:818	Verbascum laxum Fil. & Jav.	Plantae	Tracheophyta	Magnoliopsida	Verbascum	species
+RDB-UA-Algae-Plants-Fungi:819	RDB-UA-Algae-Plants-Fungi:819	Veronica aphylla L.	Plantae	Tracheophyta	Magnoliopsida	Veronica	species
+RDB-UA-Algae-Plants-Fungi:820	RDB-UA-Algae-Plants-Fungi:820	Veronica bellidioides L.	Plantae	Tracheophyta	Magnoliopsida	Veronica	species
+RDB-UA-Algae-Plants-Fungi:821	RDB-UA-Algae-Plants-Fungi:821	Veronica fruticans Jacq.	Plantae	Tracheophyta	Magnoliopsida	Veronica	species
+RDB-UA-Algae-Plants-Fungi:822	RDB-UA-Algae-Plants-Fungi:822	Viola alba Besser	Plantae	Tracheophyta	Magnoliopsida	Viola	species
+RDB-UA-Algae-Plants-Fungi:823	RDB-UA-Algae-Plants-Fungi:823	Viola jooi Janka	Plantae	Tracheophyta	Magnoliopsida	Viola	species
+RDB-UA-Algae-Plants-Fungi:824	RDB-UA-Algae-Plants-Fungi:824	Viola oreades M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Viola	species
+RDB-UA-Algae-Plants-Fungi:825	RDB-UA-Algae-Plants-Fungi:825	Waldsteinia geoides Willd.	Plantae	Tracheophyta	Magnoliopsida	Waldsteinia	species
+RDB-UA-Algae-Plants-Fungi:826	RDB-UA-Algae-Plants-Fungi:826	Zingeria biebersteiniana (Claus) P. Smirn.	Plantae	Tracheophyta	Magnoliopsida	Zingeria	species
+RDB-UA-Algae-Plants-Fungi:827	RDB-UA-Algae-Plants-Fungi:827	Juniperus excelsa M.-Bieb.	Plantae	Tracheophyta	Pinopsida	Juniperus	species
+RDB-UA-Algae-Plants-Fungi:828	RDB-UA-Algae-Plants-Fungi:828	Juniperus foetidissima Willd.	Plantae	Tracheophyta	Pinopsida	Juniperus	species
+RDB-UA-Algae-Plants-Fungi:829	RDB-UA-Algae-Plants-Fungi:829	Larix polonica Racib.	Plantae	Tracheophyta	Pinopsida	Larix	species
+RDB-UA-Algae-Plants-Fungi:830	RDB-UA-Algae-Plants-Fungi:830	Pinus brutia Ten. var. pityusa (Steven) Silba	Plantae	Tracheophyta	Pinopsida	Pinus	species
+RDB-UA-Algae-Plants-Fungi:831	RDB-UA-Algae-Plants-Fungi:831	Pinus cembra L.	Plantae	Tracheophyta	Pinopsida	Pinus	species
+RDB-UA-Algae-Plants-Fungi:832	RDB-UA-Algae-Plants-Fungi:832	Pinus cretacea Kalen.	Plantae	Tracheophyta	Pinopsida	Pinus	species
+RDB-UA-Algae-Plants-Fungi:833	RDB-UA-Algae-Plants-Fungi:833	Taxus baccata L.	Plantae	Tracheophyta	Pinopsida	Taxus	species
+RDB-UA-Algae-Plants-Fungi:834	RDB-UA-Algae-Plants-Fungi:834	Adiantum capillus-veneris L.	Plantae	Tracheophyta	Polypodiopsida	Adiantum	species
+RDB-UA-Algae-Plants-Fungi:835	RDB-UA-Algae-Plants-Fungi:835	Anogramma leptophylla (L.) Link	Plantae	Tracheophyta	Polypodiopsida	Anogramma	species
+RDB-UA-Algae-Plants-Fungi:836	RDB-UA-Algae-Plants-Fungi:836	Asplenium adiantum-nigrum L.	Plantae	Tracheophyta	Polypodiopsida	Asplenium	species
+RDB-UA-Algae-Plants-Fungi:837	RDB-UA-Algae-Plants-Fungi:837	Asplenium billotii F.W. Schultz.	Plantae	Tracheophyta	Polypodiopsida	Asplenium	species
+RDB-UA-Algae-Plants-Fungi:838	RDB-UA-Algae-Plants-Fungi:838	Asplenium heufleri Reichard	Plantae	Tracheophyta	Polypodiopsida	Asplenium	species
+RDB-UA-Algae-Plants-Fungi:839	RDB-UA-Algae-Plants-Fungi:839	Botrychium lunaria (L.) Sw.	Plantae	Tracheophyta	Polypodiopsida	Botrychium	species
+RDB-UA-Algae-Plants-Fungi:840	RDB-UA-Algae-Plants-Fungi:840	Botrychium matricariifolium A. Br. ex Koch	Plantae	Tracheophyta	Polypodiopsida	Botrychium	species
+RDB-UA-Algae-Plants-Fungi:841	RDB-UA-Algae-Plants-Fungi:841	Botrychium multifidum (S.G. Gmel.) Rupr.	Plantae	Tracheophyta	Polypodiopsida	Botrychium	species
+RDB-UA-Algae-Plants-Fungi:842	RDB-UA-Algae-Plants-Fungi:842	Botrychium virginianum (L.) Sw.	Plantae	Tracheophyta	Polypodiopsida	Botrychium	species
+RDB-UA-Algae-Plants-Fungi:843	RDB-UA-Algae-Plants-Fungi:843	Cystopteris alpina (Lam.) Desv.	Plantae	Tracheophyta	Polypodiopsida	Cystopteris	species
+RDB-UA-Algae-Plants-Fungi:844	RDB-UA-Algae-Plants-Fungi:844	Cystopteris montana (Lam.) Bernh. ex Desv.	Plantae	Tracheophyta	Polypodiopsida	Cystopteris	species
+RDB-UA-Algae-Plants-Fungi:845	RDB-UA-Algae-Plants-Fungi:845	Cystopteris sudetica A.Braun & Milde	Plantae	Tracheophyta	Polypodiopsida	Cystopteris	species
+RDB-UA-Algae-Plants-Fungi:846	RDB-UA-Algae-Plants-Fungi:846	Dryopteris villarii (Bellardi) Woynar ex Schinz & Thell.	Plantae	Tracheophyta	Polypodiopsida	Dryopteris	species
+RDB-UA-Algae-Plants-Fungi:847	RDB-UA-Algae-Plants-Fungi:847	Marsilea quadrifolia L.	Plantae	Tracheophyta	Polypodiopsida	Marsilea	species
+RDB-UA-Algae-Plants-Fungi:848	RDB-UA-Algae-Plants-Fungi:848	Oeosporangium acrosticum (Balb.) L.Saez & Aymerich	Plantae	Tracheophyta	Polypodiopsida	Oeosporangium	species
+RDB-UA-Algae-Plants-Fungi:849	RDB-UA-Algae-Plants-Fungi:849	Oeosporangium persicum (Bory) Vis.	Plantae	Tracheophyta	Polypodiopsida	Oeosporangium	species
+RDB-UA-Algae-Plants-Fungi:850	RDB-UA-Algae-Plants-Fungi:850	Paragymnopteris marantae (L.) K.H. Shing	Plantae	Tracheophyta	Polypodiopsida	Paragymnopteris	species
+RDB-UA-Algae-Plants-Fungi:851	RDB-UA-Algae-Plants-Fungi:851	Pilularia globulifera L.	Plantae	Tracheophyta	Polypodiopsida	Pilularia	species
+RDB-UA-Algae-Plants-Fungi:852	RDB-UA-Algae-Plants-Fungi:852	Utricularia australis R.Br.	Plantae	Tracheophyta	Polypodiopsida	Utricularia	species
+RDB-UA-Algae-Plants-Fungi:853	RDB-UA-Algae-Plants-Fungi:853	Utricularia bremii Herr.	Plantae	Tracheophyta	Polypodiopsida	Utricularia	species
+RDB-UA-Algae-Plants-Fungi:854	RDB-UA-Algae-Plants-Fungi:854	Utricularia intermedia Hayne	Plantae	Tracheophyta	Polypodiopsida	Utricularia	species
+RDB-UA-Algae-Plants-Fungi:855	RDB-UA-Algae-Plants-Fungi:855	Utricularia minor L.	Plantae	Tracheophyta	Polypodiopsida	Utricularia	species
+RDB-UA-Algae-Plants-Fungi:856	RDB-UA-Algae-Plants-Fungi:856	Woodsia alpina (Bolton) S.F.Gray	Plantae	Tracheophyta	Polypodiopsida	Woodsia	species
+RDB-UA-Algae-Plants-Fungi:857	RDB-UA-Algae-Plants-Fungi:857	Woodsia ilvensis (L.) R.Br.	Plantae	Tracheophyta	Polypodiopsida	Woodsia	species

@@ -1,0 +1,185 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+KirovohradReg-RedList-UA-FAUNA:001	KirovohradReg-RedList-UA-FAUNA:001	Natrix tessellata (Laurenti, 1768)	Animalia	Chordata	Squamata		Colubridae	species
+KirovohradReg-RedList-UA-FAUNA:002	KirovohradReg-RedList-UA-FAUNA:002	Anguis colchica (Nordmann, 1840)	Animalia	Chordata	Squamata		Anguidae	species
+KirovohradReg-RedList-UA-FAUNA:003	KirovohradReg-RedList-UA-FAUNA:003	Bombina bombina (Linnaeus, 1761)	Animalia	Chordata	Amphibia	Anura	Bombinatoridae	species
+KirovohradReg-RedList-UA-FAUNA:004	KirovohradReg-RedList-UA-FAUNA:004	Pelobates fuscus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Pelobatidae	species
+KirovohradReg-RedList-UA-FAUNA:005	KirovohradReg-RedList-UA-FAUNA:005	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+KirovohradReg-RedList-UA-FAUNA:006	KirovohradReg-RedList-UA-FAUNA:006	Cochlicopa nitens (M.von Gallenstein, 1848)	Animalia	Mollusca	Gastropoda	Stylommatophora	Cochlicopidae	species
+KirovohradReg-RedList-UA-FAUNA:007	KirovohradReg-RedList-UA-FAUNA:007	Carychium minimum O.F.Muller, 1774	Animalia	Mollusca	Gastropoda	Ellobiida	Ellobiidae	species
+KirovohradReg-RedList-UA-FAUNA:008	KirovohradReg-RedList-UA-FAUNA:008	Acicula polita (W.Hartmann, 1840)	Animalia	Mollusca	Gastropoda	Architaenioglossa	Aciculidae	species
+KirovohradReg-RedList-UA-FAUNA:009	KirovohradReg-RedList-UA-FAUNA:009	Perforatella bidentata (Gmelin, 1791)	Animalia	Mollusca	Gastropoda	Stylommatophora	Hygromiidae	species
+KirovohradReg-RedList-UA-FAUNA:010	KirovohradReg-RedList-UA-FAUNA:010	Malacolimax tenellus (O.F.Muller, 1774)	Animalia	Mollusca	Gastropoda	Stylommatophora	Limacidae	species
+KirovohradReg-RedList-UA-FAUNA:011	KirovohradReg-RedList-UA-FAUNA:011	Lycosa singoriensis (Laxmann, 1770)	Animalia	Arthropoda	Arachnida	Araneae	Lycosidae	species
+KirovohradReg-RedList-UA-FAUNA:012	KirovohradReg-RedList-UA-FAUNA:012	Argiope bruennichi (Scopoli, 1772)	Animalia	Arthropoda	Arachnida	Araneae	Araneidae	species
+KirovohradReg-RedList-UA-FAUNA:013	KirovohradReg-RedList-UA-FAUNA:013	Scolopendra cingulata Latreille, 1829	Animalia	Arthropoda	Chilopoda	Scolopendromorpha	Scolopendridae	species
+KirovohradReg-RedList-UA-FAUNA:014	KirovohradReg-RedList-UA-FAUNA:014	Aeshna cyanea Muller, 1764	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+KirovohradReg-RedList-UA-FAUNA:015	KirovohradReg-RedList-UA-FAUNA:015	Mantis religiosa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Mantodea	Mantidae	species
+KirovohradReg-RedList-UA-FAUNA:016	KirovohradReg-RedList-UA-FAUNA:016	Ranatra linearis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hemiptera	Nepidae	species
+KirovohradReg-RedList-UA-FAUNA:017	KirovohradReg-RedList-UA-FAUNA:017	Calosoma inquisitor (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:018	KirovohradReg-RedList-UA-FAUNA:018	Carabus clatratus Linnaeus, 1761	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:019	KirovohradReg-RedList-UA-FAUNA:019	Carabus coriaceus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:020	KirovohradReg-RedList-UA-FAUNA:020	Carabus violaceus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:021	KirovohradReg-RedList-UA-FAUNA:021	Meloe proscarabaeus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+KirovohradReg-RedList-UA-FAUNA:022	KirovohradReg-RedList-UA-FAUNA:022	Meloe violaceus Marsham, 1802	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+KirovohradReg-RedList-UA-FAUNA:023	KirovohradReg-RedList-UA-FAUNA:023	Aglais urticae (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:024	KirovohradReg-RedList-UA-FAUNA:024	Apatura ilia (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:025	KirovohradReg-RedList-UA-FAUNA:025	Argynnis pandora (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:026	KirovohradReg-RedList-UA-FAUNA:026	Argynnis paphia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:027	KirovohradReg-RedList-UA-FAUNA:027	Hipparchia fagi (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:028	KirovohradReg-RedList-UA-FAUNA:028	Limenitis camilla (Linnaeus, 1764)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:029	KirovohradReg-RedList-UA-FAUNA:029	Minois dryas (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:030	KirovohradReg-RedList-UA-FAUNA:030	Nymphalis antiopa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:031	KirovohradReg-RedList-UA-FAUNA:031	Bembix rostrata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+KirovohradReg-RedList-UA-FAUNA:032	KirovohradReg-RedList-UA-FAUNA:032	Bombus lapidarius (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+KirovohradReg-RedList-UA-FAUNA:033	KirovohradReg-RedList-UA-FAUNA:033	Sceliphron destillatorium (Illiger, 1807)	Animalia	Arthropoda	Insecta	Hymenoptera	Sphecidae	species
+KirovohradReg-RedList-UA-FAUNA:034	KirovohradReg-RedList-UA-FAUNA:034	Protaetia marmorata (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+KirovohradReg-RedList-UA-FAUNA:035	KirovohradReg-RedList-UA-FAUNA:035	Eucera longicornis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+KirovohradReg-RedList-UA-FAUNA:036	KirovohradReg-RedList-UA-FAUNA:036	Osmia cornuta (Latreille, 1805)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+KirovohradReg-RedList-UA-FAUNA:037	KirovohradReg-RedList-UA-FAUNA:037	Protaetia metallica (Herbst, 1786)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+KirovohradReg-RedList-UA-FAUNA:038	KirovohradReg-RedList-UA-FAUNA:038	Nepa cinerea Linnaeus, 1758	Animalia	Arthropoda	Insecta	Hemiptera	Nepidae	species
+KirovohradReg-RedList-UA-FAUNA:039	KirovohradReg-RedList-UA-FAUNA:039	Lycaena virgaureae (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:040	KirovohradReg-RedList-UA-FAUNA:040	Eumenes coarctatus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Vespidae	species
+KirovohradReg-RedList-UA-FAUNA:041	KirovohradReg-RedList-UA-FAUNA:041	Aeshna isoceles (Muller, 1767)	Animalia	Arthropoda	Insecta	Odonata	Aeshnidae	species
+KirovohradReg-RedList-UA-FAUNA:042	KirovohradReg-RedList-UA-FAUNA:042	Satyrus virbius Herrich-Schaffer, 1844	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:043	KirovohradReg-RedList-UA-FAUNA:043	Brintesia circe (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:044	KirovohradReg-RedList-UA-FAUNA:044	Cupido osiris (Meigen, 1829)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:045	KirovohradReg-RedList-UA-FAUNA:045	Nymphalis polychloros (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:046	KirovohradReg-RedList-UA-FAUNA:046	Nymphalis xanthomelas (Denis & Schiffermuller) 1775	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+KirovohradReg-RedList-UA-FAUNA:047	KirovohradReg-RedList-UA-FAUNA:047	Carabus cephalotes Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:048	KirovohradReg-RedList-UA-FAUNA:048	Carabus granulatus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:049	KirovohradReg-RedList-UA-FAUNA:049	Carabus nemoralis O.F.Muller, 1764	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+KirovohradReg-RedList-UA-FAUNA:050	KirovohradReg-RedList-UA-FAUNA:050	Callophrys rubi (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:051	KirovohradReg-RedList-UA-FAUNA:051	Satyrium pruni (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:052	KirovohradReg-RedList-UA-FAUNA:052	Satyrium spini (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+KirovohradReg-RedList-UA-FAUNA:053	KirovohradReg-RedList-UA-FAUNA:053	Podiceps auritus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+KirovohradReg-RedList-UA-FAUNA:054	KirovohradReg-RedList-UA-FAUNA:054	Podiceps nigricollis C.L.Brehm, 1831	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+KirovohradReg-RedList-UA-FAUNA:055	KirovohradReg-RedList-UA-FAUNA:055	Egretta garzetta (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+KirovohradReg-RedList-UA-FAUNA:056	KirovohradReg-RedList-UA-FAUNA:056	Ardea purpurea Linnaeus, 1766	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+KirovohradReg-RedList-UA-FAUNA:057	KirovohradReg-RedList-UA-FAUNA:057	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+KirovohradReg-RedList-UA-FAUNA:058	KirovohradReg-RedList-UA-FAUNA:058	Gavia stellata (Pontoppidan, 1763)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+KirovohradReg-RedList-UA-FAUNA:059	KirovohradReg-RedList-UA-FAUNA:059	Gavia arctica (Linnaeus, 1758)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+KirovohradReg-RedList-UA-FAUNA:060	KirovohradReg-RedList-UA-FAUNA:060	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+KirovohradReg-RedList-UA-FAUNA:061	KirovohradReg-RedList-UA-FAUNA:061	Falco columbarius Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+KirovohradReg-RedList-UA-FAUNA:062	KirovohradReg-RedList-UA-FAUNA:062	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+KirovohradReg-RedList-UA-FAUNA:063	KirovohradReg-RedList-UA-FAUNA:063	Falco tinnunculus Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+KirovohradReg-RedList-UA-FAUNA:064	KirovohradReg-RedList-UA-FAUNA:064	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+KirovohradReg-RedList-UA-FAUNA:065	KirovohradReg-RedList-UA-FAUNA:065	Calidris minuta (Leisler, 1812)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:066	KirovohradReg-RedList-UA-FAUNA:066	Philomachus pugnax (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:067	KirovohradReg-RedList-UA-FAUNA:067	Tringa glareola Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:068	KirovohradReg-RedList-UA-FAUNA:068	Tringa erythropus (Pallas, 1764)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:069	KirovohradReg-RedList-UA-FAUNA:069	Tringa nebularia (Gunnerus, 1767)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:070	KirovohradReg-RedList-UA-FAUNA:070	Limosa limosa (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:071	KirovohradReg-RedList-UA-FAUNA:071	Lymnocryptes minimus (Brunnich, 1764)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:072	KirovohradReg-RedList-UA-FAUNA:072	Phalaropus lobatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+KirovohradReg-RedList-UA-FAUNA:073	KirovohradReg-RedList-UA-FAUNA:073	Strix aluco Linnaeus, 1758	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+KirovohradReg-RedList-UA-FAUNA:074	KirovohradReg-RedList-UA-FAUNA:074	Picus canus J.F.Gmelin, 1788	Animalia	Chordata	Aves	Piciformes	Picidae	species
+KirovohradReg-RedList-UA-FAUNA:075	KirovohradReg-RedList-UA-FAUNA:075	Aegithalos caudatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Aegithalidae	species
+KirovohradReg-RedList-UA-FAUNA:076	KirovohradReg-RedList-UA-FAUNA:076	Bombycilla garrulus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Bombycillidae	species
+KirovohradReg-RedList-UA-FAUNA:077	KirovohradReg-RedList-UA-FAUNA:077	Luscinia svecica (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+KirovohradReg-RedList-UA-FAUNA:078	KirovohradReg-RedList-UA-FAUNA:078	Oenanthe oenanthe (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+KirovohradReg-RedList-UA-FAUNA:079	KirovohradReg-RedList-UA-FAUNA:079	Certhia familiaris Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Certhiidae	species
+KirovohradReg-RedList-UA-FAUNA:080	KirovohradReg-RedList-UA-FAUNA:080	Coccothraustes coccothraustes (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+KirovohradReg-RedList-UA-FAUNA:081	KirovohradReg-RedList-UA-FAUNA:081	Pyrrhula pyrrhula (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+KirovohradReg-RedList-UA-FAUNA:082	KirovohradReg-RedList-UA-FAUNA:082	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+KirovohradReg-RedList-UA-FAUNA:083	KirovohradReg-RedList-UA-FAUNA:083	Sorex araneus Linnaeus, 1758	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+KirovohradReg-RedList-UA-FAUNA:084	KirovohradReg-RedList-UA-FAUNA:084	Sorex minutus Linnaeus, 1766	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+KirovohradReg-RedList-UA-FAUNA:085	KirovohradReg-RedList-UA-FAUNA:085	Neomys fodiens (Pennant, 1771)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+KirovohradReg-RedList-UA-FAUNA:086	KirovohradReg-RedList-UA-FAUNA:086	Micromys minutus (Pallas, 1771)	Animalia	Chordata	Mammalia	Rodentia	Muridae	species
+KirovohradReg-RedList-UA-FAUNA:087	KirovohradReg-RedList-UA-FAUNA:087	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+KirovohradReg-RedList-UA-FAUNA:088	KirovohradReg-RedList-UA-FAUNA:088	Glis glis (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+KirovohradReg-RedList-UA-FAUNA:089	KirovohradReg-RedList-UA-FAUNA:089	Mustela nivalis Linnaeus, 1766	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+KirovohradReg-RedList-UA-FAUNA:090	KirovohradReg-RedList-UA-FAUNA:090	Meles meles (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+KirovohradReg-RedList-UA-FAUNA:091	KirovohradReg-RedList-UA-FAUNA:091	Asplenium septentrionale (L.) Hoffm.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KirovohradReg-RedList-UA-FAUNA:092	KirovohradReg-RedList-UA-FAUNA:092	Athyrium filix-femina (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Athyriaceae	species
+KirovohradReg-RedList-UA-FAUNA:093	KirovohradReg-RedList-UA-FAUNA:093	Onosma macrochaeta Klokov & Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KirovohradReg-RedList-UA-FAUNA:094	KirovohradReg-RedList-UA-FAUNA:094	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+KirovohradReg-RedList-UA-FAUNA:095	KirovohradReg-RedList-UA-FAUNA:095	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+KirovohradReg-RedList-UA-FAUNA:096	KirovohradReg-RedList-UA-FAUNA:096	Dryopteris filix-mas (L.) Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KirovohradReg-RedList-UA-FAUNA:097	KirovohradReg-RedList-UA-FAUNA:097	Ornithogalum fischerianum Krasch.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:098	KirovohradReg-RedList-UA-FAUNA:098	Physalis alkekengi L.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Solanaceae	species
+KirovohradReg-RedList-UA-FAUNA:099	KirovohradReg-RedList-UA-FAUNA:099	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+KirovohradReg-RedList-UA-FAUNA:100	KirovohradReg-RedList-UA-FAUNA:100	Asyneuma canescens (Waldst. & Kit.) Griseb. & Schenk	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+KirovohradReg-RedList-UA-FAUNA:101	KirovohradReg-RedList-UA-FAUNA:101	Dianthus squarrosus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KirovohradReg-RedList-UA-FAUNA:102	KirovohradReg-RedList-UA-FAUNA:102	Astragalus pallescens M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KirovohradReg-RedList-UA-FAUNA:103	KirovohradReg-RedList-UA-FAUNA:103	Bellevalia sarmatica Misc.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:104	KirovohradReg-RedList-UA-FAUNA:104	Clematis recta L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KirovohradReg-RedList-UA-FAUNA:105	KirovohradReg-RedList-UA-FAUNA:105	Hesperis tristis L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+KirovohradReg-RedList-UA-FAUNA:106	KirovohradReg-RedList-UA-FAUNA:106	Linum czernjajevii Klokov	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KirovohradReg-RedList-UA-FAUNA:107	KirovohradReg-RedList-UA-FAUNA:107	Linum hirsutum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+KirovohradReg-RedList-UA-FAUNA:108	KirovohradReg-RedList-UA-FAUNA:108	Valeriana rossica P.A.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+KirovohradReg-RedList-UA-FAUNA:109	KirovohradReg-RedList-UA-FAUNA:109	Centaurea ruthenica Lam.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:110	KirovohradReg-RedList-UA-FAUNA:110	Inula ensifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:111	KirovohradReg-RedList-UA-FAUNA:111	Eriophorum angustifolium Honck.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:112	KirovohradReg-RedList-UA-FAUNA:112	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:113	KirovohradReg-RedList-UA-FAUNA:113	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:114	KirovohradReg-RedList-UA-FAUNA:114	Goniolimon tataricum (L.) Boiss.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KirovohradReg-RedList-UA-FAUNA:115	KirovohradReg-RedList-UA-FAUNA:115	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+KirovohradReg-RedList-UA-FAUNA:116	KirovohradReg-RedList-UA-FAUNA:116	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+KirovohradReg-RedList-UA-FAUNA:117	KirovohradReg-RedList-UA-FAUNA:117	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KirovohradReg-RedList-UA-FAUNA:118	KirovohradReg-RedList-UA-FAUNA:118	Berberis vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Berberidaceae	species
+KirovohradReg-RedList-UA-FAUNA:119	KirovohradReg-RedList-UA-FAUNA:119	Betonica officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KirovohradReg-RedList-UA-FAUNA:120	KirovohradReg-RedList-UA-FAUNA:120	Cerasus mahaleb (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:121	KirovohradReg-RedList-UA-FAUNA:121	Centaurea borysthenica Gruner	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:122	KirovohradReg-RedList-UA-FAUNA:122	Goniolimon besserianum (Rchb.) Kuzn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KirovohradReg-RedList-UA-FAUNA:123	KirovohradReg-RedList-UA-FAUNA:123	Geum rivale L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:124	KirovohradReg-RedList-UA-FAUNA:124	Gagea hypanica Sobko	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+KirovohradReg-RedList-UA-FAUNA:125	KirovohradReg-RedList-UA-FAUNA:125	Limonium meyeri (Boiss.) Kuntze	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KirovohradReg-RedList-UA-FAUNA:126	KirovohradReg-RedList-UA-FAUNA:126	Silene nutans L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KirovohradReg-RedList-UA-FAUNA:127	KirovohradReg-RedList-UA-FAUNA:127	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:128	KirovohradReg-RedList-UA-FAUNA:128	Limonium alutaceum (Stev.) Kuntze	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+KirovohradReg-RedList-UA-FAUNA:129	KirovohradReg-RedList-UA-FAUNA:129	Convallaria majalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:130	KirovohradReg-RedList-UA-FAUNA:130	Nuphar lutea (L.) Sibth. & Sm.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+KirovohradReg-RedList-UA-FAUNA:131	KirovohradReg-RedList-UA-FAUNA:131	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KirovohradReg-RedList-UA-FAUNA:132	KirovohradReg-RedList-UA-FAUNA:132	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:133	KirovohradReg-RedList-UA-FAUNA:133	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+KirovohradReg-RedList-UA-FAUNA:134	KirovohradReg-RedList-UA-FAUNA:134	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:135	KirovohradReg-RedList-UA-FAUNA:135	Sedum borissovae Balk.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+KirovohradReg-RedList-UA-FAUNA:136	KirovohradReg-RedList-UA-FAUNA:136	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+KirovohradReg-RedList-UA-FAUNA:137	KirovohradReg-RedList-UA-FAUNA:137	Iris pumila L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KirovohradReg-RedList-UA-FAUNA:138	KirovohradReg-RedList-UA-FAUNA:138	Iris halophila Pall.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KirovohradReg-RedList-UA-FAUNA:139	KirovohradReg-RedList-UA-FAUNA:139	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:140	KirovohradReg-RedList-UA-FAUNA:140	Scilla siberica Andrews	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:141	KirovohradReg-RedList-UA-FAUNA:141	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+KirovohradReg-RedList-UA-FAUNA:142	KirovohradReg-RedList-UA-FAUNA:142	Peucedanum arenarium Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KirovohradReg-RedList-UA-FAUNA:143	KirovohradReg-RedList-UA-FAUNA:143	Fragaria moschata Duchesne	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:144	KirovohradReg-RedList-UA-FAUNA:144	Thymus tschernjaievii Klokov & Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KirovohradReg-RedList-UA-FAUNA:145	KirovohradReg-RedList-UA-FAUNA:145	Leopoldia comosa (L.) Parl.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:146	KirovohradReg-RedList-UA-FAUNA:146	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:147	KirovohradReg-RedList-UA-FAUNA:147	Carex brevicollis DC.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:148	KirovohradReg-RedList-UA-FAUNA:148	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+KirovohradReg-RedList-UA-FAUNA:149	KirovohradReg-RedList-UA-FAUNA:149	Glycyrrhiza glabra L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KirovohradReg-RedList-UA-FAUNA:150	KirovohradReg-RedList-UA-FAUNA:150	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KirovohradReg-RedList-UA-FAUNA:151	KirovohradReg-RedList-UA-FAUNA:151	Aconitum lasiostomum Rchb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+KirovohradReg-RedList-UA-FAUNA:152	KirovohradReg-RedList-UA-FAUNA:152	Centaurium erythraea Rafn	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+KirovohradReg-RedList-UA-FAUNA:153	KirovohradReg-RedList-UA-FAUNA:153	Symphytum microcalyx Opiz	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KirovohradReg-RedList-UA-FAUNA:154	KirovohradReg-RedList-UA-FAUNA:154	Bupleurum falcatum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+KirovohradReg-RedList-UA-FAUNA:155	KirovohradReg-RedList-UA-FAUNA:155	Ornithogalum fimbriatum Willd.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:156	KirovohradReg-RedList-UA-FAUNA:156	Rosa spinosissima L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:157	KirovohradReg-RedList-UA-FAUNA:157	Vitis sylvestris Hegetschw.	Plantae	Tracheophyta	Magnoliopsida	Vitales	Vitaceae	species
+KirovohradReg-RedList-UA-FAUNA:158	KirovohradReg-RedList-UA-FAUNA:158	Senecio schvetzovii Korsh., 1898	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+KirovohradReg-RedList-UA-FAUNA:159	KirovohradReg-RedList-UA-FAUNA:159	Asplenium ruta-muraria L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KirovohradReg-RedList-UA-FAUNA:160	KirovohradReg-RedList-UA-FAUNA:160	Carex atherodes Spreng.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:161	KirovohradReg-RedList-UA-FAUNA:161	Carex stenophylla Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:162	KirovohradReg-RedList-UA-FAUNA:162	Polypodium interjectum Shivas	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+KirovohradReg-RedList-UA-FAUNA:163	KirovohradReg-RedList-UA-FAUNA:163	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KirovohradReg-RedList-UA-FAUNA:164	KirovohradReg-RedList-UA-FAUNA:164	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:165	KirovohradReg-RedList-UA-FAUNA:165	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+KirovohradReg-RedList-UA-FAUNA:166	KirovohradReg-RedList-UA-FAUNA:166	Cystopteris fragilis (L.) Bernh.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+KirovohradReg-RedList-UA-FAUNA:167	KirovohradReg-RedList-UA-FAUNA:167	Dianthus carthusianorum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+KirovohradReg-RedList-UA-FAUNA:168	KirovohradReg-RedList-UA-FAUNA:168	Anchusa pseudoochroleuca Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+KirovohradReg-RedList-UA-FAUNA:169	KirovohradReg-RedList-UA-FAUNA:169	Cornus mas L.	Plantae	Tracheophyta	Magnoliopsida	Cornales	Cornaceae	species
+KirovohradReg-RedList-UA-FAUNA:170	KirovohradReg-RedList-UA-FAUNA:170	Galega officinalis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KirovohradReg-RedList-UA-FAUNA:171	KirovohradReg-RedList-UA-FAUNA:171	Trifolium pannonicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+KirovohradReg-RedList-UA-FAUNA:172	KirovohradReg-RedList-UA-FAUNA:172	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:173	KirovohradReg-RedList-UA-FAUNA:173	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+KirovohradReg-RedList-UA-FAUNA:174	KirovohradReg-RedList-UA-FAUNA:174	Iris pseudacorus L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KirovohradReg-RedList-UA-FAUNA:175	KirovohradReg-RedList-UA-FAUNA:175	Iris graminea L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+KirovohradReg-RedList-UA-FAUNA:176	KirovohradReg-RedList-UA-FAUNA:176	Ornithogalum gussonei Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+KirovohradReg-RedList-UA-FAUNA:177	KirovohradReg-RedList-UA-FAUNA:177	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KirovohradReg-RedList-UA-FAUNA:178	KirovohradReg-RedList-UA-FAUNA:178	Scutellaria altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+KirovohradReg-RedList-UA-FAUNA:179	KirovohradReg-RedList-UA-FAUNA:179	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+KirovohradReg-RedList-UA-FAUNA:180	KirovohradReg-RedList-UA-FAUNA:180	Asplenium trichomanes L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+KirovohradReg-RedList-UA-FAUNA:181	KirovohradReg-RedList-UA-FAUNA:181	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+KirovohradReg-RedList-UA-FAUNA:182	KirovohradReg-RedList-UA-FAUNA:182	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KirovohradReg-RedList-UA-FAUNA:183	KirovohradReg-RedList-UA-FAUNA:183	Dryopteris carthusiana (Vill.) H.P.Fuchs	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+KirovohradReg-RedList-UA-FAUNA:184	KirovohradReg-RedList-UA-FAUNA:184	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species

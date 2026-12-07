@@ -1,0 +1,115 @@
+id	vernacularName	source	language	countryCode
+AEWA-UA-BIRDS:001	Пірникоза червоношия	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:002	Пірникоза сірощока	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:003	Пелікан рожевий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:004	Пелікан кучерявий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:005	Бугай водяний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:006	Бугайчик звичайний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:007	Баклан малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:008	Чепура велика	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:009	Чапля руда	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:010	Косар	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:011	Коровайка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:012	Лелека чорний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:013	Лелека білий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:014	Фламінго	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:015	Казарка червоновола	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:016	Казарка чорна	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:017	Казарка білощока	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:018	Морянка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:019	Гуска мала	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:020	Гуска білолоба	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:021	Гуска сіра	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:022	Гуменник	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:023	Турпан	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:024	Синьга	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:025	Лебідь малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:026	Лебідь-кликун	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:027	Лебідь-шипун	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:028	Огар	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:029	Галагаз	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:030	Нерозень	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:031	Чирянка велика	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:032	Крижень	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:033	Свищ	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:034	Чирянка-квоктун	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:035	Чирянка мала	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:036	Широконіска	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:037	Шилохвіст	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:038	Чернь червонодзьоба	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:039	Чернь білоока	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:040	Попелюх	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:041	Чернь чубата	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:042	Чернь морська	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:043	Гоголь	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:044	Пухівка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:045	Савка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:046	Крех середній	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:047	Крех малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:048	Крех великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:049	Гагара червоношия	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:050	Гагара чорношия	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:051	Гагара білодзьоба	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:052	Гагара полярна	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:053	Погонич звичайний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:054	Погонич малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:055	Погонич-крихітка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:056	Журавель білий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:057	Лиска	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:058	Журавель сірий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:059	Журавель степовий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:060	Пісочник великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:061	Пісочник морський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:062	Набережник	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:063	Крем’яшник	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:064	Побережник білий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:065	Побережник чорногрудий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:066	Побережник ісландський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:067	Побережник червоногрудий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:068	Побережник морський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:069	Побережник малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:070	Побережник білохвостий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:071	Пісочник каспійський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:072	Пісочник малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:073	Пісочник товстодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:074	Чайка степова	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:075	Чайка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:076	Чайка білохвоста	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:077	Брижач	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:078	Кулик-довгоніг	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:079	Чоботар	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:080	Коловодник ставковий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:081	Коловодник болотяний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:082	Коловодник чорний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:083	Коловодник великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:084	Коловодник лісовий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:085	Коловодник звичайний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:086	Баранець великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:087	Кульон тонкодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:088	Кульон великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:089	Кульон середній	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:090	Грицик великий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:091	Грицик малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:092	Баранець малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:093	Сивка звичайна	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:094	Сивка морська	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:095	Мородунка	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:096	Плавунець круглодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:097	Плавунець плоскодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:098	Дерихвіст лучний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:099	Дерихвіст степовий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:100	Чайка шпорова	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:101	Мартин каспійський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:102	Мартин середземноморський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:103	Мартин тонкодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:104	Побережник болотяний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:105	Крячок чорнодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:106	Крячок каспійський	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:107	Крячок полярний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:108	Крячок рябодзьобий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:109	Крячок малий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:110	Крячок річковий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:111	Крячок чорний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:112	Крячок білокрилий	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:113	Хрустан	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA
+AEWA-UA-BIRDS:114	Баранець звичайний	The Agreement on the Conservation of African-Eurasian Migratory Waterbirds, or African-Eurasian Waterbird Agreement (AEWA)	uk	UA

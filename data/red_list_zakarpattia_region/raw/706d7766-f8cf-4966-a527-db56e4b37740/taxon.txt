@@ -1,0 +1,320 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+ZakarpattiaReg-RedList-UA-FAUNA:001	ZakarpattiaReg-RedList-UA-FAUNA:001	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:002	ZakarpattiaReg-RedList-UA-FAUNA:002	Juniperus sabina L.	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:003	ZakarpattiaReg-RedList-UA-FAUNA:003	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:004	ZakarpattiaReg-RedList-UA-FAUNA:004	Carex dioica L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:005	ZakarpattiaReg-RedList-UA-FAUNA:005	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:006	ZakarpattiaReg-RedList-UA-FAUNA:006	Luzula spicata (L.) DC.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:007	ZakarpattiaReg-RedList-UA-FAUNA:007	Gagea spathacea (Hayne) Salisb.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:008	ZakarpattiaReg-RedList-UA-FAUNA:008	Lilium bulbiferum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:009	ZakarpattiaReg-RedList-UA-FAUNA:009	Galium transcarpaticum Stojko & Tasenk.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:010	ZakarpattiaReg-RedList-UA-FAUNA:010	Heracleum palmatum Baumg.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:011	ZakarpattiaReg-RedList-UA-FAUNA:011	Chrysosplenium alpinum Schur	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:012	ZakarpattiaReg-RedList-UA-FAUNA:012	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:013	ZakarpattiaReg-RedList-UA-FAUNA:013	Sedum hispanicum L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:014	ZakarpattiaReg-RedList-UA-FAUNA:014	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:015	ZakarpattiaReg-RedList-UA-FAUNA:015	Calluna vulgaris (L.) Hill.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:016	ZakarpattiaReg-RedList-UA-FAUNA:016	Comarum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:017	ZakarpattiaReg-RedList-UA-FAUNA:017	Ranunculus lingua L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:018	ZakarpattiaReg-RedList-UA-FAUNA:018	Clematis recta L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:019	ZakarpattiaReg-RedList-UA-FAUNA:019	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:020	ZakarpattiaReg-RedList-UA-FAUNA:020	Cicuta virosa L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:021	ZakarpattiaReg-RedList-UA-FAUNA:021	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:022	ZakarpattiaReg-RedList-UA-FAUNA:022	Aegonychon purpurocaeruleum (L.) Holub	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:023	ZakarpattiaReg-RedList-UA-FAUNA:023	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:024	ZakarpattiaReg-RedList-UA-FAUNA:024	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:025	ZakarpattiaReg-RedList-UA-FAUNA:025	Cyperus michelianus (L.) Delile	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:026	ZakarpattiaReg-RedList-UA-FAUNA:026	Elatine alsinastrum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:027	ZakarpattiaReg-RedList-UA-FAUNA:027	Galatella linosyris (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:028	ZakarpattiaReg-RedList-UA-FAUNA:028	Melica picta K.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:029	ZakarpattiaReg-RedList-UA-FAUNA:029	Pycreus flavescens (L.) P.Beauv. ex Rchb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:030	ZakarpattiaReg-RedList-UA-FAUNA:030	Radiola linoides Roth	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:031	ZakarpattiaReg-RedList-UA-FAUNA:031	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:032	ZakarpattiaReg-RedList-UA-FAUNA:032	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:033	ZakarpattiaReg-RedList-UA-FAUNA:033	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:034	ZakarpattiaReg-RedList-UA-FAUNA:034	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:035	ZakarpattiaReg-RedList-UA-FAUNA:035	Linum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:036	ZakarpattiaReg-RedList-UA-FAUNA:036	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:037	ZakarpattiaReg-RedList-UA-FAUNA:037	Carex rhizina Blytt ex Lindblom	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:038	ZakarpattiaReg-RedList-UA-FAUNA:038	Melica transsilvanica Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:039	ZakarpattiaReg-RedList-UA-FAUNA:039	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:040	ZakarpattiaReg-RedList-UA-FAUNA:040	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:041	ZakarpattiaReg-RedList-UA-FAUNA:041	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:042	ZakarpattiaReg-RedList-UA-FAUNA:042	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:043	ZakarpattiaReg-RedList-UA-FAUNA:043	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:044	ZakarpattiaReg-RedList-UA-FAUNA:044	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:045	ZakarpattiaReg-RedList-UA-FAUNA:045	Centaurea kotschyana Heuff. ex W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:046	ZakarpattiaReg-RedList-UA-FAUNA:046	Ptarmica vulgaris Blackw. ex DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:047	ZakarpattiaReg-RedList-UA-FAUNA:047	Melica ciliata L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:048	ZakarpattiaReg-RedList-UA-FAUNA:048	Trisetum alpestre (Host) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:049	ZakarpattiaReg-RedList-UA-FAUNA:049	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:050	ZakarpattiaReg-RedList-UA-FAUNA:050	Tozzia carpathica Wolosz.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:051	ZakarpattiaReg-RedList-UA-FAUNA:051	Acinos baumgartenii (Simonk.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:052	ZakarpattiaReg-RedList-UA-FAUNA:052	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:053	ZakarpattiaReg-RedList-UA-FAUNA:053	Swertia punctata Baumg.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:054	ZakarpattiaReg-RedList-UA-FAUNA:054	Arenaria leptoclados (Rchb.) Guss.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:055	ZakarpattiaReg-RedList-UA-FAUNA:055	Aconitum lasiocarpum (Rchb.) Gayer	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:056	ZakarpattiaReg-RedList-UA-FAUNA:056	Aconitum degenii Gayer	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:057	ZakarpattiaReg-RedList-UA-FAUNA:057	Aconitum hosteanum Schur	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:058	ZakarpattiaReg-RedList-UA-FAUNA:058	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:059	ZakarpattiaReg-RedList-UA-FAUNA:059	Ledum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:060	ZakarpattiaReg-RedList-UA-FAUNA:060	Urtica kioviensis Rogow.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Urticaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:061	ZakarpattiaReg-RedList-UA-FAUNA:061	Thesium linophyllon L.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:062	ZakarpattiaReg-RedList-UA-FAUNA:062	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:063	ZakarpattiaReg-RedList-UA-FAUNA:063	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:064	ZakarpattiaReg-RedList-UA-FAUNA:064	Aconitum bucovinense Zapal.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:065	ZakarpattiaReg-RedList-UA-FAUNA:065	Bartsia alpina L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:066	ZakarpattiaReg-RedList-UA-FAUNA:066	Heracleum carpaticum Porcius	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:067	ZakarpattiaReg-RedList-UA-FAUNA:067	Beckmannia eruciformis (L.) Host	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:068	ZakarpattiaReg-RedList-UA-FAUNA:068	Valeriana simplicifolia (Rchb.) Kabath	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:069	ZakarpattiaReg-RedList-UA-FAUNA:069	Avenula pubescens (Huds.) Dumort.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:070	ZakarpattiaReg-RedList-UA-FAUNA:070	Batrachium circinatum (Sibth.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:071	ZakarpattiaReg-RedList-UA-FAUNA:071	Achillea setacea Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:072	ZakarpattiaReg-RedList-UA-FAUNA:072	Achillea pannonica Scheele	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:073	ZakarpattiaReg-RedList-UA-FAUNA:073	Aconitum czarnohorense (Zapal.) Mitka	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:074	ZakarpattiaReg-RedList-UA-FAUNA:074	Aconitum firmum subsp. firmum Rchb	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:075	ZakarpattiaReg-RedList-UA-FAUNA:075	Aconitum firmum subsp. fissurae Nyar.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:076	ZakarpattiaReg-RedList-UA-FAUNA:076	Aconitum gracile (Rchb.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:077	ZakarpattiaReg-RedList-UA-FAUNA:077	Aconitum gayeri Starm.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:078	ZakarpattiaReg-RedList-UA-FAUNA:078	Aconitum nanum (Baumg.) Simonk.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:079	ZakarpattiaReg-RedList-UA-FAUNA:079	Aira elegans Willd. ex Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:080	ZakarpattiaReg-RedList-UA-FAUNA:080	Alchemilla baltica Sam. ex Juz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:081	ZakarpattiaReg-RedList-UA-FAUNA:081	Alchemilla cymatophylla Juz.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:082	ZakarpattiaReg-RedList-UA-FAUNA:082	Alchemilla firma Buser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:083	ZakarpattiaReg-RedList-UA-FAUNA:083	Alchemilla hoverlensis Pawlus & Lovelius	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:084	ZakarpattiaReg-RedList-UA-FAUNA:084	Alchemilla incisa Buser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:085	ZakarpattiaReg-RedList-UA-FAUNA:085	Alchemilla pseudoincisa Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:086	ZakarpattiaReg-RedList-UA-FAUNA:086	Alchemilla reniformis Buser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:087	ZakarpattiaReg-RedList-UA-FAUNA:087	Alchemilla walasii Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:088	ZakarpattiaReg-RedList-UA-FAUNA:088	Alkanna tinctoria (L.) Tausch	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:089	ZakarpattiaReg-RedList-UA-FAUNA:089	Anthyllis alpestris Rchb.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:090	ZakarpattiaReg-RedList-UA-FAUNA:090	Arabis sudetica Tausch	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:091	ZakarpattiaReg-RedList-UA-FAUNA:091	Arenaria tenella Kit. ex Schult.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:092	ZakarpattiaReg-RedList-UA-FAUNA:092	Asparagus officinalis L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:093	ZakarpattiaReg-RedList-UA-FAUNA:093	Batrachium rhipiphyllum (Bastard ex Bor.) Dumort.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:094	ZakarpattiaReg-RedList-UA-FAUNA:094	Batrachium trichophyllum (Chaix) Bosch	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:095	ZakarpattiaReg-RedList-UA-FAUNA:095	Bifora radians M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:096	ZakarpattiaReg-RedList-UA-FAUNA:096	Bromopsis ramosa (Huds.) Holub	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:097	ZakarpattiaReg-RedList-UA-FAUNA:097	Bupleurum rotundifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:098	ZakarpattiaReg-RedList-UA-FAUNA:098	Bupleurum longifolium f. vapincense (Vill.) Rouy & E.G.Camus	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:099	ZakarpattiaReg-RedList-UA-FAUNA:099	Buschia lateriflora (DC.) Ovcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:100	ZakarpattiaReg-RedList-UA-FAUNA:100	Calamagrostis canescens (Weber) Roth	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:101	ZakarpattiaReg-RedList-UA-FAUNA:101	Campanula glomerata subsp. farinosa (Rochel ex Besser) Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:102	ZakarpattiaReg-RedList-UA-FAUNA:102	Campanula glomerata subsp. subcapitata (Popov) Fed.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:103	ZakarpattiaReg-RedList-UA-FAUNA:103	Campanula rapunculus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:104	ZakarpattiaReg-RedList-UA-FAUNA:104	Cardamine parviflora L.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:105	ZakarpattiaReg-RedList-UA-FAUNA:105	Cardaminopsis neglecta (Schult.) Hayek	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:106	ZakarpattiaReg-RedList-UA-FAUNA:106	Carex appropinquata Schumach.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:107	ZakarpattiaReg-RedList-UA-FAUNA:107	Carex diandra Schrank	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:108	ZakarpattiaReg-RedList-UA-FAUNA:108	Carex praecox var. curvata (Knaf) Asch.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:109	ZakarpattiaReg-RedList-UA-FAUNA:109	Catabrosa aquatica (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:110	ZakarpattiaReg-RedList-UA-FAUNA:110	Centaurea melanocalathia Borbas	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:111	ZakarpattiaReg-RedList-UA-FAUNA:111	Cerastium eriophorum Kit.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:112	ZakarpattiaReg-RedList-UA-FAUNA:112	Cerastium pumilum Curtis	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:113	ZakarpattiaReg-RedList-UA-FAUNA:113	Cerastium sylvaticum Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:114	ZakarpattiaReg-RedList-UA-FAUNA:114	Cerastium tauricum Spreng.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:115	ZakarpattiaReg-RedList-UA-FAUNA:115	Cerastium tenoreanum Ser.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:116	ZakarpattiaReg-RedList-UA-FAUNA:116	Chamaecytisus elongatus (Waldst. & Kit.) Link	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:117	ZakarpattiaReg-RedList-UA-FAUNA:117	Chamaecytisus triflorus (Lam.) Skalicka	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:118	ZakarpattiaReg-RedList-UA-FAUNA:118	Cnidium dubium (Schkuhr) Schmeil & Fitschen	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:119	ZakarpattiaReg-RedList-UA-FAUNA:119	Convolvulus cantabrica L.	Plantae	Tracheophyta	Magnoliopsida	Solanales	Convolvulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:120	ZakarpattiaReg-RedList-UA-FAUNA:120	Cortusa matthioli subsp. sibirica (Andrz.) Nyar.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:121	ZakarpattiaReg-RedList-UA-FAUNA:121	Cruciata pedemontana (Bellardi) Ehrend.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:122	ZakarpattiaReg-RedList-UA-FAUNA:122	Crypsis alopecuroides (Piller & Mitterp.) Schrad.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:123	ZakarpattiaReg-RedList-UA-FAUNA:123	Dianthus carthusianorum subsp. saxigenus (Schur) Dostal	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:124	ZakarpattiaReg-RedList-UA-FAUNA:124	Dianthus carthusianorum subsp. subalpinus (Rehmann) Majovsky & Kralik	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:125	ZakarpattiaReg-RedList-UA-FAUNA:125	Dactylis slovenica Domin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:126	ZakarpattiaReg-RedList-UA-FAUNA:126	Danthonia alpina Vest	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:127	ZakarpattiaReg-RedList-UA-FAUNA:127	Dryopteris affinis subsp. borreri (Newman) Fraser-Jenk.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:128	ZakarpattiaReg-RedList-UA-FAUNA:128	Dryopteris assimilis S.Walker	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:129	ZakarpattiaReg-RedList-UA-FAUNA:129	Dryopteris remota (Doll) Druce	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:130	ZakarpattiaReg-RedList-UA-FAUNA:130	Echinops sphaerocephalus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:131	ZakarpattiaReg-RedList-UA-FAUNA:131	Epilobium anagallidifolium Lam.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:132	ZakarpattiaReg-RedList-UA-FAUNA:132	Epilobium lanceolatum Sebast. & Mauri	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:133	ZakarpattiaReg-RedList-UA-FAUNA:133	Epilobium nutans F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:134	ZakarpattiaReg-RedList-UA-FAUNA:134	Euphorbia lingulata Heuff.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:135	ZakarpattiaReg-RedList-UA-FAUNA:135	Euphorbia sojakii (Chrtek & Krisa) Dubovik	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:136	ZakarpattiaReg-RedList-UA-FAUNA:136	Euphrasia salisburgensis Funck	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:137	ZakarpattiaReg-RedList-UA-FAUNA:137	Ferulago sylvatica (Besser) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:138	ZakarpattiaReg-RedList-UA-FAUNA:138	Festuca apennina De Not.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:139	ZakarpattiaReg-RedList-UA-FAUNA:139	Festuca pseudodalmatica Krajina	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:140	ZakarpattiaReg-RedList-UA-FAUNA:140	Festuca tatrae (Czako) Degen	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:141	ZakarpattiaReg-RedList-UA-FAUNA:141	Festuca tenuifolia Sibth.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:142	ZakarpattiaReg-RedList-UA-FAUNA:142	Gagea minima (L.) Ker Gawl.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:143	ZakarpattiaReg-RedList-UA-FAUNA:143	Gagea villosa (M.Bieb.) Sweet	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:144	ZakarpattiaReg-RedList-UA-FAUNA:144	Galium abaujense Borbas	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:145	ZakarpattiaReg-RedList-UA-FAUNA:145	Galium anisophyllon Vill.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:146	ZakarpattiaReg-RedList-UA-FAUNA:146	Galium rubioides L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:147	ZakarpattiaReg-RedList-UA-FAUNA:147	Glyceria declinata Breb.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:148	ZakarpattiaReg-RedList-UA-FAUNA:148	Helianthemum grandiflorum subsp. glaucescens (Murb.) Holub	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:149	ZakarpattiaReg-RedList-UA-FAUNA:149	Inula germanica L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:150	ZakarpattiaReg-RedList-UA-FAUNA:150	Iris germanica L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:151	ZakarpattiaReg-RedList-UA-FAUNA:151	Iris variegata L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:152	ZakarpattiaReg-RedList-UA-FAUNA:152	Koeleria transsilvanica Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:153	ZakarpattiaReg-RedList-UA-FAUNA:153	Lactuca quercina subsp. chaixii (Vill.) Celak.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:154	ZakarpattiaReg-RedList-UA-FAUNA:154	Lathyrus lacteus (M.Bieb.) Wissjul.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:155	ZakarpattiaReg-RedList-UA-FAUNA:155	Leontodon hispidus subsp. opimus (W.D.J.Koch) Finch & P.D.Sell	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:156	ZakarpattiaReg-RedList-UA-FAUNA:156	Leontodon pseudotaraxaci Schur	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:157	ZakarpattiaReg-RedList-UA-FAUNA:157	Leucanthemum subalpinum (Schur) Tzvelev	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:158	ZakarpattiaReg-RedList-UA-FAUNA:158	Leucanthemum margaritae (Gayer ex Jav.) Zeleny	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:159	ZakarpattiaReg-RedList-UA-FAUNA:159	Linum trigynum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:160	ZakarpattiaReg-RedList-UA-FAUNA:160	Lotus tenuis Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:161	ZakarpattiaReg-RedList-UA-FAUNA:161	Lycopus exaltatus L.f.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:162	ZakarpattiaReg-RedList-UA-FAUNA:162	Melampyrum saxosum Baumg.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:163	ZakarpattiaReg-RedList-UA-FAUNA:163	Myricaria germanica (L.) Desv.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Tamaricaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:164	ZakarpattiaReg-RedList-UA-FAUNA:164	Nonea pulla (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:165	ZakarpattiaReg-RedList-UA-FAUNA:165	Oenanthe banatica Heuff.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:166	ZakarpattiaReg-RedList-UA-FAUNA:166	Oenanthe silaifolia subsp. hungarica (E.Simon) Bertova	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:167	ZakarpattiaReg-RedList-UA-FAUNA:167	Orlaya grandiflora (L.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:168	ZakarpattiaReg-RedList-UA-FAUNA:168	Orobanche alsatica Kirschl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:169	ZakarpattiaReg-RedList-UA-FAUNA:169	Orobanche caryophyllacea Sm.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:170	ZakarpattiaReg-RedList-UA-FAUNA:170	Orobanche teucrii Holandre	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:171	ZakarpattiaReg-RedList-UA-FAUNA:171	Padus avium Mill.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:172	ZakarpattiaReg-RedList-UA-FAUNA:172	Peucedanum alsaticum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:173	ZakarpattiaReg-RedList-UA-FAUNA:173	Peucedanum palustre (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:174	ZakarpattiaReg-RedList-UA-FAUNA:174	Phelipanche purpurea (Jacq.) Sojak	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:175	ZakarpattiaReg-RedList-UA-FAUNA:175	Phleum ambiguum Ten.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:176	ZakarpattiaReg-RedList-UA-FAUNA:176	Pinus sylvestris L.	Plantae	Tracheophyta	Pinopsida	Pinales	Pinaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:177	ZakarpattiaReg-RedList-UA-FAUNA:177	Plantago altissima L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:178	ZakarpattiaReg-RedList-UA-FAUNA:178	Plantago atrata Hoppe	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:179	ZakarpattiaReg-RedList-UA-FAUNA:179	Plantago urvillei Opiz	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:180	ZakarpattiaReg-RedList-UA-FAUNA:180	Poa media (L.) Cav.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:181	ZakarpattiaReg-RedList-UA-FAUNA:181	Poa nemoralis L.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:182	ZakarpattiaReg-RedList-UA-FAUNA:182	Poa pannonica A.Kern.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:183	ZakarpattiaReg-RedList-UA-FAUNA:183	Poa remota Forselles	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:184	ZakarpattiaReg-RedList-UA-FAUNA:184	Polycnemum verrucosum Lang	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:185	ZakarpattiaReg-RedList-UA-FAUNA:185	Polygala amara subsp. brachyptera (Chodat) Hayek	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:186	ZakarpattiaReg-RedList-UA-FAUNA:186	Potamogeton trichoides Cham. & Schltdl.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:187	ZakarpattiaReg-RedList-UA-FAUNA:187	Potamogeton acutifolius Link ex Roem. & Schult.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:188	ZakarpattiaReg-RedList-UA-FAUNA:188	Potentilla goldbachii (Rupr.) Rupr.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:189	ZakarpattiaReg-RedList-UA-FAUNA:189	Potentilla laciniosa Lindl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:190	ZakarpattiaReg-RedList-UA-FAUNA:190	Potentilla patula Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:191	ZakarpattiaReg-RedList-UA-FAUNA:191	Potentilla rupestris L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:192	ZakarpattiaReg-RedList-UA-FAUNA:192	Potentilla thuringiaca Bernh. ex Link	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:193	ZakarpattiaReg-RedList-UA-FAUNA:193	Quercus polycarpa Schur	Plantae	Tracheophyta	Magnoliopsida	Fagales	Fagaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:194	ZakarpattiaReg-RedList-UA-FAUNA:194	Ranunculus arvensis L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:195	ZakarpattiaReg-RedList-UA-FAUNA:195	Ranunculus oreophilus M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:196	ZakarpattiaReg-RedList-UA-FAUNA:196	Ranunculus polyphyllus Waldst. & Kit. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:197	ZakarpattiaReg-RedList-UA-FAUNA:197	Ranunculus pseudomontanus Schur	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:198	ZakarpattiaReg-RedList-UA-FAUNA:198	Rubus bifrons Vest ex Tratt.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:199	ZakarpattiaReg-RedList-UA-FAUNA:199	Rubus constrictus P.J.Mull. & Lefevre	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:200	ZakarpattiaReg-RedList-UA-FAUNA:200	Rubus gothicus Frid. & Gelert ex E.H.L.Krause	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:201	ZakarpattiaReg-RedList-UA-FAUNA:201	Rubus grabowskii Weihe	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:202	ZakarpattiaReg-RedList-UA-FAUNA:202	Rubus haesitans Martensen & Walsemann	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:203	ZakarpattiaReg-RedList-UA-FAUNA:203	Rubus montanus Lib. ex Lej.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:204	ZakarpattiaReg-RedList-UA-FAUNA:204	Rubus praecox Bertol.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:205	ZakarpattiaReg-RedList-UA-FAUNA:205	Rumex scutatus L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:206	ZakarpattiaReg-RedList-UA-FAUNA:206	Sagina apetala Ard.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:207	ZakarpattiaReg-RedList-UA-FAUNA:207	Sagina nodosa (L.) Fenzl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:208	ZakarpattiaReg-RedList-UA-FAUNA:208	Sagina subulata (Sw.) C.Presl	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:209	ZakarpattiaReg-RedList-UA-FAUNA:209	Salix phylicifolia var. rhaetica A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:210	ZakarpattiaReg-RedList-UA-FAUNA:210	Scabiosa lucida subsp. barbata Nyar	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:211	ZakarpattiaReg-RedList-UA-FAUNA:211	Scabiosa lucida subsp. pseudobanatica (Schur) Holub	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:212	ZakarpattiaReg-RedList-UA-FAUNA:212	Scirpoides holoschoenus subsp. australis (L.) Sojak	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:213	ZakarpattiaReg-RedList-UA-FAUNA:213	Schoenoplectus supinus (L.) Palla	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:214	ZakarpattiaReg-RedList-UA-FAUNA:214	Sedum alpestre Vill.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:215	ZakarpattiaReg-RedList-UA-FAUNA:215	Sedum atratum L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:216	ZakarpattiaReg-RedList-UA-FAUNA:216	Sedum urvillei DC.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:217	ZakarpattiaReg-RedList-UA-FAUNA:217	Senecio fluviatilis Wallr.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:218	ZakarpattiaReg-RedList-UA-FAUNA:218	Seseli pallasii Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:219	ZakarpattiaReg-RedList-UA-FAUNA:219	Sesleria heufleriana Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:220	ZakarpattiaReg-RedList-UA-FAUNA:220	Silene jundzilli Zapal.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:221	ZakarpattiaReg-RedList-UA-FAUNA:221	Soldanella montana Willd.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:222	ZakarpattiaReg-RedList-UA-FAUNA:222	Stellaria barthiana Schur	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:223	ZakarpattiaReg-RedList-UA-FAUNA:223	Stellaria longifolia (Regel) Muhl. ex Willd.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:224	ZakarpattiaReg-RedList-UA-FAUNA:224	Stellaria palustris (Murray ex Ehrh.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:225	ZakarpattiaReg-RedList-UA-FAUNA:225	Symphytum tanaicense Stev.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:226	ZakarpattiaReg-RedList-UA-FAUNA:226	Taraxacum nigricans (Kit.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:227	ZakarpattiaReg-RedList-UA-FAUNA:227	Taraxacum palustre (Lyons) Symons	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:228	ZakarpattiaReg-RedList-UA-FAUNA:228	Thymus pulcherrimus Schur	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:229	ZakarpattiaReg-RedList-UA-FAUNA:229	Tilia tomentosa Moench	Plantae	Tracheophyta	Magnoliopsida	Malvales	Malvaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:230	ZakarpattiaReg-RedList-UA-FAUNA:230	Trichophorum cespitosum (L.) Hartm.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:231	ZakarpattiaReg-RedList-UA-FAUNA:231	Tordylium maximum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:232	ZakarpattiaReg-RedList-UA-FAUNA:232	Trifolium pratense subsp. kotulae (Pawl.) Sojak	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:233	ZakarpattiaReg-RedList-UA-FAUNA:233	Trifolium striatum L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:234	ZakarpattiaReg-RedList-UA-FAUNA:234	Triglochin maritimum L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Juncaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:235	ZakarpattiaReg-RedList-UA-FAUNA:235	Valeriana transsilvanica Schur	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:236	ZakarpattiaReg-RedList-UA-FAUNA:236	Verbascum glabratum Friv.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:237	ZakarpattiaReg-RedList-UA-FAUNA:237	Verbascum lanatum Schrad.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:238	ZakarpattiaReg-RedList-UA-FAUNA:238	Veronica jacquinii Baumg.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:239	ZakarpattiaReg-RedList-UA-FAUNA:239	Viola dacica Borbas	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:240	ZakarpattiaReg-RedList-UA-FAUNA:240	Viola pumila Chaix	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:241	ZakarpattiaReg-RedList-UA-FAUNA:241	Seseli libanotis (L.) W.D.J.Koch	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:242	ZakarpattiaReg-RedList-UA-FAUNA:242	Polygala amarella Crantz	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:243	ZakarpattiaReg-RedList-UA-FAUNA:243	Scirpus radicans Schkuhr	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:244	ZakarpattiaReg-RedList-UA-FAUNA:244	Nepeta pannonica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:245	ZakarpattiaReg-RedList-UA-FAUNA:245	Limosella aquatica L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Scrophulariaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:246	ZakarpattiaReg-RedList-UA-FAUNA:246	Inula aspera Poir.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:247	ZakarpattiaReg-RedList-UA-FAUNA:247	Potamogeton praelongus Wulfen	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:248	ZakarpattiaReg-RedList-UA-FAUNA:248	Teucrium scordium L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:249	ZakarpattiaReg-RedList-UA-FAUNA:249	Trisetum flavescens (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:250	ZakarpattiaReg-RedList-UA-FAUNA:250	Hierochloe odorata (L.) P.Beauv.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:251	ZakarpattiaReg-RedList-UA-FAUNA:251	Salix rosmarinifolia L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:252	ZakarpattiaReg-RedList-UA-FAUNA:252	Veronica prostrata L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:253	ZakarpattiaReg-RedList-UA-FAUNA:253	Veronica alpina L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:254	ZakarpattiaReg-RedList-UA-FAUNA:254	Juncus acutiflorus L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:255	ZakarpattiaReg-RedList-UA-FAUNA:255	Kohlrauschia prolifera (L.) Kunth	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:256	ZakarpattiaReg-RedList-UA-FAUNA:256	Rumex palustris Smith	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Polygonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:257	ZakarpattiaReg-RedList-UA-FAUNA:257	Vitis sylvestris Hegetschw.	Plantae	Tracheophyta	Magnoliopsida	Vitales	Vitaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:258	ZakarpattiaReg-RedList-UA-FAUNA:258	Centaurea stricta Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:259	ZakarpattiaReg-RedList-UA-FAUNA:259	Pyrola carpatica Holub & Kr?sa	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:260	ZakarpattiaReg-RedList-UA-FAUNA:260	Erysimum odoratum Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:261	ZakarpattiaReg-RedList-UA-FAUNA:261	Anthyllis vulneraria subsp. polyphylla (DC.) Nyman	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	subspecies
+ZakarpattiaReg-RedList-UA-FAUNA:262	ZakarpattiaReg-RedList-UA-FAUNA:262	Epilobium alsinifolium Vill.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:263	ZakarpattiaReg-RedList-UA-FAUNA:263	Festuca inarmata Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:264	ZakarpattiaReg-RedList-UA-FAUNA:264	Festuca carpatica F.Dietr.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:265	ZakarpattiaReg-RedList-UA-FAUNA:265	Draba carinthiaca Hoppe	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:266	ZakarpattiaReg-RedList-UA-FAUNA:266	Taraxacum fontanum Hand.-Mazz.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:267	ZakarpattiaReg-RedList-UA-FAUNA:267	Lindernia procumbens (Krock.) Philcox	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Linderniaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:268	ZakarpattiaReg-RedList-UA-FAUNA:268	Saxifraga adscendens L.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Saxifragaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:269	ZakarpattiaReg-RedList-UA-FAUNA:269	Linum extraaxillare Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:270	ZakarpattiaReg-RedList-UA-FAUNA:270	Thesium alpinum L.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Thesiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:271	ZakarpattiaReg-RedList-UA-FAUNA:271	Pulmonaria filarszkyana Jav.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:272	ZakarpattiaReg-RedList-UA-FAUNA:272	Euphorbia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:273	ZakarpattiaReg-RedList-UA-FAUNA:273	Euphorbia lucida Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:274	ZakarpattiaReg-RedList-UA-FAUNA:274	Euphorbia carpatica Wol.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:275	ZakarpattiaReg-RedList-UA-FAUNA:275	Inula conyza DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:276	ZakarpattiaReg-RedList-UA-FAUNA:276	Potentilla crantzii (Crantz) Beck	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:277	ZakarpattiaReg-RedList-UA-FAUNA:277	Galium hercynicum Weigel	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:278	ZakarpattiaReg-RedList-UA-FAUNA:278	Alchemilla babiogorensis Pawl.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:279	ZakarpattiaReg-RedList-UA-FAUNA:279	Alchemilla deylii Plocek ex Sojak	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:280	ZakarpattiaReg-RedList-UA-FAUNA:280	Alchemilla obtusa Buser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:281	ZakarpattiaReg-RedList-UA-FAUNA:281	Typha shuttleworthii W.D.J.Koch & Sond.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:282	ZakarpattiaReg-RedList-UA-FAUNA:282	Elatine triandra Schkuhr	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Elatinaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:283	ZakarpattiaReg-RedList-UA-FAUNA:283	Juncus castaneus Sm.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:284	ZakarpattiaReg-RedList-UA-FAUNA:284	Juncus thomasii Ten.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:285	ZakarpattiaReg-RedList-UA-FAUNA:285	Juncus triglumis L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:286	ZakarpattiaReg-RedList-UA-FAUNA:286	Juncus atratus Krock.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:287	ZakarpattiaReg-RedList-UA-FAUNA:287	Helianthemum grandiflorum (Scop.) DC.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:288	ZakarpattiaReg-RedList-UA-FAUNA:288	Thlaspi dacicum Heuff.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:289	ZakarpattiaReg-RedList-UA-FAUNA:289	Trisetum ciliare (Kit.) Domin	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:290	ZakarpattiaReg-RedList-UA-FAUNA:290	Viola saxatilis F.W.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:291	ZakarpattiaReg-RedList-UA-FAUNA:291	Allium angulosum L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:292	ZakarpattiaReg-RedList-UA-FAUNA:292	Lathyrus palustris L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:293	ZakarpattiaReg-RedList-UA-FAUNA:293	Lathyrus latifolius L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:294	ZakarpattiaReg-RedList-UA-FAUNA:294	Rosa pimpinellifolia Jacq.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:295	ZakarpattiaReg-RedList-UA-FAUNA:295	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:296	ZakarpattiaReg-RedList-UA-FAUNA:296	Asplenium alternifolium Wulfen	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:297	ZakarpattiaReg-RedList-UA-FAUNA:297	Dianthus glabriusculus (Kit.) Borbas	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:298	ZakarpattiaReg-RedList-UA-FAUNA:298	Chamaecytisus ratisbonensis (Schaeff.) Rothm.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:299	ZakarpattiaReg-RedList-UA-FAUNA:299	Agrostemma githago L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:300	ZakarpattiaReg-RedList-UA-FAUNA:300	Carex disticha Huds.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:301	ZakarpattiaReg-RedList-UA-FAUNA:301	Eleocharis quinqueflora (Hartmann) O.Schwarz	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:302	ZakarpattiaReg-RedList-UA-FAUNA:302	Scolochloa festucacea (Willd.) Link	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:303	ZakarpattiaReg-RedList-UA-FAUNA:303	Viola elatior Fr.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:304	ZakarpattiaReg-RedList-UA-FAUNA:304	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:305	ZakarpattiaReg-RedList-UA-FAUNA:305	Rubus ulmifolius Schott	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:306	ZakarpattiaReg-RedList-UA-FAUNA:306	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:307	ZakarpattiaReg-RedList-UA-FAUNA:307	Senecio paludosus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:308	ZakarpattiaReg-RedList-UA-FAUNA:308	Potamogeton alpinus Balb.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:309	ZakarpattiaReg-RedList-UA-FAUNA:309	Anchusa barrelieri (All.) Vitman	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:310	ZakarpattiaReg-RedList-UA-FAUNA:310	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:311	ZakarpattiaReg-RedList-UA-FAUNA:311	Helianthemum hirsutum Kerner ex Janch.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:312	ZakarpattiaReg-RedList-UA-FAUNA:312	Pyrola media Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:313	ZakarpattiaReg-RedList-UA-FAUNA:313	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:314	ZakarpattiaReg-RedList-UA-FAUNA:314	Carex humilis Leyss.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:315	ZakarpattiaReg-RedList-UA-FAUNA:315	Potamogeton gramineus L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:316	ZakarpattiaReg-RedList-UA-FAUNA:316	Rhynchospora alba (L.) Vahl	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:317	ZakarpattiaReg-RedList-UA-FAUNA:317	Zannichellia palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Potamogetonaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:318	ZakarpattiaReg-RedList-UA-FAUNA:318	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+ZakarpattiaReg-RedList-UA-FAUNA:319	ZakarpattiaReg-RedList-UA-FAUNA:319	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species

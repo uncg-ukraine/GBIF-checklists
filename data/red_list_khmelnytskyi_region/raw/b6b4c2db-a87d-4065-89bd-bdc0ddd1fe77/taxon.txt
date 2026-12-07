@@ -1,0 +1,212 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+Khmel'nytskyiReg-RedList-UA-FAUNA:001	Khmel'nytskyiReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:002	Khmel'nytskyiReg-RedList-UA-FAUNA:002	Natrix tessellata (Laurenti, 1768)	Animalia	Chordata	Squamata		Colubridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:003	Khmel'nytskyiReg-RedList-UA-FAUNA:003	Anguis colchica (Nordmann, 1840)	Animalia	Chordata	Squamata		Anguidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:004	Khmel'nytskyiReg-RedList-UA-FAUNA:004	Rana arvalis Nilsson, 1842	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:005	Khmel'nytskyiReg-RedList-UA-FAUNA:005	Pelobates fuscus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Anura	Pelobatidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:006	Khmel'nytskyiReg-RedList-UA-FAUNA:006	Coenagrion armatum Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:007	Khmel'nytskyiReg-RedList-UA-FAUNA:007	Coenagrion ornatum Selys, 1850	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:008	Khmel'nytskyiReg-RedList-UA-FAUNA:008	Leucorrhinia rubicunda Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:009	Khmel'nytskyiReg-RedList-UA-FAUNA:009	Gomphus flavipes Selys, 1837	Animalia	Arthropoda	Insecta	Odonata	Gomphidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:010	Khmel'nytskyiReg-RedList-UA-FAUNA:010	Polyommatus daphnis (Denis & Schiffermuller, 1776)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:011	Khmel'nytskyiReg-RedList-UA-FAUNA:011	Daphnis nerii Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:012	Khmel'nytskyiReg-RedList-UA-FAUNA:012	Coenagrion lunulatum Charpentier, 1840	Animalia	Arthropoda	Insecta	Odonata	Coenagrionidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:013	Khmel'nytskyiReg-RedList-UA-FAUNA:013	Tinca tinca (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:014	Khmel'nytskyiReg-RedList-UA-FAUNA:014	Nemachilus barbatulus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Nemacheilidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:015	Khmel'nytskyiReg-RedList-UA-FAUNA:015	Phoxinus phoxinus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:016	Khmel'nytskyiReg-RedList-UA-FAUNA:016	Cottus gobio Linnaeus, 1758	Animalia	Chordata		Scorpaeniformes	Cottidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:017	Khmel'nytskyiReg-RedList-UA-FAUNA:017	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:018	Khmel'nytskyiReg-RedList-UA-FAUNA:018	Sabanejewia aurata (De Filippi, 1863)	Animalia	Chordata		Cypriniformes	Cobitidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:019	Khmel'nytskyiReg-RedList-UA-FAUNA:019	Neogobius kessleri (Gunther, 1861)	Animalia	Chordata		Perciformes	Gobiidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:020	Khmel'nytskyiReg-RedList-UA-FAUNA:020	Podiceps grisegena (Boddaert, 1783)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:021	Khmel'nytskyiReg-RedList-UA-FAUNA:021	Botaurus stellaris (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:022	Khmel'nytskyiReg-RedList-UA-FAUNA:022	Egretta garzetta (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:023	Khmel'nytskyiReg-RedList-UA-FAUNA:023	Anser erythropus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:024	Khmel'nytskyiReg-RedList-UA-FAUNA:024	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:025	Khmel'nytskyiReg-RedList-UA-FAUNA:025	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:026	Khmel'nytskyiReg-RedList-UA-FAUNA:026	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:027	Khmel'nytskyiReg-RedList-UA-FAUNA:027	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:028	Khmel'nytskyiReg-RedList-UA-FAUNA:028	Gallinago media (Latham, 1787)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:029	Khmel'nytskyiReg-RedList-UA-FAUNA:029	Chlidonias niger (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:030	Khmel'nytskyiReg-RedList-UA-FAUNA:030	Chlidonias leucopterus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:031	Khmel'nytskyiReg-RedList-UA-FAUNA:031	Caprimulgus europaeus Linnaeus, 1758	Animalia	Chordata	Aves	Caprimulgiformes	Caprimulgidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:032	Khmel'nytskyiReg-RedList-UA-FAUNA:032	Alcedo atthis (Linnaeus, 1758)	Animalia	Chordata	Aves	Coraciiformes	Alcedinidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:033	Khmel'nytskyiReg-RedList-UA-FAUNA:033	Picus canus J.F.Gmelin, 1788	Animalia	Chordata	Aves	Piciformes	Picidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:034	Khmel'nytskyiReg-RedList-UA-FAUNA:034	Dryocopus martius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:035	Khmel'nytskyiReg-RedList-UA-FAUNA:035	Lullula arborea (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:036	Khmel'nytskyiReg-RedList-UA-FAUNA:036	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:037	Khmel'nytskyiReg-RedList-UA-FAUNA:037	Anthus pratensis (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:038	Khmel'nytskyiReg-RedList-UA-FAUNA:038	Luscinia svecica (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:039	Khmel'nytskyiReg-RedList-UA-FAUNA:039	Turdus iliacus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:040	Khmel'nytskyiReg-RedList-UA-FAUNA:040	Locustella fluviatilis (Wolf, 1810)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:041	Khmel'nytskyiReg-RedList-UA-FAUNA:041	Locustella naevia (Boddaert, 1783)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:042	Khmel'nytskyiReg-RedList-UA-FAUNA:042	Loxia curvirostra Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:043	Khmel'nytskyiReg-RedList-UA-FAUNA:043	Ficedula parva (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:044	Khmel'nytskyiReg-RedList-UA-FAUNA:044	Motacilla citreola Pallas, 1776	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:045	Khmel'nytskyiReg-RedList-UA-FAUNA:045	Carpodacus erythrinus (Pallas, 1770)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:046	Khmel'nytskyiReg-RedList-UA-FAUNA:046	Panurus biarmicus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Panuridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:047	Khmel'nytskyiReg-RedList-UA-FAUNA:047	Parus ater Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Paridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:048	Khmel'nytskyiReg-RedList-UA-FAUNA:048	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:049	Khmel'nytskyiReg-RedList-UA-FAUNA:049	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:050	Khmel'nytskyiReg-RedList-UA-FAUNA:050	Crocidura suaveolens (Pallas, 1811)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:051	Khmel'nytskyiReg-RedList-UA-FAUNA:051	Sorex araneus Linnaeus, 1758	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:052	Khmel'nytskyiReg-RedList-UA-FAUNA:052	Sorex caecutiens Laxmann, 1788	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:053	Khmel'nytskyiReg-RedList-UA-FAUNA:053	Sorex minutus Linnaeus, 1766	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:054	Khmel'nytskyiReg-RedList-UA-FAUNA:054	Neomys fodiens (Pennant, 1771)	Animalia	Chordata	Mammalia	Soricomorpha	Soricidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:055	Khmel'nytskyiReg-RedList-UA-FAUNA:055	Marmota bobak (Muller, 1776)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:056	Khmel'nytskyiReg-RedList-UA-FAUNA:056	Canis lupus Linnaeus, 1758	Animalia	Chordata	Mammalia	Carnivora	Canidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:057	Khmel'nytskyiReg-RedList-UA-FAUNA:057	Dryomys nitedula (Pallas, 1778)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:058	Khmel'nytskyiReg-RedList-UA-FAUNA:058	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:059	Khmel'nytskyiReg-RedList-UA-FAUNA:059	Glis glis (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:060	Khmel'nytskyiReg-RedList-UA-FAUNA:060	Meles meles (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:061	Khmel'nytskyiReg-RedList-UA-FAUNA:061	Alces alces (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:062	Khmel'nytskyiReg-RedList-UA-FAUNA:062	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:063	Khmel'nytskyiReg-RedList-UA-FAUNA:063	Phyllitis scolopendrium (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Aspleniaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:064	Khmel'nytskyiReg-RedList-UA-FAUNA:064	Blechnum spicant (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Blechnaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:065	Khmel'nytskyiReg-RedList-UA-FAUNA:065	Astragalus albidus Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:066	Khmel'nytskyiReg-RedList-UA-FAUNA:066	Astragalus austriacus Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:067	Khmel'nytskyiReg-RedList-UA-FAUNA:067	Hordelymus europaeus (L.) Jess. ex Harz	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:068	Khmel'nytskyiReg-RedList-UA-FAUNA:068	Onosma macrochaeta Klokov & Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:069	Khmel'nytskyiReg-RedList-UA-FAUNA:069	Senecio nemorensis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:070	Khmel'nytskyiReg-RedList-UA-FAUNA:070	Euphorbia tyraica Klokov & Artemczuk	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:071	Khmel'nytskyiReg-RedList-UA-FAUNA:071	Loranthus europaeus Jacq.	Plantae	Tracheophyta	Magnoliopsida	Santalales	Loranthaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:072	Khmel'nytskyiReg-RedList-UA-FAUNA:072	Teucrium pannonicum A.Kern.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:073	Khmel'nytskyiReg-RedList-UA-FAUNA:073	Thelypteris palustris Schott	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:074	Khmel'nytskyiReg-RedList-UA-FAUNA:074	Cleistogenes serotina (L.) Keng	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:075	Khmel'nytskyiReg-RedList-UA-FAUNA:075	Lappula semicincta (Stev.) Popov	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:076	Khmel'nytskyiReg-RedList-UA-FAUNA:076	Poterium sanguisorba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:077	Khmel'nytskyiReg-RedList-UA-FAUNA:077	Rosa nitidula Besser	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:078	Khmel'nytskyiReg-RedList-UA-FAUNA:078	Rosa rubrifolia R.Br.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:079	Khmel'nytskyiReg-RedList-UA-FAUNA:079	Ligularia carpatica (Schott, Nyman & Kotschy) Pojark.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:080	Khmel'nytskyiReg-RedList-UA-FAUNA:080	Carex secalina Willd. ex Wahlenb.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:081	Khmel'nytskyiReg-RedList-UA-FAUNA:081	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+Khmel'nytskyiReg-RedList-UA-FAUNA:082	Khmel'nytskyiReg-RedList-UA-FAUNA:082	Crataegus lipskyi Klokov	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:083	Khmel'nytskyiReg-RedList-UA-FAUNA:083	Polygala sibirica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Polygalaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:084	Khmel'nytskyiReg-RedList-UA-FAUNA:084	Menyanthes trifoliata L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Menyanthaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:085	Khmel'nytskyiReg-RedList-UA-FAUNA:085	Valeriana exaltata J.C.Mikan	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:086	Khmel'nytskyiReg-RedList-UA-FAUNA:086	Comarum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:087	Khmel'nytskyiReg-RedList-UA-FAUNA:087	Actaea spicata L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:088	Khmel'nytskyiReg-RedList-UA-FAUNA:088	Ranunculus lingua L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:089	Khmel'nytskyiReg-RedList-UA-FAUNA:089	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:090	Khmel'nytskyiReg-RedList-UA-FAUNA:090	Cicuta virosa L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:091	Khmel'nytskyiReg-RedList-UA-FAUNA:091	Eriophorum latifolium Hoppe	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:092	Khmel'nytskyiReg-RedList-UA-FAUNA:092	Eriophorum angustifolium Honck.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:093	Khmel'nytskyiReg-RedList-UA-FAUNA:093	Wolffia arrhiza (L.) Horkel ex Wimm.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:094	Khmel'nytskyiReg-RedList-UA-FAUNA:094	Centaurea orientalis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:095	Khmel'nytskyiReg-RedList-UA-FAUNA:095	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:096	Khmel'nytskyiReg-RedList-UA-FAUNA:096	Oxytropis pilosa (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:097	Khmel'nytskyiReg-RedList-UA-FAUNA:097	Pyrola rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:098	Khmel'nytskyiReg-RedList-UA-FAUNA:098	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:099	Khmel'nytskyiReg-RedList-UA-FAUNA:099	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:100	Khmel'nytskyiReg-RedList-UA-FAUNA:100	Chimaphila umbellata (L.) W.P.C.Barton	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:101	Khmel'nytskyiReg-RedList-UA-FAUNA:101	Sparganium minimum Wallr.	Plantae	Tracheophyta	Liliopsida	Poales	Typhaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:102	Khmel'nytskyiReg-RedList-UA-FAUNA:102	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:103	Khmel'nytskyiReg-RedList-UA-FAUNA:103	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:104	Khmel'nytskyiReg-RedList-UA-FAUNA:104	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:105	Khmel'nytskyiReg-RedList-UA-FAUNA:105	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:106	Khmel'nytskyiReg-RedList-UA-FAUNA:106	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:107	Khmel'nytskyiReg-RedList-UA-FAUNA:107	Pulmonaria mollis Wulfen ex Hornem.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:108	Khmel'nytskyiReg-RedList-UA-FAUNA:108	Amygdalus nana L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:109	Khmel'nytskyiReg-RedList-UA-FAUNA:109	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:110	Khmel'nytskyiReg-RedList-UA-FAUNA:110	Moneses uniflora (L.) A.Gray	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:111	Khmel'nytskyiReg-RedList-UA-FAUNA:111	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:112	Khmel'nytskyiReg-RedList-UA-FAUNA:112	Primula veris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:113	Khmel'nytskyiReg-RedList-UA-FAUNA:113	Potentilla alba L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:114	Khmel'nytskyiReg-RedList-UA-FAUNA:114	Eriophorum vaginatum L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:115	Khmel'nytskyiReg-RedList-UA-FAUNA:115	Eriophorum gracile W.D.J.Koch	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:116	Khmel'nytskyiReg-RedList-UA-FAUNA:116	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:117	Khmel'nytskyiReg-RedList-UA-FAUNA:117	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:118	Khmel'nytskyiReg-RedList-UA-FAUNA:118	Gnaphalium uliginosum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:119	Khmel'nytskyiReg-RedList-UA-FAUNA:119	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:120	Khmel'nytskyiReg-RedList-UA-FAUNA:120	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:121	Khmel'nytskyiReg-RedList-UA-FAUNA:121	Veratrum lobelianum Bernh.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:122	Khmel'nytskyiReg-RedList-UA-FAUNA:122	Salvia austriaca Jacq.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:123	Khmel'nytskyiReg-RedList-UA-FAUNA:123	Salvia betonicaefolia Etl.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:124	Khmel'nytskyiReg-RedList-UA-FAUNA:124	Ptarmica vulgaris Blackw. ex DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:125	Khmel'nytskyiReg-RedList-UA-FAUNA:125	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:126	Khmel'nytskyiReg-RedList-UA-FAUNA:126	Leopoldia tenuiflora (Tausch) Heldr.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:127	Khmel'nytskyiReg-RedList-UA-FAUNA:127	Carex brevicollis DC.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:128	Khmel'nytskyiReg-RedList-UA-FAUNA:128	Arum besserianum Schott	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:129	Khmel'nytskyiReg-RedList-UA-FAUNA:129	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:130	Khmel'nytskyiReg-RedList-UA-FAUNA:130	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:131	Khmel'nytskyiReg-RedList-UA-FAUNA:131	Gentianopsis ciliata (L.) Ma	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:132	Khmel'nytskyiReg-RedList-UA-FAUNA:132	Hieracium schultesii F.W.Schultz	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:133	Khmel'nytskyiReg-RedList-UA-FAUNA:133	Arenaria serpyllifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:134	Khmel'nytskyiReg-RedList-UA-FAUNA:134	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:135	Khmel'nytskyiReg-RedList-UA-FAUNA:135	Hottonia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:136	Khmel'nytskyiReg-RedList-UA-FAUNA:136	Helleborus purpurascens Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:137	Khmel'nytskyiReg-RedList-UA-FAUNA:137	Ranunculus zapalowiczii Pacz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:138	Khmel'nytskyiReg-RedList-UA-FAUNA:138	Salix lapponum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:139	Khmel'nytskyiReg-RedList-UA-FAUNA:139	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:140	Khmel'nytskyiReg-RedList-UA-FAUNA:140	Ledum palustre L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:141	Khmel'nytskyiReg-RedList-UA-FAUNA:141	Dianthus fischeri Spreng.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:142	Khmel'nytskyiReg-RedList-UA-FAUNA:142	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:143	Khmel'nytskyiReg-RedList-UA-FAUNA:143	Centaurium erythraea Rafn	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:144	Khmel'nytskyiReg-RedList-UA-FAUNA:144	Eremogone saxatilis (L.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:145	Khmel'nytskyiReg-RedList-UA-FAUNA:145	Pulmonaria angustifolia L.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:146	Khmel'nytskyiReg-RedList-UA-FAUNA:146	Lemna gibba L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:147	Khmel'nytskyiReg-RedList-UA-FAUNA:147	Aconitum variegatum L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:148	Khmel'nytskyiReg-RedList-UA-FAUNA:148	Centaurea marschalliana Spreng.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:149	Khmel'nytskyiReg-RedList-UA-FAUNA:149	Hackelia deflexa (Wahlenb.) Opiz	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:150	Khmel'nytskyiReg-RedList-UA-FAUNA:150	Buschia lateriflora (DC.) Ovcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:151	Khmel'nytskyiReg-RedList-UA-FAUNA:151	Sesleria heufleriana Schur	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:152	Khmel'nytskyiReg-RedList-UA-FAUNA:152	Telekia speciosa (Schreb.) Baumg.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:153	Khmel'nytskyiReg-RedList-UA-FAUNA:153	Arctium nemorosum Lej.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:154	Khmel'nytskyiReg-RedList-UA-FAUNA:154	Euphorbia angulata Jacq.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:155	Khmel'nytskyiReg-RedList-UA-FAUNA:155	Myosotis lithuanica (Schmalh.) Besser ex Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:156	Khmel'nytskyiReg-RedList-UA-FAUNA:156	Luzula sylvatica (Huds.) Gaudin	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:157	Khmel'nytskyiReg-RedList-UA-FAUNA:157	Rhododendron luteum Sweet	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:158	Khmel'nytskyiReg-RedList-UA-FAUNA:158	Spiraea media F.Schmidt	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:159	Khmel'nytskyiReg-RedList-UA-FAUNA:159	Allium sphaerocephalon L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:160	Khmel'nytskyiReg-RedList-UA-FAUNA:160	Jurinea pseudocyanoides Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:161	Khmel'nytskyiReg-RedList-UA-FAUNA:161	Coronilla coronata L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:162	Khmel'nytskyiReg-RedList-UA-FAUNA:162	Trifolium ochroleucon Huds.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:163	Khmel'nytskyiReg-RedList-UA-FAUNA:163	Minuartia thyraica (Zapal.) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:164	Khmel'nytskyiReg-RedList-UA-FAUNA:164	Mercurialis ovata Sternb. & Hoppe	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Euphorbiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:165	Khmel'nytskyiReg-RedList-UA-FAUNA:165	Pleurospermum austriacum (L.) Hoffm.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:166	Khmel'nytskyiReg-RedList-UA-FAUNA:166	Scorzonera humilis L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:167	Khmel'nytskyiReg-RedList-UA-FAUNA:167	Chamerion dodonaei (Vill.) Holub	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:168	Khmel'nytskyiReg-RedList-UA-FAUNA:168	Carex atherodes Spreng.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:169	Khmel'nytskyiReg-RedList-UA-FAUNA:169	Juncus squarrosus L.	Plantae	Tracheophyta	Liliopsida	Poales	Juncaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:170	Khmel'nytskyiReg-RedList-UA-FAUNA:170	Polypodium interjectum Shivas	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:171	Khmel'nytskyiReg-RedList-UA-FAUNA:171	Polystichum braunii (Spenn.) Fee	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:172	Khmel'nytskyiReg-RedList-UA-FAUNA:172	Veronica montana L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:173	Khmel'nytskyiReg-RedList-UA-FAUNA:173	Dianthus andrzejowskianus (Zapal.) Kulcz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:174	Khmel'nytskyiReg-RedList-UA-FAUNA:174	Gymnocarpium robertianum (Hoffm.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:175	Khmel'nytskyiReg-RedList-UA-FAUNA:175	Symphytum cordatum Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:176	Khmel'nytskyiReg-RedList-UA-FAUNA:176	Primula vulgaris Huds.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:177	Khmel'nytskyiReg-RedList-UA-FAUNA:177	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:178	Khmel'nytskyiReg-RedList-UA-FAUNA:178	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:179	Khmel'nytskyiReg-RedList-UA-FAUNA:179	Primula elatior (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Primulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:180	Khmel'nytskyiReg-RedList-UA-FAUNA:180	Hedera helix L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Araliaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:181	Khmel'nytskyiReg-RedList-UA-FAUNA:181	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:182	Khmel'nytskyiReg-RedList-UA-FAUNA:182	Allium podolicum Blocki ex Racib. & Szafer	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:183	Khmel'nytskyiReg-RedList-UA-FAUNA:183	Daphne mezereum L.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Thymelaeaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:184	Khmel'nytskyiReg-RedList-UA-FAUNA:184	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:185	Khmel'nytskyiReg-RedList-UA-FAUNA:185	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:186	Khmel'nytskyiReg-RedList-UA-FAUNA:186	Aconitum eulophum Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:187	Khmel'nytskyiReg-RedList-UA-FAUNA:187	Anchusa pseudoochroleuca Des.-Shost.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:188	Khmel'nytskyiReg-RedList-UA-FAUNA:188	Trifolium pannonicum Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:189	Khmel'nytskyiReg-RedList-UA-FAUNA:189	Laser trilobum (L.) Borkh.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:190	Khmel'nytskyiReg-RedList-UA-FAUNA:190	Linum linearifolium (Lindm.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:191	Khmel'nytskyiReg-RedList-UA-FAUNA:191	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:192	Khmel'nytskyiReg-RedList-UA-FAUNA:192	Carex lasiocarpa Ehrh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:193	Khmel'nytskyiReg-RedList-UA-FAUNA:193	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:194	Khmel'nytskyiReg-RedList-UA-FAUNA:194	Iris graminea L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:195	Khmel'nytskyiReg-RedList-UA-FAUNA:195	Galium tyraicum Klokov	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:196	Khmel'nytskyiReg-RedList-UA-FAUNA:196	Vaccinium uliginosum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:197	Khmel'nytskyiReg-RedList-UA-FAUNA:197	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:198	Khmel'nytskyiReg-RedList-UA-FAUNA:198	Dentaria glandulosa Waldst. & Kit.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:199	Khmel'nytskyiReg-RedList-UA-FAUNA:199	Melittis sarmatica Klokov	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:200	Khmel'nytskyiReg-RedList-UA-FAUNA:200	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:201	Khmel'nytskyiReg-RedList-UA-FAUNA:201	Carex pilulifera L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:202	Khmel'nytskyiReg-RedList-UA-FAUNA:202	Phyteuma spicatum L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:203	Khmel'nytskyiReg-RedList-UA-FAUNA:203	Aconitum moldavicum Hacq. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:204	Khmel'nytskyiReg-RedList-UA-FAUNA:204	Equisetum telmateia Ehrh.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:205	Khmel'nytskyiReg-RedList-UA-FAUNA:205	Equisetum hyemale L.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:206	Khmel'nytskyiReg-RedList-UA-FAUNA:206	Equisetum variegatum Schleich.	Plantae	Tracheophyta	Polypodiopsida	Equisetales	Equisetaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:207	Khmel'nytskyiReg-RedList-UA-FAUNA:207	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:208	Khmel'nytskyiReg-RedList-UA-FAUNA:208	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:209	Khmel'nytskyiReg-RedList-UA-FAUNA:209	Circaea intermedia Ehrh.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:210	Khmel'nytskyiReg-RedList-UA-FAUNA:210	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+Khmel'nytskyiReg-RedList-UA-FAUNA:211	Khmel'nytskyiReg-RedList-UA-FAUNA:211	Ephedra distachya L.	Plantae	Tracheophyta	Gnetopsida	Ephedrales	Ephedraceae	species

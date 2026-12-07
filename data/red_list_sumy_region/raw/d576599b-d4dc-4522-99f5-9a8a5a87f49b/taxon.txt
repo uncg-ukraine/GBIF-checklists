@@ -1,0 +1,355 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+SumyReg-RedList-UA-FAUNA:001	SumyReg-RedList-UA-FAUNA:001	Emys orbicularis (Linnaeus, 1758)	Animalia	Chordata	Testudines		Emydidae	species
+SumyReg-RedList-UA-FAUNA:002	SumyReg-RedList-UA-FAUNA:002	Vipera berus (Linnaeus, 1758)	Animalia	Chordata	Squamata		Viperidae	species
+SumyReg-RedList-UA-FAUNA:003	SumyReg-RedList-UA-FAUNA:003	Rana temporaria Linnaeus, 1758	Animalia	Chordata	Amphibia	Anura	Ranidae	species
+SumyReg-RedList-UA-FAUNA:004	SumyReg-RedList-UA-FAUNA:004	Hyla orientalis Bedriaga, 1890	Animalia	Chordata	Amphibia	Anura	Hylidae	species
+SumyReg-RedList-UA-FAUNA:005	SumyReg-RedList-UA-FAUNA:005	Triturus cristatus (Laurenti, 1768)	Animalia	Chordata	Amphibia	Caudata	Salamandridae	species
+SumyReg-RedList-UA-FAUNA:006	SumyReg-RedList-UA-FAUNA:006	Lepidurus apus (Linnaeus, 1758)	Animalia	Arthropoda	Branchiopoda	Notostraca	Triopsidae	species
+SumyReg-RedList-UA-FAUNA:007	SumyReg-RedList-UA-FAUNA:007	Triops cancriformis (Bosc, 1801)	Animalia	Arthropoda	Branchiopoda	Notostraca	Triopsidae	species
+SumyReg-RedList-UA-FAUNA:008	SumyReg-RedList-UA-FAUNA:008	Hesperia comma Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Hesperiidae	species
+SumyReg-RedList-UA-FAUNA:009	SumyReg-RedList-UA-FAUNA:009	Coenonympha tullia Muller, 1764	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:010	SumyReg-RedList-UA-FAUNA:010	Andrena aberrans Eversmann, 1852	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:011	SumyReg-RedList-UA-FAUNA:011	Osmia bicolor (Schrank, 1781)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:012	SumyReg-RedList-UA-FAUNA:012	Lycosa singoriensis (Laxmann, 1770)	Animalia	Arthropoda	Arachnida	Araneae	Lycosidae	species
+SumyReg-RedList-UA-FAUNA:013	SumyReg-RedList-UA-FAUNA:013	Argiope bruennichi (Scopoli, 1772)	Animalia	Arthropoda	Arachnida	Araneae	Araneidae	species
+SumyReg-RedList-UA-FAUNA:014	SumyReg-RedList-UA-FAUNA:014	Sympetrum pedemontanum O.F.Muller, 1766	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+SumyReg-RedList-UA-FAUNA:015	SumyReg-RedList-UA-FAUNA:015	Mantis religiosa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Mantodea	Mantidae	species
+SumyReg-RedList-UA-FAUNA:016	SumyReg-RedList-UA-FAUNA:016	Libellula depressa Linnaeus, 1758	Animalia	Arthropoda	Insecta	Odonata	Libellulidae	species
+SumyReg-RedList-UA-FAUNA:017	SumyReg-RedList-UA-FAUNA:017	Psophus stridulus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Orthoptera	Acrididae	species
+SumyReg-RedList-UA-FAUNA:018	SumyReg-RedList-UA-FAUNA:018	Ranatra linearis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hemiptera	Nepidae	species
+SumyReg-RedList-UA-FAUNA:019	SumyReg-RedList-UA-FAUNA:019	Decticus verrucivorus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Orthoptera	Tettigoniidae	species
+SumyReg-RedList-UA-FAUNA:020	SumyReg-RedList-UA-FAUNA:020	Calosoma inquisitor (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+SumyReg-RedList-UA-FAUNA:021	SumyReg-RedList-UA-FAUNA:021	Carabus coriaceus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+SumyReg-RedList-UA-FAUNA:022	SumyReg-RedList-UA-FAUNA:022	Carabus glabratus Paykull, 1790	Animalia	Arthropoda	Insecta	Coleoptera	Carabidae	species
+SumyReg-RedList-UA-FAUNA:023	SumyReg-RedList-UA-FAUNA:023	Eurythyrea quercus (Herbst, 1780)	Animalia	Arthropoda	Insecta	Coleoptera	Buprestidae	species
+SumyReg-RedList-UA-FAUNA:024	SumyReg-RedList-UA-FAUNA:024	Hololepta plana (Sulzer, 1776)	Animalia	Arthropoda	Insecta	Coleoptera	Histeridae	species
+SumyReg-RedList-UA-FAUNA:025	SumyReg-RedList-UA-FAUNA:025	Ergates faber (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+SumyReg-RedList-UA-FAUNA:026	SumyReg-RedList-UA-FAUNA:026	Lampyris noctiluca (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Lampyridae	species
+SumyReg-RedList-UA-FAUNA:027	SumyReg-RedList-UA-FAUNA:027	Necydalis major Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+SumyReg-RedList-UA-FAUNA:028	SumyReg-RedList-UA-FAUNA:028	Oryctes nasicornis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+SumyReg-RedList-UA-FAUNA:029	SumyReg-RedList-UA-FAUNA:029	Platycerus caraboides (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+SumyReg-RedList-UA-FAUNA:030	SumyReg-RedList-UA-FAUNA:030	Protaetia aeruginosa (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+SumyReg-RedList-UA-FAUNA:031	SumyReg-RedList-UA-FAUNA:031	Protaetia affinis (Andersch, 1797)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+SumyReg-RedList-UA-FAUNA:032	SumyReg-RedList-UA-FAUNA:032	Sinodendron cylindricum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Lucanidae	species
+SumyReg-RedList-UA-FAUNA:033	SumyReg-RedList-UA-FAUNA:033	Stictoleptura rubra (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+SumyReg-RedList-UA-FAUNA:034	SumyReg-RedList-UA-FAUNA:034	Trichius fasciatus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+SumyReg-RedList-UA-FAUNA:035	SumyReg-RedList-UA-FAUNA:035	Drepanepteryx phalaenoides (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Neuroptera	Hemerobiidae	species
+SumyReg-RedList-UA-FAUNA:036	SumyReg-RedList-UA-FAUNA:036	Myrmeleon formicarius Linnaeus, 1767	Animalia	Arthropoda	Insecta	Neuroptera	Myrmeleontidae	species
+SumyReg-RedList-UA-FAUNA:037	SumyReg-RedList-UA-FAUNA:037	Arctia festiva (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:038	SumyReg-RedList-UA-FAUNA:038	Argynnis paphia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:039	SumyReg-RedList-UA-FAUNA:039	Brenthis daphne (Bergstrasser, 1780)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:040	SumyReg-RedList-UA-FAUNA:040	Catocala electa (Vieweg, 1790)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:041	SumyReg-RedList-UA-FAUNA:041	Catocala promissa (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:042	SumyReg-RedList-UA-FAUNA:042	Hemaris fuciformis (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+SumyReg-RedList-UA-FAUNA:043	SumyReg-RedList-UA-FAUNA:043	Lasiocampa quercus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lasiocampidae	species
+SumyReg-RedList-UA-FAUNA:044	SumyReg-RedList-UA-FAUNA:044	Lemonia dumi (Linnaeus, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Brahmaeidae	species
+SumyReg-RedList-UA-FAUNA:045	SumyReg-RedList-UA-FAUNA:045	Limenitis camilla (Linnaeus, 1764)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:046	SumyReg-RedList-UA-FAUNA:046	Lopinga achine (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:047	SumyReg-RedList-UA-FAUNA:047	Lycaena alciphron (Rottemburg, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:048	SumyReg-RedList-UA-FAUNA:048	Melitaea cinxia (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:049	SumyReg-RedList-UA-FAUNA:049	Minois dryas (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:050	SumyReg-RedList-UA-FAUNA:050	Neozephyrus quercus (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:051	SumyReg-RedList-UA-FAUNA:051	Neptis sappho (Pallas, 1771)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:052	SumyReg-RedList-UA-FAUNA:052	Nymphalis antiopa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:053	SumyReg-RedList-UA-FAUNA:053	Plebeius eumedon (Esper, 1780)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:054	SumyReg-RedList-UA-FAUNA:054	Polyommatus amandus (Schneider, 1792)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:055	SumyReg-RedList-UA-FAUNA:055	Polyommatus coridon (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:056	SumyReg-RedList-UA-FAUNA:056	Polyommatus thersites (Cantener, 1835)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:057	SumyReg-RedList-UA-FAUNA:057	Rhyparia purpurata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:058	SumyReg-RedList-UA-FAUNA:058	Zygaena carniolica (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Lepidoptera	Zygaenidae	species
+SumyReg-RedList-UA-FAUNA:059	SumyReg-RedList-UA-FAUNA:059	Bembix rostrata (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+SumyReg-RedList-UA-FAUNA:060	SumyReg-RedList-UA-FAUNA:060	Colias myrmidone (Esper, 1777)	Animalia	Arthropoda	Insecta	Lepidoptera	Pieridae	species
+SumyReg-RedList-UA-FAUNA:061	SumyReg-RedList-UA-FAUNA:061	Callimorpha quadripunctaria (Poda, 1761)	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:062	SumyReg-RedList-UA-FAUNA:062	Bombus veteranus (Fabricius, 1793)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+SumyReg-RedList-UA-FAUNA:063	SumyReg-RedList-UA-FAUNA:063	Ephialtes manifestator (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Ichneumonidae	species
+SumyReg-RedList-UA-FAUNA:064	SumyReg-RedList-UA-FAUNA:064	Sceliphron destillatorium (Illiger, 1807)	Animalia	Arthropoda	Insecta	Hymenoptera	Sphecidae	species
+SumyReg-RedList-UA-FAUNA:065	SumyReg-RedList-UA-FAUNA:065	Leptura quadrifasciata Linnaeus, 1758	Animalia	Arthropoda	Insecta	Coleoptera	Cerambycidae	species
+SumyReg-RedList-UA-FAUNA:066	SumyReg-RedList-UA-FAUNA:066	Meloe variegatus Donovan, 1793	Animalia	Arthropoda	Insecta	Coleoptera	Meloidae	species
+SumyReg-RedList-UA-FAUNA:067	SumyReg-RedList-UA-FAUNA:067	Laothoe amurensis Staudinger, 1892	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+SumyReg-RedList-UA-FAUNA:068	SumyReg-RedList-UA-FAUNA:068	Carterocephalus silvicola (Meigen, 1829)	Animalia	Arthropoda	Insecta	Lepidoptera	Hesperiidae	species
+SumyReg-RedList-UA-FAUNA:069	SumyReg-RedList-UA-FAUNA:069	Protaetia marmorata (Fabricius, 1792)	Animalia	Arthropoda	Insecta	Coleoptera	Scarabaeidae	species
+SumyReg-RedList-UA-FAUNA:070	SumyReg-RedList-UA-FAUNA:070	Argynnis laodice Pallas, 1771	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:071	SumyReg-RedList-UA-FAUNA:071	Aricia allous (Geyer, 1837)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:072	SumyReg-RedList-UA-FAUNA:072	Deilephila porcellus Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Sphingidae	species
+SumyReg-RedList-UA-FAUNA:073	SumyReg-RedList-UA-FAUNA:073	Drymonia ruficornis (Hufnagel, 1766)	Animalia	Arthropoda	Insecta	Lepidoptera	Notodontidae	species
+SumyReg-RedList-UA-FAUNA:074	SumyReg-RedList-UA-FAUNA:074	Lithosia quadra Linnaeus, 1758	Animalia	Arthropoda	Insecta	Lepidoptera	Erebidae	species
+SumyReg-RedList-UA-FAUNA:075	SumyReg-RedList-UA-FAUNA:075	Melitaea trivia (Denis & Schiffermuller, 1775)	Animalia	Arthropoda	Insecta	Lepidoptera	Nymphalidae	species
+SumyReg-RedList-UA-FAUNA:076	SumyReg-RedList-UA-FAUNA:076	Polyommatus daphnis (Denis & Schiffermuller, 1776)	Animalia	Arthropoda	Insecta	Lepidoptera	Lycaenidae	species
+SumyReg-RedList-UA-FAUNA:077	SumyReg-RedList-UA-FAUNA:077	Pyrgus alveus (Hubner, 1802)	Animalia	Arthropoda	Insecta	Lepidoptera	Hesperiidae	species
+SumyReg-RedList-UA-FAUNA:078	SumyReg-RedList-UA-FAUNA:078	Zygaena ephialtes (Linnaeus, 1767)	Animalia	Arthropoda	Insecta	Lepidoptera	Zygaenidae	species
+SumyReg-RedList-UA-FAUNA:079	SumyReg-RedList-UA-FAUNA:079	Colletes succinctus (Linnaeus,1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Colletidae	species
+SumyReg-RedList-UA-FAUNA:080	SumyReg-RedList-UA-FAUNA:080	Andrena curvungula Thomson, 1870	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:081	SumyReg-RedList-UA-FAUNA:081	Andrena rufizona Imhoff, 1834	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:082	SumyReg-RedList-UA-FAUNA:082	Andrena schrencki Morawitz, 1881	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:083	SumyReg-RedList-UA-FAUNA:083	Andrena sericata Imhoff, 1868	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:084	SumyReg-RedList-UA-FAUNA:084	Andrena potentillae Panzer, 1809	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:085	SumyReg-RedList-UA-FAUNA:085	Andrena florea Fabricius, 1793	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:086	SumyReg-RedList-UA-FAUNA:086	Andrena lathyri Alfken, 1899	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:087	SumyReg-RedList-UA-FAUNA:087	Camptopoeum frontale (Fabricius, 1804)	Animalia	Arthropoda	Insecta	Hymenoptera	Andrenidae	species
+SumyReg-RedList-UA-FAUNA:088	SumyReg-RedList-UA-FAUNA:088	Rhophitoides canus (Eversmann, 1852)	Animalia	Arthropoda	Insecta	Hymenoptera	Halictidae	species
+SumyReg-RedList-UA-FAUNA:089	SumyReg-RedList-UA-FAUNA:089	Megachile leachella Curtis, 1828	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:090	SumyReg-RedList-UA-FAUNA:090	Megachile rotundata (Fabricius, 1787)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:091	SumyReg-RedList-UA-FAUNA:091	Hoplitis mocsaryi (Friese, 1895)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:092	SumyReg-RedList-UA-FAUNA:092	Icteranthidium laterale (Latreille, 1809)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:093	SumyReg-RedList-UA-FAUNA:093	Macropis wancowiczi	Animalia	Arthropoda	Insecta	Hymenoptera	Melittidae	species
+SumyReg-RedList-UA-FAUNA:094	SumyReg-RedList-UA-FAUNA:094	Eucera cineraria Eversmann, 1852	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+SumyReg-RedList-UA-FAUNA:095	SumyReg-RedList-UA-FAUNA:095	Anthophora borealis Morawitz, 1865	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+SumyReg-RedList-UA-FAUNA:096	SumyReg-RedList-UA-FAUNA:096	Anthidium manicatum (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Hymenoptera	Megachilidae	species
+SumyReg-RedList-UA-FAUNA:097	SumyReg-RedList-UA-FAUNA:097	Bombus schrencki Morawitz, 1881	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+SumyReg-RedList-UA-FAUNA:098	SumyReg-RedList-UA-FAUNA:098	Bombus soroeensis (Fabricius, 1776)	Animalia	Arthropoda	Insecta	Hymenoptera	Apidae	species
+SumyReg-RedList-UA-FAUNA:099	SumyReg-RedList-UA-FAUNA:099	Scolia hirta (Schrank, 1781)	Animalia	Arthropoda	Insecta	Hymenoptera	Scoliidae	species
+SumyReg-RedList-UA-FAUNA:100	SumyReg-RedList-UA-FAUNA:100	Philanthus triangulum (Fabricius, 1775)	Animalia	Arthropoda	Insecta	Hymenoptera	Crabronidae	species
+SumyReg-RedList-UA-FAUNA:101	SumyReg-RedList-UA-FAUNA:101	Camponotus vagus (Scopoli, 1763)	Animalia	Arthropoda	Insecta	Hymenoptera	Formicidae	species
+SumyReg-RedList-UA-FAUNA:102	SumyReg-RedList-UA-FAUNA:102	Stratiomys chamaeleon (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Diptera	Stratiomyidae	species
+SumyReg-RedList-UA-FAUNA:103	SumyReg-RedList-UA-FAUNA:103	Bombylius major Linnaeus, 1758	Animalia	Arthropoda	Insecta	Diptera	Bombyliidae	species
+SumyReg-RedList-UA-FAUNA:104	SumyReg-RedList-UA-FAUNA:104	Dasypogon diadema (Fabricius, 1781)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+SumyReg-RedList-UA-FAUNA:105	SumyReg-RedList-UA-FAUNA:105	Laphria gibbosa (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Diptera	Asilidae	species
+SumyReg-RedList-UA-FAUNA:106	SumyReg-RedList-UA-FAUNA:106	Volucella bombylans (Linnaeus, 1758)	Animalia	Arthropoda	Insecta	Diptera	Syrphidae	species
+SumyReg-RedList-UA-FAUNA:107	SumyReg-RedList-UA-FAUNA:107	Volucella inflata (Fabricius, 1794)	Animalia	Arthropoda	Insecta	Diptera	Syrphidae	species
+SumyReg-RedList-UA-FAUNA:108	SumyReg-RedList-UA-FAUNA:108	Anguilla anguilla (Linnaeus, 1758)	Animalia	Chordata		Anguilliformes	Anguillidae	species
+SumyReg-RedList-UA-FAUNA:109	SumyReg-RedList-UA-FAUNA:109	Leuciscus idus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:110	SumyReg-RedList-UA-FAUNA:110	Chondrostoma nasus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:111	SumyReg-RedList-UA-FAUNA:111	Ballerus ballerus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:112	SumyReg-RedList-UA-FAUNA:112	Ballerus sapa (Pallas, 1814)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:113	SumyReg-RedList-UA-FAUNA:113	Vimba vimba (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:114	SumyReg-RedList-UA-FAUNA:114	Cottus gobio Linnaeus, 1758	Animalia	Chordata		Scorpaeniformes	Cottidae	species
+SumyReg-RedList-UA-FAUNA:115	SumyReg-RedList-UA-FAUNA:115	Pelecus cultratus (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:116	SumyReg-RedList-UA-FAUNA:116	Aspius aspius (Linnaeus, 1758)	Animalia	Chordata		Cypriniformes	Cyprinidae	species
+SumyReg-RedList-UA-FAUNA:117	SumyReg-RedList-UA-FAUNA:117	Stizostedion lucioperca (Linnaeus, 1758)	Animalia	Chordata		Perciformes	Percidae	species
+SumyReg-RedList-UA-FAUNA:118	SumyReg-RedList-UA-FAUNA:118	Proterorhinus marmoratus (Pallas, 1814)	Animalia	Chordata		Perciformes	Gobiidae	species
+SumyReg-RedList-UA-FAUNA:119	SumyReg-RedList-UA-FAUNA:119	Podiceps auritus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+SumyReg-RedList-UA-FAUNA:120	SumyReg-RedList-UA-FAUNA:120	Podiceps grisegena (Boddaert, 1783)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+SumyReg-RedList-UA-FAUNA:121	SumyReg-RedList-UA-FAUNA:121	Podiceps cristatus (Linnaeus, 1758)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+SumyReg-RedList-UA-FAUNA:122	SumyReg-RedList-UA-FAUNA:122	Podiceps nigricollis C.L.Brehm, 1831	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+SumyReg-RedList-UA-FAUNA:123	SumyReg-RedList-UA-FAUNA:123	Podiceps ruficollis (Pallas, 1764)	Animalia	Chordata	Aves	Podicipediformes	Podicipedidae	species
+SumyReg-RedList-UA-FAUNA:124	SumyReg-RedList-UA-FAUNA:124	Botaurus stellaris (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:125	SumyReg-RedList-UA-FAUNA:125	Ixobrychus minutus (Linnaeus, 1766)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:126	SumyReg-RedList-UA-FAUNA:126	Nycticorax nycticorax (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:127	SumyReg-RedList-UA-FAUNA:127	Casmerodius albus (Linnaeus, 1758)	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:128	SumyReg-RedList-UA-FAUNA:128	Ardea purpurea Linnaeus, 1766	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:129	SumyReg-RedList-UA-FAUNA:129	Ardea cinerea Linnaeus, 1758	Animalia	Chordata	Aves	Pelecaniformes	Ardeidae	species
+SumyReg-RedList-UA-FAUNA:130	SumyReg-RedList-UA-FAUNA:130	Ciconia ciconia (Linnaeus, 1758)	Animalia	Chordata	Aves	Ciconiiformes	Ciconiidae	species
+SumyReg-RedList-UA-FAUNA:131	SumyReg-RedList-UA-FAUNA:131	Anser anser (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:132	SumyReg-RedList-UA-FAUNA:132	Cygnus cygnus (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:133	SumyReg-RedList-UA-FAUNA:133	Cygnus olor (Gmelin, 1789)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:134	SumyReg-RedList-UA-FAUNA:134	Tadorna tadorna (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:135	SumyReg-RedList-UA-FAUNA:135	Anas penelope Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:136	SumyReg-RedList-UA-FAUNA:136	Anas crecca Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:137	SumyReg-RedList-UA-FAUNA:137	Anas clypeata Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:138	SumyReg-RedList-UA-FAUNA:138	Anas acuta Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:139	SumyReg-RedList-UA-FAUNA:139	Aythya fuligula (Linnaeus, 1758)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:140	SumyReg-RedList-UA-FAUNA:140	Aythya marila (Linnaeus, 1761)	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:141	SumyReg-RedList-UA-FAUNA:141	Mergus albellus Linnaeus, 1758	Animalia	Chordata	Aves	Anseriformes	Anatidae	species
+SumyReg-RedList-UA-FAUNA:142	SumyReg-RedList-UA-FAUNA:142	Pernis apivorus (Linnaeus, 1758)	Animalia	Chordata	Aves	Accipitriformes	Accipitridae	species
+SumyReg-RedList-UA-FAUNA:143	SumyReg-RedList-UA-FAUNA:143	Gavia stellata (Pontoppidan, 1763)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+SumyReg-RedList-UA-FAUNA:144	SumyReg-RedList-UA-FAUNA:144	Gavia arctica (Linnaeus, 1758)	Animalia	Chordata	Aves	Gaviiformes	Gaviidae	species
+SumyReg-RedList-UA-FAUNA:145	SumyReg-RedList-UA-FAUNA:145	Falco vespertinus Linnaeus, 1766	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+SumyReg-RedList-UA-FAUNA:146	SumyReg-RedList-UA-FAUNA:146	Falco subbuteo Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+SumyReg-RedList-UA-FAUNA:147	SumyReg-RedList-UA-FAUNA:147	Falco tinnunculus Linnaeus, 1758	Animalia	Chordata	Aves	Falconiformes	Falconidae	species
+SumyReg-RedList-UA-FAUNA:148	SumyReg-RedList-UA-FAUNA:148	Porzana porzana (Linnaeus, 1766)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+SumyReg-RedList-UA-FAUNA:149	SumyReg-RedList-UA-FAUNA:149	Porzana parva (Scopoli, 1769)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+SumyReg-RedList-UA-FAUNA:150	SumyReg-RedList-UA-FAUNA:150	Porzana pusilla (Pallas, 1776)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+SumyReg-RedList-UA-FAUNA:151	SumyReg-RedList-UA-FAUNA:151	Crex crex (Linnaeus, 1758)	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+SumyReg-RedList-UA-FAUNA:152	SumyReg-RedList-UA-FAUNA:152	Rallus aquaticus Linnaeus, 1758	Animalia	Chordata	Aves	Gruiformes	Rallidae	species
+SumyReg-RedList-UA-FAUNA:153	SumyReg-RedList-UA-FAUNA:153	Actitis hypoleucos (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:154	SumyReg-RedList-UA-FAUNA:154	Vanellus vanellus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Charadriidae	species
+SumyReg-RedList-UA-FAUNA:155	SumyReg-RedList-UA-FAUNA:155	Philomachus pugnax (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:156	SumyReg-RedList-UA-FAUNA:156	Tringa ochropus Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:157	SumyReg-RedList-UA-FAUNA:157	Tringa totanus (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:158	SumyReg-RedList-UA-FAUNA:158	Limosa limosa (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:159	SumyReg-RedList-UA-FAUNA:159	Xenus cinereus (Guldenstadt, 1775)	Animalia	Chordata	Aves	Charadriiformes	Scolopacidae	species
+SumyReg-RedList-UA-FAUNA:160	SumyReg-RedList-UA-FAUNA:160	Sterna hirundo Linnaeus, 1758	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+SumyReg-RedList-UA-FAUNA:161	SumyReg-RedList-UA-FAUNA:161	Chlidonias hybridus (Pallas, 1811)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+SumyReg-RedList-UA-FAUNA:162	SumyReg-RedList-UA-FAUNA:162	Chlidonias niger (Linnaeus, 1758)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+SumyReg-RedList-UA-FAUNA:163	SumyReg-RedList-UA-FAUNA:163	Chlidonias leucopterus (Temminck, 1815)	Animalia	Chordata	Aves	Charadriiformes	Laridae	species
+SumyReg-RedList-UA-FAUNA:164	SumyReg-RedList-UA-FAUNA:164	Athene noctua (Scopoli, 1769)	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+SumyReg-RedList-UA-FAUNA:165	SumyReg-RedList-UA-FAUNA:165	Strix aluco Linnaeus, 1758	Animalia	Chordata	Aves	Strigiformes	Strigidae	species
+SumyReg-RedList-UA-FAUNA:166	SumyReg-RedList-UA-FAUNA:166	Merops apiaster Linnaeus, 1758	Animalia	Chordata	Aves	Coraciiformes	Meropidae	species
+SumyReg-RedList-UA-FAUNA:167	SumyReg-RedList-UA-FAUNA:167	Upupa epops Linnaeus, 1758	Animalia	Chordata	Aves	Bucerotiformes	Upupidae	species
+SumyReg-RedList-UA-FAUNA:168	SumyReg-RedList-UA-FAUNA:168	Picus canus J.F.Gmelin, 1788	Animalia	Chordata	Aves	Piciformes	Picidae	species
+SumyReg-RedList-UA-FAUNA:169	SumyReg-RedList-UA-FAUNA:169	Dryocopus martius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+SumyReg-RedList-UA-FAUNA:170	SumyReg-RedList-UA-FAUNA:170	Dendrocopos medius (Linnaeus, 1758)	Animalia	Chordata	Aves	Piciformes	Picidae	species
+SumyReg-RedList-UA-FAUNA:171	SumyReg-RedList-UA-FAUNA:171	Melanocorypha calandra (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+SumyReg-RedList-UA-FAUNA:172	SumyReg-RedList-UA-FAUNA:172	Nucifraga caryocatactes (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Corvidae	species
+SumyReg-RedList-UA-FAUNA:173	SumyReg-RedList-UA-FAUNA:173	Lullula arborea (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+SumyReg-RedList-UA-FAUNA:174	SumyReg-RedList-UA-FAUNA:174	Anthus campestris (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Motacillidae	species
+SumyReg-RedList-UA-FAUNA:175	SumyReg-RedList-UA-FAUNA:175	Oriolus oriolus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Oriolidae	species
+SumyReg-RedList-UA-FAUNA:176	SumyReg-RedList-UA-FAUNA:176	Sylvia nisoria (Bechstein, 1792)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species
+SumyReg-RedList-UA-FAUNA:177	SumyReg-RedList-UA-FAUNA:177	Sylvia curruca (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Sylviidae	species
+SumyReg-RedList-UA-FAUNA:178	SumyReg-RedList-UA-FAUNA:178	Turdus iliacus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+SumyReg-RedList-UA-FAUNA:179	SumyReg-RedList-UA-FAUNA:179	Turdus viscivorus Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Turdidae	species
+SumyReg-RedList-UA-FAUNA:180	SumyReg-RedList-UA-FAUNA:180	Locustella luscinioides (Savi, 1824)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+SumyReg-RedList-UA-FAUNA:181	SumyReg-RedList-UA-FAUNA:181	Locustella naevia (Boddaert, 1783)	Animalia	Chordata	Aves	Passeriformes	Locustellidae	species
+SumyReg-RedList-UA-FAUNA:182	SumyReg-RedList-UA-FAUNA:182	Loxia curvirostra Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+SumyReg-RedList-UA-FAUNA:183	SumyReg-RedList-UA-FAUNA:183	Oenanthe isabellina (Temminck, 1829)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+SumyReg-RedList-UA-FAUNA:184	SumyReg-RedList-UA-FAUNA:184	Calandrella cinerea (Gmelin, 1789)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+SumyReg-RedList-UA-FAUNA:185	SumyReg-RedList-UA-FAUNA:185	Galerida cristata (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Alaudidae	species
+SumyReg-RedList-UA-FAUNA:186	SumyReg-RedList-UA-FAUNA:186	Panurus biarmicus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Panuridae	species
+SumyReg-RedList-UA-FAUNA:187	SumyReg-RedList-UA-FAUNA:187	Parus ater Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Paridae	species
+SumyReg-RedList-UA-FAUNA:188	SumyReg-RedList-UA-FAUNA:188	Phoenicurus phoenicurus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Muscicapidae	species
+SumyReg-RedList-UA-FAUNA:189	SumyReg-RedList-UA-FAUNA:189	Lanius minor Gmelin, 1788	Animalia	Chordata	Aves	Passeriformes	Laniidae	species
+SumyReg-RedList-UA-FAUNA:190	SumyReg-RedList-UA-FAUNA:190	Prunella modularis (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Prunellidae	species
+SumyReg-RedList-UA-FAUNA:191	SumyReg-RedList-UA-FAUNA:191	Pyrrhula pyrrhula (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+SumyReg-RedList-UA-FAUNA:192	SumyReg-RedList-UA-FAUNA:192	Regulus regulus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Regulidae	species
+SumyReg-RedList-UA-FAUNA:193	SumyReg-RedList-UA-FAUNA:193	Remiz pendulinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Remizidae	species
+SumyReg-RedList-UA-FAUNA:194	SumyReg-RedList-UA-FAUNA:194	Serinus serinus (Linnaeus, 1766)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+SumyReg-RedList-UA-FAUNA:195	SumyReg-RedList-UA-FAUNA:195	Spinus spinus (Linnaeus, 1758)	Animalia	Chordata	Aves	Passeriformes	Fringillidae	species
+SumyReg-RedList-UA-FAUNA:196	SumyReg-RedList-UA-FAUNA:196	Emberiza aureola Pallas, 1773	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+SumyReg-RedList-UA-FAUNA:197	SumyReg-RedList-UA-FAUNA:197	Emberiza hortulana Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+SumyReg-RedList-UA-FAUNA:198	SumyReg-RedList-UA-FAUNA:198	Emberiza calandra Linnaeus, 1758	Animalia	Chordata	Aves	Passeriformes	Emberizidae	species
+SumyReg-RedList-UA-FAUNA:199	SumyReg-RedList-UA-FAUNA:199	Marmota bobak (Muller, 1776)	Animalia	Chordata	Mammalia	Rodentia	Sciuridae	species
+SumyReg-RedList-UA-FAUNA:200	SumyReg-RedList-UA-FAUNA:200	Micromys minutus (Pallas, 1771)	Animalia	Chordata	Mammalia	Rodentia	Muridae	species
+SumyReg-RedList-UA-FAUNA:201	SumyReg-RedList-UA-FAUNA:201	Spalax microphthalmus Guldenstaedt, 1770	Animalia	Chordata	Mammalia	Rodentia	Spalacidae	species
+SumyReg-RedList-UA-FAUNA:202	SumyReg-RedList-UA-FAUNA:202	Muscardinus avellanarius (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+SumyReg-RedList-UA-FAUNA:203	SumyReg-RedList-UA-FAUNA:203	Glis glis (Linnaeus, 1766)	Animalia	Chordata	Mammalia	Rodentia	Gliridae	species
+SumyReg-RedList-UA-FAUNA:204	SumyReg-RedList-UA-FAUNA:204	Mustela nivalis Linnaeus, 1766	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+SumyReg-RedList-UA-FAUNA:205	SumyReg-RedList-UA-FAUNA:205	Meles meles (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Carnivora	Mustelidae	species
+SumyReg-RedList-UA-FAUNA:206	SumyReg-RedList-UA-FAUNA:206	Alces alces (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Artiodactyla	Cervidae	species
+SumyReg-RedList-UA-FAUNA:207	SumyReg-RedList-UA-FAUNA:207	Lycopodium clavatum L.	Plantae	Tracheophyta	Lycopodiopsida	Lycopodiales	Lycopodiaceae	species
+SumyReg-RedList-UA-FAUNA:208	SumyReg-RedList-UA-FAUNA:208	Juniperus communis L.	Plantae	Tracheophyta	Pinopsida	Pinales	Cupressaceae	species
+SumyReg-RedList-UA-FAUNA:209	SumyReg-RedList-UA-FAUNA:209	Carex chordorhiza Ehrh.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:210	SumyReg-RedList-UA-FAUNA:210	Iris aphylla subsp. hungarica Hegi	Plantae	Tracheophyta	Liliopsida	Asparagales	Iridaceae	subspecies
+SumyReg-RedList-UA-FAUNA:211	SumyReg-RedList-UA-FAUNA:211	Echium russicum J.F.Gmel.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+SumyReg-RedList-UA-FAUNA:212	SumyReg-RedList-UA-FAUNA:212	Jurinea arachnoidea Bunge	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:213	SumyReg-RedList-UA-FAUNA:213	Jurinea cyanoides (L.) Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:214	SumyReg-RedList-UA-FAUNA:214	Adenophora liliifolia (L.) A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+SumyReg-RedList-UA-FAUNA:215	SumyReg-RedList-UA-FAUNA:215	Dianthus eugeniae Kleopow	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:216	SumyReg-RedList-UA-FAUNA:216	Astragalus pubiflorus DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:217	SumyReg-RedList-UA-FAUNA:217	Parnassia palustris L.	Plantae	Tracheophyta	Magnoliopsida	Celastrales	Parnassiaceae	species
+SumyReg-RedList-UA-FAUNA:218	SumyReg-RedList-UA-FAUNA:218	Delphinium cuneatum Stev. ex DC.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:219	SumyReg-RedList-UA-FAUNA:219	Clematis recta L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:220	SumyReg-RedList-UA-FAUNA:220	Carpinus betulus L.	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+SumyReg-RedList-UA-FAUNA:221	SumyReg-RedList-UA-FAUNA:221	Helianthemum nummularium (L.) Mill.	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+SumyReg-RedList-UA-FAUNA:222	SumyReg-RedList-UA-FAUNA:222	Pyrola chlorantha Sw.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+SumyReg-RedList-UA-FAUNA:223	SumyReg-RedList-UA-FAUNA:223	Valeriana rossica P.A.Smirn.	Plantae	Tracheophyta	Magnoliopsida	Dipsacales	Caprifoliaceae	species
+SumyReg-RedList-UA-FAUNA:224	SumyReg-RedList-UA-FAUNA:224	Campanula altaica A.DC.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+SumyReg-RedList-UA-FAUNA:225	SumyReg-RedList-UA-FAUNA:225	Inula ensifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:226	SumyReg-RedList-UA-FAUNA:226	Allium flavescens Besser	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+SumyReg-RedList-UA-FAUNA:227	SumyReg-RedList-UA-FAUNA:227	Psephellus sumensis (Kalen.) Greuter	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:228	SumyReg-RedList-UA-FAUNA:228	Muscari neglectum Guss. ex Ten.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+SumyReg-RedList-UA-FAUNA:229	SumyReg-RedList-UA-FAUNA:229	Hyacinthella leucophaea (K.Koch) Schur	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+SumyReg-RedList-UA-FAUNA:230	SumyReg-RedList-UA-FAUNA:230	Crataegus ucrainica Pojark.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+SumyReg-RedList-UA-FAUNA:231	SumyReg-RedList-UA-FAUNA:231	Oxytropis pilosa (L.) DC.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:232	SumyReg-RedList-UA-FAUNA:232	Sempervivum ruthenicum Koch ex Schnittsp. & C.B.Lehm.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+SumyReg-RedList-UA-FAUNA:233	SumyReg-RedList-UA-FAUNA:233	Campanula persicifolia L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+SumyReg-RedList-UA-FAUNA:234	SumyReg-RedList-UA-FAUNA:234	Vaccinium oxycoccos L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+SumyReg-RedList-UA-FAUNA:235	SumyReg-RedList-UA-FAUNA:235	Dentaria quinquefolia M.Bieb.	Plantae	Tracheophyta	Magnoliopsida	Brassicales	Brassicaceae	species
+SumyReg-RedList-UA-FAUNA:236	SumyReg-RedList-UA-FAUNA:236	Galatella linosyris (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:237	SumyReg-RedList-UA-FAUNA:237	Galatella villosa (L.) Rchb.fil.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:238	SumyReg-RedList-UA-FAUNA:238	Jurinea calcarea Klokov	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:239	SumyReg-RedList-UA-FAUNA:239	Limonium platyphyllum Lincz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Plumbaginaceae	species
+SumyReg-RedList-UA-FAUNA:240	SumyReg-RedList-UA-FAUNA:240	Antennaria dioica (L.) Gaertn.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:241	SumyReg-RedList-UA-FAUNA:241	Trollius europaeus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:242	SumyReg-RedList-UA-FAUNA:242	Nymphaea alba L.	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+SumyReg-RedList-UA-FAUNA:243	SumyReg-RedList-UA-FAUNA:243	Nymphaea candida J.Presl & C.Presl	Plantae	Tracheophyta	Magnoliopsida	Nymphaeales	Nymphaeaceae	species
+SumyReg-RedList-UA-FAUNA:244	SumyReg-RedList-UA-FAUNA:244	Cimicifuga europaea Schipcz.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:245	SumyReg-RedList-UA-FAUNA:245	Clematis integrifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:246	SumyReg-RedList-UA-FAUNA:246	Linum austriacum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+SumyReg-RedList-UA-FAUNA:247	SumyReg-RedList-UA-FAUNA:247	Linum perenne L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+SumyReg-RedList-UA-FAUNA:248	SumyReg-RedList-UA-FAUNA:248	Digitalis grandiflora Mill.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Plantaginaceae	species
+SumyReg-RedList-UA-FAUNA:249	SumyReg-RedList-UA-FAUNA:249	Calla palustris L.	Plantae	Tracheophyta	Liliopsida	Alismatales	Araceae	species
+SumyReg-RedList-UA-FAUNA:250	SumyReg-RedList-UA-FAUNA:250	Inula helenium L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:251	SumyReg-RedList-UA-FAUNA:251	Carex rhizina Blytt ex Lindblom	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:252	SumyReg-RedList-UA-FAUNA:252	Sedum purpureum (L.) Schult.	Plantae	Tracheophyta	Magnoliopsida	Saxifragales	Crassulaceae	species
+SumyReg-RedList-UA-FAUNA:253	SumyReg-RedList-UA-FAUNA:253	Scilla bifolia L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Asparagaceae	species
+SumyReg-RedList-UA-FAUNA:254	SumyReg-RedList-UA-FAUNA:254	Utricularia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lentibulariaceae	species
+SumyReg-RedList-UA-FAUNA:255	SumyReg-RedList-UA-FAUNA:255	Drosera rotundifolia L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Droseraceae	species
+SumyReg-RedList-UA-FAUNA:256	SumyReg-RedList-UA-FAUNA:256	Corydalis marschalliana (Willd.) Pers.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+SumyReg-RedList-UA-FAUNA:257	SumyReg-RedList-UA-FAUNA:257	Corydalis cava (L.) Schweigg. & Korte	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+SumyReg-RedList-UA-FAUNA:258	SumyReg-RedList-UA-FAUNA:258	Polemonium caeruleum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Polemoniaceae	species
+SumyReg-RedList-UA-FAUNA:259	SumyReg-RedList-UA-FAUNA:259	Salicornia europaea L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Amaranthaceae	species
+SumyReg-RedList-UA-FAUNA:260	SumyReg-RedList-UA-FAUNA:260	Laserpitium latifolium L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+SumyReg-RedList-UA-FAUNA:261	SumyReg-RedList-UA-FAUNA:261	Prunella grandiflora (L.) Turra	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Lamiaceae	species
+SumyReg-RedList-UA-FAUNA:262	SumyReg-RedList-UA-FAUNA:262	Spiraea hypericifolia L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+SumyReg-RedList-UA-FAUNA:263	SumyReg-RedList-UA-FAUNA:263	Gentiana pneumonanthe L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+SumyReg-RedList-UA-FAUNA:264	SumyReg-RedList-UA-FAUNA:264	Gentiana cruciata L.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+SumyReg-RedList-UA-FAUNA:265	SumyReg-RedList-UA-FAUNA:265	Veratrum nigrum L.	Plantae	Tracheophyta	Liliopsida	Liliales	Melanthiaceae	species
+SumyReg-RedList-UA-FAUNA:266	SumyReg-RedList-UA-FAUNA:266	Prunus avium (L.) L.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+SumyReg-RedList-UA-FAUNA:267	SumyReg-RedList-UA-FAUNA:267	Scorzonera purpurea L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:268	SumyReg-RedList-UA-FAUNA:268	Pedicularis kaufmannii Pinzger	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+SumyReg-RedList-UA-FAUNA:269	SumyReg-RedList-UA-FAUNA:269	Pedicularis palustris L.	Plantae	Tracheophyta	Magnoliopsida	Lamiales	Orobanchaceae	species
+SumyReg-RedList-UA-FAUNA:270	SumyReg-RedList-UA-FAUNA:270	Anemone sylvestris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:271	SumyReg-RedList-UA-FAUNA:271	Aconitum lasiostomum Rchb. ex Besser	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:272	SumyReg-RedList-UA-FAUNA:272	Aquilegia vulgaris L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:273	SumyReg-RedList-UA-FAUNA:273	Andromeda polifolia L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+SumyReg-RedList-UA-FAUNA:274	SumyReg-RedList-UA-FAUNA:274	Anemone nemorosa L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:275	SumyReg-RedList-UA-FAUNA:275	Genista germanica L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:276	SumyReg-RedList-UA-FAUNA:276	Eremogone saxatilis (L.) Ikonn.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:277	SumyReg-RedList-UA-FAUNA:277	Carex brizoides L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:278	SumyReg-RedList-UA-FAUNA:278	Corydalis intermedia (L.) Merat	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Papaveraceae	species
+SumyReg-RedList-UA-FAUNA:279	SumyReg-RedList-UA-FAUNA:279	Peucedanum cervaria (L.) Lapeyr.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+SumyReg-RedList-UA-FAUNA:280	SumyReg-RedList-UA-FAUNA:280	Viola uliginosa Besser	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+SumyReg-RedList-UA-FAUNA:281	SumyReg-RedList-UA-FAUNA:281	Vicia pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:282	SumyReg-RedList-UA-FAUNA:282	Pyrethrum corymbosum (L.) Scop.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:283	SumyReg-RedList-UA-FAUNA:283	Galium intermedium Schult.	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Rubiaceae	species
+SumyReg-RedList-UA-FAUNA:284	SumyReg-RedList-UA-FAUNA:284	Thalictrum aquilegiifolium L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:285	SumyReg-RedList-UA-FAUNA:285	Allium sphaerocephalon L.	Plantae	Tracheophyta	Liliopsida	Asparagales	Amaryllidaceae	species
+SumyReg-RedList-UA-FAUNA:286	SumyReg-RedList-UA-FAUNA:286	Circaea alpina L.	Plantae	Tracheophyta	Magnoliopsida	Myrtales	Onagraceae	species
+SumyReg-RedList-UA-FAUNA:287	SumyReg-RedList-UA-FAUNA:287	Salix rosmarinifolia L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+SumyReg-RedList-UA-FAUNA:288	SumyReg-RedList-UA-FAUNA:288	Laserpitium prutenicum L.	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+SumyReg-RedList-UA-FAUNA:289	SumyReg-RedList-UA-FAUNA:289	Lathyrus pisiformis L.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:290	SumyReg-RedList-UA-FAUNA:290	Alnus incana (L.) Moench	Plantae	Tracheophyta	Magnoliopsida	Fagales	Betulaceae	species
+SumyReg-RedList-UA-FAUNA:291	SumyReg-RedList-UA-FAUNA:291	Ranunculus illyricus L.	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:292	SumyReg-RedList-UA-FAUNA:292	Festuca altissima All.	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+SumyReg-RedList-UA-FAUNA:293	SumyReg-RedList-UA-FAUNA:293	Linum flavum L.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Linaceae	species
+SumyReg-RedList-UA-FAUNA:294	SumyReg-RedList-UA-FAUNA:294	Salix myrsinifolia Salisb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Salicaceae	species
+SumyReg-RedList-UA-FAUNA:295	SumyReg-RedList-UA-FAUNA:295	Scolochloa festucacea (Willd.) Link	Plantae	Tracheophyta	Liliopsida	Poales	Poaceae	species
+SumyReg-RedList-UA-FAUNA:296	SumyReg-RedList-UA-FAUNA:296	Viola epipsila Ledeb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+SumyReg-RedList-UA-FAUNA:297	SumyReg-RedList-UA-FAUNA:297	Cerasus fruticosa Pall.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+SumyReg-RedList-UA-FAUNA:298	SumyReg-RedList-UA-FAUNA:298	Ophioglossum vulgatum L.	Plantae	Tracheophyta	Polypodiopsida	Ophioglossales	Ophioglossaceae	species
+SumyReg-RedList-UA-FAUNA:299	SumyReg-RedList-UA-FAUNA:299	Gymnocarpium dryopteris (L.) Newman	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Cystopteridaceae	species
+SumyReg-RedList-UA-FAUNA:300	SumyReg-RedList-UA-FAUNA:300	Phegopteris connectilis (Michx.) Watt	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Thelypteridaceae	species
+SumyReg-RedList-UA-FAUNA:301	SumyReg-RedList-UA-FAUNA:301	Dianthus pseudosquarrosus (Novak) Klokov	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:302	SumyReg-RedList-UA-FAUNA:302	Dianthus stenocalyx (Trautv.) Juz.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:303	SumyReg-RedList-UA-FAUNA:303	Aster amellus L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:304	SumyReg-RedList-UA-FAUNA:304	Carex hartmanii Cajander	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:305	SumyReg-RedList-UA-FAUNA:305	Carex hordeistichos Vill.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:306	SumyReg-RedList-UA-FAUNA:306	Rosa schmalhauseniana Chrshan.	Plantae	Tracheophyta	Magnoliopsida	Rosales	Rosaceae	species
+SumyReg-RedList-UA-FAUNA:307	SumyReg-RedList-UA-FAUNA:307	Viola riviniana Rchb.	Plantae	Tracheophyta	Magnoliopsida	Malpighiales	Violaceae	species
+SumyReg-RedList-UA-FAUNA:308	SumyReg-RedList-UA-FAUNA:308	Scorzonera parviflora Jacq.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:309	SumyReg-RedList-UA-FAUNA:309	Ostericum palustre (Besser) Besser	Plantae	Tracheophyta	Magnoliopsida	Apiales	Apiaceae	species
+SumyReg-RedList-UA-FAUNA:310	SumyReg-RedList-UA-FAUNA:310	Gypsophila oligosperma Krasnova	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:311	SumyReg-RedList-UA-FAUNA:311	Tripolium vulgare Nees	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:312	SumyReg-RedList-UA-FAUNA:312	Aster bessarabicus Bernh. ex Rchb.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Asteraceae	species
+SumyReg-RedList-UA-FAUNA:313	SumyReg-RedList-UA-FAUNA:313	Astragalus asper Jacq.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:314	SumyReg-RedList-UA-FAUNA:314	Vaccinium uliginosum L.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+SumyReg-RedList-UA-FAUNA:315	SumyReg-RedList-UA-FAUNA:315	Anchusa popovii (Gusul.) Dobrocz.	Plantae	Tracheophyta	Magnoliopsida	Boraginales	Boraginaceae	species
+SumyReg-RedList-UA-FAUNA:316	SumyReg-RedList-UA-FAUNA:316	Delphinium litwinowii Sambuk	Plantae	Tracheophyta	Magnoliopsida	Ranunculales	Ranunculaceae	species
+SumyReg-RedList-UA-FAUNA:317	SumyReg-RedList-UA-FAUNA:317	Chamaecytisus borysthenicus (Gruner) Klask.	Plantae	Tracheophyta	Magnoliopsida	Fabales	Fabaceae	species
+SumyReg-RedList-UA-FAUNA:318	SumyReg-RedList-UA-FAUNA:318	Gagea erubescens (Besser) Schult. & Schult.f.	Plantae	Tracheophyta	Liliopsida	Liliales	Liliaceae	species
+SumyReg-RedList-UA-FAUNA:319	SumyReg-RedList-UA-FAUNA:319	Stellaria nemorum L.	Plantae	Tracheophyta	Magnoliopsida	Caryophyllales	Caryophyllaceae	species
+SumyReg-RedList-UA-FAUNA:320	SumyReg-RedList-UA-FAUNA:320	Centaurium uliginosum (Waldst. & Kit.) Fritsch	Plantae	Tracheophyta	Magnoliopsida	Gentianales	Gentianaceae	species
+SumyReg-RedList-UA-FAUNA:321	SumyReg-RedList-UA-FAUNA:321	Campanula cervicaria L.	Plantae	Tracheophyta	Magnoliopsida	Asterales	Campanulaceae	species
+SumyReg-RedList-UA-FAUNA:322	SumyReg-RedList-UA-FAUNA:322	Arctostaphylos uva-ursi (L.) Spreng.	Plantae	Tracheophyta	Magnoliopsida	Ericales	Ericaceae	species
+SumyReg-RedList-UA-FAUNA:323	SumyReg-RedList-UA-FAUNA:323	Carex limosa L.	Plantae	Tracheophyta	Liliopsida	Poales	Cyperaceae	species
+SumyReg-RedList-UA-FAUNA:324	SumyReg-RedList-UA-FAUNA:324	Helianthemum ovatum (Viv.) Dunal	Plantae	Tracheophyta	Magnoliopsida	Malvales	Cistaceae	species
+SumyReg-RedList-UA-FAUNA:325	SumyReg-RedList-UA-FAUNA:325	Dryopteris dilatata (Hoffm.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+SumyReg-RedList-UA-FAUNA:326	SumyReg-RedList-UA-FAUNA:326	Sphagnum magellanicum Bridel, 1798	Plantae	Bryophyta	Sphagnopsida	Sphagnales	Sphagnaceae	species
+SumyReg-RedList-UA-FAUNA:327	SumyReg-RedList-UA-FAUNA:327	Polypodium vulgare L.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Polypodiaceae	species
+SumyReg-RedList-UA-FAUNA:328	SumyReg-RedList-UA-FAUNA:328	Polystichum aculeatum (L.) Roth	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+SumyReg-RedList-UA-FAUNA:329	SumyReg-RedList-UA-FAUNA:329	Matteuccia struthiopteris (L.) Tod.	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Onocleaceae	species
+SumyReg-RedList-UA-FAUNA:330	SumyReg-RedList-UA-FAUNA:330	Dryopteris cristata (L.) A.Gray	Plantae	Tracheophyta	Polypodiopsida	Polypodiales	Dryopteridaceae	species
+SumyReg-RedList-UA-FAUNA:331	SumyReg-RedList-UA-FAUNA:331	Ganoderma lucidum (Curtis) P.Karst.	Fungi	Basidiomycota	Agaricomycetes	Polyporales	Polyporaceae	species
+SumyReg-RedList-UA-FAUNA:332	SumyReg-RedList-UA-FAUNA:332	Hydnotria tulasnei (Berk.) Berk. & Broome, 1846	Fungi	Ascomycota	Pezizomycetes	Pezizales	Discinaceae	species
+SumyReg-RedList-UA-FAUNA:333	SumyReg-RedList-UA-FAUNA:333	Gyroporus castaneus (Bull.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Boletales	Gyroporaceae	species
+SumyReg-RedList-UA-FAUNA:334	SumyReg-RedList-UA-FAUNA:334	Gyroporus cyanescens (Bull.) Quel.	Fungi	Basidiomycota	Agaricomycetes	Boletales	Gyroporaceae	species
+SumyReg-RedList-UA-FAUNA:335	SumyReg-RedList-UA-FAUNA:335	Inocybe patouillardii Bres.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Inocybaceae	species
+SumyReg-RedList-UA-FAUNA:336	SumyReg-RedList-UA-FAUNA:336	Geastrum fimbriatum Fr.	Fungi	Basidiomycota	Agaricomycetes	Geastrales	Geastraceae	species
+SumyReg-RedList-UA-FAUNA:337	SumyReg-RedList-UA-FAUNA:337	Langermannia gigantea (Batsch) Rostk.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Lycoperdaceae	species
+SumyReg-RedList-UA-FAUNA:338	SumyReg-RedList-UA-FAUNA:338	Gomphidius roseus (Fr.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Boletales	Gomphidiaceae	species
+SumyReg-RedList-UA-FAUNA:339	SumyReg-RedList-UA-FAUNA:339	Montagnea candollei (Fr.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Agaricaceae	species
+SumyReg-RedList-UA-FAUNA:340	SumyReg-RedList-UA-FAUNA:340	Amanita vittadinii (Moretti) Sacc.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Amanitaceae	species
+SumyReg-RedList-UA-FAUNA:341	SumyReg-RedList-UA-FAUNA:341	Amanita verna (Bull.) Lam.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Amanitaceae	species
+SumyReg-RedList-UA-FAUNA:342	SumyReg-RedList-UA-FAUNA:342	Otidea leporina (Batsch) Fuckel	Fungi	Ascomycota	Pezizomycetes	Pezizales	Otideaceae	species
+SumyReg-RedList-UA-FAUNA:343	SumyReg-RedList-UA-FAUNA:343	Otidea onotica (Pers.) Fuckel	Fungi	Ascomycota	Pezizomycetes	Pezizales	Otideaceae	species
+SumyReg-RedList-UA-FAUNA:344	SumyReg-RedList-UA-FAUNA:344	Cortinarius pholideus (Lilj.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Cortinariaceae	species
+SumyReg-RedList-UA-FAUNA:345	SumyReg-RedList-UA-FAUNA:345	Panellus serotinus (Pers.) Kuhner	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Sarcomyxaceae	species
+SumyReg-RedList-UA-FAUNA:346	SumyReg-RedList-UA-FAUNA:346	Polystictus circinatus (Fr.) Cooke	Fungi	Basidiomycota	Agaricomycetes	Hymenochaetales	Hymenochaetaceae	species
+SumyReg-RedList-UA-FAUNA:347	SumyReg-RedList-UA-FAUNA:347	Pseudoclitocybe cyathiformis (Bull.) Singer	Fungi	Basidiomycota	Agaricomycetes	Agaricales	Pseudoclitocybaceae	species
+SumyReg-RedList-UA-FAUNA:348	SumyReg-RedList-UA-FAUNA:348	Russula decolorans (Fr.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae	species
+SumyReg-RedList-UA-FAUNA:349	SumyReg-RedList-UA-FAUNA:349	Russula virescens (Schaeff.) Fr.	Fungi	Basidiomycota	Agaricomycetes	Russulales	Russulaceae	species
+SumyReg-RedList-UA-FAUNA:350	SumyReg-RedList-UA-FAUNA:350	Trichaster melanocephalus Czern.	Fungi	Basidiomycota	Agaricomycetes	Geastrales	Geastraceae	species
+SumyReg-RedList-UA-FAUNA:351	SumyReg-RedList-UA-FAUNA:351	Cetraria islandica (L.) Ach.	Fungi	Ascomycota	Lecanoromycetes	Lecanorales	Parmeliaceae	species
+SumyReg-RedList-UA-FAUNA:352	SumyReg-RedList-UA-FAUNA:352	Peltigera canina (L.) Willd.	Fungi	Ascomycota	Lecanoromycetes	Peltigerales	Peltigeraceae	species
+SumyReg-RedList-UA-FAUNA:353	SumyReg-RedList-UA-FAUNA:353	Leucobryum glaucum (Hedw.) Angstr.	Plantae	Bryophyta	Bryopsida	Dicranales	Leucobryaceae	species
+SumyReg-RedList-UA-FAUNA:354	SumyReg-RedList-UA-FAUNA:354	Buxbaumia aphylla Hedw.	Plantae	Bryophyta	Bryopsida	Buxbaumiales	Buxbaumiaceae	species

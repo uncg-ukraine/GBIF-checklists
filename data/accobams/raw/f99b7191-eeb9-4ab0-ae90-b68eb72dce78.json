@@ -1,0 +1,411 @@
+{
+  "key": "f99b7191-eeb9-4ab0-ae90-b68eb72dce78",
+  "installationKey": "d0e2b9a9-8496-4959-8cba-a7fea22537eb",
+  "publishingOrganizationKey": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "doi": "10.15468/rcjf75",
+  "version": "1.3",
+  "external": false,
+  "numConstituents": 0,
+  "type": "CHECKLIST",
+  "subtype": "INVENTORY_THEMATIC",
+  "title": "List of animals from the fauna of Ukraine protected according to the Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS)",
+  "description": "The checklist consists of species of Cetaceans (namely 1 Phocoenidae species and 2 Delphinidae species) from the fauna of Ukraine protected according to Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS). This agreement was ratificated by Ukraine on July 9th 2003 with its subsequent entry into force on January 1st 2004. Therefore, according to the documents accompanying the Agreement, these species should be under relevant protection on the territory of Ukraine.",
+  "language": "eng",
+  "homepage": "https://accobams.org/category/species_cat/cetacean-species/",
+  "citation": {
+    "text": "Marushchak O, Prylutskyi O, Vasyliuk O (2024). List of animals from the fauna of Ukraine protected according to the Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS). Version 1.3. Ukrainian Nature Conservation Group (NGO). Checklist dataset https://doi.org/10.15468/rcjf75 accessed via GBIF.org on 2026-12-06.",
+    "citationProvidedBySource": false
+  },
+  "contactsCitation": [
+    {
+      "key": 5154192,
+      "abbreviatedName": "Marushchak O",
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "roles": [
+        "METADATA_AUTHOR",
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ]
+    },
+    {
+      "key": 5154193,
+      "abbreviatedName": "Prylutskyi O",
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ]
+    },
+    {
+      "key": 5154194,
+      "abbreviatedName": "Vasyliuk O",
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "roles": [
+        "ORIGINATOR"
+      ],
+      "userId": []
+    }
+  ],
+  "lockedForAutoUpdate": false,
+  "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+  "modifiedBy": "crawler.gbif.org",
+  "created": "2024-02-08T15:38:35.639+00:00",
+  "modified": "2024-02-11T11:35:11.628+00:00",
+  "contacts": [
+    {
+      "key": 5154192,
+      "type": "ORIGINATOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.609+00:00",
+      "modified": "2024-02-11T11:35:11.609+00:00"
+    },
+    {
+      "key": 5154193,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-5730-517X"
+      ],
+      "firstName": "Oleh",
+      "lastName": "Prylutskyi",
+      "position": [
+        "Associate Professor"
+      ],
+      "email": [
+        "oleh.prylutskyi@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "V.N. Karazin Kharkiv National University",
+      "address": [
+        "Svobody sq. 4"
+      ],
+      "city": "Kharkiv",
+      "country": "UA",
+      "postalCode": "61022",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.611+00:00",
+      "modified": "2024-02-11T11:35:11.611+00:00"
+    },
+    {
+      "key": 5154194,
+      "type": "ORIGINATOR",
+      "primary": false,
+      "userId": [],
+      "firstName": "Olexiy",
+      "lastName": "Vasyliuk",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "vasyliuk@gmail.com"
+      ],
+      "phone": [],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.613+00:00",
+      "modified": "2024-02-11T11:35:11.613+00:00"
+    },
+    {
+      "key": 5154195,
+      "type": "METADATA_AUTHOR",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.614+00:00",
+      "modified": "2024-02-11T11:35:11.614+00:00"
+    },
+    {
+      "key": 5154196,
+      "type": "CUSTODIAN_STEWARD",
+      "primary": false,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.615+00:00",
+      "modified": "2024-02-11T11:35:11.615+00:00"
+    },
+    {
+      "key": 5154197,
+      "type": "ADMINISTRATIVE_POINT_OF_CONTACT",
+      "primary": true,
+      "userId": [
+        "https://orcid.org/0000-0001-9380-5593"
+      ],
+      "firstName": "Oleksii",
+      "lastName": "Marushchak",
+      "position": [
+        "junior researcher"
+      ],
+      "email": [
+        "ecopelobates@gmail.com"
+      ],
+      "phone": [
+        "+380964882670"
+      ],
+      "homepage": [],
+      "organization": "I. I. Schmalhausen Institute of Zoology NAS of Ukraine",
+      "address": [
+        "Vul. B. Khmelnytskogo, 15"
+      ],
+      "city": "Kyiv",
+      "country": "UA",
+      "postalCode": "01030",
+      "createdBy": "crawler.gbif.org",
+      "modifiedBy": "crawler.gbif.org",
+      "created": "2024-02-11T11:35:11.616+00:00",
+      "modified": "2024-02-11T11:35:11.616+00:00"
+    }
+  ],
+  "endpoints": [
+    {
+      "key": 965874,
+      "type": "DWC_ARCHIVE",
+      "url": "https://ukraine.ipt.gbif.no/archive.do?r=accobamsua1",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2024-02-11T11:34:11.451+00:00",
+      "modified": "2024-02-11T11:34:11.451+00:00",
+      "machineTags": []
+    },
+    {
+      "key": 965873,
+      "type": "EML",
+      "url": "https://ukraine.ipt.gbif.no/eml.do?r=accobamsua1",
+      "createdBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "modifiedBy": "ca2fd897-6108-4361-91f8-b39dc8d12d13",
+      "created": "2024-02-11T11:34:11.396+00:00",
+      "modified": "2024-02-11T11:34:11.396+00:00",
+      "machineTags": []
+    }
+  ],
+  "machineTags": [
+    {
+      "key": 33743259,
+      "namespace": "crawler.gbif.org",
+      "name": "crawl_attempt",
+      "value": "137",
+      "createdBy": "crawler.gbif.org",
+      "created": "2026-12-01T08:39:10.263+00:00"
+    }
+  ],
+  "tags": [],
+  "identifiers": [
+    {
+      "key": 386561,
+      "type": "CLB_DATASET_KEY",
+      "identifier": "287580",
+      "createdBy": "clb-bot",
+      "created": "2025-02-21T08:47:42.827+00:00",
+      "primary": false
+    },
+    {
+      "key": 360636,
+      "type": "UUID",
+      "identifier": "f99b7191-eeb9-4ab0-ae90-b68eb72dce78",
+      "createdBy": "crawler.gbif.org",
+      "created": "2024-02-09T08:43:09.624+00:00",
+      "primary": false
+    },
+    {
+      "key": 360625,
+      "type": "URL",
+      "identifier": "https://ukraine.ipt.gbif.no/resource?r=accobamsua1",
+      "createdBy": "crawler.gbif.org",
+      "created": "2024-02-08T15:39:36.449+00:00",
+      "primary": false
+    }
+  ],
+  "comments": [],
+  "bibliographicCitations": [],
+  "curatorialUnits": [],
+  "taxonomicCoverages": [
+    {
+      "description": "The Checklist consists of 2 species of Delphinidae and 1 species Phocoenidae (Cetacea).",
+      "coverages": [
+        {
+          "scientificName": "Animalia",
+          "rank": {
+            "verbatim": "kingdom",
+            "interpreted": "KINGDOM"
+          }
+        },
+        {
+          "scientificName": "Chordata",
+          "rank": {
+            "verbatim": "phylum",
+            "interpreted": "PHYLUM"
+          }
+        },
+        {
+          "scientificName": "Mammalia",
+          "rank": {
+            "verbatim": "class",
+            "interpreted": "CLASS"
+          }
+        },
+        {
+          "scientificName": "Cetacea",
+          "rank": {
+            "verbatim": "order",
+            "interpreted": "ORDER"
+          }
+        },
+        {
+          "scientificName": "Phocoenidae",
+          "rank": {
+            "verbatim": "family",
+            "interpreted": "FAMILY"
+          }
+        },
+        {
+          "scientificName": "Delphinidae",
+          "rank": {
+            "verbatim": "family",
+            "interpreted": "FAMILY"
+          }
+        }
+      ]
+    }
+  ],
+  "geographicCoverages": [
+    {
+      "description": "The Checklist covers the territorial waters of Ukraine (Black Sea and Azov Sea).",
+      "boundingBox": {
+        "minLatitude": 43.835,
+        "maxLatitude": 52.483,
+        "minLongitude": 22.061,
+        "maxLongitude": 40.342,
+        "globalCoverage": false
+      }
+    }
+  ],
+  "temporalCoverages": [],
+  "keywordCollections": [
+    {
+      "thesaurus": "GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type_2015-07-10.xml",
+      "keywords": [
+        "Checklist",
+        "ACCOBAMS",
+        "sea mammals",
+        "Cetacea"
+      ]
+    },
+    {
+      "thesaurus": "GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml",
+      "keywords": [
+        "Inventorythematic"
+      ]
+    }
+  ],
+  "samplingDescription": {
+    "studyExtent": "The Checklist covers territorial waters of Ukraine (Black Sea and Azov Sea).",
+    "sampling": "Scientific names were manually extracted from the species list indicated on the web site of the Agreement: https://accobams.org/category/species_cat/cetacean-species/",
+    "qualityControl": "Scientific names, including authorship, are given using GBIF species matching tool.",
+    "methodSteps": [
+      "Manual data transcribing from the document to the spreadsheet."
+    ]
+  },
+  "countryCoverage": [],
+  "collections": [],
+  "dataDescriptions": [],
+  "dataLanguage": "eng",
+  "pubDate": "2024-02-11T00:00:00.000+00:00",
+  "maintenanceUpdateFrequency": "UNKOWN",
+  "maintenanceDescription": "",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/legalcode",
+  "dwca": {
+    "coreType": "http://rs.tdwg.org/dwc/terms/Taxon",
+    "extensions": [
+      "http://rs.gbif.org/terms/1.0/VernacularName"
+    ],
+    "modified": "2026-03-03T00:30:31.063+00:00"
+  },
+  "approximateCounts": {
+    "occurrenceCount": 0,
+    "nameUsageCount": 9
+  }
+}

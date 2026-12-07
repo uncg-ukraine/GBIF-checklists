@@ -1,0 +1,114 @@
+id	vernacularName	source	language	countryCode
+HABITATDIRECT-UA-ANNEX.V:001	Жаба озерна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:002	Жаба їстівна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:003	Жаба трав'яна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:004	П’явка медична	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:005	Слимак виноградний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:006	Рак широкопалий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:007	Осетер шип	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:008	Стерлядь прісноводна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:009	Осетер російський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:010	Севрюга звичайна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:011	Оселедець чорноморський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:012	Пузанок середземноморський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:013	Оселедець дунайський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:014	Оселедець керченський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:015	Пузанок азовський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:016	Марена звичайна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:017	Марена дніпровська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:018	Марена кримська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:019	Марена Валецького	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:020	Марена карпатська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:021	Марена дунайсько-дністровська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:022	Чехоня	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:023	Лосось атлантичний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:024	Головатиця	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:025	Харіус європейський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:026	Чоп звичайний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:027	Білизна звичайна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:028	Йорж смугастий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:029	Марена середземноморська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:030	Заєць білий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:031	Вовк	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:032	Соня лісова	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:033	Вовчок ліщиновий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:034	Тхір лісовий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:035	Куниця лісова	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:036	Плаун булавовидний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:037	Плаун річний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:038	Підсніжник білосніжний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:039	Сфагнум бурий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:040	Сфагнум притуплений	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:041	Сфагнум сосочковий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:042	Тирлич жовтий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:043	Сфагнум береговий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:044	Сфагнум вушковий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:045	Арніка гірська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:046	Сфагн балтійський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:047	Сфагн м'який	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:048	Сфагн блискучий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:049	Сфагн тоненький	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:050	Сфагн Вульфа	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:051	Сфагнум болотний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:052	Сфагнум відстовбурчений	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:053	Сфагнум гостролистий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:054	Сфагнум звивистий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:055	Сфагнум компактний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:056	Сфагнум магеланський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:057	Сфагнум обманливий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:058	Сфагнум торочкуватий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:059	Сфагнум центральний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:060	Левкобрій сизий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:061	Сфагн скручений	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:062	Сфагн великий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:063	Сфагн Руссова	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:064	Сфагн Варнсторфа	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:065	Мінога річкова	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:066	Марена італійська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:067	Марена туркестанська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:068	Марена іспанська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:069	Плітка паннонська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:070		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:071	Сом Арістотеля	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:072	Рак білокогтистий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:073	Ґрельсія Ізабели	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:074	Річкова скойка	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:075	Шакал звичайний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:076	Генета звичайна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:077	Мангуста єгипетська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:078	Козел альпійський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:079	Козел піренейський	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:080	Козиця звичайна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:081	Жаба зелена іберійська	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:082	Мінога Занадрея	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:083	Червоний корал	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:084		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:085		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:086	Рак кам'яний	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:087		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:088		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:089		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:090		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:091	Нарцис брандушковий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:092	Нарцис жонкіль	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:093		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:094		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:095		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:096		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:097		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:098		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:099		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:100		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:101		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:102		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:103	Улекс густий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:104	Лілія прекрасна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:105	Рускус колючий	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:106		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:107	Ожина Женев'єра Герміна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:108		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:109		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:110		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:111	Ранник Берміна	Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:112		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
+HABITATDIRECT-UA-ANNEX.V:113		Council Directive 92/43/EEC on the Conservation of natural habitats and of wild fauna and flora	uk	UA
