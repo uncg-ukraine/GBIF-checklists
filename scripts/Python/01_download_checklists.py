@@ -9,6 +9,7 @@ import csv
 import json
 import re
 import shutil
+import subprocess
 import tempfile
 import urllib.parse
 import urllib.request
@@ -72,10 +73,38 @@ def download(url, destination):
         temporary = Path(tmp.name)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=120) as response:
+                content_type = response.headers.get("Content-Type", "unknown")
                 shutil.copyfileobj(response, tmp)
+            tmp.flush()
+            if not zipfile.is_zipfile(temporary):
+                with temporary.open("rb") as response_file:
+                    preview = repr(response_file.read(120))
+                print(
+                    f"Non-ZIP response from {url} "
+                    f"(Content-Type: {content_type}, first bytes: {preview}); retrying with curl",
+                    flush=True,
+                )
+                try:
+                    result = subprocess.run(
+                        [
+                            "curl", "--fail", "--location", "--silent", "--show-error",
+                            "--max-time", "120", url, "--output", str(temporary),
+                        ],
+                        capture_output=True,
+                        text=True,
+                        timeout=130,
+                        check=False,
+                    )
+                except (FileNotFoundError, subprocess.TimeoutExpired) as error:
+                    raise ValueError(f"Unable to download ZIP from {url} with curl: {error}") from error
+                if result.returncode != 0:
+                    raise ValueError(f"Unable to download ZIP from {url} with curl: {result.stderr.strip()}")
+                if not zipfile.is_zipfile(temporary):
+                    raise ValueError(f"Server returned a non-ZIP file from {url}, including the curl retry")
             with zipfile.ZipFile(temporary) as archive:
-                if archive.testzip() is not None:
-                    raise ValueError("corrupt ZIP archive")
+                bad_entry = archive.testzip()
+                if bad_entry is not None:
+                    raise ValueError(f"Corrupt ZIP archive from {url}: {bad_entry}")
             temporary.replace(destination)
         finally:
             temporary.unlink(missing_ok=True)

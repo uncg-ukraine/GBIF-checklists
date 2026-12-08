@@ -1,0 +1,4 @@
+id	taxonID	scientificName	kingdom	phylum	class	order	family	taxonRank
+ACCOBAMS-UA-FAUNA:001	ACCOBAMS-UA-FAUNA:001	Tursiops truncatus (Montagu, 1821)	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species
+ACCOBAMS-UA-FAUNA:002	ACCOBAMS-UA-FAUNA:002	Phocoena phocoena (Linnaeus, 1758)	Animalia	Chordata	Mammalia	Cetacea	Phocoenidae	species
+ACCOBAMS-UA-FAUNA:003	ACCOBAMS-UA-FAUNA:003	Delphinus delphis Linnaeus, 1758	Animalia	Chordata	Mammalia	Cetacea	Delphinidae	species

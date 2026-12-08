@@ -1,0 +1,4 @@
+id	vernacularName	source	language	countryCode
+ACCOBAMS-UA-FAUNA:001	Афаліна	The Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS)	uk	UA
+ACCOBAMS-UA-FAUNA:002	Морська свиня	The Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS)	uk	UA
+ACCOBAMS-UA-FAUNA:003	Дельфін звичайний	The Agreement on the Conservation of Cetaceans of the Black Sea, Mediterranean Sea and contiguous Atlantic Area (ACCOBAMS)	uk	UA

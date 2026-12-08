@@ -38,18 +38,22 @@ data/
     processed/
       .gitkeep
   all_species_by_checklists.csv
+  all_species_by_checklists_vernacular_normalized.csv
+  normalized_vernacular_names.csv
   unique_list_of_species.csv
 ```
 
-В `raw/` находятся ответ GBIF с метаданными, скачанный архив Darwin Core и распакованные файлы. Состав файлов архива зависит от набора данных; их структуру описывает `meta.xml`. Папка `processed/` предназначена для обработанных данных отдельного чеклиста и сейчас содержит файл-заполнитель `.gitkeep`. Два сводных CSV лежат непосредственно в `data/`.
+В `raw/` находятся ответ GBIF с метаданными, скачанный архив Darwin Core и распакованные файлы. Состав файлов архива зависит от набора данных; их структуру описывает `meta.xml`. Папка `processed/` предназначена для обработанных данных отдельного чеклиста и сейчас содержит файл-заполнитель `.gitkeep`. Скрипты сохраняют итоговые и промежуточные CSV непосредственно в `data/`.
 
-Python-скрипт 02 строит `all_species_by_checklists.csv` из записей Taxon и VernacularName, а при наличии Distribution добавляет значения `threatStatus`. Он сохраняет `dataset_key`, `dwca_id` (ID основной записи архива) и `dwca_taxonID` (исходный ID таксона). Скрипт 03 нормализует народные названия. Скрипт 04 группирует строки по `scientificName` в `unique_list_of_species.csv`, объединяет разные народные названия и создаёт столбец для каждого `checklists_folder` из реестра. Столбцы категорий содержат уникальные значения `threatStatus`; столбцы присутствия содержат `true`, если название есть в чеклисте.
+Python-скрипт 02 строит `all_species_by_checklists.csv` из записей Taxon и VernacularName, а при наличии Distribution добавляет значения `threatStatus`. Он сохраняет `dataset_key`, `dwca_id` (ID основной записи архива) и `dwca_taxonID` (исходный ID таксона).
+
+Скрипт 03 нормализует народные названия в отдельной копии `all_species_by_checklists_vernacular_normalized.csv`. Для каждой исходной строки он записывает `original_vernacularName`, `normalized_vernacularName`, `dwca_id` и `is_normalized` в `normalized_vernacular_names.csv`. Значение признака равно `true`, если имя изменилось, и `false` в остальных случаях.
+
+Скрипт 04 читает нормализованную копию и группирует строки по `scientificName` в `unique_list_of_species.csv`, объединяет разные народные названия и создаёт столбец для каждого `checklists_folder` из реестра. Столбцы категорий содержат уникальные значения `threatStatus`; столбцы присутствия содержат `true`, если название есть в чеклисте.
 
 ## Поля сопоставления
 
-**Python-скрипт 05** добавляет в `unique_list_of_species.csv` поля `taxonKey`, `matchType`, `confidence` и `timeTaken`. Он обращается к `/v2/species/match` **без явного `checklistKey`**. Значение `taxonKey` берётся из `usage.key` (найденное употребление названия), остальные три поля — из `diagnostics`. Таксономия определяется настройкой API по умолчанию на момент запроса; не следует считать эти ключи ключами COL XR только по имени столбца.
-
-**OpenRefine-сценарий `update_COL_key.json`** явно выбирает COL XR через `checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b`. Его столбцы `col*` хранят отдельные результаты обогащения:
+Python-скрипт 05 и сценарий OpenRefine `update_COL_key.json` запрашивают COL XR через `/v2/species/match` с параметром `checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b`. Python-скрипт добавляет или заполняет следующие поля `col*` в `unique_list_of_species.csv` и пропускает строки с заполненным `colKey`.
 
 | Столбцы | Источник и значение |
 | --- | --- |
@@ -59,4 +63,4 @@ Python-скрипт 02 строит `all_species_by_checklists.csv` из зап�
 | `colMatchType`, `colMatchConfidence`, `colMatchTimeTaken` | Технические показатели сопоставления из `diagnostics`; они не описывают таксономический статус записи чеклиста. |
 | `colKey` | Предпочтительный ключ COL XR: `colAcceptedUsageKey`, если он есть, иначе `colUsageKey`. |
 
-Сценарий OpenRefine переводит `colMatchedRank` и `colAcceptedRank` в нижний регистр. Ключ COL XR — внешний результат сопоставления; он не становится автоматически полем `taxonID`, `scientificNameID`, `acceptedNameUsageID` или `originalNameUsageID` исходного чеклиста.
+В обоих случаях `colMatchedRank` и `colAcceptedRank` переводятся в нижний регистр. Ключ COL XR — внешний результат сопоставления; он не становится автоматически полем `taxonID`, `scientificNameID`, `acceptedNameUsageID` или `originalNameUsageID` исходного чеклиста.

@@ -14,7 +14,9 @@ The registry, `data/checklist_dataset_registry.csv`, lists 42 checklists and map
 | `data/<checklists_folder>/raw/` | Downloaded GBIF metadata JSON, Darwin Core Archive ZIP, and extracted archive files. |
 | `data/<checklists_folder>/processed/` | Space for processed data for each checklist. |
 | `data/all_species_by_checklists.csv` | Species records combined from the checklist archives. |
-| `data/unique_list_of_species.csv` | Unique scientific names, checklist membership, and GBIF match fields. |
+| `data/all_species_by_checklists_vernacular_normalized.csv` | Normalized copy of the combined checklist records. |
+| `data/normalized_vernacular_names.csv` | Original and normalized vernacular names, `dwca_id`, and the change flag for each record. |
+| `data/unique_list_of_species.csv` | Unique scientific names, checklist membership, and COL XR matching results from the GBIF API. |
 | [`scripts/Python/`](scripts/Python/README.md) | Python download and processing pipeline; see its README for steps and commands. |
 | [`scripts/OpenRefine/`](scripts/OpenRefine/readme.md) | OpenRefine recipes for COL XR matching and column management. Older experiments are documented in [`idea/`](scripts/OpenRefine/idea/README.md). |
 
