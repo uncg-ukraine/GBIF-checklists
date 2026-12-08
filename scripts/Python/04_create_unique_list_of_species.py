@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create data/unique_list_of_species.csv with checklist membership columns.
 
-Reads the combined CSV from script 02/03 and column settings from the registry.
+Reads the normalized CSV from script 03 and column settings from the registry.
 Run from the project root: python3 scripts/Python/04_create_unique_list_of_species.py
 """
 
@@ -16,7 +16,7 @@ SCRIPT_PATH = Path(__file__).resolve()
 ROOT = SCRIPT_PATH.parents[2]
 DATA_DIR = ROOT / "data"
 REGISTRY = DATA_DIR / "checklist_dataset_registry.csv"
-SOURCE_CSV_PATH = DATA_DIR / "all_species_by_checklists.csv"
+SOURCE_CSV_PATH = DATA_DIR / "all_species_by_checklists_vernacular_normalized.csv"
 OUTPUT_CSV_PATH = DATA_DIR / "unique_list_of_species.csv"
 DATASET_KEY_FIELD = "dataset_key"
 CHECKLISTS_FOLDER_FIELD = "checklists_folder"

@@ -14,7 +14,9 @@
 | `data/<checklists_folder>/raw/` | JSON із метаданими GBIF, архів Darwin Core у ZIP і розпаковані файли. |
 | `data/<checklists_folder>/processed/` | Папка для опрацьованих даних кожного чекліста. |
 | `data/all_species_by_checklists.csv` | Записи видів, об’єднані з архівів чеклістів. |
-| `data/unique_list_of_species.csv` | Унікальні наукові назви, належність до чеклістів і результати зіставлення з GBIF. |
+| `data/all_species_by_checklists_vernacular_normalized.csv` | Зведені записи чеклістів із нормалізованими народними назвами. |
+| `data/normalized_vernacular_names.csv` | Вихідна й нормалізована народна назва, `dwca_id` та ознака зміни для кожного запису. |
+| `data/unique_list_of_species.csv` | Унікальні наукові назви, належність до чеклістів і результати зіставлення з COL XR через GBIF API. |
 | [`scripts/Python/`](scripts/Python/README.uk.md) | Python-скрипти завантаження й обробки; етапи та команди наведено в їхньому README. |
 | [`scripts/OpenRefine/`](scripts/OpenRefine/readme.md) | Сценарії OpenRefine для зіставлення з COL XR і керування стовпцями. Попередні експерименти описано в [`idea/`](scripts/OpenRefine/idea/README.uk.md). |
 

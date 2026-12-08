@@ -38,18 +38,22 @@ data/
     processed/
       .gitkeep
   all_species_by_checklists.csv
+  all_species_by_checklists_vernacular_normalized.csv
+  normalized_vernacular_names.csv
   unique_list_of_species.csv
 ```
 
-`raw/` holds the GBIF dataset metadata response, its downloaded Darwin Core Archive, and the extracted files. Additional files inside an archive depend on the dataset; `meta.xml` describes their layout. `processed/` is reserved for processed files per checklist and currently contains a `.gitkeep` placeholder. The two combined CSV files live directly under `data/`, not inside an individual checklist directory.
+`raw/` holds the GBIF dataset metadata response, its downloaded Darwin Core Archive, and the extracted files. Additional files inside an archive depend on the dataset; `meta.xml` describes their layout. `processed/` is reserved for processed files per checklist and currently contains a `.gitkeep` placeholder. The pipeline writes its CSV files directly under `data/`.
 
-Python script 02 builds `all_species_by_checklists.csv` from Taxon and VernacularName records and optional Distribution `threatStatus` values. It retains `dataset_key`, `dwca_id` (archive core ID), and `dwca_taxonID` (source taxon ID). Script 03 normalizes vernacular names. Script 04 groups rows by `scientificName` into `unique_list_of_species.csv`, combines distinct vernacular names, and creates one column per registry `checklists_folder`. Category columns collect distinct `threatStatus` values; presence columns contain `true` when the name occurs in that checklist.
+Python script 02 builds `all_species_by_checklists.csv` from Taxon and VernacularName records and optional Distribution `threatStatus` values. It retains `dataset_key`, `dwca_id` (archive core ID), and `dwca_taxonID` (source taxon ID).
+
+Script 03 normalizes names in a separate copy, `all_species_by_checklists_vernacular_normalized.csv`. It also writes `normalized_vernacular_names.csv` with `original_vernacularName`, `normalized_vernacularName`, `dwca_id`, and `is_normalized` for each input row. The flag is `true` when the name changes and `false` otherwise.
+
+Script 04 reads the normalized copy and groups rows by `scientificName` into `unique_list_of_species.csv`, combines distinct vernacular names, and creates one column per registry `checklists_folder`. Category columns collect distinct `threatStatus` values; presence columns contain `true` when the name occurs in that checklist.
 
 ## Matching fields
 
-**Python script 05** adds `taxonKey`, `matchType`, `confidence`, and `timeTaken` to `unique_list_of_species.csv`. It calls `/v2/species/match` **without an explicit `checklistKey`**. `taxonKey` comes from `usage.key` (the matched usage), while the other three values come from `diagnostics`. The target taxonomy is therefore determined by the API default at request time; do not assume these keys belong to COL XR solely from the column name.
-
-**OpenRefine's `update_COL_key.json`** explicitly requests COL XR with `checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b`. Its `col*` columns are separate enrichment fields:
+Python script 05 and the OpenRefine recipe `update_COL_key.json` both request COL XR from `/v2/species/match` with `checklistKey=7ddf754f-d193-4cc9-b351-99906754a03b`. The Python script adds or fills the following `col*` fields in `unique_list_of_species.csv` and skips rows with a populated `colKey`.
 
 | Columns | Source and meaning |
 | --- | --- |
@@ -59,4 +63,4 @@ Python script 02 builds `all_species_by_checklists.csv` from Taxon and Vernacula
 | `colMatchType`, `colMatchConfidence`, `colMatchTimeTaken` | Technical matching diagnostics from `diagnostics`; they describe the match, not a checklist's taxonomic status. |
 | `colKey` | Preferred COL XR key: `colAcceptedUsageKey` when present, otherwise `colUsageKey`. |
 
-The OpenRefine workflow lowercases `colMatchedRank` and `colAcceptedRank`. A COL XR key is an external matching result; it is not automatically the `taxonID`, `scientificNameID`, `acceptedNameUsageID`, or `originalNameUsageID` of a source checklist.
+Both workflows lowercase `colMatchedRank` and `colAcceptedRank`. A COL XR key is an external matching result; it is not automatically the `taxonID`, `scientificNameID`, `acceptedNameUsageID`, or `originalNameUsageID` of a source checklist.
